@@ -4,12 +4,10 @@ import Container from 'components/Container'
 import SectionContent from 'components/SectionContent'
 import Person from 'components/Person'
 import Grid from 'components/Grid'
-import TopBanner from 'graphiconf/components/TopBanner'
 import Navbar from '../components/Navbar'
 import CoOrganizedBy from 'graphiconf/sections/CoOrganizedBy'
 import WantToSponsor from '../sections/WantToSponsor'
 import Footer from '../sections/Footer'
-import { graphqlConfLink } from '../utils/config'
 
 const team = [
   {
@@ -25,7 +23,7 @@ const team = [
     imageUrl: '/static/team/team-2',
     imageFormat: 'jpg',
     name: 'Johannes Schickling',
-    bio: `Johannes is a Berlin/SF-based entrepreneur and founder of Prisma, a flexible backend platform combining GraphQL+ AWS Lambda. He previously built and sold the VR company “Optonaut”. Johannes studied computer science at KIT, Germany and loves cutting- edge mobile/web tech-nologies.`,
+    bio: `Johannes is a Berlin/SF-based entrepreneur  and founder of Graphcool, a flexible backend platform combining GraphQL+ AWS Lambda.  He previously built and sold the VR company “Optonaut”. Johannes studied computer science at KIT, Germany and loves cutting- edge mobile/web tech-nologies.`,
     twitter: '_schickling',
     github: 'schickling',
     blackAndWhite: true,
@@ -61,34 +59,13 @@ const team = [
     twitter: 'morajabi',
     github: 'morajabi',
   },
-  {
-    imageUrl: '/static/team/team-7',
-    imageFormat: 'jpg',
-    name: 'Nikolas Burk',
-    bio: `Nikolas is a GraphQL enthusiast who enjoys learning and teaching. He works at Prisma taking care of developer relations, writing tutorials, documentation, holds GraphQL workshops and is a frequent speaker at conferences.`,
-    twitter: 'nikolasburk',
-    github: 'nikolasburk',
-  },
-  {
-    imageUrl: '/static/speakers/lee-byron',
-    imageFormat: 'jpg',
-    name: 'Lee Byron',
-    bio: `As one of the creators of GraphQL and lead of the GraphQL working group, Lee is certainly one of the most knowledgeable people in the entire GraphQL space. As a co-host of GraphQL Europe, Lee is part of the review committee for selecting the talks and holds the welcome and closing speeches. He works at Robinhood where helps lead web engineering and previously worked on open source at Facebook.`,
-    twitter: 'leeb',
-    github: 'leebyron',
-    blackAndWhite: true,
-  },
 ]
 
 export default withData(() => (
   <div>
     <SeoTitle prependTitle="Team" />
 
-    <Navbar />
-    <TopBanner
-      href={graphqlConfLink}
-      bullet="Heads up!"
-      children={<span>GraphQL Europe is coming back in 2019 as <strong>GraphQL Conf</strong>. Click here to learn more.</span>} />
+    <Navbar notSticky={true} />
 
     <CoOrganizedBy noPaddingTop={false} noPaddingBottom={true} />
 

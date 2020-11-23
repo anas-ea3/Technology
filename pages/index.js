@@ -1,3 +1,6 @@
+import React from 'react'
+import { Provider } from 'unstated'
+
 import CoOrganizedBy from 'graphiconf/sections/CoOrganizedBy'
 import Speakers from 'graphiconf/sections/Speakers'
 
@@ -8,33 +11,46 @@ import SeoTitle from 'components/SeoTitle'
 import JoinUsIntro from '../sections/JoinUsIntro'
 import JoinTheCommunity from '../sections/JoinTheCommunity'
 import Highlights from '../sections/Highlights'
-import Schedule from '../sections/Schedule'
+import CallForPapers from '../sections/CallForPapers'
 import WantToSponsor from '../sections/WantToSponsor'
 import GetYourTicket from '../sections/GetYourTicket'
 import TicketsGraphBgWrapper from '../sections/TicketsGraphBgWrapper'
-import OpportunityTickets from '../sections/OpportunityTickets'
 import Footer from '../sections/Footer'
 import Sponsors from '../sections/Sponsors'
+import SubscribeModal from '../components/SubscribeModal'
 import { eventbriteLink } from '../utils/config'
 
-export default withData(() => (
-  <div>
-    <SeoTitle />
+class Index extends React.Component {
+  render() {
+    return (
+      <Provider>
+        <div>
+          <SeoTitle />
 
-    <JoinUsIntro />
-    <JoinTheCommunity />
-    <OpportunityTickets />
-    <Speakers speakersList={speakersList} />
-    <WantToSponsor />
-    <Schedule />
-    <TicketsGraphBgWrapper>
-      {/* These 3 section share one bg */}
-      <GetYourTicket eventbriteLink={eventbriteLink} />
-      <Sponsors />
-      <CoOrganizedBy />
-    </TicketsGraphBgWrapper>
-    <Highlights />
+          <JoinUsIntro openModal={this.openModal} />
+          <JoinTheCommunity />
+          <Highlights />
+          <CallForPapers />
+          <Speakers speakersList={speakersList} />
+          <WantToSponsor />
 
-    <Footer />
-  </div>
-))
+          <TicketsGraphBgWrapper>
+            {/* These 3 section share one bg */}
+            <GetYourTicket
+              openModal={this.openModal}
+              eventbriteLink={eventbriteLink}
+            />
+            <Sponsors />
+            <CoOrganizedBy />
+          </TicketsGraphBgWrapper>
+
+          <SubscribeModal />
+
+          <Footer />
+        </div>
+      </Provider>
+    )
+  }
+}
+
+export default withData(Index)
