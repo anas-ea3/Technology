@@ -1,6 +1,6 @@
 {
-  "name": "GraphQL Europe",
-  "short_name": "GraphQL Europe",
+  "name": "RadixHR",
+  "short_name": "RadixHR management system",
   "icons": [
     {
       "src": "/static/icons/graphql-eu-icon-180x180.png",
@@ -18,7 +18,7 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#DB3F74",
+  "theme_color": "#05c",
   "background_color": "#fff",
   "display": "standalone",
   "scope": "/",

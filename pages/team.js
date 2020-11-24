@@ -23,7 +23,7 @@ const team = [
     imageUrl: '/static/team/team-2',
     imageFormat: 'jpg',
     name: 'Johannes Schickling',
-    bio: `Johannes is a Berlin/SF-based entrepreneur  and founder of Graphcool, a flexible backend platform combining GraphQL+ AWS Lambda.  He previously built and sold the VR company “Optonaut”. Johannes studied computer science at KIT, Germany and loves cutting- edge mobile/web tech-nologies.`,
+    bio: `Johannes is a Berlin/SF-based entrepreneur and founder of Graphcool, a flexible backend platform combining GraphQL+ AWS Lambda. He previously built and sold the VR company “Optonaut”. Johannes studied computer science at KIT, Germany and loves cutting-edge mobile/web tech-nologies.`,
     twitter: '_schickling',
     github: 'schickling',
     blackAndWhite: true,

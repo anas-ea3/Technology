@@ -19,7 +19,7 @@ import Footer from '../sections/Footer'
 import Sponsors from '../sections/Sponsors'
 import SubscribeModal from '../components/SubscribeModal'
 import { eventbriteLink } from '../utils/config'
-
+// import '../scss/index.css'
 class Index extends React.Component {
   render() {
     return (

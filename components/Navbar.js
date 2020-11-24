@@ -11,24 +11,27 @@ export default () => (
 // Nav Links
 const renderAnchorLinks = NavItem => [
   <NavItem key="3" href="#call-for-papers" isAnchor={true}>
-    Speak
+    About
   </NavItem>,
   <NavItem key="4" href="#want-to-sponsor" isAnchor={true}>
-    Sponsor
+    Features
   </NavItem>,
-  <NavItem key="5" href="https://graphqlday.org">
-    GraphQL Day
+  <NavItem key="5" href="https://graphqlday.org" isAnchor={true}>
+    Why RadixHR
   </NavItem>,
-  <NavItem key="6" href="/team">
-    Team
+  <NavItem key="6" href="/team" isAnchor={true}>
+    Mobile App
   </NavItem>,
+  <NavItem key="7" href="/team" isAnchor={true}>
+    Contact Us
+ </NavItem>,
   <NavItem
-    key="7"
+    key="8"
     href="#get-your-ticket-padded"
     isAnchor={true}
     isButtonStyle={true}
   >
-    Get Tickets
+    Book A Demo
   </NavItem>,
 ]
 

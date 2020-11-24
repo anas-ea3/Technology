@@ -31,32 +31,17 @@ const JoinUsIntro = () => (
           <Container>
             <SectionContent>
               <Title>
-                Join us for Europe’s biggest<DesktopTextBreak /> GraphQL-<MobileTextBreak
+                RadixHR<DesktopTextBreak /><MobileTextBreak
                   soft
-                />dedicated conference
+                />Web based attendance <DesktopTextBreak /> management system
               </Title>
               <Description>
-                GraphQL Europe is a non-profit GraphQL conference in Europe with
-                speakers from all around the world. Learn about GraphQL best
-                practices from industry experts and become part of the thriving
-                GraphQL community. GraphQL Europe is organized by Graph.Cool and
-                Honeypot.
+                Radix -TAS makes it easy to track employee attendance data with Accuracy and Efficiency. Compliance with labour laws, Radix-TAS ensures faster, more accurate payroll processing.
+                See Demo
               </Description>
 
-              <Meta>
-                <MetaItem>
-                  <MetaItemKey>Date</MetaItemKey>
-                  <MetaItemValue>June 15th, 2018</MetaItemValue>
-                </MetaItem>
-                <MetaItem>
-                  <MetaItemKey>Location</MetaItemKey>
-                  <MetaItemValue>nHow Hotel, Berlin</MetaItemValue>
-                </MetaItem>
-              </Meta>
-
               <ButtonWrapper>
-                <Button onClick={() => modal.show()}>Get Tickets</Button>
-                <SecondaryLink href={cfpLink}>or submit talk</SecondaryLink>
+                <Button className="btn-transparent" onClick={() => modal.show()}>See Demo</Button>
               </ButtonWrapper>
             </SectionContent>
           </Container>
@@ -83,6 +68,7 @@ const GraphBgWrapper = styled.div`
   top: ${rem(-140)};
   right: ${rem(-40)};
   transform: rotateZ(40deg);
+  background: rgba(0,85,204,.06);
 
   ${mobile(css`
     top: ${rem(-220)};

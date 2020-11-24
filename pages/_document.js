@@ -52,7 +52,7 @@ export default class MyDocument extends Document {
             href="/static/icons/graphql-eu-icon-180x180.png"
           />
           <link rel="manifest" href="/static/manifest.json" />
-          <meta name="theme-color" content="#DB3F74" />
+          <meta name="theme-color" content="#05c" />
 
           <meta
             name="keywords"
