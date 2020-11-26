@@ -1,3 +1,21 @@
+/* Common */
+body {
+  font-family: inherit;
+  line-height: inherit;
+  overflow-x: hidden;
+  height: 100%;
+  width: 100%;
+}
+
+/* Home section */
+.welcome-banner {
+  position: absolute;
+  top: -7.77778rem;
+  right: -2.22222rem;
+  transform: rotateZ(40deg);
+  overflow: hidden;
+}
+
 .headup {
   background: rgb(254, 238, 244);
   color: rgb(219, 63, 116);
