@@ -34,7 +34,13 @@ body {
 }
 
 .btn {
-  background: #0055cc;;
+  background: #0055cc;
+}
+.btn-border {
+  color: #05c;
+  background: rgba(0, 85, 204, 0.06);
+  border-color: rgba(0, 85, 204, 0.43) !important;
+  border: 1px solid;
 }
 
 .daata {
