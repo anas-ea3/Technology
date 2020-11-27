@@ -118,7 +118,7 @@ body {
   align-items: center;
   flex-wrap: wrap;
 }
-.image-card img:hover{
+.image-card img:hover {
   padding: 5px;
 }
 .footer {
