@@ -118,6 +118,9 @@ body {
   align-items: center;
   flex-wrap: wrap;
 }
+.image-card img:hover{
+  padding: 5px;
+}
 .footer {
   position: absolute;
   bottom: 0px;
@@ -131,36 +134,4 @@ body {
   padding-right: 3.33333rem;
   padding-bottom: 1.33333rem;
   transform: translateZ(50px);
-}
-.container {
-  max-width: 63.333333333333336rem;
-  padding: 0 1.3888888888888888rem;
-  margin: 0 auto;
-  box-sizing: content-box;
-}
-.welcome-card {
-  background: rgb(254, 238, 244);
-  color: rgb(217, 66, 117);
-}
-.Breaks-cards {
-  color: rgb(80, 90, 105);
-  background: rgb(242, 242, 242);
-}
-.Lightning-cards {
-  color: rgb(242, 141, 34);
-  background: rgb(253, 243, 231);
-}
-.regular-cards {
-  color: rgb(64, 47, 157);
-  background: rgb(240, 236, 254);
-}
-.Satlite-cards {
-  color: rgb(19, 168, 125);
-  background: rgb(235, 255, 249);
-}
-.schedule-row {
-  flex: 1 1 auto;
-  border-left: 3px solid;
-  border-radius: 5px;
-  background: rgb(242, 242, 242);
 }
