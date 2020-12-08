@@ -1,19 +1,21 @@
+
+import jQuery from 'jquery'
 var PIXELSIGNS = PIXELSIGNS || {};
 
-(function($) {
+(function ($) {
 
     /*!----------------------------------------------
-    	# This beautiful code written with heart
-    	# by Mominul Islam <hello@mominul.me>
-    	# In Dhaka, BD at the PixelSigns Theme workstation.
-    	---------------------------------------------*/
+        # This beautiful code written with heart
+        # by Mominul Islam <hello@mominul.me>
+        # In Dhaka, BD at the PixelSigns Theme workstation.
+        ---------------------------------------------*/
 
     // USE STRICT
     "use strict";
 
     PIXELSIGNS.initialize = {
 
-        init: function() {
+        init: function () {
             PIXELSIGNS.initialize.general();
             PIXELSIGNS.initialize.tab();
             PIXELSIGNS.initialize.sectionBackground();
@@ -29,10 +31,10 @@ var PIXELSIGNS = PIXELSIGNS || {};
         /*=           Collection of snippet and tweaks           =*/
         /*========================================================*/
 
-        general: function() {
+        general: function () {
 
             //on item select
-            $(".saaspik-dropdown li").on('click', function(e) {
+            $(".saaspik-dropdown li").on('click', function (e) {
                 var $target = $(e.target);
                 var $dropdown = $target.closest(".saaspik-dropdown");
                 var $label = $dropdown.find("label");
@@ -50,7 +52,7 @@ var PIXELSIGNS = PIXELSIGNS || {};
                 }
             });
 
-            $('.saaspik-select').on('click', '.placeholder', function() {
+            $('.saaspik-select').on('click', '.placeholder', function () {
                 var parent = $(this).closest('.saaspik-select');
                 if (!parent.hasClass('is-open')) {
                     parent.addClass('is-open');
@@ -58,7 +60,7 @@ var PIXELSIGNS = PIXELSIGNS || {};
                 } else {
                     parent.removeClass('is-open');
                 }
-            }).on('click', 'ul>li', function() {
+            }).on('click', 'ul>li', function () {
                 var parent = $(this).closest('.saaspik-select');
                 parent.removeClass('is-open').find('.placeholder').text($(this).text());
             });
@@ -77,9 +79,9 @@ var PIXELSIGNS = PIXELSIGNS || {};
             wow.init();
 
             /* Bootstrap Accordion  */
-            $('.faq .card').each(function() {
+            $('.faq .card').each(function () {
                 var $this = $(this);
-                $this.on('click', function(e) {
+                $this.on('click', function (e) {
                     var has = $this.hasClass('active');
                     $('.faq .card').removeClass('active');
                     if (has) {
@@ -91,7 +93,7 @@ var PIXELSIGNS = PIXELSIGNS || {};
             });
 
             /* Magnefic Popup */
-            $('.popup-video').each(function() {
+            $('.popup-video').each(function () {
                 $('.popup-video').magnificPopup({
                     type: 'iframe'
                 });
@@ -99,7 +101,7 @@ var PIXELSIGNS = PIXELSIGNS || {};
 
 
             /** Pricing Tabs */
-            $('.pricing-tab-switcher, .tab-btn').on('click', function() {
+            $('.pricing-tab-switcher, .tab-btn').on('click', function () {
                 $('.pricing-tab-switcher, .tab-btn').toggleClass('active');
                 $(".pricing-tab").toggleClass('seleceted');
 
@@ -108,7 +110,7 @@ var PIXELSIGNS = PIXELSIGNS || {};
 
 
             if ($('.tabs-box').length) {
-                $('.tabs-box .pricing-tab  .tab-btn').on('click', function(e) {
+                $('.tabs-box .pricing-tab  .tab-btn').on('click', function (e) {
                     e.preventDefault();
                     var target = $($(this).attr('data-tab'));
 
@@ -131,7 +133,7 @@ var PIXELSIGNS = PIXELSIGNS || {};
             $('#pix-tabs-content .content:nth-child(2)').show();
 
             // click function
-            $('#pix-tabs-nav li').on('click', function() {
+            $('#pix-tabs-nav li').on('click', function () {
                 $('#pix-tabs-nav li').removeClass('active');
                 $(this).addClass('active');
                 $('#pix-tabs-content .content').hide();
@@ -142,7 +144,7 @@ var PIXELSIGNS = PIXELSIGNS || {};
             });
 
             /*  Active Menu */
-            $('.site-main-menu li a').each(function() {
+            $('.site-main-menu li a').each(function () {
                 if ($(this).attr('href') == location.href.split("/").slice(-1)) {
                     $(this).addClass('current_page');
                 }
@@ -174,8 +176,8 @@ var PIXELSIGNS = PIXELSIGNS || {};
         /*=           Swiper Slider          =*/
         /*====================================*/
 
-        swiperSlider: function() {
-            $('.swiper-container').each(function() {
+        swiperSlider: function () {
+            $('.swiper-container').each(function () {
                 var interleaveOffset = 0.5;
 
                 var $this = $(this),
@@ -224,11 +226,11 @@ var PIXELSIGNS = PIXELSIGNS || {};
         /*=           Portfolio          =*/
         /*==============================*/
 
-        portfolio: function() {
+        portfolio: function () {
 
             if ((typeof $.fn.imagesLoaded !== 'undefined') && (typeof $.fn.isotope !== 'undefined')) {
 
-                $(".pixsass-portfolio-items").imagesLoaded(function() {
+                $(".pixsass-portfolio-items").imagesLoaded(function () {
                     var container = $(".pixsass-portfolio-items");
 
                     container.isotope({
@@ -241,7 +243,7 @@ var PIXELSIGNS = PIXELSIGNS || {};
                         }
                     });
 
-                    $('.pixsass-isotope-filter a').on('click', function() {
+                    $('.pixsass-isotope-filter a').on('click', function () {
                         $('.pixsass-isotope-filter').find('.current').removeClass('current');
                         $(this).parent().addClass('current');
 
@@ -253,7 +255,7 @@ var PIXELSIGNS = PIXELSIGNS || {};
                         return false;
                     });
 
-                    $(window).resize(function() {
+                    $(window).resize(function () {
                         container.isotope();
                         blogContainer.masonry();
                     });
@@ -274,13 +276,13 @@ var PIXELSIGNS = PIXELSIGNS || {};
         /*=           Mobile Menu          =*/
         /*==================================*/
 
-        mobileMenu: function() {
+        mobileMenu: function () {
 
             var windowSize = $(window).width();
 
             if (windowSize < 991) {
                 $('.site-main-menu li.active').addClass('open').children('ul').show();
-                $('.site-main-menu li.menu-item-has-children>a').on('click', function() {
+                $('.site-main-menu li.menu-item-has-children>a').on('click', function () {
                     $(this).removeAttr('href');
                     var element = $(this).parent('li');
                     if (element.hasClass('open')) {
@@ -298,13 +300,13 @@ var PIXELSIGNS = PIXELSIGNS || {};
                 });
             }
 
-            $('.toggle-menu').on('click', function(e) {
+            $('.toggle-menu').on('click', function (e) {
                 e.preventDefault();
                 var mask = '<div class="mask-overlay">';
 
                 $('body').toggleClass('open-menu');
                 $(mask).hide().appendTo('body').fadeIn('fast');
-                $('.mask-overlay, .close-menu').on('click', function() {
+                $('.mask-overlay, .close-menu').on('click', function () {
                     $('body').removeClass('open-menu');
                     $('.mask-overlay').remove();
                 });
@@ -315,10 +317,10 @@ var PIXELSIGNS = PIXELSIGNS || {};
         /*=           Section Background           =*/
         /*==========================================*/
 
-        sectionBackground: function() {
+        sectionBackground: function () {
 
             // Section Background Image
-            $('[data-bg-image]').each(function() {
+            $('[data-bg-image]').each(function () {
                 var img = $(this).data('bg-image');
                 $(this).css({
                     backgroundImage: 'url(' + img + ')',
@@ -330,12 +332,12 @@ var PIXELSIGNS = PIXELSIGNS || {};
         /*===================================*/
         /*=           Progressbar           =*/
         /*===================================*/
-        progressBar: function() {
+        progressBar: function () {
             if ($('.skill-wrapper').length) {
-                $('.skills').not('.active').each(function() {
+                $('.skills').not('.active').each(function () {
                     if ($(window).scrollTop() >= $(this).offset().top - $(window).height() * 1) {
                         $(this).addClass('active');
-                        $(this).find('.skill').each(function() {
+                        $(this).find('.skill').each(function () {
                             var procent = $(this).attr('data-value');
                             $(this).find('.active-line').css('width', procent + '%');
                         });
@@ -348,8 +350,8 @@ var PIXELSIGNS = PIXELSIGNS || {};
         /*=           Section Switch          =*/
         /*=====================================*/
 
-        sectionSwitch: function() {
-            $('[data-type="section-switch"], #menu-home li a, .scroll-btn').on('click', function() {
+        sectionSwitch: function () {
+            $('[data-type="section-switch"], #menu-home li a, .scroll-btn').on('click', function () {
                 if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
                     var target = $(this.hash);
                     if (target.length > 0) {
@@ -367,8 +369,8 @@ var PIXELSIGNS = PIXELSIGNS || {};
         /*==============================*/
         /*=           Tabs          =*/
         /*==============================*/
-        tab: function() {
-            $(".tab-nav-item > .acc-btn").on("click", function() {
+        tab: function () {
+            $(".tab-nav-item > .acc-btn").on("click", function () {
                 if ($(this).hasClass("active")) {
                     $(this).removeClass("active");
                     $(this)
@@ -399,7 +401,7 @@ var PIXELSIGNS = PIXELSIGNS || {};
             var tabItems = $('.gp-tabs-navigation li'),
                 tabContentWrapper = $('.gp-tabs-content');
 
-            tabItems.on('click', function(event) {
+            tabItems.on('click', function (event) {
                 event.preventDefault();
                 var selectedItem = $(this);
                 if (!selectedItem.hasClass('active-tab')) {
@@ -419,12 +421,12 @@ var PIXELSIGNS = PIXELSIGNS || {};
 
             //hide the .gp-tabs::after element when tabbed navigation has scrolled to the end (mobile version)
             checkScrolling($('.gp-tabs nav'));
-            $(window).on('resize', function() {
+            $(window).on('resize', function () {
                 checkScrolling($('.gp-tabs nav'));
                 tabContentWrapper.css('height', 'auto');
             });
 
-            $('.gp-tabs nav').on('scroll', function() {
+            $('.gp-tabs nav').on('scroll', function () {
                 checkScrolling($(this));
             });
 
@@ -443,7 +445,7 @@ var PIXELSIGNS = PIXELSIGNS || {};
         /*=           Countup          =*/
         /*==============================*/
 
-        countUp: function() {
+        countUp: function () {
             var options = {
                 useEasing: true,
                 useGrouping: true,
@@ -456,11 +458,11 @@ var PIXELSIGNS = PIXELSIGNS || {};
             var counteEl = $('[data-counter]');
 
             if (counteEl) {
-                counteEl.each(function() {
+                counteEl.each(function () {
                     var val = $(this).data('counter');
 
                     var countup = new CountUp(this, 0, val, 0, 2.5, options);
-                    $(this).appear(function() {
+                    $(this).appear(function () {
                         countup.start();
                     }, {
                         accX: 0,
@@ -474,8 +476,8 @@ var PIXELSIGNS = PIXELSIGNS || {};
         /*=           Google Map          =*/
         /*=================================*/
 
-        googleMap: function() {
-            $('.gmap3-area').each(function() {
+        googleMap: function () {
+            $('.gmap3-area').each(function () {
                 var $this = $(this),
                     key = $this.data('key'),
                     lat = $this.data('lat'),
@@ -483,19 +485,19 @@ var PIXELSIGNS = PIXELSIGNS || {};
                     mrkr = $this.data('mrkr');
 
                 $this.gmap3({
-                        center: [lat, lng],
-                        zoom: 8,
-                        scrollwheel: false,
-                        mapTypeId: google.maps.MapTypeId.ROADMAP,
-                        styles: [{
-                            "featureType": "administrative.country",
-                            "elementType": "geometry.fill",
-                            "stylers": [{
-                                "visibility": "on"
-                            }]
+                    center: [lat, lng],
+                    zoom: 8,
+                    scrollwheel: false,
+                    mapTypeId: google.maps.MapTypeId.ROADMAP,
+                    styles: [{
+                        "featureType": "administrative.country",
+                        "elementType": "geometry.fill",
+                        "stylers": [{
+                            "visibility": "on"
                         }]
-                    })
-                    .marker(function(map) {
+                    }]
+                })
+                    .marker(function (map) {
                         return {
                             position: map.getCenter(),
                             icon: mrkr
@@ -509,20 +511,20 @@ var PIXELSIGNS = PIXELSIGNS || {};
         /*=           Contact Form          =*/
         /*=================================*/
 
-        contactFrom: function() {
+        contactFrom: function () {
 
-            $('[data-pixsaas]').each(function() {
+            $('[data-pixsaas]').each(function () {
                 var $this = $(this);
                 $('.form-result', $this).css('display', 'none');
 
-                $this.submit(function() {
+                $this.submit(function () {
 
                     $('button[type="submit"]', $this).addClass('clicked');
 
                     // Create a object and assign all fields name and value.
                     var values = {};
 
-                    $('[name]', $this).each(function() {
+                    $('[name]', $this).each(function () {
                         var $this = $(this),
                             $name = $this.attr('name'),
                             $value = $this.val();
@@ -559,26 +561,26 @@ var PIXELSIGNS = PIXELSIGNS || {};
     };
 
     PIXELSIGNS.documentOnReady = {
-        init: function() {
+        init: function () {
             PIXELSIGNS.initialize.init();
 
         },
     };
 
     PIXELSIGNS.documentOnLoad = {
-        init: function() {
+        init: function () {
             $(".page-loader").fadeOut("slow");
         },
     };
 
     PIXELSIGNS.documentOnResize = {
-        init: function() {
+        init: function () {
 
         },
     };
 
     PIXELSIGNS.documentOnScroll = {
-        init: function() {
+        init: function () {
             PIXELSIGNS.initialize.sectionBackground();
             PIXELSIGNS.initialize.progressBar();
 

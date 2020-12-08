@@ -4284,7 +4284,7 @@ select {
   background: #f8f9fd;
   height: 1020px;
   padding-top: 227px;
-  /* background-image: url('../img/manner-marketing.png'); */
+  background-image: url('../img/manner-marketing.png');
 }
 
 @media (max-width: 991px) {
