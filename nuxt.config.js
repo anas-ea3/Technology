@@ -34,11 +34,12 @@ export default {
         src: 'https://maps.googleapis.com/maps/api/js?key=AIzaSyDk2HrmqE4sWSei0XdKGbOMOHN3Mm2Bf-M&#038;ver=2.1.6'
       }
     ]
-
   },
 
   // Global CSS (https://go.nuxtjs.dev/config-css)
   css: [
+    'element-ui/lib/theme-chalk/index.css',
+    '~/assets/scss/index',
     '~/assets/css/app',
     '~/assets/dependencies/bootstrap/css/bootstrap.min.css',
     '~/assets/dependencies/fontawesome/css/all.min.css',
@@ -51,6 +52,7 @@ export default {
 
   // Plugins to run before rendering page (https://go.nuxtjs.dev/config-plugins)
   plugins: [
+    '@/plugins/element-ui',
     '~/plugins/dependencies/jquery/jquery.min.js',
     '~/plugins/dependencies/bootstrap/js/bootstrap.min.js',
     // '~/plugins/dependencies/swiper/js/swiper.min.js',
@@ -76,11 +78,17 @@ export default {
 
   // Modules (https://go.nuxtjs.dev/config-modules)
   modules: [
+    // https://go.nuxtjs.dev/axios
+    '@nuxtjs/axios',
     // https://go.nuxtjs.dev/pwa
     '@nuxtjs/pwa',
   ],
 
+  // Axios module configuration (https://go.nuxtjs.dev/config-axios)
+  axios: {},
+
   // Build Configuration (https://go.nuxtjs.dev/config-build)
   build: {
+    transpile: [/^element-ui/],
   }
 }

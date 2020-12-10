@@ -1,6 +1,9 @@
 
 import jQuery from 'jquery'
 var PIXELSIGNS = PIXELSIGNS || {};
+jQuery(function () {
+    new WOW().init();
+});
 
 (function ($) {
 
