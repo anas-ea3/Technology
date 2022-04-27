@@ -1,5 +1,6 @@
 .home-banner-wrapper {
-  background-image: url('https://ad-astra.bold-themes.com/anguis/wp-content/uploads/sites/5/2021/06/bgn-hero-1.jpg');
+  /* background-image: url('https://www.sirsidynix.com/wp-content/uploads/2019/04/iStock-598255172.jpg'); */
+  background-image: url('https://i.pinimg.com/originals/02/3e/d3/023ed3f6b5c9ce40f063f3a567643351.jpg');
   background-color: rgb(255, 255, 255);
   background-attachment: scroll;
   opacity: 1;
@@ -32,4 +33,21 @@
   left: 0;
   z-index: 2;
   pointer-events: none;
+}
+
+.home-banner-content {
+  @apply flex items-start justify-center h-full;
+}
+
+.home-banner-captions h1 {
+  font-size: 90px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 45px;
+}
+
+.home-banner-captions p {
+  max-width: 500px;
+  line-height: 34px;
+  margin-bottom: 30px;
 }
