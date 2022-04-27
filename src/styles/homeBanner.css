@@ -22,8 +22,9 @@
       rgba(255, 255, 255, 0.85) 0%,
       transparent 25%
     ),
-    linear-gradient(to top, rgba(0, 0, 0, 0.3), transparent);
-  z-index: 1;
+    linear-gradient(to top, rgba(0, 0, 0, 0.3), transparent),
+    linear-gradient(to top, rgba(4, 1, 1, 0.3), transparent);
+  z-index: 0;
 }
 
 .home-banner-bottom-cover {
@@ -37,6 +38,10 @@
 
 .home-banner-content {
   @apply flex items-start justify-center h-full;
+}
+
+.home-banner-captions {
+  z-index: 10;
 }
 
 .home-banner-captions h1 {

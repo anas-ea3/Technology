@@ -8,10 +8,20 @@ export default function HomeBanner() {
       <div className="home-banner-wrapper">
         <div className="home-banner-content">
           <div className="w-1/2 h-full flex flex-col items-start justify-center home-banner-captions px-10">
-            <h1 data-sal="slide-up" data-sal-delay="300" data-sal-easing="ease">
-              Building a future together
+            <h1
+              data-sal="slide-up"
+              data-sal-delay="300"
+              data-sal-easing="ease"
+              className="text-white"
+            >
+              Building the future together
             </h1>
-            <p data-sal="slide-up" data-sal-delay="400" data-sal-easing="ease">
+            <p
+              data-sal="slide-up"
+              data-sal-delay="400"
+              data-sal-easing="ease"
+              className="text-white"
+            >
               Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi
               tempore ducimus nihil veritatis dolorem dolor harum excepturi,
               labore, atque et magnam laboriosam ipsum nostrum perspiciatis
