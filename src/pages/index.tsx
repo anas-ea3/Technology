@@ -1,13 +1,16 @@
-import type { NextPage } from 'next'
+import * as React from 'react'
 import Header from '../components/Header'
 import HomeBanner from '../components/HomeBanner'
+import '../styles/style.css'
 
-const Home: NextPage = () => {
+// markup
+const IndexPage = () => {
   return (
     <div className="container m-auto">
+      <Header />
       <HomeBanner />
     </div>
   )
 }
 
-export default Home
+export default IndexPage
