@@ -108,3 +108,7 @@
   -ms-transform-origin: left;
   transform-origin: left;
 }
+
+.header-scrolled {
+  @apply shadow-md border rounded-lg p-3 top-4 bg-white;
+}

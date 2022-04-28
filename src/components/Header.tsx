@@ -1,10 +1,25 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import '../styles/header.css'
 import HeaderLogo from '../images/header-logo.svg'
 import { Link } from 'gatsby'
 import BriefcaseIcon from '../images/svg/briefcase-outline.svg'
 
 export default function Header() {
+  const handleScroll = () => {
+    let navbar = document.querySelector('.header')
+
+    if (navbar) {
+      if (window.scrollY > 100) {
+        navbar.classList.add('header-scrolled')
+      } else {
+        navbar.classList.remove('header-scrolled')
+      }
+    }
+  }
+
+  useEffect(() => {
+    window.addEventListener('scroll', handleScroll)
+  }, [])
   return (
     <div className="header">
       <div className="header-brand">

@@ -1,0 +1,61 @@
+.home-about-header {
+  text-align: center;
+  position: relative;
+  bottom: 70px;
+}
+
+.home-about-header h1 {
+  @apply text-5xl font-semibold;
+  line-height: 50px;
+}
+
+.home-about-header p {
+  @apply mt-3 max-w-[600px] m-auto;
+}
+
+.home-about-sections {
+  @apply flex items-center justify-center;
+}
+
+.home-about-sections-item {
+  @apply w-[25%] shadow-lg rounded-lg  border-r-gray-300 mr-4;
+}
+
+.home-about-sections-item-img h1 {
+  @apply font-normal text-xl mb-9 p-4 relative bottom-10 z-50;
+}
+
+.home-about-sections-item-img {
+  @apply h-[250px] relative;
+}
+
+.home-about-sections-item-img img {
+  border-top-right-radius: 0.5rem;
+  border-top-left-radius: 0.5rem;
+}
+
+.home-about-sections-item-img::after {
+  content: '';
+  display: block;
+  left: -1px;
+  right: -1px;
+  top: -1px;
+  bottom: -1px;
+  position: absolute;
+  pointer-events: none;
+  background: -webkit-linear-gradient(bottom, white 10%, transparent 60%);
+  background: -moz-linear-gradient(bottom, white 10%, transparent 60%);
+  background: linear-gradient(to top, white 10%, transparent 60%);
+}
+
+.home-about-sections-item-link {
+  @apply flex items-center mt-5 cursor-pointer;
+}
+
+.home-about-sections-item-link img {
+  @apply w-[25px] h-[25px] ml-2;
+}
+
+.home-about-sections-item-body p {
+  @apply text-sm leading-6;
+}

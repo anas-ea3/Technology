@@ -1,6 +1,11 @@
 import React from 'react'
-import '../styles/homeBanner.css'
-import SunnyOutlineIcon from '../images/svg/sunny-outline.svg'
+import '../../styles/homeBanner.css'
+import SunnyOutlineIcon from '../../images/svg/sunny-outline.svg'
+import Shape4 from '../../images/shape4.png'
+import Shape5 from '../../images/shape5.svg'
+import Shape6 from '../../images/shape6.svg'
+import Shape7 from '../../images/shape7.png'
+import Shape8 from '../../images/shape8.png'
 
 export default function HomeBanner() {
   return (
@@ -14,7 +19,7 @@ export default function HomeBanner() {
               data-sal-easing="ease"
               className="text-white"
             >
-              Building the future together
+              People Process & Management
             </h1>
             <p
               data-sal="slide-up"
@@ -49,6 +54,23 @@ export default function HomeBanner() {
             />
           </div>
         </span>
+      </div>
+      <div className="default-shape">
+        <div className="shape-1">
+          <img src={Shape4} alt="image" />
+        </div>
+        <div className="shape-2 rotateme">
+          <img src={Shape5} alt="image" />
+        </div>
+        <div className="shape-3">
+          <img src={Shape6} alt="image" />
+        </div>
+        <div className="shape-4">
+          <img src={Shape7} alt="image" />
+        </div>
+        <div className="shape-5">
+          <img src={Shape8} alt="image" />
+        </div>
       </div>
     </div>
   )
