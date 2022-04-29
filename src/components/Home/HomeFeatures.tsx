@@ -41,6 +41,11 @@ export default function HomeFeatures() {
             </li>
           </ul>
         </div>
+
+        <button className="btn btn-primary z-10 mt-8">
+          More About RadixHR
+        </button>
+
         <div className="home-features-overlay"></div>
       </div>
       <div className="home-features-top-section-img">
