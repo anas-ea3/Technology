@@ -23,6 +23,10 @@ html {
   @apply h-full;
 }
 
+.section {
+  @apply my-[100px];
+}
+
 .btn {
   @apply p-3 rounded-md;
 }

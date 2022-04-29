@@ -1,0 +1,62 @@
+.home-features {
+  background-image: url('../images/feature-banner.jpeg');
+  background-color: rgb(255, 255, 255);
+  background-attachment: scroll;
+  opacity: 1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  @apply relative h-[1000px];
+}
+
+.home-features-body {
+  @apply h-full flex items-start justify-center max-w-[1200px] flex-col m-auto;
+}
+
+.home-features-body h1 {
+  @apply text-6xl text-white font-semibold mb-5 z-10;
+}
+
+.home-features-body p {
+  @apply text-white mb-5 z-10 max-w-[600px];
+}
+
+.home-features-top-section-img {
+  @apply absolute top-[-1px] right-0 left-0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.home-features-bottom-section-img {
+  @apply absolute bottom-0 right-0 left-0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.home-features-overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.85) 0%,
+      transparent 25%
+    ),
+    linear-gradient(to top, rgba(0, 0, 0, 0.3), transparent),
+    linear-gradient(to top, rgba(4, 1, 1, 0.3), transparent);
+  z-index: 0;
+}
+
+.home-features-list li {
+  @apply flex items-center;
+}
+
+.home-features-list li img {
+  @apply w-[30px] h-[30px] mr-2 z-10;
+}
+
+.home-features-list span {
+  @apply text-white font-medium z-10;
+}
