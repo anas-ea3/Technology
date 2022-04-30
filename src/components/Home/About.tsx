@@ -38,7 +38,7 @@ export default function About() {
               dignissimos, doloribus omnis quod?
             </p>
             <div className="home-about-sections-item-link">
-              <span className="hover:underline">Read More</span>
+              <span className="hover:underline text-primary">Read More</span>
               <img src={ChevronRight} alt="" />
             </div>
           </div>
@@ -56,7 +56,7 @@ export default function About() {
               dignissimos, doloribus omnis quod?
             </p>
             <div className="home-about-sections-item-link">
-              <span className="hover:underline">Read More</span>
+              <span className="hover:underline text-primary">Read More</span>
               <img src={ChevronRight} alt="" />
             </div>
           </div>
@@ -74,7 +74,7 @@ export default function About() {
               dignissimos, doloribus omnis quod?
             </p>
             <div className="home-about-sections-item-link">
-              <span className="hover:underline">Read More</span>
+              <span className="hover:underline text-primary">Read More</span>
               <img src={ChevronRight} alt="" />
             </div>
           </div>

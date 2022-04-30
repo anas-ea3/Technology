@@ -1,0 +1,40 @@
+/* Home Technology Features */
+.technology-features {
+  @apply max-w-[1200px] m-auto;
+}
+
+.technology-features-header {
+  @apply border-gray-200 pb-10 mb-10 border-b;
+}
+
+.technology-features-img {
+  @apply w-[500px] h-[500px] m-auto;
+}
+
+.technology-features-img img {
+  @apply rounded-full w-full h-full;
+}
+
+.technology-features-list {
+  @apply flex items-center;
+}
+
+.technology-features-list-item {
+  @apply flex items-start mr-5;
+}
+
+.technology-features-list-item-img {
+  @apply w-[180px] h-[180px] mr-5;
+}
+
+.technology-features-list-item-img img {
+  @apply w-full;
+}
+
+.technology-features-list-item h1 {
+  @apply font-semibold text-xl;
+}
+
+.technology-features-list-item p {
+  @apply text-sm;
+}

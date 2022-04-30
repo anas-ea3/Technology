@@ -1,6 +1,6 @@
 import React from 'react'
 import '../../styles/homeFeatures.css'
-import ChevronForward from '../../images/svg/chevron-forward-circle-sharp.svg'
+import ChevronForward from '../../images/svg/checkmark-circle.svg'
 
 export default function HomeFeatures() {
   return (
