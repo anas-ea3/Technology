@@ -38,3 +38,7 @@ html {
 .btn-primary {
   @apply bg-primary text-white;
 }
+
+.home-container {
+  @apply w-[1200px] m-auto;
+}

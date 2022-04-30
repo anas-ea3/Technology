@@ -5,9 +5,9 @@ module.exports = {
   theme: {
     container: {
       screens: {
-        sm: '640px',
-        md: '768px',
-        lg: '1024px',
+        sm: '768px',
+        md: '1200px',
+        lg: '1400px',
         xl: '1600px',
       },
     },

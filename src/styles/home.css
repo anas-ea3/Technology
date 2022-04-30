@@ -38,3 +38,86 @@
 .technology-features-list-item p {
   @apply text-sm;
 }
+
+/* Home Product Details */
+.home-product {
+  background-color: #f4f4f4db;
+  @apply relative min-h-[600px] pb-[250px];
+}
+
+.home-product-bottom-cover {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.home-product-top-cover {
+  position: absolute;
+  right: 0;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.home-product-body {
+  @apply flex items-start py-10;
+}
+
+.home-product-body-item {
+  padding-left: 4.125em;
+  cursor: pointer;
+  position: relative;
+  padding-bottom: 1rem;
+  padding-top: 1rem;
+}
+
+.home-product-step-icon {
+  position: absolute;
+  top: 0;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  width: 4em;
+  z-index: 2;
+  -webkit-justify-content: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background: #fff;
+  padding: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100px;
+  left: 0;
+  transition: 500ms ease all;
+}
+
+.home-product-step-content::after {
+  left: 26px;
+  -webkit-transform: translateX(-50%);
+  -moz-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%);
+  content: '';
+  width: 2px;
+  position: absolute;
+  top: 12px;
+  bottom: 0;
+  border: 0;
+  border-left: 1px solid var(--primary-color);
+  display: block;
+}
+
+.home-product-body-item h4 {
+  @apply text-xl font-semibold mb-2 hover:text-primary cursor-pointer;
+}
+
+.home-product-details {
+  @apply flex items-start;
+}
