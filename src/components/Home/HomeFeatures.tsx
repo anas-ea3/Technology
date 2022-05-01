@@ -6,18 +6,23 @@ export default function HomeFeatures() {
   return (
     <div className="home-features ">
       <div className="home-features-body">
-        <h1>
+        <h1 data-sal="slide-up" data-sal-delay="300" data-sal-easing="ease">
           Navigating business
           <br />
           challenges, together
         </h1>
-        <p>
+        <p data-sal="slide-up" data-sal-delay="300" data-sal-easing="ease">
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur
           porro officiis repellendus, dolorum deserunt quod neque? Nisi aliquam,
           error earum blanditiis accusamus, illo inventore fuga architecto
           possimus suscipit cupiditate ipsam.
         </p>
-        <div className="home-features-list">
+        <div
+          className="home-features-list"
+          data-sal="slide-up"
+          data-sal-delay="500"
+          data-sal-easing="ease"
+        >
           <ul>
             <li>
               <img src={ChevronForward} alt="" />
@@ -42,7 +47,12 @@ export default function HomeFeatures() {
           </ul>
         </div>
 
-        <button className="btn btn-primary z-10 mt-8">
+        <button
+          className="btn btn-primary z-10 mt-8"
+          data-sal="slide-up"
+          data-sal-delay="600"
+          data-sal-easing="ease"
+        >
           More About RadixHR
         </button>
 

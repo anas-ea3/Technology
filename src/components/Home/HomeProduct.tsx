@@ -20,7 +20,11 @@ export default function HomeProduct() {
               />
             </div>
           </div>
-          <div className="w-1/2 ml-10">
+          <div
+            className="w-1/2 ml-10"
+            data-sal="slide-left"
+            data-sal-delay="100"
+          >
             <h1 className="font-semibold text-4xl">
               Our Software
               <br />
@@ -164,7 +168,11 @@ export default function HomeProduct() {
             </div>
           </div>
         </div>
-        <div className="home-product-details">
+        <div
+          className="home-product-details"
+          data-sal="slide-bottom"
+          data-sal-delay="100"
+        >
           <div className="w-1/4 mr-2">
             <h1 className="text-xl font-semibold">
               Enjoy the people you work with

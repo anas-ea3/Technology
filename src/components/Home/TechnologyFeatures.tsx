@@ -11,11 +11,21 @@ export default function TechnologyFeatures() {
     <div className="technology-features">
       <div className="technology-features-header">
         <div className="flex items-center">
-          <h1 className="flex-1 text-5xl font-semibold leading-[3.3rem]">
+          <h1
+            className="flex-1 text-5xl font-semibold leading-[3.3rem]"
+            data-sal="slide-right"
+            data-sal-delay="500"
+          >
             Technology features <br />
             <span className="text-primary">to enhance your business</span>
           </h1>
-          <button className="btn btn-primary">More About RadixHR</button>
+          <button
+            data-sal="slide-left"
+            data-sal-delay="500"
+            className="btn btn-primary"
+          >
+            More About RadixHR
+          </button>
         </div>
         <div className="flex items-center mt-10">
           <div className="w-1/2">
@@ -24,7 +34,7 @@ export default function TechnologyFeatures() {
             </div>
           </div>
           <div className="w-1/2">
-            <p className="leading-7">
+            <p className="leading-7" data-sal="slide-left" data-sal-delay="500">
               Lorem ipsum dolor sit amet consectetur adipisicing elit.
               Consectetur est pariatur nesciunt! Ad facilis nostrum nobis
               asperiores. Perspiciatis est, suscipit perferendis voluptate ipsum
@@ -36,7 +46,11 @@ export default function TechnologyFeatures() {
           </div>
         </div>
       </div>
-      <div className="technology-features-list">
+      <div
+        className="technology-features-list"
+        data-sal="slide-top"
+        data-sal-delay="500"
+      >
         <div className="technology-features-list-item">
           <div className="technology-features-list-item-img">
             <img src={CloudIcon} alt="" />

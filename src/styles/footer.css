@@ -1,0 +1,39 @@
+.footer-brand {
+  @apply w-[150px] mb-8;
+}
+
+.footer-body {
+  @apply flex;
+}
+
+.footer-body-item {
+  @apply w-1/3;
+}
+
+.footer-body-item ul li img {
+  @apply w-[20px] h-[20px] mr-2;
+}
+
+.footer-body-item ul li {
+  @apply mb-2 flex items-center;
+}
+
+.footer-body-item ul li a {
+  @apply text-sm cursor-pointer;
+}
+
+.footer-body-item h1 {
+  @apply font-normal text-xl mb-8;
+}
+
+.footer-social-medias {
+  @apply flex items-center;
+}
+
+.footer-social-medias a {
+  @apply mr-3;
+}
+
+.footer-social-medias img {
+  @apply w-[20px] h-[20px];
+}
