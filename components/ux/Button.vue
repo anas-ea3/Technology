@@ -29,7 +29,8 @@ export default Vue.extend({
 <style lang="postcss">
 .btn {
   color: #fff;
-  @apply py-2 px-5 rounded-md;
+  @apply py-3 px-7 text-sm;
+  border-radius: 4px;
 }
 
 .btn-primary {

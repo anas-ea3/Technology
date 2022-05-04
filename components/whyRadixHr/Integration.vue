@@ -92,8 +92,8 @@ export default Vue.extend({
 <style lang="postcss">
 .integrated-with {
   background-color: var(--primary-light);
-  padding-top: 140px;
-  padding-bottom: 140px;
+  padding-top: 80px;
+  padding-bottom: 60px;
 }
 
 .integrated-with-header {
@@ -114,8 +114,8 @@ export default Vue.extend({
 }
 
 .integrated-with-list-item-icon {
-  width: 100px;
-  height: 100px;
+  width: 70px;
+  height: 70px;
   @apply rounded-md bg-white;
 }
 
