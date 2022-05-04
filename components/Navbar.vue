@@ -2,26 +2,22 @@
   <div class="navbar w-full p-2 py-5">
     <div class="container flex items-center m-auto">
       <div class="navbar-brand mr-10">
-        <a href="">
+        <NuxtLink to="/">
           <img class="h-full w-full" src="@/static/logo.svg" />
-        </a>
+        </NuxtLink>
       </div>
       <div class="navbar-menus flex-1">
         <ul class="flex items-center">
           <li>
-            <a href="">Why RadixHR</a>
+            <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
           </li>
           <li>
-            <a href="">Product</a>
+            <NuxtLink to="/product">Product</NuxtLink>
           </li>
+          <li><NuxtLink to="/pricing">Pricing</NuxtLink></li>
+          <li><NuxtLink to="/business">For Business</NuxtLink></li>
           <li>
-            <a href="">Pricing</a>
-          </li>
-          <li>
-            <a href="">For Business</a>
-          </li>
-          <li>
-            <a href="">Let's Meet</a>
+            <NuxtLink to="/contact-us">Let's Meet</NuxtLink>
           </li>
         </ul>
       </div>
@@ -42,6 +38,7 @@ export default Vue.extend({ components: { Button } })
 <style lang="postcss">
 .navbar-brand {
   width: 200px;
+  @apply sticky top-0 left-0;
 }
 
 .navbar-menus ul li {
@@ -49,6 +46,10 @@ export default Vue.extend({ components: { Button } })
 }
 
 .navbar-menus ul li:hover {
+  color: var(--primary-color);
+}
+
+.nuxt-link-exact-active {
   color: var(--primary-color);
 }
 </style>

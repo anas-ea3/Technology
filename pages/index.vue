@@ -1,13 +1,16 @@
 <template>
-  <Navbar />
+  <div class="home">
+    <HomeBanner />
+  </div>
 </template>
 
 <script lang="ts">
 import Vue from 'vue'
-import Navbar from '~/components/Navbar.vue'
+import HomeBanner from '~/components/home/HomeBanner.vue'
 
 export default Vue.extend({
   name: 'IndexPage',
-  components: { Navbar },
+  layout: 'IndexLayout',
+  components: { HomeBanner },
 })
 </script>
