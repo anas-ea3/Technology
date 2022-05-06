@@ -42,4 +42,9 @@ export default Vue.extend({
   color: black;
   background-color: var(--gary-color);
 }
+
+.btn-gray-border {
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+}
 </style>
