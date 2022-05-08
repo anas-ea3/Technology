@@ -47,4 +47,14 @@ export default Vue.extend({
   color: var(--primary-color);
   border: 1px solid var(--primary-color);
 }
+
+.btn-light {
+  color: var(--primary-color);
+  background-color: var(--primary-light);
+  border: 1px solid;
+}
+
+.btn-sm {
+  @apply py-2 px-3;
+}
 </style>

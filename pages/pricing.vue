@@ -18,7 +18,7 @@
       </div>
     </div>
 
-    <div class="pricing-list">
+    <div class="pricing-list page-section">
       <h1 class="text-center text-4xl pricing-list-header">
         Join RadixHR today and don’t pay a cent until you’re ready to run
         payroll.
@@ -66,6 +66,254 @@
             <Button class="text-center" type="gray-border">
               Get Started
             </Button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pricing-features page-section">
+      <h1 class="text-center text-4xl pricing-list-header">
+        What's included in the plan?
+      </h1>
+      <div class="pricing-features-card">
+        <div class="pricing-features-card-table">
+          <div class="pricing-features-card-table-header">
+            <div class="pricing-features-card-table-header-item">
+              <h1 class="font-semibold">Features</h1>
+            </div>
+            <div class="pricing-features-card-table-header-item">
+              <h1 class="font-semibold">Starter</h1>
+            </div>
+            <div class="pricing-features-card-table-header-item">
+              <h1 class="font-semibold">Premium</h1>
+            </div>
+            <div class="pricing-features-card-table-header-item">
+              <h1 class="font-semibold">Platinum</h1>
+            </div>
+          </div>
+          <div class="pricing-features-card-table-body">
+            <div class="pricing-features-card-table-header-item">
+              <h2>Monthly Fees</h2>
+            </div>
+            <div class="pricing-features-card-table-header-item justify-center">
+              <h2 class="font-medium">$39 + $6 per person</h2>
+            </div>
+            <div class="pricing-features-card-table-header-item justify-center">
+              <h2 class="font-medium">$39 + $6 per person</h2>
+            </div>
+            <div class="pricing-features-card-table-header-item justify-center">
+              <h2 class="font-medium">$39 + $6 per person</h2>
+            </div>
+          </div>
+          <div
+            class="feature-table-list"
+            v-for="(item, index) in features"
+            :key="index"
+          >
+            <div
+              class="pricing-features-card-table-body p-3"
+              style="background: var(--light-gray-color)"
+            >
+              <h2 class="font-semibold">{{ item.name }}</h2>
+            </div>
+            <div
+              class="pricing-features-card-table-body"
+              v-for="(feature, featureIndex) in item.features"
+              :key="featureIndex"
+            >
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>{{ feature.name }}</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="@/static/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="@/static/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="@/static/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div class="flex items-center">
+            <div
+              class="pricing-features-card-table-header-item justify-center"
+            ></div>
+            <div class="pricing-features-card-table-header-item justify-center">
+              <Button type="gray-border" size="sm">Get Started</Button>
+            </div>
+            <div class="pricing-features-card-table-header-item justify-center">
+              <Button type="gray-border" size="sm">Get Started</Button>
+            </div>
+            <div class="pricing-features-card-table-header-item justify-center">
+              <Button type="gray-border" size="sm">Get Started</Button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pricing-subscribe page-section">
+      <div class="container m-auto">
+        <div class="md:flex items-center w-full">
+          <div class="pricing-subscribe-banner md:w-1/2 mr-4">
+            <div class="pricing-subscribe-banner-img">
+              <img
+                src="@/static/icons/Update-pana.png"
+                class="h-full w-full"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="pricing-subscribe-list md:w-1/3 flex flex-col">
+            <h1 class="text-left text-4xl pricing-list-header">
+              Customize your plan to fit your business needs
+            </h1>
+            <p class="text-gray-500 mb-3">
+              For contractor-only businesses who haven’t hired W-2 employees
+              yet.
+            </p>
+            <div>
+              <h3 class="my-3 font-medium text-gray-600">Plan Detail:</h3>
+              <ul>
+                <li
+                  class="mb-3 flex items-center"
+                  v-for="(items, index) in [
+                    'Unlimited contractor payments across all 50 states',
+                    '4-day direct deposit',
+                    '1099-NECs at the end of the year',
+                    'New hire reporting (if required in your state)',
+                  ]"
+                  :key="index"
+                >
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600 text-sm">
+                    {{ items }}
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pricing-add-ons page-section">
+      <div class="container m-auto">
+        <div class="md:flex items-center w-full">
+          <div class="pricing-add-ons-banner md:w-1/2 mr-4">
+            <h1 class="text-left text-4xl pricing-list-header">
+              Add extra powerful benefits and tools to your plan.
+            </h1>
+            <div class="pricing-add-ons-banner-img">
+              <img
+                src="@/static/icons/Market launch-bro.png"
+                class="h-full w-full"
+                alt=""
+              />
+            </div>
+          </div>
+          <div
+            class="pricing-add-ons-list md:flex items-center flex-wrap md:w-1/2"
+          >
+            <div class="pricing-add-ons-list-item w-1/2">
+              <h1>RadixHR Flows</h1>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Quisquam, ipsam! Modi necessitatibus omnis magni quibusdam
+                perferendis, nobis ex id fugit accusamus error repellendus
+                tempore velit numquam sunt, explicabo debitis veritatis.
+              </p>
+
+              <h2 class="mb-3">Pay only for premiums No administration fees</h2>
+
+              <Button size="sm" type="light">Know More</Button>
+            </div>
+            <div class="pricing-add-ons-list-item w-1/2">
+              <h1>Radix Report Editor</h1>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Quisquam, ipsam! Modi necessitatibus omnis magni quibusdam
+                perferendis, nobis ex id fugit accusamus error repellendus
+                tempore velit numquam sunt, explicabo debitis veritatis.
+              </p>
+
+              <h2 class="mb-3">Pay only for premiums No administration fees</h2>
+
+              <Button size="sm" type="light">Know More</Button>
+            </div>
+            <div class="pricing-add-ons-list-item w-1/2">
+              <h1>Radix DMS</h1>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Quisquam, ipsam! Modi necessitatibus omnis magni quibusdam
+                perferendis, nobis ex id fugit accusamus error repellendus
+                tempore velit numquam sunt, explicabo debitis veritatis.
+              </p>
+
+              <h2 class="mb-3">Pay only for premiums No administration fees</h2>
+
+              <Button size="sm" type="light">Know More</Button>
+            </div>
+            <div class="pricing-add-ons-list-item w-1/2">
+              <h1>Radix DMS</h1>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Quisquam, ipsam! Modi necessitatibus omnis magni quibusdam
+                perferendis, nobis ex id fugit accusamus error repellendus
+                tempore velit numquam sunt, explicabo debitis veritatis.
+              </p>
+
+              <h2 class="mb-3">Pay only for premiums No administration fees</h2>
+
+              <Button size="sm" type="light">Know More</Button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pricing-subscribe page-section">
+      <div class="container m-auto">
+        <div class="md:flex flex-row-reverse items-center w-full">
+          <div class="pricing-subscribe-banner md:w-1/2 mr-4">
+            <div class="pricing-subscribe-banner-img">
+              <img
+                src="@/static/icons/Subscriber-bro.png"
+                class="h-full w-full"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="pricing-subscribe-list md:w-1/3 flex flex-col">
+            <h1 class="text-left text-4xl pricing-list-header">
+              Start your free 14 days trial today.
+            </h1>
+            <p class="text-gray-500 mb-3">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex ipsa
+              dolorum blanditiis magni. I
+            </p>
+            <div class="pricing-subscribe-form">
+              <input type="email" placeholder="Email Address" />
+              <Button type="primary">Send Enquiry</Button>
+            </div>
           </div>
         </div>
       </div>
@@ -147,6 +395,148 @@ export default Vue.extend({
           ],
         },
       ],
+      features: [
+        {
+          name: 'Full Payroll Service',
+          features: [
+            {
+              name: 'Full-service payroll including W-2s and 1099s',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Employee profiles and self-service',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Gusto-brokered health insurance administration',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Employee health and financial benefits',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Integrations for accounting, time tracking, and more',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Friendly support',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+          ],
+        },
+        {
+          name: 'Next-day direct deposit',
+          features: [
+            {
+              name: 'Next-day direct deposit',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Time tracking and PTO management',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Hiring and onboarding tools',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Project tracking and workforce cost reports',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Team management tools',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Performance reviews',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+          ],
+        },
+        {
+          name: 'Full Payroll Service',
+          features: [
+            {
+              name: 'Full-service payroll including W-2s and 1099s',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Employee profiles and self-service',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Gusto-brokered health insurance administration',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Employee health and financial benefits',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Integrations for accounting, time tracking, and more',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Friendly support',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+          ],
+        },
+        {
+          name: 'Next-day direct deposit',
+          features: [
+            {
+              name: 'Next-day direct deposit',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Time tracking and PTO management',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Hiring and onboarding tools',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Project tracking and workforce cost reports',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Team management tools',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+            {
+              name: 'Performance reviews',
+              description:
+                'We will send you a W-2 and 1099 for each employee you manage.',
+            },
+          ],
+        },
+      ],
     }
   },
 })
@@ -169,13 +559,13 @@ export default Vue.extend({
 
 .pricing-list {
   @apply mt-24 py-20;
-  background-color: var(--primary-light);
+  background-color: var(--light-gray-color);
 }
 
 .pricing-list-header {
   max-width: 700px;
   margin: auto;
-  margin-bottom: 5rem !important;
+  margin-bottom: 2rem !important;
 }
 
 .pricing-list-item {
@@ -206,7 +596,7 @@ export default Vue.extend({
   @apply flex items-center;
 }
 
-.pricing-list-item ul li .feature-icon {
+.feature-icon {
   width: 8px;
   height: 8px;
   @apply mr-3 rounded-full;
@@ -214,9 +604,97 @@ export default Vue.extend({
 }
 
 .pricing-list-item-popular {
-  background: var(--primary-light);
+  background: var(--light-gray-color);
   border: 1px dashed var(--primary-color);
   color: var(--primary-color);
   @apply p-2 rounded-md font-medium;
+}
+
+.pricing-add-ons-banner-img {
+  height: 500px;
+}
+
+.pricing-add-ons-banner-img img {
+  object-fit: contain;
+}
+
+.pricing-add-ons-list-item {
+  @apply py-5 px-4 border-b border-r;
+}
+
+.pricing-add-ons-list-item:nth-child(even) {
+  border-right: none;
+}
+
+.pricing-add-ons-list-item:last-child {
+  border-bottom: none;
+}
+
+.pricing-add-ons-list-item:nth-last-child(2) {
+  border-bottom: none;
+}
+
+.pricing-add-ons-list-item h1 {
+  @apply text-xl mb-3;
+}
+
+.pricing-add-ons-list-item p {
+  @apply text-gray-500 text-sm mb-3 leading-7;
+}
+
+.pricing-features-card {
+  @apply shadow-md border m-auto rounded-md bg-white;
+  max-width: 1200px;
+  min-height: 800px;
+}
+
+.pricing-features-card-table-header {
+  @apply flex items-center border-b;
+}
+
+.pricing-features-card-table-header-item {
+  @apply flex-1 text-center;
+}
+
+.pricing-features-card-table-body {
+  @apply flex items-center border-b;
+}
+
+.pricing-features-card-table-header-item {
+  @apply border-r p-3;
+  height: 60px;
+  display: flex;
+  align-items: center;
+}
+
+.pricing-subscribe {
+  background-color: var(--light-gray-color);
+  @apply py-10;
+}
+
+.pricing-subscribe-banner-img {
+  width: 400px;
+  height: 400px;
+  margin: auto;
+}
+
+.pricing-subscribe-banner-img img {
+  object-fit: contain;
+}
+
+.pricing-subscribe-form {
+  @apply flex items-center relative;
+}
+
+.pricing-subscribe-form button {
+  @apply absolute right-2;
+}
+
+.pricing-subscribe-form input {
+  height: 58px;
+}
+
+.pricing-features-card-table-header-item h1 {
+  color: var(--primary-color);
 }
 </style>
