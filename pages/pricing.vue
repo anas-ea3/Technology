@@ -29,6 +29,12 @@
           v-for="(item, index) in pricing"
           :key="index"
         >
+          <div
+            class="pricing-list-item-popular text-center"
+            v-if="item.popular"
+          >
+            <h3>Most Popular</h3>
+          </div>
           <h2 class="text-2xl font-semibold mb-2">{{ item.name }}</h2>
           <p class="text-gray-500 pricing-list-item-desc">
             {{ item.description }}
@@ -54,13 +60,6 @@
               <p class="text-gray-600 text-sm">{{ features }}</p>
             </li>
           </ul>
-
-          <div
-            class="pricing-list-item-popular text-center"
-            v-if="item.popular"
-          >
-            <h3>Most Popular</h3>
-          </div>
 
           <div class="text-center my-10">
             <Button class="text-center" type="gray-border">
@@ -170,8 +169,8 @@
 
     <div class="pricing-subscribe page-section">
       <div class="container m-auto">
-        <div class="md:flex items-center w-full">
-          <div class="pricing-subscribe-banner md:w-1/2 mr-4">
+        <div class="md:flex items-center flex-row-reverse w-full">
+          <div class="pricing-subscribe-banner md:w-1/2 ml-4">
             <div class="pricing-subscribe-banner-img">
               <img
                 src="@/static/icons/Update-pana.png"
@@ -549,7 +548,7 @@ export default Vue.extend({
 }
 
 .pricing-header-caption {
-  max-width: 500px;
+  max-width: 630px;
   margin: auto;
 }
 
@@ -604,10 +603,16 @@ export default Vue.extend({
 }
 
 .pricing-list-item-popular {
-  background: var(--light-gray-color);
+  background: var(--primary-color);
   border: 1px dashed var(--primary-color);
-  color: var(--primary-color);
-  @apply p-2 rounded-md font-medium;
+  color: white;
+  border-top-right-radius: 0.375rem;
+  padding: 0.5rem;
+  font-weight: 500;
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 14px;
 }
 
 .pricing-add-ons-banner-img {
