@@ -289,7 +289,10 @@
       </div>
     </div>
 
-    <div class="pricing-subscribe page-section">
+    <div
+      class="pricing-subscribe page-section"
+      style="margin-bottom: 0px !important"
+    >
       <div class="container m-auto">
         <div class="md:flex flex-row-reverse items-center w-full">
           <div class="pricing-subscribe-banner md:w-1/2 mr-4">
