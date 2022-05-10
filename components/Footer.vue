@@ -1,35 +1,36 @@
 <template>
-  <div class="footer w-full py-20">
+  <div class="footer w-full py-5 pt-10">
     <div class="m-auto container">
       <div class="justify-between flex mr-8">
         <div class="footer-list-item">
-          <div class="footer-list-item-brand">
-            <img class="h-full w-full" src="@/static/brand-icon-img.svg" />
-          </div>
+          <h4>Company</h4>
           <ul>
             <li>
-              <a href="">Employee Managnment & Core Services</a>
+              <a href="">About US</a>
             </li>
-            <li>Leave Managnment</li>
-            <li>Payroll Managnment</li>
-            <li>Employee self Service Porta</li>
-            <li>Time & Attendance</li>
+            <li>Why RadixHR</li>
+            <li>Careers</li>
+            <li>News</li>
+            <li>Contact</li>
+            <li>Terms & Service</li>
+            <li>Licence</li>
           </ul>
         </div>
 
         <div class="footer-list-item">
-          <h4>Our Modules</h4>
+          <h4>Modules</h4>
           <ul>
             <li>Employee Managnment & Core Services</li>
             <li>Leave Managnment</li>
             <li>Payroll Managnment</li>
             <li>Employee self Service Porta</li>
             <li>Time & Attendance</li>
+            <li>Document Management</li>
           </ul>
         </div>
 
         <div class="footer-list-item">
-          <h4>Other Products</h4>
+          <h4>Other Tools</h4>
           <ul>
             <li>Radix Report Editor</li>
             <li>Radixhr Flows</li>
@@ -38,19 +39,42 @@
         </div>
 
         <div class="footer-list-item">
-          <h4>Let's Get In Touch</h4>
+          <h4>Support</h4>
           <ul>
-            <li>Employee Managnment & Core Services</li>
-            <li>Leave Managnment</li>
-            <li>Payroll Managnment</li>
-            <li>Employee self Service Porta</li>
-            <li>Time & Attendance</li>
+            <li>FAQ</li>
+            <li>API</li>
+            <li>Partner Withus</li>
+            <li>Help Center</li>
+            <li>Talk to Support</li>
           </ul>
         </div>
       </div>
-      <div
-        class="footer-social-media bg-gray-100 p-3 w-full rounded-md mt-10"
-      ></div>
+    </div>
+
+    <div class="footer-social-media text-gray-500 mt-6 bg-gray-100 p-3">
+      <div class="container m-auto justify-between flex items-center w-full">
+        <span class="text-sm">
+          <strong>© 2021 RadixHR</strong>. All rights reserved. Read our Privacy
+          Policy & Terms& Conditions for more</span
+        >
+        <div class="social-icons flex items-center">
+          <span class="text-sm mr-4">Visit us on social networks</span>
+          <div class="social-icon-icons flex items-center">
+            <a class="mr-2">
+              <img src="@/static/svg/facebook.svg" class="w-full h-full" />
+            </a>
+            <div class="mr-2">
+              <img src="@/static/svg/twitter.svg" class="w-full h-full" />
+            </div>
+            <div class="mr-2">
+              <img src="@/static/svg/linked.svg" class="w-full h-full" />
+            </div>
+            <div class="mr-2">
+              <img src="@/static/svg/google.svg" class="w-full h-full" />
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </template>
@@ -74,16 +98,19 @@ export default Vue.extend({ components: { Button } })
 }
 
 .footer ul li {
-  @apply mb-2 text-base text-gray-500;
+  @apply mb-2 text-sm text-gray-500;
 }
 
 .footer-list-item-brand {
-  width: 50px;
-  height: 50px;
-  @apply mb-4;
+  width: 60px;
+  @apply sticky top-0 left-0 mb-4;
 }
 
 .footer-list-item h4 {
   @apply mb-8;
+}
+
+.social-icon-icons {
+  width: 110px;
 }
 </style>
