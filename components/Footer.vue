@@ -1,9 +1,6 @@
 <template>
   <div class="footer w-full py-5 pt-10">
     <div class="m-auto container">
-      <div class="footer-list-item-brand flex">
-        <img class="h-full w-full" src="@/static/brand-icon-img.svg" />
-      </div>
       <div class="justify-between flex mr-8">
         <div class="footer-list-item">
           <h4>Company</h4>
@@ -52,31 +49,25 @@
       </div>
     </div>
 
-    <div
-      class="footer-social-media text-gray-500 text-sm bg-gray-100 "
-    >
+    <div class="footer-social-media text-gray-500 mt-6 bg-gray-100 p-3">
       <div class="container m-auto justify-between flex items-center w-full">
-        <ul>
-          <li class="mr-2">
-            <strong>©2021</strong>.All rights reserved. Read our Privacy Policy
-            & Terms& Conditions for more
-          </li>
-        </ul>
+        <span class="text-sm">
+          <strong>© 2021 RadixHR</strong>. All rights reserved. Read our Privacy
+          Policy & Terms& Conditions for more</span
+        >
         <div class="social-icons flex items-center">
-          <ul class="mr-2">
-            <li>Visit us on social networks</li>
-          </ul>
-          <div class="social-icon-icons flex">
-            <div class="about-modules-list-item-icon mr-2">
+          <span class="text-sm mr-4">Visit us on social networks</span>
+          <div class="social-icon-icons flex items-center">
+            <a class="mr-2">
               <img src="@/static/svg/facebook.svg" class="w-full h-full" />
-            </div>
-            <div class="about-modules-list-item-icon mr-2">
+            </a>
+            <div class="mr-2">
               <img src="@/static/svg/twitter.svg" class="w-full h-full" />
             </div>
-            <div class="about-modules-list-item-icon mr-2">
+            <div class="mr-2">
               <img src="@/static/svg/linked.svg" class="w-full h-full" />
             </div>
-            <div class="about-modules-list-item-icon mr-2">
+            <div class="mr-2">
               <img src="@/static/svg/google.svg" class="w-full h-full" />
             </div>
           </div>
