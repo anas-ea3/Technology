@@ -17,7 +17,7 @@
           <li><NuxtLink to="/pricing">Pricing</NuxtLink></li>
           <li><NuxtLink to="/business">For Business</NuxtLink></li>
           <li>
-            <NuxtLink to="/contact-us">Let's Meet</NuxtLink>
+            <NuxtLink to="/contact">Let's Meet</NuxtLink>
           </li>
         </ul>
       </div>
