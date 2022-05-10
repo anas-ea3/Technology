@@ -1,9 +1,9 @@
 <template>
   <div class="footer w-full py-5 pt-10">
     <div class="m-auto container">
-       <div class="footer-list-item-brand flex">
-            <img class="h-full w-full" src="@/static/brand-icon-img.svg" />
-          </div>
+      <div class="footer-list-item-brand flex">
+        <img class="h-full w-full" src="@/static/brand-icon-img.svg" />
+      </div>
       <div class="justify-between flex mr-8">
         <div class="footer-list-item">
           <h4>Company</h4>
@@ -51,12 +51,13 @@
         </div>
       </div>
     </div>
-    <div class="container m-auto">
-      <div
-        class="footer-social-media text-gray-500 text-sm bg-gray-100 w-full rounded-md justify-between flex items-center"
-      >
+
+    <div
+      class="footer-social-media text-gray-500 text-sm bg-gray-100 "
+    >
+      <div class="container m-auto justify-between flex items-center w-full">
         <ul>
-          <li class="m-2">
+          <li class="mr-2">
             <strong>©2021</strong>.All rights reserved. Read our Privacy Policy
             & Terms& Conditions for more
           </li>
