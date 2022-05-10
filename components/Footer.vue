@@ -5,7 +5,9 @@
         <div class="footer-list-item">
           <h4>Company</h4>
           <ul>
-            <li>About US</li>
+            <li>
+              <a href="">About US</a>
+            </li>
             <li>Why RadixHR</li>
             <li>Careers</li>
             <li>News</li>
