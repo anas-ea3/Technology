@@ -1,14 +1,16 @@
 <template>
   <div class="product">
     <div class="container m-auto">
-      <h1>Product Page</h1>
+      <ProductBanner />
     </div>
   </div>
 </template>
 
 <script lang="ts">
 import Vue from 'vue'
+import ProductBanner from '~/components/product/ProductBanner.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
+  components: { ProductBanner },
 })
 </script>
