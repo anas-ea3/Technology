@@ -6,46 +6,86 @@
           <h4>Company</h4>
           <ul>
             <li>
-              <a href="">About US</a>
+              <NuxtLink to="/about-us">About US</NuxtLink>
             </li>
-            <li>Why RadixHR</li>
-            <li>Careers</li>
-            <li>News</li>
-            <li>Contact</li>
-            <li>Terms & Service</li>
-            <li>Licence</li>
+            <li>
+            <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
+          </li>
+            <li>
+              <NuxtLink to="/carrers">Careers</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/news">News</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/contact">Contact</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/teams&service">Terms & Service</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/licence">Licence</NuxtLink>
+            </li>
           </ul>
         </div>
 
         <div class="footer-list-item">
           <h4>Modules</h4>
           <ul>
-            <li>Employee Managnment & Core Services</li>
-            <li>Leave Managnment</li>
-            <li>Payroll Managnment</li>
-            <li>Employee self Service Porta</li>
-            <li>Time & Attendance</li>
-            <li>Document Management</li>
+            <li>
+              <NuxtLink to="/employee-managnment&core-services">Employee Managnment & Core Services</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/leave-managnment">Leave Managnment</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/payroll-managnment">Payroll Managnment</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/employee-self-service-portal">Employee self Service Portal</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/time&attendance">Time & Attendance</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/document-managnment">Document Management</NuxtLink>
+            </li>
           </ul>
         </div>
 
         <div class="footer-list-item">
           <h4>Other Tools</h4>
           <ul>
-            <li>Radix Report Editor</li>
-            <li>Radixhr Flows</li>
-            <li>Radix DMS</li>
+            <li>
+              <NuxtLink to="/radix-report-editor">Radix Report Editor</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/radixhr-flows">Radixhr Flows</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/radix-dms">Radix DMS</NuxtLink>
+            </li>
           </ul>
         </div>
 
         <div class="footer-list-item">
           <h4>Support</h4>
           <ul>
-            <li>FAQ</li>
-            <li>API</li>
-            <li>Partner Withus</li>
-            <li>Help Center</li>
-            <li>Talk to Support</li>
+            <li>
+              <NuxtLink to="/faq">FAQ</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/api">API</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/partner-withus">Partner Withus</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/help-center">Help Center</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/talk-to-support">Talk to Support</NuxtLink>
+            </li>
           </ul>
         </div>
       </div>
