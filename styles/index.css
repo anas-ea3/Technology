@@ -16,7 +16,9 @@ html {
   margin-bottom: 7rem !important;
 }
 
-input {
+input,
+select,
+textarea {
   border: 1px solid #d1d5db;
   padding-left: 0.75rem;
   padding-right: 1.75rem;

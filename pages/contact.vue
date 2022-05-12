@@ -1,91 +1,83 @@
 <template>
   <div class="contact">
     <div class="container m-auto">
-      <div class="md:flex md:flex-row page-section justify-center">
-        <div
-          class="contact-container-body md:w-1/3 items-center justify-center"
-        >
-          <h1 class="text-4xl mb-5">Talk to our Product Experts</h1>
-
-          <div class="md:w-1/2 w-full about-implementation-banner relative">
-            <div class="about-implementation-banner-img">
-              <img src="@/static/svg/working.svg" alt="" />
+      <div class="contact-form-section">
+        <div class="flex items-center">
+          <div class="w-1/2 pt-10">
+            <div class="contact-banner">
+              <img src="@/static/icons/contact-us.png" alt="" />
+            </div>
+          </div>
+          <div class="w-1/2">
+            <div
+              class="contact-form-card border border-gray-100 shadow-md rounded-md p-5"
+            >
+              <div class="contact-form">
+                <h1 class="text-2xl">Talk to our experts</h1>
+                <p class="text-sm text-gray-500">
+                  All you need to do is complete the form below.
+                </p>
+                <form action="#" class="mt-5">
+                  <div class="flex items-center mb-4">
+                    <input
+                      type="text"
+                      class="input mr-2"
+                      placeholder="First Name"
+                    />
+                    <input type="text" class="input" placeholder="Last Name" />
+                  </div>
+                  <input
+                    type="text"
+                    class="input mb-4"
+                    placeholder="Company Name"
+                  />
+                  <input
+                    type="text"
+                    class="input mb-4"
+                    placeholder="Company Email Address"
+                  />
+                  <select id="Company Size" class="mb-4">
+                    <option value="Company Size" selected>Company Size</option>
+                    <option value="1-50">1-50</option>
+                    <option value="51-200">51-200</option>
+                    <option value="201-500">201-500</option>
+                    <option value="501-1000">501-1000</option>
+                    <option value="1001-2000">1001-2000</option>
+                    <option value="&gt;2000">&gt;2000</option>
+                  </select>
+                  <select id="Country" class="mb-4">
+                    <option value="Country">Country</option>
+                    <option value="Usa">USA</option>
+                    <option value="Uk">UK</option>
+                    <option value="kerala">Kerala</option>
+                    <option value="Belgium">Belgium</option>
+                    <option value="Gremany">Germany</option>
+                    <option value="Italy">Italy</option>
+                    <option value="France">France</option>
+                    <option value="Others">Others</option>
+                  </select>
+                  <textarea text="text" placeholder="Your Message"></textarea>
+                  <p class="py-3 text-gray-500 text-sm leading-6">
+                    By submitting this form I confirm that I have read the
+                    privacy policy and agree with the processing of my personal
+                    data for the above mentioned purposes. The consent can be
+                    revoked any time.
+                  </p>
+                  <Button>Send Request</Button>
+                </form>
+              </div>
             </div>
           </div>
         </div>
-        <div class="contactForm text-gray-500 pl-5">
-          <from>
-            <div class="flex">
-              <div class="inputBox mr-2">
-                <input
-                  type="text"
-                  name=""
-                  placeholder="First Name"
-                  required="required"
-                />
-              </div>
-              <div class="inputBox ml-2">
-                <input
-                  type="text"
-                  name=""
-                  placeholder="Last Name"
-                  required="required"
-                />
-              </div>
-            </div>
-            <div class="inputBox">
-              <input
-                type="text"
-                name=""
-                placeholder="Company Name"
-                required="required"
-              />
-            </div>
-            <div class="inputBox">
-              <input
-                type="text"
-                name=""
-                placeholder=" Company Email Address"
-                required="required"
-              />
-            </div>
-            <div class="items-center input box">
-              <label for="Company Size"></label>
-              <select id="Company Size">
-                <option value="Company Size"> Company Size</option>
-                <option value="1-50">1-50</option>
-                <option value="51-200">51-200</option>
-                <option value="201-500">201-500</option>
-                <option value="501-1000">501-1000</option>
-                <option value="1001-2000">1001-2000</option>
-                <option value="&gt;2000">&gt;2000</option>
-              </select>
-            </div>
-            <div class="items-center inputBox">
-              <label for="Country"></label>
-              <select id="Country">
-                <option value="Country">Country</option>
-                <option value="Usa">USA</option>
-                <option value="Uk">UK</option>
-                <option value="kerala">Kerala</option>
-                <option value="Belgium">Belgium</option>
-                <option value="Gremany">Germany</option>
-                <option value="Italy">Italy</option>
-                <option value="France">France</option>
-                <option value="Others">Others</option>
-              </select>
-            </div>
-            <div class="inputBox">
-              <textarea
-                text="text"
-                required="required"
-                placeholder="Your Message"
-              ></textarea>
-            </div>
-            <div class="inputBox text-white">
-              <input type="submit" name="" value="submit Request" />
-            </div>
-          </from>
+      </div>
+    </div>
+    <div class="contact-details py-10 bg-gray-100">
+      <div class="container m-auto">
+        <div class="flex items-center">
+          <div class="w-1/4">dfkgjhfd</div>
+          <div class="w-1/4">dfkgjhfd</div>
+          <div class="w-1/4">dfkgjhfd</div>
+          <div class="w-1/4">dfkgjhfd</div>
         </div>
       </div>
     </div>
@@ -94,68 +86,19 @@
 
 <script lang="ts">
 import Vue from 'vue'
+import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
+  components: { Button },
 })
 </script>
 
 <style>
-.contact-haeder {
+.contact {
+  padding-top: 20px;
 }
-.contact-container-body h1 {
-  font-size: 40px;
-}
-
-.contactForm {
-  width: 40%;
-  padding: 40px;
-}
-
-.contactForm .inputBox {
-  position: relative;
-  width: 100%;
-  margin-top: 10px;
-}
-
-.contactForm .inputBox input {
-  width: 100%;
-  padding: 15px 0;
-  font-size: 16px;
-  margin: 10px 0;
-}
-.contactForm .inputBox textarea {
-  width: 100%;
-  height: 100px;
-  padding: 15px 0;
-  font-size: 16px;
-  margin: 0;
-}
-.contactForm .inputBox [type='submit'] {
-  widows: 100px;
-  background: #703a95;
-  cursor: pointer;
-  padding: 10px;
-  font-size: 18px;
-}
-
-.about-implementation-banner-img {
-  top: 41px;
-  height: 350px;
-  width: 500px;
-  z-index: 200;
-  left: 10px;
-}
-select {
-  width: 100%;
-  padding: 12px 20px;
-  margin: 8px 0;
-  display: inline-block;
-  padding: 15px 0;
-  font-size: 16px;
-  margin: 10px 0;
-}
-.about-implementation-banner-img img {
-  @apply w-full h-full;
-  object-fit: contain;
+.contact-form-card {
+  max-width: 600px;
+  margin: auto;
 }
 </style>
