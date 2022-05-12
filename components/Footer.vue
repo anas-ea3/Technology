@@ -1,5 +1,5 @@
 <template>
-  <div class="footer w-full py-5 pt-10">
+  <div class="footer w-full pt-10">
     <div class="m-auto container">
       <div class="justify-between flex mr-8">
         <div class="footer-list-item">
@@ -9,8 +9,8 @@
               <NuxtLink to="/about-us">About US</NuxtLink>
             </li>
             <li>
-            <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
-          </li>
+              <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
+            </li>
             <li>
               <NuxtLink to="/carrers">Careers</NuxtLink>
             </li>
@@ -33,7 +33,9 @@
           <h4>Modules</h4>
           <ul>
             <li>
-              <NuxtLink to="/employee-managnment&core-services">Employee Managnment & Core Services</NuxtLink>
+              <NuxtLink to="/employee-managnment&core-services"
+                >Employee Managnment & Core Services</NuxtLink
+              >
             </li>
             <li>
               <NuxtLink to="/leave-managnment">Leave Managnment</NuxtLink>
@@ -42,7 +44,9 @@
               <NuxtLink to="/payroll-managnment">Payroll Managnment</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/employee-self-service-portal">Employee self Service Portal</NuxtLink>
+              <NuxtLink to="/employee-self-service-portal"
+                >Employee self Service Portal</NuxtLink
+              >
             </li>
             <li>
               <NuxtLink to="/time&attendance">Time & Attendance</NuxtLink>
