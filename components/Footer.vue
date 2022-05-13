@@ -1,5 +1,5 @@
 <template>
-  <div class="footer w-full pt-10">
+  <div class="footer w-full py-5 pt-10">
     <div class="m-auto container">
       <div class="justify-between flex mr-8">
         <div class="footer-list-item">
@@ -145,12 +145,18 @@ export default Vue.extend({ components: { Button } })
   @apply mb-2 text-sm text-gray-500;
 }
 
+.footer ul li:hover{
+   color: black;
+   text-decoration: underline;
+}
+
 .footer-list-item-brand {
   width: 60px;
   @apply sticky top-0 left-0 mb-4;
 }
 
 .footer-list-item h4 {
+  text-decoration: none;
   @apply mb-8;
 }
 
