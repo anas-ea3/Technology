@@ -183,6 +183,6 @@ export default Vue.extend({
   width: 30px;
 }
 .social-icon-icon {
-  width: 130px;
+  width: 150px;
 }
 </style>
