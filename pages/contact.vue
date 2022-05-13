@@ -71,13 +71,83 @@
         </div>
       </div>
     </div>
-    <div class="contact-details py-10 bg-gray-100">
-      <div class="container m-auto">
-        <div class="flex items-center">
-          <div class="w-1/4">dfkgjhfd</div>
-          <div class="w-1/4">dfkgjhfd</div>
-          <div class="w-1/4">dfkgjhfd</div>
-          <div class="w-1/4">dfkgjhfd</div>
+    <div class="contact-details w-full pt-10 py-10 bg-gray-100">
+      <div class="m-auto container">
+        <div class="contact-details-items justify-between flex mr-8">
+          <div>
+            <div class="contact-icon">
+              <a class="mr-2">
+                <img src="@/static/svg/location.svg" class="w-full h-full" />
+              </a>
+            </div>
+            <h3>Address</h3>
+            <ul>
+              <li>
+                335 South 560 West
+                <br />
+                Lindon,UT 84042-1911
+                <br />
+                USA
+              </li>
+            </ul>
+          </div>
+          <div>
+            <div class="contact-icon">
+              <a class="mr-2">
+                <img src="@/static/svg/phone.svg" class="w-full h-full" />
+              </a>
+            </div>
+            <h3>Office Numbers</h3>
+            <ul>
+              <li>
+                Toll Free:1-856-387-9595
+                <br />
+                Phone:801-724-6600
+              </li>
+            </ul>
+          </div>
+          <div>
+            <div class="contact-icon">
+              <a class="mr-2">
+                <img src="@/static/svg/time.svg" class="w-full h-full" />
+              </a>
+            </div>
+            <h3>Office Hours</h3>
+            <ul>
+              <li>
+                Mon-Fri,8am-5pm(MST)
+                <br />
+                it's 11:42 am on Thursday in Lindon.
+              </li>
+            </ul>
+          </div>
+          <div>
+            <div class="contact-icon">
+              <a class="mr-2">
+                <img src="@/static/svg/chatbox.svg" class="w-full h-full" />
+              </a>
+            </div>
+            <h3>Social</h3>
+            <div class="social-icons items-center">
+              <div class="social-icon-icon flex items-center">
+                <a class="mr-2">
+                  <img src="@/static/svg/facebook.svg" class="w-full h-full" />
+                </a>
+                <div class="mr-2">
+                  <img src="@/static/svg/twitter.svg" class="w-full h-full" />
+                </div>
+                <div class="mr-2">
+                  <img src="@/static/svg/instagram.svg" class="w-full h-full" />
+                </div>
+                <div class="mr-2">
+                  <img src="@/static/svg/linked.svg" class="w-full h-full" />
+                </div>
+                <div class="mr-2">
+                  <img src="@/static/svg/youtube.svg" class="w-full h-full" />
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -100,5 +170,19 @@ export default Vue.extend({
 .contact-form-card {
   max-width: 600px;
   margin: auto;
+}
+.contact-details-items {
+  @apply mb-2 text-sm text-gray-500;
+}
+.contact-details-items h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  @apply mb-4 text-black;
+}
+.contact-icon {
+  width: 30px;
+}
+.social-icon-icon {
+  width: 130px;
 }
 </style>
