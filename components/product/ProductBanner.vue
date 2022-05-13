@@ -33,7 +33,7 @@ export default Vue.extend({
 
 <style lang="postcss">
 .product-banner {
-  @apply flex items-center py-10;
+  @apply flex items-center pt-10;
 }
 
 .product-banner-body {

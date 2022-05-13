@@ -30,3 +30,17 @@ textarea {
   width: 100%;
   outline: none;
 }
+
+.section-header {
+  max-width: 800px;
+  margin: auto;
+  margin-bottom: 2rem;
+}
+
+.section-header h1 {
+  @apply text-4xl mb-3;
+}
+
+.section-header p {
+  @apply text-sm text-gray-500;
+}
