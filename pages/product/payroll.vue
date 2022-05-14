@@ -240,15 +240,105 @@
         </div>
       </div>
     </div>
+    <div class="product-container m-auto page-section">
+      <div class="product-faq section-header text-center">
+        <h1>Frequently Asked About Payroll</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat
+          laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga.
+          Exercitationem est suscipit rem, cumque commodi placeat porro
+          perferendis provident ipsum, quibusdam atque veniam!
+        </p>
+      </div>
+
+      <div class="product-faq-list mt-20">
+        <div
+          class="product-faq-list-item"
+          v-for="(item, index) in faqs"
+          :key="index"
+        >
+          <FaqCard
+            :question="item.question"
+            :answer="item.answer"
+            :isOpen="selectedFaq === index ? true : false"
+            @toggle-open="selectedFaq = index"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-gray-100 product-form">
+      <div class="product-container product-form-body">
+        <div class="section-header text-center">
+          <h1 class="text-4xl mb-3">Schedule Online Demo</h1>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos quis
+            tempore exercitationem! Ipsam sit laboriosam nesciunt. Ad natus
+            quisquam soluta quia inventore suscipit ducimus necessitatibus
+            repellendus. Rerum perferendis consequatur sit.
+          </p>
+        </div>
+        <Button>Schedule</Button>
+      </div>
+    </div>
   </div>
 </template>
 
 <script lang="ts">
 import Vue from 'vue'
 import ProductBanner from '~/components/product/ProductBanner.vue'
+import FaqCard from '~/components/FaqCard.vue'
+import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
-  components: { ProductBanner },
+  components: { ProductBanner, FaqCard, Button },
+  data() {
+    return {
+      faqs: [
+        {
+          question: 'What is payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+        {
+          question: 'How to create payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+        {
+          question: 'How to process payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+        {
+          question: 'How to Use RadixHR  Payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+        {
+          question: 'What is payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+        {
+          question: 'How to create payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+        {
+          question: 'How to process payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+        {
+          question: 'How to Use RadixHR  Payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+      ],
+      selectedFaq: null,
+    }
+  },
 })
 </script>
 
@@ -320,5 +410,13 @@ export default Vue.extend({
 
 .product-more-feature-list-item p {
   @apply text-base text-gray-500 mt-3;
+}
+
+.product-form {
+  @apply py-14;
+}
+
+.product-form-body {
+  @apply flex flex-col items-center justify-center;
 }
 </style>
