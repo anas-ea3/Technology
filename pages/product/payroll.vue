@@ -1,7 +1,7 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <ProductBanner />
+      <ProductBanner :title="'Payroll System'" />
 
       <div class="product-container page-section">
         <div class="text-center section-header">

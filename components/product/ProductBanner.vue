@@ -2,7 +2,7 @@
   <div class="product-banner">
     <div class="product-banner-body">
       <div class="product-banner-content">
-        <span>Payroll System</span>
+        <span>{{ title }}</span>
         <h1 class="text-5xl pb-7 pt-0">
           Payroll that’s easy to use and seriously smart.
         </h1>
@@ -28,6 +28,11 @@ import Button from '../ux/Button.vue'
 import Vue from 'vue'
 export default Vue.extend({
   components: { Button },
+  props: {
+    title: {
+      type: String,
+    },
+  },
 })
 </script>
 
