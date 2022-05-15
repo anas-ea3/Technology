@@ -44,3 +44,81 @@ textarea {
 .section-header p {
   @apply text-sm text-gray-500;
 }
+
+/* Product CSS */
+.product-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.product-features-item {
+  @apply flex items-center mb-20;
+}
+
+.product-features-item-banner {
+  @apply w-1/2 mr-4;
+}
+
+.product-features-item-banner-right {
+  margin-left: 1rem !important;
+}
+
+.product-features-item-img {
+  width: 500px;
+  height: 500px;
+}
+
+.product-features-item-body {
+  @apply w-1/2;
+}
+
+.product-features-item-body {
+  @apply leading-8;
+}
+
+.product-features-item-body-icons {
+  @apply flex items-center justify-center;
+}
+
+.product-features-item-body-icons-item {
+  @apply mr-10 flex flex-col justify-center items-center;
+}
+
+.product-features-item-body-icons-item img {
+  width: 50px;
+  height: 50px;
+}
+
+.product-features-item-body-icons-item p {
+  @apply text-sm text-gray-500 text-center mt-3;
+}
+
+.product-more-feature {
+  @apply py-10 bg-gray-100;
+}
+
+.product-more-feature-list {
+  @apply flex items-center justify-center flex-wrap mt-14;
+  max-width: 900px;
+  margin: auto;
+}
+
+.product-more-feature-list-item {
+  @apply mr-5 flex flex-col justify-center items-center mb-10;
+}
+
+.product-more-feature-list-item img {
+  width: 60px;
+}
+
+.product-more-feature-list-item p {
+  @apply text-base text-gray-500 mt-3;
+}
+
+.product-form {
+  @apply py-14;
+}
+
+.product-form-body {
+  @apply flex flex-col items-center justify-center;
+}

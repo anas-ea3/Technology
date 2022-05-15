@@ -57,6 +57,7 @@ export default Vue.extend({
       navClass: '',
     }
   },
+
   methods: {
     toggleDropdown() {
       this.isOpen = !this.isOpen
@@ -68,24 +69,35 @@ export default Vue.extend({
       }
     },
 
-    // handleScroll(event: any) {
-    //   if (window.screenY > 80) {
-    //     this.navClass = ' navbar-scrolled'
-    //   }
-    // },
+    onScroll() {
+      const currentScrollPosition =
+        window.pageYOffset || document.documentElement.scrollTop
+      if (currentScrollPosition < 0) {
+        return
+      }
+
+      if (currentScrollPosition > 80) {
+        this.navClass = ' shadow-md'
+      } else {
+        this.navClass = ''
+      }
+    },
   },
 
   mounted() {
-    document.addEventListener('click', this.close)
-    window.addEventListener('scroll', this.handleScroll)
+    window.addEventListener('scroll', this.onScroll)
   },
   beforeDestroy() {
-    document.removeEventListener('click', this.close)
+    window.removeEventListener('scroll', this.onScroll)
   },
 })
 </script>
 
 <style lang="postcss">
+.navbar {
+  @apply fixed top-0 bg-white;
+}
+
 .navbar-brand {
   width: 200px;
   @apply sticky top-0 left-0;

@@ -1,6 +1,6 @@
 <template>
   <div class="about-modules page-section">
-    <div class="container m-auto">
+    <div class="product-container m-auto">
       <div class="about-modules-container-body">
         <h1 class="text-4xl mb-3">
           All your organisation needs under single platform

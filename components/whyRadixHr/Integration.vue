@@ -3,7 +3,7 @@
     <div class="container m-auto">
       <div class="integrated-with-body">
         <div class="integrated-with-header">
-          <h1 class="text-4xl mb-6">Integration With Other Applications</h1>
+          <h1 class="text-3xl mb-6">Integration With Other Applications</h1>
           <p class="text-sm leading-7 text-gray-600">
             Connecting your organization with day to day apps are important.
             RadixHR provides integrations to most of your day to day apps.
@@ -91,9 +91,9 @@ export default Vue.extend({
 
 <style lang="postcss">
 .integrated-with {
-  background-color: var(--primary-light);
   padding-top: 80px;
   padding-bottom: 60px;
+  @apply bg-gray-100;
 }
 
 .integrated-with-header {
