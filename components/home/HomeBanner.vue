@@ -2,17 +2,21 @@
   <div class="home-banner">
     <div class="home-banner-capion md:w-1/2 w-full h-full">
       <div class="home-banner-container m-auto">
-        <h5 class="text-sm mb-10">People, Process & Management</h5>
-        <h1 class="text-6xl mb-10">
-          Payroll that’s easy to use and seriously smart.
-        </h1>
+        <h5 class="text-sm mb-3 font-semibold">RadixHR</h5>
+        <h1 class="text-6xl">People Process & Management</h1>
+        <p class="my-10 leading-8">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci
+          autem dolorum velit sit fugit? Repellat ipsa distinctio eveniet
+          officia, repudiandae provident consequuntur minus, fuga blanditiis sed
+          natus vero animi quibusdam.
+        </p>
         <Button> Get Started </Button>
       </div>
     </div>
     <div class="home-banner-banner md:w-1/2 w-full h-full">
       <img
         class="w-full h-full"
-        src="https://i.pinimg.com/originals/02/3e/d3/023ed3f6b5c9ce40f063f3a567643351.jpg"
+        src="@/static/icons/At the office-amico.png"
         alt=""
       />
     </div>

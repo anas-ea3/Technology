@@ -9,6 +9,9 @@
       <div class="navbar-menus flex-1">
         <ul class="flex items-center">
           <li @click="isOpen = false">
+            <NuxtLink to="/">Home</NuxtLink>
+          </li>
+          <li @click="isOpen = false">
             <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
           </li>
           <li class="navbar-product-menu cursor-pointer">
@@ -85,6 +88,7 @@ export default Vue.extend({
   },
 
   mounted() {
+    document.addEventListener('click', this.close)
     window.addEventListener('scroll', this.onScroll)
   },
   beforeDestroy() {
@@ -96,6 +100,7 @@ export default Vue.extend({
 <style lang="postcss">
 .navbar {
   @apply fixed top-0 bg-white;
+  z-index: 10;
 }
 
 .navbar-brand {
