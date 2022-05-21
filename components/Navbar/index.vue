@@ -80,7 +80,7 @@ export default Vue.extend({
       }
 
       if (currentScrollPosition > 80) {
-        this.navClass = ' shadow-md'
+        this.navClass = ' shadow-md bg-white'
       } else {
         this.navClass = ''
       }
@@ -99,8 +99,9 @@ export default Vue.extend({
 
 <style lang="postcss">
 .navbar {
-  @apply fixed top-0 bg-white;
+  @apply fixed top-0;
   z-index: 10;
+  background: #f5f6fa;
 }
 
 .navbar-brand {
@@ -117,6 +118,10 @@ export default Vue.extend({
   margin-left: 4px;
   position: relative;
   top: 1px;
+}
+
+.bg-white {
+  background: white !important;
 }
 
 .navbar-product-menu:hover {
