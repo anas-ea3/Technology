@@ -1,10 +1,10 @@
 <template>
-  <div class="integrated-with">
+  <div class="integrated-with page-section">
     <div class="container m-auto">
       <div class="integrated-with-body">
-        <div class="integrated-with-header">
-          <h1 class="text-3xl mb-6">Integration With Other Applications</h1>
-          <p class="text-sm leading-7 text-gray-600">
+        <div class="integrated-with-header section-header">
+          <h1>Integration With Other Applications</h1>
+          <p>
             Connecting your organization with day to day apps are important.
             RadixHR provides integrations to most of your day to day apps.
             Without our internal process management system you can customize the

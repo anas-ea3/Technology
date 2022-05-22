@@ -44,10 +44,16 @@ textarea {
 
 .section-header h1 {
   @apply text-4xl mb-3;
+  font-weight: 500;
+}
+
+.section-header h2 {
+  color: var(--primary-color);
+  font-weight: 500;
 }
 
 .section-header p {
-  @apply text-sm text-gray-500;
+  @apply text-base text-gray-500 leading-7;
 }
 
 /* Product CSS */

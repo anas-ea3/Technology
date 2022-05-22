@@ -1,11 +1,9 @@
 <template>
   <div class="about-modules page-section">
-    <div class="product-container m-auto">
-      <div class="about-modules-container-body">
-        <h1 class="text-4xl mb-3">
-          All your organisation needs under single platform
-        </h1>
-        <p class="text-gray-600 leading-6">
+    <div class="container m-auto">
+      <div class="about-modules-container-body section-header">
+        <h1>All your organisation needs under single platform</h1>
+        <p>
           Regardless of the size of your organization, RadixHR offers an
           all-in-one platform that manages all of your organisation's people,
           processes, documents, and many more.
