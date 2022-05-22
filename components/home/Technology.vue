@@ -1,5 +1,5 @@
 <template>
-  <div class="home-technology page-section">
+  <div class="home-technology">
     <div class="container m-auto flex items-center">
       <div class="home-technology-left text-white">
         <div class="product-features-section-body">

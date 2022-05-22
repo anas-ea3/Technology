@@ -5,24 +5,7 @@
     <Features />
     <Product />
     <Technology />
-    <div class="page-section">
-      <div class="container m-auto">
-        <div class="product-faq-list mt-20">
-          <div
-            class="product-faq-list-item"
-            v-for="(item, index) in faqs"
-            :key="index"
-          >
-            <FaqCard
-              :question="item.question"
-              :answer="item.answer"
-              :isOpen="selectedFaq === index ? true : false"
-              @toggle-open="selectedFaq = index"
-            />
-          </div>
-        </div>
-      </div>
-    </div>
+    <Testmonials />
   </div>
 </template>
 
@@ -33,11 +16,19 @@ import ClientLogos from '~/components/home/ClientLogos.vue'
 import Features from '~/components/home/Features.vue'
 import Product from '~/components/home/Product.vue'
 import Technology from '~/components/home/Technology.vue'
+import Testmonials from '../components/home/Testmonials.vue'
 
 export default Vue.extend({
   name: 'IndexPage',
   layout: 'IndexLayout',
-  components: { HomeBanner, ClientLogos, Features, Product, Technology },
+  components: {
+    HomeBanner,
+    ClientLogos,
+    Features,
+    Product,
+    Technology,
+    Testmonials,
+  },
   data() {
     return {
       faqs: [
