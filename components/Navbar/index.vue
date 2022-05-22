@@ -101,7 +101,6 @@ export default Vue.extend({
 .navbar {
   @apply fixed top-0;
   z-index: 10;
-  background: #f5f6fa;
 }
 
 .navbar-brand {

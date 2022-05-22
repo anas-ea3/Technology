@@ -30,7 +30,7 @@ export default Vue.extend({
 
 <style lang="postcss">
 .home-clients {
-  @apply py-5;
+  background: #f5f6fa;
 }
 
 .home-clients-list {

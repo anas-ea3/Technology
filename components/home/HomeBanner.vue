@@ -108,7 +108,6 @@ export default Vue.extend({
 <style lang="postcss">
 .home-banner {
   min-height: 90vh;
-  background: #f5f6fa;
   @apply flex items-center;
 }
 
