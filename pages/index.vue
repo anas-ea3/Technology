@@ -6,6 +6,11 @@
     <Product />
     <Technology />
     <Testmonials />
+    <div class="home-pricing">
+      <h2>Prices start at just AED 5/employee / month</h2>
+      <h1>Get your team working with RadixHR</h1>
+      <Button>Get Started</Button>
+    </div>
   </div>
 </template>
 
@@ -17,6 +22,7 @@ import Features from '~/components/home/Features.vue'
 import Product from '~/components/home/Product.vue'
 import Technology from '~/components/home/Technology.vue'
 import Testmonials from '../components/home/Testmonials.vue'
+import Button from '~/components/ux/Button.vue'
 
 export default Vue.extend({
   name: 'IndexPage',
@@ -28,38 +34,26 @@ export default Vue.extend({
     Product,
     Technology,
     Testmonials,
-  },
-  data() {
-    return {
-      faqs: [
-        {
-          question: 'What is payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-        {
-          question: 'How to create payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-        {
-          question: 'How to process payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-        {
-          question: 'How to Use RadixHR  Payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-        {
-          question: 'What is payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-      ],
-      selectedFaq: null,
-    }
+    Button,
   },
 })
 </script>
+
+<style lang="postcss">
+.home-pricing {
+  padding: 100px 0px;
+  @apply flex flex-col items-center justify-center;
+}
+
+.home-pricing h2 {
+  color: var(--primary-color);
+  font-weight: 500;
+  @apply mb-4;
+}
+
+.home-pricing h1 {
+  @apply text-4xl text-center mb-4;
+  font-weight: 500;
+  max-width: 500px;
+}
+</style>
