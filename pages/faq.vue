@@ -1,60 +1,109 @@
 <template>
   <div class="faq-data">
-    <div class="container m-auto">
-      <div class="faq-container-body w-full">
-        <h1 class="text-4xl">FAQ</h1>
+    <div class="container m-auto page-section">
+      <div class="section-header pricing-header">
+        <div class="pricing-header-caption">
+          <h1>FAQ</h1>
+          <p class="mb-4">
+            Frequently asked questions about the platform. If you coudn't find
+            the answer to your question, please contact us. We are here to help
+            you at any time.
+          </p>
+          <ButtonVue>Contact us</ButtonVue>
+        </div>
+        <div class="pricing-header-banner">
+          <img src="@/static/icons/Consulting-rafiki.png" alt="" />
+        </div>
       </div>
-      <section>
-        <div class="faq">
-          <div class="question">
-            <h3>What Is RadixHR?</h3>
-          </div>
-          <div class="answer">
-            <p>
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry.<br />
-              Lorem Ipsum has been the industry's standard dummy text ever since
-              the 1500s,<br />
-              when an unknown printer took a galley of type and scrambled it to
-              make a type specimen book.
-            </p>
+      <div class="section-body">
+        <div class="product-faq-list">
+          <div
+            class="product-faq-list-item"
+            v-for="(item, index) in faqs"
+            :key="index"
+          >
+            <FaqCard
+              :question="item.question"
+              :answer="item.answer"
+              :isOpen="selectedFaq === index ? true : false"
+              @toggle-open="
+                selectedFaq === index
+                  ? (selectedFaq = -1)
+                  : (selectedFaq = index)
+              "
+            />
           </div>
         </div>
-      </section>
+      </div>
     </div>
   </div>
 </template>
 <script lang="ts">
 import Vue from 'vue'
+import ButtonVue from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
+  components: {
+    ButtonVue,
+  },
+  data() {
+    return {
+      faqs: [
+        {
+          question: 'What is the purpose of the platform?',
+          answer:
+            'The purpose of the platform is to provide a platform for the  business to manage their whole business process. The platform will help the business to manage their business processes and also to communicate with each other.',
+        },
+        {
+          question: 'How do I get started?',
+          answer:
+            'To get started, you need to register on the platform. You can register as a business or as a user. If you are a business, you can register as a business and then you can create a business profile. If you are a user, you can register as a user and then you can create a user profile.',
+        },
+        {
+          question: 'How do I create a business profile?',
+          answer:
+            'To create a business profile, you need to login to the platform. Then you can click on the “Create Business Profile” button. You can then fill in the required fields and then click on the “Create” button. You can then upload your business logo and then click on the “Create” button.',
+        },
+        {
+          question: 'How do I create a user profile?',
+          answer:
+            'To create a user profile, you need to login to the platform. Then you can click on the “Create User Profile” button. You can then fill in the required fields and then click on the “Create” button. You can then upload your profile picture and then click on the “Create” button.',
+        },
+        {
+          question: 'How do I login?',
+          answer:
+            'To login, you need to click on the “Login” button. Then you can fill in the required fields and then click on the “Login” button.',
+        },
+        {
+          question: 'How do I logout?',
+          answer:
+            'To logout, you need to click on the “Logout” button. Then you can click on the “Logout” button.',
+        },
+        {
+          question: 'How do I change my password?',
+          answer:
+            'To change your password, you need to click on the “Change Password” button. Then you can fill in the required fields and then click on the “Change Password” button.',
+        },
+        {
+          question: 'How do I change my email?',
+          answer:
+            'To change your email, you need to click on the “Change Email” button. Then you can fill in the required fields and then click on the “Change Email” button.',
+        },
+        {
+          question: 'How do I change my phone number?',
+          answer:
+            'To change your phone number, you need to click on the “Change Phone Number” button. Then you can fill in the required fields and then click on the “Change Phone Number” button.',
+        },
+
+        {
+          question: 'How do I change my profile picture?',
+          answer:
+            'To change your profile picture, you need to click on the “Change Profile Picture” button. Then you can upload your profile picture and then click on the “Change Profile Picture” button.',
+        },
+      ],
+      selectedFaq: 0,
+    }
+  },
 })
 </script>
-<style>
-.faq-container-body h1 {
-  margin: auto;
-  text-align: center;
-  padding-top: 80px;
-  padding-bottom: 80px;
-  font-size: 80px;
-  font-style: unset;
-}
-.faq {
-  max-width: 700px;
-  margin-bottom: 30px;
-  font-style: italic;
-  border-bottom: 2px solid #703a95;
-  cursor: pointer;
-}
-.question{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.question h3{
-  font-size: 30px;
-}
-.answer p{ 
-  @apply mb-2 text-sm text-gray-500;
-}
-</style>
+<style></style>
