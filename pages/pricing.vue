@@ -1,20 +1,20 @@
 <template>
   <div class="pricing">
-    <div class="pricing-header">
-      <div class="pricing-header-caption">
-        <h1 class="text-4xl mb-3">
-          Choose the plan that's right for your team
-        </h1>
-        <p class="my-8 leading-6 text-gray-600">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum rem
-          alias aliquam temporibus modi provident similique aliquid atque id,
-          eius laborum accusantium, consequatur architecto nulla in. Repellendus
-          natus earum ea?
-        </p>
-        <Button type="gray-border">View Plans</Button>
-      </div>
-      <div class="pricing-header-banner">
-        <img src="@/static/icons/pricing.png" alt="" />
+    <div class="container m-auto">
+      <div class="section-header pricing-header">
+        <div class="pricing-header-caption">
+          <h1>Choose the plan that's right for your team</h1>
+          <p class="mb-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum rem
+            alias aliquam temporibus modi provident similique aliquid atque id,
+            eius laborum accusantium, consequatur architecto nulla in.
+            Repellendus natus earum ea?
+          </p>
+          <Button type="gray-border">View Plans</Button>
+        </div>
+        <div class="pricing-header-banner">
+          <img src="@/static/icons/pricing.png" alt="" />
+        </div>
       </div>
     </div>
 
@@ -169,17 +169,8 @@
 
     <div class="pricing-subscribe page-section">
       <div class="container m-auto">
-        <div class="md:flex items-center flex-row-reverse w-full">
-          <div class="pricing-subscribe-banner md:w-1/2 ml-4">
-            <div class="pricing-subscribe-banner-img">
-              <img
-                src="@/static/icons/Update-pana.png"
-                class="h-full w-full"
-                alt=""
-              />
-            </div>
-          </div>
-          <div class="pricing-subscribe-list md:w-1/3 flex flex-col">
+        <div class="md:flex items-center">
+          <div class="pricing-subscribe-list md:w-1/2 flex flex-col">
             <h1 class="text-left text-4xl pricing-list-header">
               Customize your plan to fit your business needs
             </h1>
@@ -208,6 +199,15 @@
                   </p>
                 </li>
               </ul>
+            </div>
+          </div>
+          <div class="pricing-subscribe-banner md:w-1/2 ml-4">
+            <div class="pricing-subscribe-banner-img">
+              <img
+                src="@/static/icons/Update-pana.png"
+                class="h-full w-full"
+                alt=""
+              />
             </div>
           </div>
         </div>
@@ -241,8 +241,6 @@
                 tempore velit numquam sunt, explicabo debitis veritatis.
               </p>
 
-              <h2 class="mb-3">Pay only for premiums No administration fees</h2>
-
               <Button size="sm" type="light">Know More</Button>
             </div>
             <div class="pricing-add-ons-list-item w-1/2">
@@ -254,8 +252,6 @@
                 tempore velit numquam sunt, explicabo debitis veritatis.
               </p>
 
-              <h2 class="mb-3">Pay only for premiums No administration fees</h2>
-
               <Button size="sm" type="light">Know More</Button>
             </div>
             <div class="pricing-add-ons-list-item w-1/2">
@@ -267,8 +263,6 @@
                 tempore velit numquam sunt, explicabo debitis veritatis.
               </p>
 
-              <h2 class="mb-3">Pay only for premiums No administration fees</h2>
-
               <Button size="sm" type="light">Know More</Button>
             </div>
             <div class="pricing-add-ons-list-item w-1/2">
@@ -279,8 +273,6 @@
                 perferendis, nobis ex id fugit accusamus error repellendus
                 tempore velit numquam sunt, explicabo debitis veritatis.
               </p>
-
-              <h2 class="mb-3">Pay only for premiums No administration fees</h2>
 
               <Button size="sm" type="light">Know More</Button>
             </div>

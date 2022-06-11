@@ -24,7 +24,7 @@
               <NuxtLink to="/teams&service">Terms & Service</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/licence">Licence</NuxtLink>
+              <NuxtLink to="/licence">Liscence</NuxtLink>
             </li>
           </ul>
         </div>

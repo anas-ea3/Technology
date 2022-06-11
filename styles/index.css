@@ -36,12 +36,6 @@ textarea {
   outline: none;
 }
 
-.section-header {
-  max-width: 800px;
-  margin: auto;
-  margin-bottom: 2rem;
-}
-
 .section-header h1 {
   @apply text-4xl mb-3;
   font-weight: 500;

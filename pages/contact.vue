@@ -70,9 +70,7 @@
           </div>
         </div>
       </div>
-    </div>
-    <div class="contact-details w-full pt-10 py-10 bg-gray-100">
-      <div class="m-auto container">
+      <div class="page-section contact-details">
         <div class="contact-details-items justify-between flex mr-8">
           <div>
             <div class="contact-icon">
@@ -89,6 +87,11 @@
                 <br />
                 USA
               </li>
+              <div class="mt-2 text-primary">
+                <a href="#" target="_blank" class="text-primary underline"
+                  >View on map</a
+                >
+              </div>
             </ul>
           </div>
           <div>
@@ -150,6 +153,42 @@
           </div>
         </div>
       </div>
+      <div class="product-container m-auto page-section">
+        <div class="product-faq section-header text-center">
+          <h1>Frequently Asked Questions</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat
+            laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga.
+            Exercitationem est suscipit rem, cumque commodi placeat porro
+            perferendis provident ipsum, quibusdam atque veniam!
+          </p>
+        </div>
+
+        <div class="product-faq-list mt-20">
+          <div
+            class="product-faq-list-item"
+            v-for="(item, index) in faqs"
+            :key="index"
+          >
+            <FaqCard
+              :question="item.question"
+              :answer="item.answer"
+              :isOpen="selectedFaq === index ? true : false"
+              @toggle-open="selectedFaq = index"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-pricing text-center">
+      <div class="about-pricing-container section-header">
+        <h1>Schedule Online Demo</h1>
+        <p style="color: white" class="mb-4">
+          Schedule a demo with our teams and get an idea of how you can
+          integrate our system with your business.
+        </p>
+        <Button type="gray">Schedule Demo</Button>
+      </div>
     </div>
   </div>
 </template>
@@ -157,9 +196,42 @@
 <script lang="ts">
 import Vue from 'vue'
 import Button from '~/components/ux/Button.vue'
+import FaqCard from '~/components/FaqCard.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
-  components: { Button },
+  components: { Button, FaqCard },
+
+  data() {
+    return {
+      faqs: [
+        {
+          question: 'What is payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+        {
+          question: 'How to create payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+        {
+          question: 'How to process payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+        {
+          question: 'How to Use RadixHR  Payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+        {
+          question: 'What is payroll?',
+          answer:
+            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
+        },
+      ],
+    }
+  },
 })
 </script>
 
@@ -171,8 +243,13 @@ export default Vue.extend({
   max-width: 600px;
   margin: auto;
 }
+
+.contact-details {
+  @apply shadow-md border border-gray-200 rounded-md bg-white p-14 px-10;
+}
+
 .contact-details-items {
-  @apply mb-2 text-sm text-gray-500;
+  @apply text-sm text-gray-500 mb-2;
 }
 .contact-details-items h3 {
   font-size: 20px;
