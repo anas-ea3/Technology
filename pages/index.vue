@@ -5,9 +5,8 @@
     <Features />
     <Product />
     <Technology />
-    <Testmonials />
     <div class="home-pricing">
-      <h2>Prices start at just AED 5/employee / month</h2>
+      <h2>Prices start at just AED 5 / employee / month</h2>
       <h1>Get your team working with RadixHR</h1>
       <Button>Get Started</Button>
     </div>
@@ -43,6 +42,7 @@ export default Vue.extend({
 .home-pricing {
   padding: 100px 0px;
   @apply flex flex-col items-center justify-center;
+  background: #f5f6fa;
 }
 
 .home-pricing h2 {

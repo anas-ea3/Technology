@@ -6,9 +6,6 @@
           <h4>Company</h4>
           <ul>
             <li>
-              <NuxtLink to="/about-us">About US</NuxtLink>
-            </li>
-            <li>
               <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
             </li>
             <li>

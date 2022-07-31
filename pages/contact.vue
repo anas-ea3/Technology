@@ -203,6 +203,7 @@ export default Vue.extend({
 
   data() {
     return {
+      selectedFaq: 0,
       faqs: [
         {
           question: 'What is payroll?',

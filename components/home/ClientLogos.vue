@@ -16,10 +16,7 @@ export default Vue.extend({
   data() {
     return {
       clients: [
-        'https://radixhr.com/assets/images/barakat-logo.svg',
         'https://radixhr.com/assets/images/ogasco-logo.svg',
-        'https://radixhr.com/assets/images/majan-logo.svg',
-        'https://radixhr.com/assets/images/falconpack-logo.svg',
         'https://radixhr.com/assets/images/majan-logo.svg',
         'https://radixhr.com/assets/images/falconpack-logo.svg',
       ],

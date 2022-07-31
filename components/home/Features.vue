@@ -30,49 +30,49 @@ export default Vue.extend({
           text: 'Secure & Safe',
           icon: 'lock',
           description:
-            'Lorem ipsum, dolor sit amet consectetur adipisicing elit. praesentium unde, quia non repudiandae veritatis dignissimos nam',
+            ' RadixHR is committed to data protection and information security. Our technical and organizational measures are continually being developed to ensure secure processing of information.',
         },
         {
           text: 'Fully Customizable',
-          icon: 'users-gear',
+          icon: 'folder-tree',
           description:
-            'Lorem ipsum, dolor sit amet consectetur adipisicing elit. praesentium unde, quia non repudiandae veritatis dignissimos nam',
+            'Supporting your unique needs and adapting to your business and organizational changes on demand are our top priorities. A wide range of customization options are available on our platform to accommodate your day-to-day business needs',
         },
         {
           text: 'Realtime Reporting',
           icon: 'chart-line',
           description:
-            'Lorem ipsum, dolor sit amet consectetur adipisicing elit. praesentium unde, quia non repudiandae veritatis dignissimos nam',
+            'We provide you with built-in reporting tools that will help you better understand your business. A variety of reports and visualisations will help you make the best business decisions.',
         },
         {
           text: 'App Integration',
           icon: 'mobile-screen',
           description:
-            'Lorem ipsum, dolor sit amet consectetur adipisicing elit. praesentium unde, quia non repudiandae veritatis dignissimos nam',
+            'Take your work with you wherever you go with our integrated mobile application. We provide access to all of your information and make your daily workflows simple to access via our mobile application',
         },
         {
           text: 'Efficient Payroll Processing',
           icon: 'hand-holding-dollar',
           description:
-            'Lorem ipsum, dolor sit amet consectetur adipisicing elit. praesentium unde, quia non repudiandae veritatis dignissimos nam',
+            'With RadixHR, you can perform all your payroll calculations in a secure and accurate manner thanks to its simple and intuitive interface',
         },
         {
           text: 'Suitable for Small & Large Scale firms',
-          icon: 'hand-holding-dollar',
+          icon: 'building',
           description:
-            'Lorem ipsum, dolor sit amet consectetur adipisicing elit. praesentium unde, quia non repudiandae veritatis dignissimos nam',
+            "It doesn't matter how big your organization is. With deep integration to existing tools, our platform can be scaled to meet any level and complexity.",
         },
         {
-          text: 'Efficient Payroll Processing',
-          icon: 'hand-holding-dollar',
+          text: 'Customizable workflows',
+          icon: 'code-branch',
           description:
-            'Lorem ipsum, dolor sit amet consectetur adipisicing elit. praesentium unde, quia non repudiandae veritatis dignissimos nam',
+            "You don't need to change your workflow or patterns. We offer a platform that can be adapted to your current workflow and can be used with your own processes.",
         },
         {
-          text: 'Suitable for Small & Large Scale firms',
-          icon: 'hand-holding-dollar',
+          text: 'Automations',
+          icon: 'users-gear',
           description:
-            'Lorem ipsum, dolor sit amet consectetur adipisicing elit. praesentium unde, quia non repudiandae veritatis dignissimos nam',
+            'Use our highly flexible automation engine to automate your daily tasks. With our simple automation designer UI, you can customize your work flow anytime and the platform will handle the rest.',
         },
       ],
     }
@@ -82,7 +82,7 @@ export default Vue.extend({
 
 <style lang="postcss">
 .features-list {
-  @apply flex items-center flex-wrap;
+  @apply flex items-start flex-wrap;
 }
 
 .features-list-item {

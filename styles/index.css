@@ -11,6 +11,10 @@ html {
   font-family: 'Rubik', sans-serif !important;
 }
 
+body {
+  overflow-x: hidden;
+}
+
 .page-section {
   margin-top: 7rem !important;
   margin-bottom: 7rem !important;
