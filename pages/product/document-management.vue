@@ -241,16 +241,6 @@
       </div>
     </div>
     <div class="product-container m-auto page-section">
-      <div class="product-faq section-header text-center">
-        <h1>Frequently Asked About Payroll</h1>
-        <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat
-          laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga.
-          Exercitationem est suscipit rem, cumque commodi placeat porro
-          perferendis provident ipsum, quibusdam atque veniam!
-        </p>
-      </div>
-
       <div class="product-faq-list mt-20">
         <div
           class="product-faq-list-item"
