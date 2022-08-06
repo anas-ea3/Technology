@@ -30,26 +30,29 @@
           <h4>Modules</h4>
           <ul>
             <li>
-              <NuxtLink to="/employee-managnment&core-services"
-                >Employee Managnment & Core Services</NuxtLink
+              <NuxtLink to="/product/attendance"
+                >Attendance</NuxtLink
               >
             </li>
             <li>
-              <NuxtLink to="/leave-managnment">Leave Managnment</NuxtLink>
+              <NuxtLink to="/product/payroll">Payroll</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/payroll-managnment">Payroll Managnment</NuxtLink>
+              <NuxtLink to="/product/document-management">Document Management</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/employee-self-service-portal"
-                >Employee self Service Portal</NuxtLink
+              <NuxtLink to="/product/people-management"
+                >People Management</NuxtLink
               >
             </li>
             <li>
-              <NuxtLink to="/time&attendance">Time & Attendance</NuxtLink>
+              <NuxtLink to="/product/workflows">Workflows</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/document-managnment">Document Management</NuxtLink>
+              <NuxtLink to="/product/reports">Reports</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/product/hr">Human Resource</NuxtLink>
             </li>
           </ul>
         </div>
