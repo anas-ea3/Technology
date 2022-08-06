@@ -8,22 +8,17 @@
           data-wow-delay="0.2s"
           data-wow-duration="2s"
         >
-          <h2 class="text-primary font-medium mb-4">
-            People, Process Management
-          </h2>
-        </div>
-
-        <h1 class="text-6xl font-semibold">
-          Try team meetings like you never did before.
+          <h1 class="text-6xl font-semibold">
+          The one-stop shop for all your organisation needs
         </h1>
-        <p class="py-8 text-gray-500 text-lg">
-          This is the place where teams gather to build collaborative meeting
-          agendas, record decisions, and task assignments.
+        <p class="py-8 text-gray-500 text-xl">
+         RadixHR is the modern all in one HR, people, process management solution for SMEs. Reduce daily hassle for managing your processes and automate them.
         </p>
         <div class="flex items-center">
-          <Button>Free Trail</Button>
+          <Button>Get Started</Button>
           <Button type="gray" class="ml-4">Learn More</Button>
         </div>
+      </div>
       </div>
       <div class="home-banner-img md:w-1/2 flex">
         <img src="@/static/home-banner-screenshot.png" alt="app-screenshot" />
