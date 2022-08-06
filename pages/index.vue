@@ -6,7 +6,7 @@
     <Product />
     <Technology />
     <div class="home-pricing">
-      <h2>Prices start at just AED 5 / employee / month</h2>
+      <h2>Prices start at AED 5 / employee / month</h2>
       <h1>Get your team working with RadixHR</h1>
       <Button>Get Started</Button>
     </div>
@@ -48,7 +48,7 @@ export default Vue.extend({
 .home-pricing h2 {
   color: var(--primary-color);
   font-weight: 500;
-  @apply mb-4;
+  @apply mb-1;
 }
 
 .home-pricing h1 {
