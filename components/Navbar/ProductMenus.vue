@@ -70,6 +70,6 @@ export default Vue.extend({
 }
 
 .product-menus-list-item p {
-  @apply text-sm text-gray-500;
+  @apply text-gray-500;
 }
 </style>

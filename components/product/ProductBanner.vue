@@ -57,7 +57,7 @@ export default Vue.extend({
 }
 
 .product-banner-content span {
-  @apply font-semibold uppercase text-sm;
+  @apply font-semibold uppercase;
   color: var(--primary-color);
 }
 

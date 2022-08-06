@@ -16,78 +16,120 @@
       </div>
 
       <div class="integrated-with-list">
-        <div
-          class="integrated-with-list-item"
-          v-for="(data, index) in records"
-          :key="index"
-        >
+        <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
-            <img :src="data.icon" alt="" class="w-full h-full rounded-md p-3" />
+            <img
+              src="@/static/icons/slack.png"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
           </div>
-          <h1 class="text-sm">{{ data.name }}</h1>
+          <h1 class="">Slack</h1>
+        </div>
+        <div class="integrated-with-list-item">
+          <div class="integrated-with-list-item-icon mb-4 shadow-md">
+            <img
+              src="@/static/icons/office.png"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
+          </div>
+          <h1 class="">Office 365</h1>
+        </div>
+        <div class="integrated-with-list-item">
+          <div class="integrated-with-list-item-icon mb-4 shadow-md">
+            <img
+              src="@/static/icons/teams.png"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
+          </div>
+          <h1 class="">Teams</h1>
+        </div>
+        <div class="integrated-with-list-item">
+          <div class="integrated-with-list-item-icon mb-4 shadow-md">
+            <img
+              src="@/static/icons/search.png"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
+          </div>
+          <h1 class="">Google Workspace</h1>
+        </div>
+        <div class="integrated-with-list-item">
+          <div class="integrated-with-list-item-icon mb-4 shadow-md">
+            <img
+              src="@/static/icons/excel.png"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
+          </div>
+          <h1 class="">Excel</h1>
+        </div>
+        <div class="integrated-with-list-item">
+          <div class="integrated-with-list-item-icon mb-4 shadow-md">
+            <img
+              src="@/static/svg/airtable-icon.svg"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
+          </div>
+          <h1 class="">Air Table</h1>
+        </div>
+        <div class="integrated-with-list-item">
+          <div class="integrated-with-list-item-icon mb-4 shadow-md">
+            <img
+              src="@/static/svg/airtable-icon.svg"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
+          </div>
+          <h1 class="">Air Table</h1>
+        </div>
+        <div class="integrated-with-list-item">
+          <div class="integrated-with-list-item-icon mb-4 shadow-md">
+            <img
+              src="@/static/icons/sap.png"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
+          </div>
+          <h1 class="">SAP</h1>
+        </div>
+        <div class="integrated-with-list-item">
+          <div class="integrated-with-list-item-icon mb-4 shadow-md">
+            <img
+              src="@/static/icons/zoom.png"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
+          </div>
+          <h1 class="">Zoom</h1>
+        </div>
+        <div class="integrated-with-list-item">
+          <div class="integrated-with-list-item-icon mb-4 shadow-md">
+            <img
+              src="@/static/svg/twilio-icon.svg"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
+          </div>
+          <h1 class="">Twilio</h1>
+        </div>
+        <div class="integrated-with-list-item">
+          <div class="integrated-with-list-item-icon mb-4 shadow-md">
+            <img
+              src="@/static/svg/sendgrid-icon.svg"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
+          </div>
+          <h1 class="">SendGrid</h1>
         </div>
       </div>
     </div>
   </div>
 </template>
-
-<script lang="ts">
-import Vue from 'vue'
-export default Vue.extend({
-  data() {
-    return {
-      records: [
-        {
-          name: 'Slack',
-          icon: require('@/static/icons/slack.png'),
-        },
-        {
-          name: 'Office 365',
-          icon: require('@/static/icons/office.png'),
-        },
-        {
-          name: 'Quick Books',
-          icon: null,
-        },
-        {
-          name: 'Teams',
-          icon: require('@/static/icons/teams.png'),
-        },
-        {
-          name: 'Google Workspace',
-          icon: require('@/static/icons/search.png'),
-        },
-        {
-          name: 'Excel',
-          icon: require('@/static/icons/excel.png'),
-        },
-        {
-          name: 'Air Table',
-          icon: null,
-        },
-        {
-          name: 'SAP',
-          icon: require('@/static/icons/sap.png'),
-        },
-        {
-          name: 'Zoom',
-          icon: require('@/static/icons/zoom.png'),
-        },
-        {
-          name: 'Twiolio',
-          icon: null,
-        },
-        {
-          name: 'SendGrid',
-          icon: null,
-        },
-      ],
-    }
-  },
-
-  methods: {},
-})
-</script>
 
 <style lang="postcss">
 .integrated-with {
@@ -120,7 +162,7 @@ export default Vue.extend({
 }
 
 .integrated-with-body {
-  max-width: 700px;
+  max-width: 1000px;
   margin: 0 auto;
 }
 </style>

@@ -14,7 +14,7 @@
 
         <NuxtLink
           to="/why-radixhr"
-          class="my-5 inline-block underline text-center text-sm"
+          class="my-5 inline-block underline text-center"
           >Learn More</NuxtLink
         >
       </div>
@@ -125,7 +125,7 @@
             <div class="product-features-section-wrapper">
               <BackgroundBanner />
             </div>
-            <img src="@/static/meeting-feature-1.png" alt="" />
+            <img src="@/static/document-screenshot.png" alt="" />
           </div>
         </div>
         <div class="product-features-section-item">
@@ -280,7 +280,8 @@ export default Vue.extend({
   @apply pr-10;
 }
 
-.product-features-section-item h2 {
+.product-features-section-item h2,
+.product-features-item h2 {
   color: var(--primary-color);
   font-weight: 500;
 }

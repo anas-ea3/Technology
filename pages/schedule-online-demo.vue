@@ -56,7 +56,7 @@
                 placeholder="Preffered Time"
               />
               <textarea text="text" placeholder="Your Message"></textarea>
-              <p class="py-3 text-gray-500 text-sm leading-6">
+              <p class="py-3 text-gray-500 leading-6">
                 By submitting this form I confirm that I have read the privacy
                 policy and agree with the processing of my personal data for the
                 above mentioned purposes. The consent can be revoked any time.

@@ -29,11 +29,11 @@
           <li @click="isOpen = false">
             <NuxtLink to="/pricing">Pricing</NuxtLink>
           </li>
-          <li @click="isOpen = false">
+          <!-- <li @click="isOpen = false">
             <NuxtLink to="/business">For Business</NuxtLink>
-          </li>
+          </li> -->
           <li @click="isOpen = false">
-            <NuxtLink to="/contact">Let's Meet</NuxtLink>
+            <NuxtLink to="/contact">Contact us</NuxtLink>
           </li>
         </ul>
       </div>

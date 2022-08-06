@@ -17,7 +17,7 @@
               </div>
               <div class="ml-4 flex flex-col flex-1">
                 <h3 class="mb-0 text-lg">Hashim Ea</h3>
-                <p class="text-gray-500 text-sm">Founder @GutWork</p>
+                <p class="text-gray-500">Founder @GutWork</p>
               </div>
               <div class="testmonials-card-logo">
                 <img
@@ -27,7 +27,7 @@
               </div>
             </div>
           </div>
-          <p class="text-sm text-gray-500 mt-3">
+          <p class="text-gray-500 mt-3">
             Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error ipsa
             esse itaque omnis a excepturi, sequi sit ipsam. Delectus sint
             adipisci suscipit itaque odit placeat vel nam esse quaerat possimus.

@@ -73,8 +73,8 @@ textarea {
 }
 
 .product-features-item-img {
-  width: 500px;
-  height: 500px;
+  width: 600px;
+  height: 600px;
 }
 
 .product-features-item-body {
@@ -99,7 +99,7 @@ textarea {
 }
 
 .product-features-item-body-icons-item p {
-  @apply text-sm text-gray-500 text-center mt-3;
+  @apply text-gray-500 text-center mt-3;
 }
 
 .product-more-feature {

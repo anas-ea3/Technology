@@ -94,12 +94,12 @@
 
     <div class="footer-social-media text-gray-500 mt-6 bg-gray-100 p-3">
       <div class="container m-auto justify-between flex items-center w-full">
-        <span class="text-sm">
+        <span class="">
           <strong>© 2021 RadixHR</strong>. All rights reserved. Read our Privacy
           Policy & Terms& Conditions for more</span
         >
         <div class="social-icons flex items-center">
-          <span class="text-sm mr-4">Visit us on social networks</span>
+          <span class="mr-4">Visit us on social networks</span>
           <div class="social-icon-icons flex items-center">
             <a class="mr-2">
               <img src="@/static/svg/facebook.svg" class="w-full h-full" />
@@ -139,7 +139,7 @@ export default Vue.extend({ components: { Button } })
 }
 
 .footer ul li {
-  @apply mb-2 text-sm text-gray-500;
+  @apply mb-2  text-gray-500;
 }
 
 .footer ul li:hover {

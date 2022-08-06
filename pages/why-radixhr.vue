@@ -21,188 +21,181 @@
     </div>
     <ModulesList />
 
-    <!-- Pricing -->
     <div class="about-pricing text-center">
       <div class="section-header">
-        <h2 style="color: white" class="mb-4">
+        <h5 style="color: white" class="mb-2 font-medium">
           Prices start at just 5 AED / Employee / Month
-        </h2>
+        </h5>
         <h1>Get your team working with RadixHR.</h1>
         <Button type="gray">Get Started</Button>
       </div>
     </div>
 
-    <div class="product-features-section">
-      <div class="container m-auto">
-        <div class="product-features-section-item">
-          <div class="product-features-section-item-left">
-            <div class="product-features-section-body">
-              <h2>Attendance</h2>
-              <h1>Fast & Effortless Implementation</h1>
-              <p>
-                With RadixHR, you can set up your organization instantly and
-                have access to it immediately. We will support you all through
-                the implementation process, and you can import your data to the
-                platform using our pre-built tools for onboarding. Managing
-                access rights and setting up your users is a simple process, so
-                you can start using the platform quickly.
-                <br />
-                <br />
-                During the implementation phase, you will be able to create your
-                own process and workflows customized for your organization.
-                During the implementation phase, you will be able to create your
-                own process and workflows customized for your organization.
-              </p>
-              <ul>
-                <li>
-                  <div class="feature-icon"></div>
-                  Dedicated contact person
-                </li>
-
-                <li>
-                  <div class="feature-icon"></div>
-                  Training & Documentation
-                </li>
-                <li>
-                  <div class="feature-icon"></div>
-                  Data import & export
-                </li>
-                <li>
-                  <div class="feature-icon"></div>
-                  Account Setup
-                </li>
-                <li>
-                  <div class="feature-icon"></div>
-                  Migration from your existing system
-                </li>
-              </ul>
+    <div class="container m-auto">
+      <div class="product-features product-features-section">
+        <div class="product-features-item">
+          <div class="product-features-item-banner">
+            <div class="product-features-item-img">
+              <img src="@/static/icons/fast-effortless.png" alt="" />
             </div>
           </div>
-          <div
-            class="product-features-section-item-right relative why-radixhr-banner"
-          >
-            <div class="product-features-section-wrapper">
-              <BackgroundBanner />
-            </div>
-            <img src="@/static/icons/Visual data-pana.png" alt="" />
+
+          <div class="product-features-item-body">
+            <h2>Perfomance</h2>
+            <h1 class="text-3xl mb-10">Fast & Effortless Implementation</h1>
+            <p>
+              With RadixHR, you can set up your organization instantly and have
+              access to it immediately. We will support you all through the
+              implementation process, and you can import your data to the
+              platform using our pre-built tools for onboarding. Managing access
+              rights and setting up your users is a simple process, so you can
+              start using the platform quickly.
+              <br />
+              <br />
+              During the implementation phase, you will be able to create your
+              own process and workflows customized for your organization. During
+              the implementation phase, you will be able to create your own
+              process and workflows customized for your organization.
+            </p>
+            <ul>
+              <li>
+                <div class="feature-icon"></div>
+                Dedicated contact person
+              </li>
+
+              <li>
+                <div class="feature-icon"></div>
+                Training & Documentation
+              </li>
+              <li>
+                <div class="feature-icon"></div>
+                Data import & export
+              </li>
+              <li>
+                <div class="feature-icon"></div>
+                Account Setup
+              </li>
+              <li>
+                <div class="feature-icon"></div>
+                Migration from your existing system
+              </li>
+            </ul>
           </div>
         </div>
-        <div class="product-features-section-item">
-          <div
-            class="product-features-section-item-right relative why-radixhr-banner"
-          >
-            <div class="product-features-section-wrapper">
-              <BackgroundBanner />
-            </div>
-            <img src="@/static/icons/Performance overview-amico.png" alt="" />
+
+        <div class="product-features-item">
+          <div class="product-features-item-body">
+            <h2>Perfomance</h2>
+            <h1 class="text-3xl mb-10">Seamless Data Import & Export</h1>
+            <p>
+              RadixHR offers tools for exporting and importing data. Using our
+              workflow based data processor, you can manage any data structure
+              from any of the external platforms available in RadixHR. In the
+              same way, all the data inside RadixHR can be exported in the
+              structure you want.
+              <br />
+              <br />
+              Several customized data workflows can be created to transform your
+              data however you wish. You can save and run these workflows at any
+              time to export/import your data. The export format can be excel,
+              csv, or even to an external database
+            </p>
+            <ul>
+              <li>
+                <div class="feature-icon"></div>
+                Workflow based data import/export
+              </li>
+              <li>
+                <div class="feature-icon"></div>
+                Multiple file format for export
+              </li>
+              <li>
+                <div class="feature-icon"></div>
+                Save & Re-run data jobs anytime
+              </li>
+              <li>
+                <div class="feature-icon"></div>
+                Export to external database
+              </li>
+              <li>
+                <div class="feature-icon"></div>
+                Export to external REST endpoint
+              </li>
+
+              <li>
+                <div class="feature-icon"></div>
+                Your data is available for you at any time
+              </li>
+              <li>
+                <div><div class="feature-icon"></div></div>
+                Design your own data transformation Documentation
+              </li>
+              <li>
+                <div><div class="feature-icon"></div></div>
+                Import From external database, file, & Rest Endpoint
+              </li>
+            </ul>
           </div>
-          <div class="product-features-section-item-left">
-            <div class="product-features-section-body">
-              <h2>Attendance</h2>
-              <h1>Seamless Data Import & Export</h1>
-              <p>
-                RadixHR offers tools for exporting and importing data. Using our
-                workflowbased data processor, you can manage any data structure
-                from any of the external platforms available in RadixHR. In the
-                same way, all the data inside RadixHR can be exported in the
-                structure you want.
-                <br />
-                <br />
-                Several customized data workflows can be created to transform
-                your data however you wish. You can save and run these workflows
-                at any time to export/import your data. The export format can be
-                excel, csv, or even to an external database
-              </p>
+
+          <div class="product-features-item-banner">
+            <div class="product-features-item-img">
+              <img src="@/static/icons/seamless-export.png" alt="" />
             </div>
           </div>
         </div>
-        <ul>
-          <li>
-            <div class="feature-icon"></div>
-            Workflow based data import/export
-          </li>
-          <li>
-            <div class="feature-icon"></div>
-            Multiple file format for export
-          </li>
-          <li>
-            <div class="feature-icon"></div>
-            Design your own data transformation Documentation
-          </li>
-          <li>
-            <div class="feature-icon"></div>
-            Export to external database
-          </li>
-          <li>
-            <div class="feature-icon"></div>
-            Your data is available for you at any time
-          </li>
-
-          <li>
-            <div class="feature-icon"></div>
-            Export to external REST endpoint
-          </li>
-          <li>
-            <div class="feature-icon"></div>
-            Save & Re-run data jobs anytime
-          </li>
-          <li>
-            <div class="feature-icon"></div>
-            Import From external database, file, & Rest Endpoint
-          </li>
-        </ul>
       </div>
     </div>
 
     <Integration />
 
-    <div class="product-features-section page-section">
-      <div class="container m-auto">
-        <div class="product-features-section-item">
-          <div
-            class="product-features-section-item-right relative why-radixhr-banner"
-          >
-            <div class="product-features-section-wrapper">
-              <BackgroundBanner />
+    <div class="container m-auto">
+      <div
+        class="product-features product-features-section"
+        style="margin-top: 0px"
+      >
+        <div class="product-features-item">
+          <div class="product-features-item-banner">
+            <div class="product-features-item-img">
+              <img src="@/static/icons/secure-data.png" alt="" />
             </div>
-            <img src="@/static/icons/GDPR-pana.png" alt="" />
           </div>
-          <div class="product-features-section-item-left">
-            <div class="product-features-section-body">
-              <h2>Attendance</h2>
-              <h1>Data Protection & Information Security</h1>
-              <p>
-                Protecting your data is important to us. Therefore, we have
-                implemented and keep on developing technical measures to secure
-                your data and your organization processes through the RadixHR We
-                always follow the best practices based on the legal frameworks
-                Like GDPR as well as the common standards and guidelines. All of
-                our data transmits are encrypted using Transport Layer
-                Security(TLS)
-              </p>
-              <ul>
-                <li>
-                  <div class="feature-icon"></div>
-                  Encrypted through TLS
-                </li>
-                <li>
-                  <div class="feature-icon"></div>
-                  2 Layer authentication system
-                </li>
-                <li>
-                  <div class="feature-icon"></div>
-                  Enforces https
-                </li>
-                <li>
-                  <div class="feature-icon"></div>
-                  Customer owns the data
-                </li>
-                <li>
-                  <div class="feature-icon"></div>
-                  Data stored in Azure/Aws data centers
-                </li>
-              </ul>
-            </div>
+
+          <div class="product-features-item-body">
+            <h2>Security</h2>
+            <h1 class="text-3xl mb-10">
+              Data Protection & Information Security
+            </h1>
+            <p>
+              Protecting your data is important to us. Therefore, we have
+              implemented and keep on developing technical measures to secure
+              your data and your organization processes through the RadixHR We
+              always follow the best practices based on the legal frameworks
+              Like GDPR as well as the common standards and guidelines. All of
+              our data transmits are encrypted using Transport Layer
+              Security(TLS)
+            </p>
+            <ul>
+              <li>
+                <div class="feature-icon"></div>
+                Encrypted through TLS
+              </li>
+              <li>
+                <div class="feature-icon"></div>
+                2 Layer authentication system
+              </li>
+              <li>
+                <div class="feature-icon"></div>
+                Enforces https
+              </li>
+              <li>
+                <div class="feature-icon"></div>
+                Customer owns the data
+              </li>
+              <li>
+                <div class="feature-icon"></div>
+                Data stored in Azure/Aws data centers
+              </li>
+            </ul>
           </div>
         </div>
       </div>
@@ -262,6 +255,11 @@ export default Vue.extend({
   color: white;
 }
 
+.about-pricing h1 {
+  max-width: 600px;
+  margin: 20px auto;
+}
+
 .about-pricing-container {
   max-width: 700px;
   margin: auto;
@@ -272,7 +270,7 @@ export default Vue.extend({
 }
 
 .product-features-section ul li {
-  @apply flex items-center w-1/2 mb-4  text-gray-500;
+  @apply flex items-center w-1/2 mb-4;
 }
 
 .why-radixhr-banner img {

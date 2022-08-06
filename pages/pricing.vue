@@ -19,61 +19,64 @@
     </div>
 
     <div class="pricing-list page-section">
-      <h1 class="text-center text-4xl pricing-list-header">
-        Join RadixHR today and don’t pay a cent until you’re ready to run
-        payroll.
-      </h1>
-      <div class="container m-auto md:flex justify-center items-center">
-        <div
-          class="pricing-list-item"
-          v-for="(item, index) in pricing"
-          :key="index"
-        >
+      <div class="container m-auto">
+        <div class="section-header pricing-section-header">
+          <h1>
+            Join RadixHR today and don’t pay a cent until you’re ready to run
+            payroll.
+          </h1>
+        </div>
+        <div class="m-auto md:flex justify-center items-center">
           <div
-            class="pricing-list-item-popular text-center"
-            v-if="item.popular"
+            class="pricing-list-item"
+            v-for="(item, index) in pricing"
+            :key="index"
           >
-            <h3>Most Popular</h3>
-          </div>
-          <h2 class="text-2xl font-semibold mb-2">{{ item.name }}</h2>
-          <p class="text-gray-500 pricing-list-item-desc">
-            {{ item.description }}
-          </p>
-          <div class="my-4 py-4 text-center border-t border-b">
-            <h1 class="text-primary text-3xl">
-              AED {{ item.price }} <sup>/ user/ mo</sup>
-            </h1>
-            <p class="text-gray-500 text-sm mt-3">
-              Starts at AED 8 Includes 2 users
-            </p>
-          </div>
-          <h3 class="mb-5 font-medium text-gray-600">Plan Detail:</h3>
-          <ul>
-            <li
-              class="mb-3"
-              v-for="(features, featureIndex) in item.features"
-              :key="featureIndex"
+            <div
+              class="pricing-list-item-popular text-center"
+              v-if="item.popular"
             >
-              <div>
-                <div class="feature-icon"></div>
-              </div>
-              <p class="text-gray-600 text-sm">{{ features }}</p>
-            </li>
-          </ul>
+              <h3>Most Popular</h3>
+            </div>
+            <h2 class="text-2xl font-semibold mb-2">{{ item.name }}</h2>
+            <p class="text-gray-500 pricing-list-item-desc">
+              {{ item.description }}
+            </p>
+            <div class="my-4 py-4 text-center border-t border-b">
+              <h1 class="text-primary text-3xl">
+                AED {{ item.price }} <sup>/ user/ mo</sup>
+              </h1>
+              <p class="text-gray-500 mt-3">Starts at AED 8 Includes 2 users</p>
+            </div>
+            <h3 class="mb-5 font-medium text-gray-600">Plan Detail:</h3>
+            <ul>
+              <li
+                class="mb-3"
+                v-for="(features, featureIndex) in item.features"
+                :key="featureIndex"
+              >
+                <div>
+                  <div class="feature-icon"></div>
+                </div>
+                <p class="text-gray-600">{{ features }}</p>
+              </li>
+            </ul>
 
-          <div class="text-center my-10">
-            <Button class="text-center" type="gray-border">
-              Get Started
-            </Button>
+            <div class="text-center my-10">
+              <Button class="text-center" type="gray-border">
+                Get Started
+              </Button>
+            </div>
           </div>
         </div>
       </div>
     </div>
 
     <div class="pricing-features page-section">
-      <h1 class="text-center text-4xl pricing-list-header">
-        What's included in the plan?
-      </h1>
+      <div class="section-header pricing-section-header">
+        <h1>What's included in the plan?</h1>
+      </div>
+
       <div class="pricing-features-card">
         <div class="pricing-features-card-table">
           <div class="pricing-features-card-table-header">
@@ -171,9 +174,15 @@
       <div class="container m-auto">
         <div class="md:flex items-center">
           <div class="pricing-subscribe-list md:w-1/2 flex flex-col">
-            <h1 class="text-left text-4xl pricing-list-header">
-              Customize your plan to fit your business needs
-            </h1>
+            <div
+              class="section-header pricing-section-header"
+              style="margin-bottom: 2rem !important"
+            >
+              <h1 class="text-left">
+                Customize your plan to fit your business needs
+              </h1>
+            </div>
+
             <p class="text-gray-500 mb-3">
               For contractor-only businesses who haven’t hired W-2 employees
               yet.
@@ -194,7 +203,7 @@
                   <div>
                     <div class="feature-icon"></div>
                   </div>
-                  <p class="text-gray-600 text-sm">
+                  <p class="text-gray-600">
                     {{ items }}
                   </p>
                 </li>
@@ -218,9 +227,14 @@
       <div class="container m-auto">
         <div class="md:flex items-center w-full">
           <div class="pricing-add-ons-banner md:w-1/2 mr-4">
-            <h1 class="text-left text-4xl pricing-list-header">
-              Add extra powerful benefits and tools to your plan.
-            </h1>
+            <div
+              class="section-header pricing-section-header"
+              style="margin-bottom: 2rem !important"
+            >
+              <h1 class="text-left">
+                Add extra powerful benefits and tools to your plan.
+              </h1>
+            </div>
             <div class="pricing-add-ons-banner-img">
               <img
                 src="@/static/icons/Market launch-bro.png"
@@ -297,9 +311,13 @@
             </div>
           </div>
           <div class="pricing-subscribe-list md:w-1/3 flex flex-col">
-            <h1 class="text-left text-4xl pricing-list-header">
-              Start your free 14 days trial today.
-            </h1>
+            <h1 class="text-left text-4xl pricing-list-header"></h1>
+            <div
+              class="section-header pricing-section-header"
+              style="margin-bottom: 1rem !important"
+            >
+              <h1 class="text-left">Start your free 14 days trial today.</h1>
+            </div>
             <p class="text-gray-500 mb-3">
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex ipsa
               dolorum blanditiis magni. I
@@ -639,7 +657,7 @@ export default Vue.extend({
 }
 
 .pricing-add-ons-list-item p {
-  @apply text-gray-500 text-sm mb-3 leading-7;
+  @apply text-gray-500  mb-3 leading-7;
 }
 
 .pricing-features-card {
@@ -696,5 +714,12 @@ export default Vue.extend({
 
 .pricing-features-card-table-header-item h1 {
   color: var(--primary-color);
+}
+
+.pricing-section-header {
+  max-width: 800px;
+  margin-bottom: 3rem !important;
+  margin: auto;
+  text-align: center;
 }
 </style>

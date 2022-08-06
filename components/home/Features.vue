@@ -11,7 +11,7 @@
             <font-awesome-icon :icon="['fas', item.icon]" />
           </div>
           <h1 class="my-4">{{ item.text }}</h1>
-          <p class="text-gray-500 text-sm leading-6">
+          <p class="text-gray-500 leading-6">
             {{ item.description }}
           </p>
         </div>

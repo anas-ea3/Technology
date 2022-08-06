@@ -14,7 +14,7 @@
             >
               <div class="contact-form">
                 <h1 class="text-2xl">Talk to our experts</h1>
-                <p class="text-sm text-gray-500">
+                <p class="text-gray-500">
                   All you need to do is complete the form below.
                 </p>
                 <form action="#" class="mt-5">
@@ -57,7 +57,7 @@
                     <option value="Others">Others</option>
                   </select>
                   <textarea text="text" placeholder="Your Message"></textarea>
-                  <p class="py-3 text-gray-500 text-sm leading-6">
+                  <p class="py-3 text-gray-500 leading-6">
                     By submitting this form I confirm that I have read the
                     privacy policy and agree with the processing of my personal
                     data for the above mentioned purposes. The consent can be
@@ -250,7 +250,7 @@ export default Vue.extend({
 }
 
 .contact-details-items {
-  @apply text-sm text-gray-500 mb-2;
+  @apply text-gray-500 mb-2;
 }
 .contact-details-items h3 {
   font-size: 20px;

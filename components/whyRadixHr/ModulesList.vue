@@ -145,6 +145,6 @@
 }
 
 .about-modules-list-item h2 {
-  @apply text-gray-600 text-sm;
+  @apply text-gray-600;
 }
 </style>
