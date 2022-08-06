@@ -240,22 +240,7 @@
         </div>
       </div>
     </div>
-    <div class="product-container m-auto page-section">
-      <div class="product-faq-list mt-20">
-        <div
-          class="product-faq-list-item"
-          v-for="(item, index) in faqs"
-          :key="index"
-        >
-          <FaqCard
-            :question="item.question"
-            :answer="item.answer"
-            :isOpen="selectedFaq === index ? true : false"
-            @toggle-open="selectedFaq = index"
-          />
-        </div>
-      </div>
-    </div>
+    
 
     <div class="bg-gray-100 product-form">
       <div class="product-container product-form-body">
