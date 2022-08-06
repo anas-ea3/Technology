@@ -27,38 +27,38 @@
           </h1>
         </div>
         <div class="m-auto md:flex justify-center items-center">
-          <div
-            class="pricing-list-item"
-            v-for="(item, index) in pricing"
-            :key="index"
-          >
-            <div
-              class="pricing-list-item-popular text-center"
-              v-if="item.popular"
-            >
+          <div class="pricing-list-item">
+            <div class="pricing-list-item-popular text-center">
               <h3>Most Popular</h3>
             </div>
-            <h2 class="text-2xl font-semibold mb-2">{{ item.name }}</h2>
+            <h2 class="text-2xl font-semibold mb-2">Starter</h2>
             <p class="text-gray-500 pricing-list-item-desc">
-              {{ item.description }}
+              For smaller businesses with simple salaries, wages, and pay
+              schedules.
             </p>
             <div class="my-4 py-4 text-center border-t border-b">
               <h1 class="text-primary text-3xl">
-                AED {{ item.price }} <sup>/ user/ mo</sup>
+                AED 50 <sup>/ user/ mo</sup>
               </h1>
               <p class="text-gray-500 mt-3">Starts at AED 8 Includes 2 users</p>
             </div>
             <h3 class="mb-5 font-medium text-gray-600">Plan Detail:</h3>
             <ul>
-              <li
-                class="mb-3"
-                v-for="(features, featureIndex) in item.features"
-                :key="featureIndex"
-              >
+              <li class="mb-3">
                 <div>
                   <div class="feature-icon"></div>
                 </div>
-                <p class="text-gray-600">{{ features }}</p>
+                <p class="text-gray-600">
+                  Full-service payroll including W-2s and 1099s
+                </p>
+              </li>
+              <li class="mb-3">
+                <div>
+                  <div class="feature-icon"></div>
+                </div>
+                <p class="text-gray-600">
+                  Full-service payroll including W-2s and 1099s
+                </p>
               </li>
             </ul>
 
