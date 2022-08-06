@@ -3,14 +3,10 @@
     <div class="container m-auto flex items-center">
       <div class="home-technology-left text-white">
         <div class="product-features-section-body">
-          <h2>Technology</h2>
-          <h1>Technologies we use to enhance your business</h1>
+          <h2>Integrations</h2>
+          <h1>External integrations</h1>
           <p>
-            RadixHR makes more strengthens your management efficiency with its
-            latest technology. Following functional specifications are included
-            in the product. RadixHR makes more strengthens your management
-            efficiency with its latest technology. Following functional
-            specifications are included in the product.
+            Connecting your other apps and systems is integral to your smooth operations. More than 200 integrations are available directly from your workflows, HR and payroll processes. Ensure uninterrupted information flows between your organisation's apps.
           </p>
         </div>
       </div>
