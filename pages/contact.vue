@@ -47,9 +47,9 @@
                   </select>
                   <select id="Country" class="mb-4">
                     <option value="Country">Country</option>
+                    <option value="UAE">UAE</option>
                     <option value="Usa">USA</option>
                     <option value="Uk">UK</option>
-                    <option value="kerala">Kerala</option>
                     <option value="Belgium">Belgium</option>
                     <option value="Gremany">Germany</option>
                     <option value="Italy">Italy</option>

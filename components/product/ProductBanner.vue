@@ -2,8 +2,8 @@
   <div class="product-banner">
     <div class="product-banner-body">
       <div class="product-banner-content">
-        <span>{{ title }}</span>
-        <h1 class="text-5xl pb-7 pt-0">
+        <h2>{{ title }}</h2>
+        <h1 class="pb-7 pt-0">
           Payroll that’s easy to use and seriously smart.
         </h1>
         <p class="pb-7 leading-7">
@@ -15,7 +15,7 @@
         <Button>Know More</Button>
       </div>
     </div>
-    <div class="w-1/2">
+    <div class="md:w-1/2 w-full hidden md:block">
       <div class="product-banner-img">
         <img src="@/static/icons/payroll.png" class="h-full w-full" alt="" />
       </div>
@@ -50,18 +50,23 @@ export default Vue.extend({
   margin: auto;
 }
 
+.product-banner-content h1 {
+  @apply text-4xl;
+  font-weight: 500;
+}
+
 .product-banner-img {
   height: 500px;
   width: 500px;
   margin: auto;
 }
 
-.product-banner-content span {
-  @apply font-semibold uppercase;
+.product-banner-content h2 {
+  @apply font-medium;
   color: var(--primary-color);
 }
 
-.product-banner-content h1 {
-  line-height: 60px;
+.product-banner-content p {
+  @apply text-base text-gray-500 leading-7;
 }
 </style>

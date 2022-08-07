@@ -1,186 +1,196 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <ProductBanner title="Workflows" />
+      <ProductBanner :title="'Workflows'" />
 
-      <div class="product-container page-section">
+      <div class="product-container product-page-section page-section">
         <div class="text-center section-header">
-          <h1>Run your payroll in minutes.</h1>
+          <h1>Get your attendance details in minutes.</h1>
           <p>
             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eveniet
             asperiores mollitia numquam conseqtio voluptas dicta dignissimos
             labo
           </p>
         </div>
-        <div class="product-features">
-          <div class="product-features-item">
-            <div class="product-features-item-banner">
-              <div class="product-features-item-img">
-                <img src="@/static/icons/Accountant-bro.png" alt="" />
-              </div>
-            </div>
+      </div>
 
-            <div class="product-features-item-body">
-              <h1 class="text-3xl mb-10">Salary Process</h1>
-              <p class="mb-10">
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-                alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-                molestias id exercitationem explicabo harum architecto ab nulla
-                possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-                adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-                ratione vel nobis totam molestias id exercitationem explicabo
-                harum architecto ab nulla possimus veritatis quis.
-              </p>
-              <div class="product-features-item-body-icons">
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/process-salary.png" alt="" />
-                  <p>Process Salary</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-types.png" alt="" />
-                  <p>Salary Types</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-breakdowns.png" alt="" />
-                  <p>Salary Breakdowns</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/process-salary.png" alt="" />
-                  <p>Process Salary</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-types.png" alt="" />
-                  <p>Salary Types</p>
-                </div>
-              </div>
+      <!-- Features -->
+      <div class="product-features">
+        <!-- Feature 1  -->
+        <div class="product-features-item">
+          <div class="product-features-item-banner">
+            <div class="product-features-item-img">
+              <img src="@/static/icons/Accountant-bro.png" alt="" />
             </div>
           </div>
-          <div class="product-features-item">
-            <div class="product-features-item-body mr-8">
-              <h1 class="text-3xl mb-10">Loan Management</h1>
-              <p class="mb-10">
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-                alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-                molestias id exercitationem explicabo harum architecto ab nulla
-                possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-                adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-                ratione vel nobis totam molestias id exercitationem explicabo
-                harum architecto ab nulla possimus veritatis quis.
-              </p>
-              <div class="product-features-item-body-icons">
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/process-salary.png" alt="" />
-                  <p>Process Salary</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-types.png" alt="" />
-                  <p>Salary Types</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-breakdowns.png" alt="" />
-                  <p>Salary Breakdowns</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/process-salary.png" alt="" />
-                  <p>Process Salary</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-types.png" alt="" />
-                  <p>Salary Types</p>
-                </div>
-              </div>
-            </div>
-            <div
-              class="product-features-item-banner product-features-item-banner-right"
-            >
-              <div class="product-features-item-img">
-                <img src="@/static/icons/Invoice-amico.svg" alt="" />
-              </div>
-            </div>
-          </div>
-          <div class="product-features-item">
-            <div class="product-features-item-banner">
-              <div class="product-features-item-img">
-                <img src="@/static/icons/banks.png" alt="" />
-              </div>
-            </div>
 
-            <div class="product-features-item-body">
-              <h1 class="text-3xl mb-10">Banks</h1>
-              <p class="mb-10">
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-                alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-                molestias id exercitationem explicabo harum architecto ab nulla
-                possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-                adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-                ratione vel nobis totam molestias id exercitationem explicabo
-                harum architecto ab nulla possimus veritatis quis.
-              </p>
-              <div class="product-features-item-body-icons">
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/process-salary.png" alt="" />
-                  <p>Process Salary</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-types.png" alt="" />
-                  <p>Salary Types</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-breakdowns.png" alt="" />
-                  <p>Salary Breakdowns</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/process-salary.png" alt="" />
-                  <p>Process Salary</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-types.png" alt="" />
-                  <p>Salary Types</p>
-                </div>
+          <div class="product-features-item-body">
+            <h1 class="">Salary Process</h1>
+            <p class="mb-10">
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
+              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
+              molestias id exercitationem explicabo harum architecto ab nulla
+              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
+              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
+              ratione vel nobis totam molestias id exercitationem explicabo
+              harum architecto ab nulla possimus veritatis quis.
+            </p>
+            <div class="product-features-item-body-icons">
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/process-salary.png" alt="" />
+                <p>Process Salary</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-types.png" alt="" />
+                <p>Salary Types</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <p>Salary Breakdowns</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/process-salary.png" alt="" />
+                <p>Process Salary</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-types.png" alt="" />
+                <p>Salary Types</p>
               </div>
             </div>
           </div>
-          <div class="product-features-item">
-            <div class="product-features-item-body mr-8">
-              <h1 class="text-3xl mb-10">Payroll Reports</h1>
-              <p class="mb-10">
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-                alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-                molestias id exercitationem explicabo harum architecto ab nulla
-                possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-                adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-                ratione vel nobis totam molestias id exercitationem explicabo
-                harum architecto ab nulla possimus veritatis quis.
-              </p>
-              <div class="product-features-item-body-icons">
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/process-salary.png" alt="" />
-                  <p>Process Salary</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-types.png" alt="" />
-                  <p>Salary Types</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-breakdowns.png" alt="" />
-                  <p>Salary Breakdowns</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/process-salary.png" alt="" />
-                  <p>Process Salary</p>
-                </div>
-                <div class="product-features-item-body-icons-item">
-                  <img src="@/static/icons/salary-types.png" alt="" />
-                  <p>Salary Types</p>
-                </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="product-features-item">
+          <div class="product-features-item-body mr-8">
+            <h1>Loan Management</h1>
+            <p class="mb-10">
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
+              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
+              molestias id exercitationem explicabo harum architecto ab nulla
+              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
+              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
+              ratione vel nobis totam molestias id exercitationem explicabo
+              harum architecto ab nulla possimus veritatis quis.
+            </p>
+            <div class="product-features-item-body-icons">
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/process-salary.png" alt="" />
+                <p>Process Salary</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-types.png" alt="" />
+                <p>Salary Types</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <p>Salary Breakdowns</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/process-salary.png" alt="" />
+                <p>Process Salary</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-types.png" alt="" />
+                <p>Salary Types</p>
               </div>
             </div>
-            <div
-              class="product-features-item-banner product-features-item-banner-right"
-            >
-              <div class="product-features-item-img">
-                <img src="@/static/icons/Data extraction-pana.png" alt="" />
+          </div>
+
+          <div
+            class="product-features-item-banner product-features-item-banner-right"
+          >
+            <div class="product-features-item-img">
+              <img src="@/static/icons/Invoice-amico.svg" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="product-features-item">
+          <div class="product-features-item-banner">
+            <div class="product-features-item-img">
+              <img src="@/static/icons/banks.png" alt="" />
+            </div>
+          </div>
+
+          <div class="product-features-item-body">
+            <h1>Banks</h1>
+            <p class="mb-10">
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
+              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
+              molestias id exercitationem explicabo harum architecto ab nulla
+              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
+              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
+              ratione vel nobis totam molestias id exercitationem explicabo
+              harum architecto ab nulla possimus veritatis quis.
+            </p>
+            <div class="product-features-item-body-icons">
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/process-salary.png" alt="" />
+                <p>Process Salary</p>
               </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-types.png" alt="" />
+                <p>Salary Types</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <p>Salary Breakdowns</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/process-salary.png" alt="" />
+                <p>Process Salary</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-types.png" alt="" />
+                <p>Salary Types</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="product-features-item">
+          <div class="product-features-item-body mr-8">
+            <h1 class="text-3xl mb-10">Payroll Reports</h1>
+            <p class="mb-10">
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
+              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
+              molestias id exercitationem explicabo harum architecto ab nulla
+              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
+              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
+              ratione vel nobis totam molestias id exercitationem explicabo
+              harum architecto ab nulla possimus veritatis quis.
+            </p>
+            <div class="product-features-item-body-icons">
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/process-salary.png" alt="" />
+                <p>Process Salary</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-types.png" alt="" />
+                <p>Salary Types</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <p>Salary Breakdowns</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/process-salary.png" alt="" />
+                <p>Process Salary</p>
+              </div>
+              <div class="product-features-item-body-icons-item">
+                <img src="@/static/icons/salary-types.png" alt="" />
+                <p>Salary Types</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="product-features-item-banner product-features-item-banner-right"
+          >
+            <div class="product-features-item-img">
+              <img src="@/static/icons/Data extraction-pana.png" alt="" />
             </div>
           </div>
         </div>
@@ -188,12 +198,10 @@
     </div>
     <div class="product-more-feature">
       <div class="container m-auto">
-        <div class="text-center section-header">
+        <div class="text-center section-header product-section-header">
           <h1>More Features</h1>
-          <p>
+          <p class="mb-11" style="color: white">
             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
-            nisi harum quia enim vitae sapiente laborum molestias deleniti ab,
-            officia rem similique quisquam non earum quae quas nam cumque eum.
           </p>
         </div>
         <div class="product-more-feature-list">
@@ -240,21 +248,14 @@
         </div>
       </div>
     </div>
-    
-
-    <div class="bg-gray-100 product-form">
-      <div class="product-container product-form-body">
-        <div class="section-header text-center">
-          <h1 class="text-4xl mb-3">Schedule Online Demo</h1>
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos quis
-            tempore exercitationem! Ipsam sit laboriosam nesciunt. Ad natus
-            quisquam soluta quia inventore suscipit ducimus necessitatibus
-            repellendus. Rerum perferendis consequatur sit.
-          </p>
-        </div>
-        <Button>Schedule</Button>
-      </div>
+    <div class="home-pricing">
+      <h2>Get started with <span class="text-primary">Workflows</span></h2>
+      <h1>Schedule Online Demo</h1>
+      <p class="text-gray-500 mb-5">
+        Schedule a demo to learn more about workflows.You can always count on us
+        for assistance.
+      </p>
+      <Button>Schedule Demo</Button>
     </div>
   </div>
 </template>
@@ -262,57 +263,9 @@
 <script lang="ts">
 import Vue from 'vue'
 import ProductBanner from '~/components/product/ProductBanner.vue'
-import FaqCard from '~/components/FaqCard.vue'
 import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
-  components: { ProductBanner, FaqCard, Button },
-  data() {
-    return {
-      faqs: [
-        {
-          question: 'What is payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-        {
-          question: 'How to create payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-        {
-          question: 'How to process payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-        {
-          question: 'How to Use RadixHR  Payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-        {
-          question: 'What is payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-        {
-          question: 'How to create payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-        {
-          question: 'How to process payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-        {
-          question: 'How to Use RadixHR  Payroll?',
-          answer:
-            'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
-        },
-      ],
-      selectedFaq: null,
-    }
-  },
+  components: { ProductBanner, Button },
 })
 </script>

@@ -6,7 +6,7 @@
           <img class="h-full w-full" src="@/static/logo.svg" />
         </NuxtLink>
       </div>
-      <div class="navbar-menus flex-1">
+      <div class="navbar-menus flex-1 md:block hidden">
         <ul class="flex items-center">
           <li @click="isOpen = false">
             <NuxtLink to="/">Home</NuxtLink>
@@ -29,18 +29,15 @@
           <li @click="isOpen = false">
             <NuxtLink to="/pricing">Pricing</NuxtLink>
           </li>
-          <!-- <li @click="isOpen = false">
-            <NuxtLink to="/business">For Business</NuxtLink>
-          </li> -->
           <li @click="isOpen = false">
             <NuxtLink to="/contact">Contact us</NuxtLink>
           </li>
         </ul>
       </div>
-      <div class="mr-3">
+      <div class="mr-3 md:block hidden">
         <Button type="gray">Sign In</Button>
       </div>
-      <Button>Get Started</Button>
+      <Button class="md:block hidden">Get Started</Button>
     </div>
   </div>
 </template>
@@ -123,14 +120,88 @@ export default Vue.extend({
   background: white !important;
 }
 
-.navbar-product-menu:hover {
-}
-
 .navbar-menus ul li:hover {
   color: var(--primary-color);
 }
 
 .nuxt-link-exact-active {
   color: var(--primary-color);
+}
+
+@media screen and (max-width: 768px) {
+  .about-data {
+    background-size: contain !important;
+    height: 650px !important;
+  }
+
+  .about-modules-list-item {
+    margin-right: 10px;
+  }
+
+  .product-features-item {
+    flex-direction: column;
+  }
+
+  .product-features-item-body,
+  .product-features-item-banner,
+  .product-features-section ul li,
+  .product-banner-body {
+    width: 100% !important;
+  }
+
+  .product-features-section {
+    margin-top: 50px;
+  }
+
+  .product-features-item-img {
+    width: 100%;
+    margin-bottom: 20px;
+    height: 300px;
+  }
+
+  .product-features-item-img img {
+    height: 100%;
+    margin: auto;
+  }
+
+  .about-container-body {
+    padding-top: 60px !important;
+    padding-bottom: 60px !important;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .page-section,
+  .product-features-section,
+  .product-features-item {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .product-banner {
+    flex-direction: column;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .product-features-item-body-icons {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .product-features-item-body-icons-item {
+    width: 100px;
+    height: 100px;
+    margin-right: 10px;
+  }
+
+  .product-features-item-body-icons-item img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .product-features-item-body-icons-item p {
+    font-size: 14px;
+  }
 }
 </style>

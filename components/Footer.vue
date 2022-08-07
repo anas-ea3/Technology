@@ -1,7 +1,7 @@
 <template>
   <div class="footer w-full pt-10">
     <div class="m-auto container">
-      <div class="justify-between flex mr-8">
+      <div class="justify-start flex flex-col md:flex-row md:mr-8 md:px-0 px-3">
         <div class="footer-list-item">
           <h4>Company</h4>
           <ul>
@@ -27,18 +27,18 @@
         </div>
 
         <div class="footer-list-item">
-          <h4>Modules</h4>
+          <h4>Product</h4>
           <ul>
             <li>
-              <NuxtLink to="/product/attendance"
-                >Attendance</NuxtLink
-              >
+              <NuxtLink to="/product/attendance">Attendance</NuxtLink>
             </li>
             <li>
               <NuxtLink to="/product/payroll">Payroll</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/product/document-management">Document Management</NuxtLink>
+              <NuxtLink to="/product/document-management"
+                >Document Management</NuxtLink
+              >
             </li>
             <li>
               <NuxtLink to="/product/people-management"
@@ -57,7 +57,7 @@
           </ul>
         </div>
 
-        <div class="footer-list-item">
+        <!-- <div class="footer-list-item">
           <h4>Other Tools</h4>
           <ul>
             <li>
@@ -70,7 +70,7 @@
               <NuxtLink to="/radix-dms">Radix DMS</NuxtLink>
             </li>
           </ul>
-        </div>
+        </div> -->
 
         <div class="footer-list-item">
           <h4>Support</h4>
@@ -96,12 +96,14 @@
     </div>
 
     <div class="footer-social-media text-gray-500 mt-6 bg-gray-100 p-3">
-      <div class="container m-auto justify-between flex items-center w-full">
+      <div
+        class="container m-auto justify-between flex items-center w-full md:flex-row flex-col-reverse"
+      >
         <span class="">
           <strong>© 2021 RadixHR</strong>. All rights reserved. Read our Privacy
           Policy & Terms& Conditions for more</span
         >
-        <div class="social-icons flex items-center">
+        <div class="social-icons flex items-center mb-4 md:mb-0">
           <span class="mr-4">Visit us on social networks</span>
           <div class="social-icon-icons flex items-center">
             <a class="mr-2">
@@ -153,6 +155,10 @@ export default Vue.extend({ components: { Button } })
 .footer-list-item-brand {
   width: 60px;
   @apply sticky top-0 left-0 mb-4;
+}
+
+.footer-list-item {
+  @apply flex-1;
 }
 
 .footer-list-item h4 {
