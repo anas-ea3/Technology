@@ -136,15 +136,27 @@
                 <a class="mr-2">
                   <img src="@/static/svg/facebook.svg" class="w-full h-full" />
                 </a>
-                <div class="mr-2">
+                <a
+                  class="mr-2"
+                  href="https://twitter.com/radixhr"
+                  target="_blank"
+                >
                   <img src="@/static/svg/twitter.svg" class="w-full h-full" />
-                </div>
-                <div class="mr-2">
+                </a>
+                <a
+                  class="mr-2"
+                  href="https://www.instagram.com/radixhr_/"
+                  target="_blank"
+                >
                   <img src="@/static/svg/instagram.svg" class="w-full h-full" />
-                </div>
-                <div class="mr-2">
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/radix-hr"
+                  target="_blank"
+                  class="mr-2"
+                >
                   <img src="@/static/svg/linked.svg" class="w-full h-full" />
-                </div>
+                </a>
                 <div class="mr-2">
                   <img src="@/static/svg/youtube.svg" class="w-full h-full" />
                 </div>
