@@ -9,19 +9,13 @@
               <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/carrers">Careers</NuxtLink>
-            </li>
-            <li>
               <NuxtLink to="/news">News</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/contact">Contact</NuxtLink>
             </li>
             <li>
               <NuxtLink to="/teams&service">Terms & Service</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/licence">Liscence</NuxtLink>
+              <NuxtLink to="/licence">License</NuxtLink>
             </li>
           </ul>
         </div>
@@ -46,7 +40,9 @@
               >
             </li>
             <li>
-              <NuxtLink to="/product/workflows">Workflows & Automations</NuxtLink>
+              <NuxtLink to="/product/workflows"
+                >Workflows & Automations</NuxtLink
+              >
             </li>
             <li>
               <NuxtLink to="/product/reports">Reports & Analytics</NuxtLink>
@@ -57,22 +53,22 @@
           </ul>
         </div>
 
-        <!-- <div class="footer-list-item">
-          <h4>Other Tools</h4>
-          <ul>
-            <li>
-              <NuxtLink to="/radix-report-editor">Radix Report Editor</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/radixhr-flows">Radixhr Flows</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/radix-dms">Radix DMS</NuxtLink>
-            </li>
-          </ul>
-        </div> -->
-
         <div class="footer-list-item">
+          <h4>Contact us</h4>
+          <ol>
+            <li>
+              335 South 560 West
+              <br />
+              Lindon,UT 84042-1911
+              <br />
+              USA
+            </li>
+            <li>Toll Free:1-856-387-9595</li>
+            <li>Phone:801-724-6600</li>
+          </ol>
+        </div>
+
+        <!-- <div class="footer-list-item">
           <h4>Support</h4>
           <ul>
             <li>
@@ -91,15 +87,15 @@
               <NuxtLink to="/talk-to-support">Talk to Support</NuxtLink>
             </li>
           </ul>
-        </div>
+        </div> -->
       </div>
     </div>
 
-    <div class="footer-social-media text-gray-500 mt-6 bg-gray-100 p-3">
+    <div class="footer-social-media text-gray-500 mt-6 bg-gray-100 p-3 text-sm">
       <div
         class="container m-auto justify-between flex items-center w-full md:flex-row flex-col-reverse"
       >
-        <span class="">
+        <span>
           <strong>© 2021 RadixHR</strong>. All rights reserved. Read our Privacy
           Policy & Terms& Conditions for more</span
         >
@@ -144,6 +140,9 @@ export default Vue.extend({ components: { Button } })
 }
 
 .footer ul li {
+  @apply mb-2  text-gray-500;
+}
+.footer ol li {
   @apply mb-2  text-gray-500;
 }
 
