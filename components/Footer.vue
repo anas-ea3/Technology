@@ -46,13 +46,13 @@
               >
             </li>
             <li>
-              <NuxtLink to="/product/workflows">Workflows</NuxtLink>
+              <NuxtLink to="/product/workflows">Workflows & Automations</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/product/reports">Reports</NuxtLink>
+              <NuxtLink to="/product/reports">Reports & Analytics</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/product/hr">Human Resource</NuxtLink>
+              <NuxtLink to="/product/hr">Leave Management</NuxtLink>
             </li>
           </ul>
         </div>
