@@ -157,9 +157,6 @@
                 >
                   <img src="@/static/svg/linked.svg" class="w-full h-full" />
                 </a>
-                <div class="mr-2">
-                  <img src="@/static/svg/youtube.svg" class="w-full h-full" />
-                </div>
               </div>
             </div>
           </div>
