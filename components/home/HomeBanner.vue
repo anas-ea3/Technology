@@ -23,7 +23,7 @@
         </div>
       </div>
       <div class="home-banner-img md:w-1/2 flex">
-        <img src="@/static/home-banner-screenshot.png" alt="app-screenshot" />
+        <img src="@/static/home-banner-screenshot1.png" alt="app-screenshot" />
       </div>
     </div>
   </div>
@@ -51,7 +51,7 @@ export default Vue.extend({
   left: calc(50vw + 44px);
   width: 1143px;
   height: 1149px;
-  background: url(@/static/HASHIM-BK.png) no-repeat top right/cover;
+  background: url(@/static/22.png) no-repeat top right/cover;
   -webkit-transform: translate(0, -28.5%);
   -ms-transform: translate(0, -28.5%);
   transform: translate(0, -28.5%);
