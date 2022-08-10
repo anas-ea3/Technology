@@ -50,11 +50,12 @@ export default Vue.extend({
   top: 0;
   left: calc(50vw + 44px);
   width: 1143px;
-  height: 1149px;
+  height: 900px;
   background: url(@/static/22.png) no-repeat top right/cover;
   -webkit-transform: translate(0, -28.5%);
   -ms-transform: translate(0, -28.5%);
   transform: translate(0, -28.5%);
+  background-position: bottom;
   transition: unset;
   z-index: -2;
 }
@@ -64,6 +65,6 @@ export default Vue.extend({
 }
 
 .home-banner-img img {
-  min-width: 850px;
+  min-width: 880px;
 }
 </style>
