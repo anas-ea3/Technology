@@ -22,7 +22,7 @@
           </div>
         </div>
       </div>
-      <div class="home-banner-img md:w-1/2 flex">
+      <div class="home-banner-img md:w-1/2 flex mt-14">
         <img src="@/static/home-banner-screenshot1.png" alt="app-screenshot" />
       </div>
     </div>

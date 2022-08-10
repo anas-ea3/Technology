@@ -2,27 +2,30 @@
   <div class="product product-payroll">
     <div class="container m-auto">
       <div class="product-banner">
-    <div class="product-banner-body">
-      <div class="product-banner-content">
-        <h2>Attendance</h2>
-        <h1 class="pb-7 pt-0">
-          Time & Attendance
-        </h1>
-        <p class="pb-7 leading-7">
-          The attendance tracking is seamlessly integrated with attendance devices and mobile apps. You can manage your attendance data and attendance exceptions easily, and your payroll can be integrated if needed.
-        </p>
+        <div class="product-banner-body">
+          <div class="product-banner-content">
+            <h2>Attendance</h2>
+            <h1 class="pb-7 pt-0">Time & Attendance</h1>
+            <p class="pb-7 leading-7">
+              The attendance tracking is seamlessly integrated with attendance
+              devices and mobile apps. You can manage your attendance data and
+              attendance exceptions easily, and your payroll can be integrated
+              if needed.
+            </p>
 
-        <Button>Know More</Button>
+            <Button>Know More</Button>
+          </div>
+        </div>
+        <div class="md:w-1/2 w-full hidden md:block">
+          <div class="product-banner-img">
+            <img
+              src="@/static/icons/attendance.png"
+              class="h-full w-full"
+              alt=""
+            />
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="md:w-1/2 w-full hidden md:block">
-      <div class="product-banner-img">
-        <img src="@/static/icons/payroll.png" class="h-full w-full" alt="" />
-      </div>
-    </div>
-  </div>
-
-      
 
       <!-- Features -->
       <div class="product-features">
@@ -30,13 +33,19 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/Accountant-bro.png" alt="" />
+              <img src="@/static/icons/attendance-management.png" alt="" />
             </div>
           </div>
 
           <div class="product-features-item-body">
             <h1 class="">Daily attendance management</h1>
-            <p class="mb-10">The attendance data will be processed automatically based on machine entries or manually with our custom defined policies. Using this, you can calculate all the working hours, early outs, lates, over hours, short hours, and total working hours we need for attendance data. In addition to presenting data in various formats, our engine also allows you to export standard reports.
+            <p class="mb-10">
+              The attendance data will be processed automatically based on
+              machine entries or manually with our custom defined policies.
+              Using this, you can calculate all the working hours, early outs,
+              lates, over hours, short hours, and total working hours we need
+              for attendance data. In addition to presenting data in various
+              formats, our engine also allows you to export standard reports.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -68,8 +77,12 @@
           <div class="product-features-item-body md:mr-8">
             <h1>Shift management</h1>
             <p class="mb-10">
-              Not everyone has the same schedule. The RadixHR shift management system supports both regular and iterative shifts. Shifts can be set according to weekdays or by day numbers. Day numbers are useful for non-office hours work patterns. It is so flexible that you can customize the timing of the attendance process as well as the leave management.
-
+              Not everyone has the same schedule. The RadixHR shift management
+              system supports both regular and iterative shifts. Shifts can be
+              set according to weekdays or by day numbers. Day numbers are
+              useful for non-office hours work patterns. It is so flexible that
+              you can customize the timing of the attendance process as well as
+              the leave management.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -99,7 +112,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Invoice-amico.svg" alt="" />
+              <img src="@/static/icons/shift.png" alt="" />
             </div>
           </div>
         </div>
@@ -108,15 +121,18 @@
         <div class="product-features-item flex-col-reverse md:flex-row">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/banks.png" alt="" />
+              <img src="@/static/icons/holiday.png" alt="" />
             </div>
           </div>
 
           <div class="product-features-item-body">
             <h1>Weekly off and holiday management</h1>
             <p class="mb-10">
-              Our schedule management system allows you to define holidays & weekly off. The holiday calendar supports multiple departments so you can assign it to each of them. By using weekly off allocation, even if the user's shift is not defined, the weekly off can be added dynamically for that user.
-
+              Our schedule management system allows you to define holidays &
+              weekly off. The holiday calendar supports multiple departments so
+              you can assign it to each of them. By using weekly off allocation,
+              even if the user's shift is not defined, the weekly off can be
+              added dynamically for that user.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -146,10 +162,13 @@
         <!-- Feature 4 -->
         <div class="product-features-item">
           <div class="product-features-item-body md:mr-8">
-            <h1 class="text-3xl mb-10">Overtime management </h1>
+            <h1 class="text-3xl mb-10">Overtime management</h1>
             <p class="mb-10">
-              The overtime data is automatically processed by RadixHR when working beyond standard working hours. Using our attendance policy, you can configure the overtime and rate calculation details. The payroll process can be updated with the overtime information by using an integrated approval process.
-
+              The overtime data is automatically processed by RadixHR when
+              working beyond standard working hours. Using our attendance
+              policy, you can configure the overtime and rate calculation
+              details. The payroll process can be updated with the overtime
+              information by using an integrated approval process.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -178,7 +197,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Data extraction-pana.png" alt="" />
+              <img src="@/static/icons/overtime.png" alt="" />
             </div>
           </div>
         </div>
