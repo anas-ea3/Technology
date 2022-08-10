@@ -24,11 +24,11 @@
         <span> Workflows & Automations </span>
         <p>Automate your daily tasks with our workflow engine.</p>
       </NuxtLink>
-      <NuxtLink to="/product/reports" class="product-menus-list-item">
+      <!-- <NuxtLink to="/product/reports" class="product-menus-list-item">
         <span> Reports & Analytics </span>
         <p>Custom report designer & data visualisation for your HR & Payroll data</p>
-      </NuxtLink>
-      <NuxtLink to="/product/hr" class="product-menus-list-item">
+      </NuxtLink> -->
+      <NuxtLink to="/product/leave-management" class="product-menus-list-item">
         <span> Leave Management </span>
         <p>Plan leave, leave approvals and manage the payroll for the absence.</p>
       </NuxtLink>

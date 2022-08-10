@@ -1,18 +1,29 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <ProductBanner :title="'Document Management System'" />
+      <div class="product-banner">
+    <div class="product-banner-body">
+      <div class="product-banner-content">
+        <h2> Document Management System</h2>
+        <h1 class="pb-7 pt-0">
+          Documents
+        </h1>
+        <p class="pb-7 leading-7">
+           Organise your company and employee documents and folders in one central, easily accessible place. All information concerning the document is available to everyone in real time through the collaborative workspace.
+        </p>
 
-      <div class="product-container product-page-section page-section">
-        <div class="text-center section-header">
-          <h1>Get your attendance details in minutes.</h1>
-          <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eveniet
-            asperiores mollitia numquam conseqtio voluptas dicta dignissimos
-            labo
-          </p>
-        </div>
+        <Button>Know More</Button>
       </div>
+    </div>
+    <div class="md:w-1/2 w-full hidden md:block">
+      <div class="product-banner-img">
+        <img src="@/static/icons/payroll.png" class="h-full w-full" alt="" />
+      </div>
+    </div>
+  </div>
+
+     
+      
 
       <!-- Features -->
       <div class="product-features">
@@ -25,15 +36,9 @@
           </div>
 
           <div class="product-features-item-body">
-            <h1 class="">Salary Process</h1>
+            <h1 class="">Folder & document management </h1>
             <p class="mb-10">
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-              molestias id exercitationem explicabo harum architecto ab nulla
-              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-              ratione vel nobis totam molestias id exercitationem explicabo
-              harum architecto ab nulla possimus veritatis quis.
+              Stop spending hours searching for the right document or managing one by one! You can now manage everything from a single dashboard. You may organise your documents in different folders, and practically any sort of document or file can be used. Document and folder level permissions can be set to make sure that only those users are able to access your data.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -63,15 +68,9 @@
         <!-- Feature 2 -->
         <div class="product-features-item">
           <div class="product-features-item-body mr-8">
-            <h1>Loan Management</h1>
+            <h1>Missing documents & document expiry</h1>
             <p class="mb-10">
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-              molestias id exercitationem explicabo harum architecto ab nulla
-              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-              ratione vel nobis totam molestias id exercitationem explicabo
-              harum architecto ab nulla possimus veritatis quis.
+              The system will alert you and each employee to any missing documents that are required by the company. When current documents are about to expire, you can receive reminders through email, web portal, mobile application, or any other channel you've set up in the system. This way, you'll never miss a document's expiration or replacement.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -115,15 +114,9 @@
           </div>
 
           <div class="product-features-item-body">
-            <h1>Banks</h1>
+            <h1>Shared documents</h1>
             <p class="mb-10">
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-              molestias id exercitationem explicabo harum architecto ab nulla
-              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-              ratione vel nobis totam molestias id exercitationem explicabo
-              harum architecto ab nulla possimus veritatis quis.
+              Give your team the ability to to share documents with our document sharing feature. You can share both documents and folders unlimited times and make it accessible to all your team members.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -153,15 +146,9 @@
         <!-- Feature 4 -->
         <div class="product-features-item">
           <div class="product-features-item-body mr-8">
-            <h1 class="text-3xl mb-10">Payroll Reports</h1>
+            <h1 class="text-3xl mb-10">Document types and custom data fields</h1>
             <p class="mb-10">
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-              molestias id exercitationem explicabo harum architecto ab nulla
-              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-              ratione vel nobis totam molestias id exercitationem explicabo
-              harum architecto ab nulla possimus veritatis quis.
+             In addition to folders, document types are another way for you to organize your documents. RadixHR provides custom document types that you can set up on the admin panel. As each document attribute differs, the associated data may change based on the document type. We provide a custom form designer that can be customized to add as many dynamic fields as needed for each document type.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -267,5 +254,46 @@ import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
   components: { ProductBanner, Button },
+  props: {
+    title: {
+      type: String,
+    },
+  },
 })
 </script>
+
+
+<style lang="postcss">
+.product-banner {
+  @apply flex items-center pt-10;
+}
+
+.product-banner-body {
+  @apply w-1/2;
+}
+
+.product-banner-content {
+  max-width: 600px;
+  margin: auto;
+}
+
+.product-banner-content h1 {
+  @apply text-4xl;
+  font-weight: 500;
+}
+
+.product-banner-img {
+  height: 500px;
+  width: 500px;
+  margin: auto;
+}
+
+.product-banner-content h2 {
+  @apply font-medium;
+  color: var(--primary-color);
+}
+
+.product-banner-content p {
+  @apply text-base text-gray-500 leading-7;
+}
+</style>

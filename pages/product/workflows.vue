@@ -1,18 +1,29 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <ProductBanner :title="'Workflows'" />
+      
+      <div class="product-banner">
+    <div class="product-banner-body">
+      <div class="product-banner-content">
+        <h2>Workflows</h2>
+        <h1 class="pb-7 pt-0">
+          Flows & Approval process
+        </h1>
+        <p class="pb-7 leading-7">
+          The RadixHR Flows engine allows you to automate your business processes with over 100 external integrations. You don't have to worry about repetitive tasks. Just configure them in our flows system and it will perform them at specified intervals or events.
+        </p>
 
-      <div class="product-container product-page-section page-section">
-        <div class="text-center section-header">
-          <h1>Get your attendance details in minutes.</h1>
-          <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eveniet
-            asperiores mollitia numquam conseqtio voluptas dicta dignissimos
-            labo
-          </p>
-        </div>
+        <Button>Know More</Button>
       </div>
+    </div>
+    <div class="md:w-1/2 w-full hidden md:block">
+      <div class="product-banner-img">
+        <img src="@/static/icons/payroll.png" class="h-full w-full" alt="" />
+      </div>
+    </div>
+  </div>
+
+      
 
       <!-- Features -->
       <div class="product-features">
@@ -25,15 +36,9 @@
           </div>
 
           <div class="product-features-item-body">
-            <h1 class="">Salary Process</h1>
+            <h1 class="">Automate extensively</h1>
             <p class="mb-10">
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-              molestias id exercitationem explicabo harum architecto ab nulla
-              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-              ratione vel nobis totam molestias id exercitationem explicabo
-              harum architecto ab nulla possimus veritatis quis.
+              Workflows allow you to do a multitude of routine tasks effectively, freeing up the time you would otherwise spend on productive work. Your business' core is what you should focus on. 
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -63,15 +68,9 @@
         <!-- Feature 2 -->
         <div class="product-features-item">
           <div class="product-features-item-body mr-8">
-            <h1>Loan Management</h1>
+            <h1>Orchestrate an efficient process</h1>
             <p class="mb-10">
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-              molestias id exercitationem explicabo harum architecto ab nulla
-              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-              ratione vel nobis totam molestias id exercitationem explicabo
-              harum architecto ab nulla possimus veritatis quis.
+              Develop workflows that connect information across departments with your team. Establish business processes that automate your daily office activities and people management tasks in coordination with your team.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -115,15 +114,9 @@
           </div>
 
           <div class="product-features-item-body">
-            <h1>Banks</h1>
+            <h1>Connect with your key applications</h1>
             <p class="mb-10">
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-              molestias id exercitationem explicabo harum architecto ab nulla
-              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-              ratione vel nobis totam molestias id exercitationem explicabo
-              harum architecto ab nulla possimus veritatis quis.
+              RadixHR can be integrated with other applications in your organization.Using RadixHR, you can create workflows that trigger your external applications to support your operations. More than 100 applications can be integrated with RadixHR
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -153,15 +146,9 @@
         <!-- Feature 4 -->
         <div class="product-features-item">
           <div class="product-features-item-body mr-8">
-            <h1 class="text-3xl mb-10">Payroll Reports</h1>
+            <h1 class="text-3xl mb-10">Approval chains</h1>
             <p class="mb-10">
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
-              alias quasi, nam obcaecati sequi soluta ratione vel nobis totam
-              molestias id exercitationem explicabo harum architecto ab nulla
-              possimus veritatis quis.Lorem, ipsum dolor sit amet consectetur
-              adipisicing elit. Aut, alias quasi, nam obcaecati sequi soluta
-              ratione vel nobis totam molestias id exercitationem explicabo
-              harum architecto ab nulla possimus veritatis quis.
+              Design your own approval flows for the employee requests and documents. It lets you design the flow diagrams with our intuitive user interface and then connect to our flow engine to do some additional work on approvals.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -267,5 +254,46 @@ import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
   components: { ProductBanner, Button },
+  props: {
+    title: {
+      type: String,
+    },
+  },
 })
 </script>
+
+
+<style lang="postcss">
+.product-banner {
+  @apply flex items-center pt-10;
+}
+
+.product-banner-body {
+  @apply w-1/2;
+}
+
+.product-banner-content {
+  max-width: 600px;
+  margin: auto;
+}
+
+.product-banner-content h1 {
+  @apply text-4xl;
+  font-weight: 500;
+}
+
+.product-banner-img {
+  height: 500px;
+  width: 500px;
+  margin: auto;
+}
+
+.product-banner-content h2 {
+  @apply font-medium;
+  color: var(--primary-color);
+}
+
+.product-banner-content p {
+  @apply text-base text-gray-500 leading-7;
+}
+</style>

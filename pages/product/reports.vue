@@ -1,18 +1,28 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <ProductBanner :title="'Reports'" />
+      <div class="product-banner">
+    <div class="product-banner-body">
+      <div class="product-banner-content">
+        <h2>Reports</h2>
+        <h1 class="pb-7 pt-0">
+          Customized Reports & Analytics
+        </h1>
+        <p class="pb-7 leading-7">
+           Build your data pipelines easily and centralize all your data for your team to gain better insight faster. The RadixHR custom report design interface gives you unparalleled access to RadixHR data so that you can generate a wide range of analytics and reports without a lot of effort.
+        </p>
 
-      <div class="product-container product-page-section page-section">
-        <div class="text-center section-header">
-          <h1>Get your attendance details in minutes.</h1>
-          <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eveniet
-            asperiores mollitia numquam conseqtio voluptas dicta dignissimos
-            labo
-          </p>
-        </div>
+        <Button>Know More</Button>
       </div>
+    </div>
+    <div class="md:w-1/2 w-full hidden md:block">
+      <div class="product-banner-img">
+        <img src="@/static/icons/payroll.png" class="h-full w-full" alt="" />
+      </div>
+    </div>
+  </div>
+
+      
 
       <!-- Features -->
       <div class="product-features">

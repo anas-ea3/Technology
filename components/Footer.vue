@@ -48,7 +48,7 @@
               <NuxtLink to="/product/reports">Reports & Analytics</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/product/hr">Leave Management</NuxtLink>
+              <NuxtLink to="/product/leave-management">Leave Management</NuxtLink>
             </li>
           </ul>
         </div>
