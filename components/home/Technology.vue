@@ -1,20 +1,23 @@
 <template>
   <div class="home-technology">
-    <div class="container m-auto flex items-center">
+    <div class="container m-auto flex items-center py-14">
       <div class="home-technology-left text-white">
         <div class="product-features-section-body">
           <h2>Integrations</h2>
           <h1>External integrations</h1>
           <p>
-            Connecting your other apps and systems is integral to your smooth operations. More than 200 integrations are available directly from your workflows, HR and payroll processes. Ensure uninterrupted information flows between your organisation's apps.
+            Connecting your other apps and systems is integral to your smooth
+            operations. More than 200 integrations are available directly from
+            your workflows, HR and payroll processes. Ensure uninterrupted
+            information flows between your organisation's apps.
           </p>
         </div>
       </div>
       <div class="home-technology-right">
         <div class="home-technology-right-img">
           <img
-            src="@/static/sahel-removebg-preview.png"
-            class="h-full w-full"
+            src="@/static/integration.png"
+            class="h-full w-full object-cover"
             alt=""
           />
         </div>
