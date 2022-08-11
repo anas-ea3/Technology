@@ -13,7 +13,7 @@
       <div class="home-technology-right">
         <div class="home-technology-right-img">
           <img
-            src="@/static/creator-feature-3.svg"
+            src="@/static/sahel-removebg-preview.png"
             class="h-full w-full"
             alt=""
           />
@@ -34,8 +34,8 @@
 }
 
 .home-technology-right-img {
-  width: 700px;
-  height: 700px;
+  width: 600px;
+  height: 450px;
 }
 
 .home-technology h2 {
