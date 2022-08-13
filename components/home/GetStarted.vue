@@ -6,8 +6,16 @@
           <img src="@/assets/icons/attendance-management.png" />
         </div>
         <div
-          class="right_container w-3/5 flex justify-center items-center p-10 flex-col"
+          class="right_container w-3/5 flex justify-center items-center p-10 flex-col relative"
         >
+          <div class="absolute right-10 top-5">
+            <span
+              style="var(--primary-color)"
+              class="cursor-pointer"
+              @click="$emit('onClose')"
+              >Close</span
+            >
+          </div>
           <img class="w-20" src="@/assets/brand-icon-img.svg" />
           <h4 class="text-2xl font-semibold mt-4 mb-4" style="color: #284b64">
             Welcome to Radixhr
@@ -24,16 +32,17 @@
     </div>
   </div>
 </template>
-<script>
-export default {
-  data() {},
+
+<script lang="ts">
+import Vue from 'vue'
+export default Vue.extend({
   methods: {
     async checkDomainExists() {
       const data = this.$fetch(`http://radixhrapi.com:3000/api/tenant/radix`)
       console.log(data)
     },
   },
-}
+})
 </script>
 <style scoped>
 .modal-overlay {
@@ -60,8 +69,7 @@ export default {
   border-top-left-radius: 20px;
   border-bottom-left-radius: 20px;
 }
-.form_contant {
-}
+
 .right-container {
   display: flex;
   justify-content: center;

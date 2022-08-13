@@ -26,20 +26,16 @@
         <img src="~/assets/home-banner-screenshot1.png" alt="app-screenshot" />
       </div>
     </div>
-    <GetStarted v-show="showModal" />
   </div>
 </template>
 
 <script lang="ts">
 import Button from '../ux/Button.vue'
 import Vue from 'vue'
-import GetStarted from './GetStarted.vue'
 export default Vue.extend({
-  components: { Button, GetStarted },
+  components: { Button },
   data() {
-    return {
-      showModal: false,
-    }
+    return {}
   },
 })
 </script>

@@ -1,44 +1,47 @@
 <template>
-  <div :class="'navbar w-full p-2 py-5' + navClass">
-    <div class="container flex items-center m-auto">
-      <div class="navbar-brand mr-10" @click="isOpen = false">
-        <NuxtLink to="/">
-          <img class="h-full w-full" src="~/assets/logo.svg" />
-        </NuxtLink>
-      </div>
-      <div class="navbar-menus flex-1 md:block hidden">
-        <ul class="flex items-center">
-          <li @click="isOpen = false">
-            <NuxtLink to="/">Home</NuxtLink>
-          </li>
-          <li @click="isOpen = false">
-            <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
-          </li>
-          <li class="navbar-product-menu cursor-pointer">
-            <a
-              class="flex items-center"
-              @mouseover="toggleDropdown"
-              @click.prevent="isOpen = true"
-            >
-              Product
+  <div>
+    <div :class="'navbar w-full p-2 py-5' + navClass">
+      <div class="container flex items-center m-auto">
+        <div class="navbar-brand mr-10" @click="isOpen = false">
+          <NuxtLink to="/">
+            <img class="h-full w-full" src="~/assets/logo.svg" />
+          </NuxtLink>
+        </div>
+        <div class="navbar-menus flex-1 md:block hidden">
+          <ul class="flex items-center">
+            <li @click="isOpen = false">
+              <NuxtLink to="/">Home</NuxtLink>
+            </li>
+            <li @click="isOpen = false">
+              <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
+            </li>
+            <li class="navbar-product-menu cursor-pointer">
+              <a
+                class="flex items-center"
+                @mouseover="toggleDropdown"
+                @click.prevent="isOpen = true"
+              >
+                Product
 
-              <img src="~/assets/svg/chevron-down-outline.svg" alt="" />
-            </a>
-            <ProductMenus v-if="isOpen" @onClick="toggleDropdown" />
-          </li>
-          <li @click="isOpen = false">
-            <NuxtLink to="/pricing">Pricing</NuxtLink>
-          </li>
-          <li @click="isOpen = false">
-            <NuxtLink to="/contact">Contact us</NuxtLink>
-          </li>
-        </ul>
+                <img src="~/assets/svg/chevron-down-outline.svg" alt="" />
+              </a>
+              <ProductMenus v-if="isOpen" @onClick="toggleDropdown" />
+            </li>
+            <li @click="isOpen = false">
+              <NuxtLink to="/pricing">Pricing</NuxtLink>
+            </li>
+            <li @click="isOpen = false">
+              <NuxtLink to="/contact">Contact us</NuxtLink>
+            </li>
+          </ul>
+        </div>
+        <div class="mr-3 md:block hidden">
+          <Button type="gray" @onClick="showModal = true">Sign In</Button>
+        </div>
+        <Button class="md:block hidden">Get Started</Button>
       </div>
-      <div class="mr-3 md:block hidden">
-        <Button type="gray">Sign In</Button>
-      </div>
-      <Button class="md:block hidden">Get Started</Button>
     </div>
+    <GetStarted v-if="showModal" @onClose="showModal = false" />
   </div>
 </template>
 
@@ -46,15 +49,17 @@
 if (process.browser) {
   require('aframe')
 }
+import GetStarted from '../../components/home/GetStarted.vue'
 import Vue from 'vue'
 import Button from '../ux/Button.vue'
 import ProductMenus from './ProductMenus.vue'
 export default Vue.extend({
-  components: { Button, ProductMenus },
+  components: { Button, ProductMenus, GetStarted },
   data() {
     return {
       isOpen: false,
       navClass: '',
+      showModal: false,
     }
   },
 

@@ -125,7 +125,7 @@
             <div class="product-features-section-wrapper">
               <BackgroundBanner />
             </div>
-            <img src="~/assets/document-screenshot.png" alt="" />
+            <img src="~/assets/icons/doc-screen.png" alt="" />
           </div>
         </div>
         <div class="product-features-section-item">
