@@ -23,7 +23,17 @@
           <p style="color: #bec9d0" class="mb-4">
             Please enter your company domain.
           </p>
-          <input type="text" class="input mb-4" placeholder="Company domain" />
+          <div class="mb-4 w-full">
+            <input
+              type="text"
+              class="input"
+              placeholder="Company domain"
+              v-model="domain"
+            />
+            <p v-if="isError" class="text-sm text-left font-light text-red-400">
+              {{ errorMessage }}
+            </p>
+          </div>
           <Button class="btn_action mt-4" @click="checkDomainExists"
             >Continiue</Button
           >
@@ -36,10 +46,30 @@
 <script lang="ts">
 import Vue from 'vue'
 export default Vue.extend({
+  data() {
+    return {
+      domain: null,
+      isError: false,
+      errorMessage: '',
+    }
+  },
   methods: {
     async checkDomainExists() {
-      const data = this.$fetch(`http://radixhrapi.com:3000/api/tenant/radix`)
-      console.log(data)
+      if (this.domain === '' || this.domain === null) {
+        this.errorMessage = 'Please enter the domain for access'
+        this.isError = true
+      } else {
+        const data = await fetch(
+          `https://jupiter.radixhr.app/api/tenant/${this.domain}`
+        ).then((res) => res.json())
+        if (data.id) {
+          this.$emit('onClose')
+          window.open('https://jupiter.radixhr.app', '')
+        } else {
+          this.errorMessage = `The workspace you entered doesn't exist.`
+          this.isError = true
+        }
+      }
     },
   },
 })
@@ -59,7 +89,7 @@ export default Vue.extend({
 .modal {
   text-align: center;
   background-color: #f5f5f5;
-  width: 920px;
+  width: 800px;
   height: 400px;
   margin-top: 10%;
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
