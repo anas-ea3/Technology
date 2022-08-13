@@ -3,17 +3,37 @@
     <div class="modal">
       <div class="flex h-full">
         <div class="left_container bg-white w-2/5">
-          <img src="@/static/icons/attendance-management.png" />
+          <img src="@/assets/icons/attendance-management.png" />
         </div>
-        <div class="right_container w-3/5">
-          <img src="@/static/logo.svg" />
+        <div
+          class="right_container w-3/5 flex justify-center items-center p-10 flex-col"
+        >
+          <img class="w-20" src="@/assets/brand-icon-img.svg" />
+          <h4 class="text-2xl font-semibold mt-4 mb-4" style="color: #284b64">
+            Welcome to Radixhr
+          </h4>
+          <p style="color: #bec9d0" class="mb-4">
+            Please enter your company domain.
+          </p>
+          <input type="text" class="input mb-4" placeholder="Company domain" />
+          <Button class="btn_action mt-4" @click="checkDomainExists"
+            >Continiue</Button
+          >
         </div>
       </div>
     </div>
   </div>
 </template>
 <script>
-export default {}
+export default {
+  data() {},
+  methods: {
+    async checkDomainExists() {
+      const data = this.$fetch(`http://radixhrapi.com:3000/api/tenant/radix`)
+      console.log(data)
+    },
+  },
+}
 </script>
 <style scoped>
 .modal-overlay {
@@ -40,9 +60,18 @@ export default {}
   border-top-left-radius: 20px;
   border-bottom-left-radius: 20px;
 }
+.form_contant {
+}
 .right-container {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+.btn_action {
+  width: 100%;
+  background: var(--primary-color);
+  padding: 10px 0;
+  color: white;
+  border-radius: 10px;
 }
 </style>
