@@ -1,29 +1,31 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-     <div class="product-banner">
-    <div class="product-banner-body">
-      <div class="product-banner-content">
-        <h2>People Management System</h2>
-        <h1 class="pb-7 pt-0">
-         Employee management & Core HR
-        </h1>
-        <p class="pb-7 leading-7">
-          We make managing employee information easier than ever before. No matter if it’s standard categories like payment information, personal details, or any custom data fields, you can store as much as information that you want.
-        </p>
+      <div class="product-banner">
+        <div class="product-banner-body">
+          <div class="product-banner-content">
+            <h2>People Management System</h2>
+            <h1 class="pb-7 pt-0">Employee management & Core HR</h1>
+            <p class="pb-7 leading-7">
+              We make managing employee information easier than ever before. No
+              matter if it’s standard categories like payment information,
+              personal details, or any custom data fields, you can store as much
+              as information that you want.
+            </p>
 
-        <Button>Know More</Button>
+            <Button>Know More</Button>
+          </div>
+        </div>
+        <div class="md:w-1/2 w-full hidden md:block">
+          <div class="product-banner-img">
+            <img
+              src="~/assets/icons/payroll.png"
+              class="h-full w-full"
+              alt=""
+            />
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="md:w-1/2 w-full hidden md:block">
-      <div class="product-banner-img">
-        <img src="@/static/icons/payroll.png" class="h-full w-full" alt="" />
-      </div>
-    </div>
-  </div>
-
-
-      
 
       <!-- Features -->
       <div class="product-features">
@@ -31,34 +33,38 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/Accountant-bro.png" alt="" />
+              <img src="~/assets/icons/Accountant-bro.png" alt="" />
             </div>
           </div>
 
           <div class="product-features-item-body">
             <h1 class="">All data in one place</h1>
             <p class="mb-10">
-             RadixHR manages your entire employee profile all in one place including documents, payroll information, attendance records and third party integrations. You will be able to manage or update the employee data easily because you will have excellent visibility into employee data.
+              RadixHR manages your entire employee profile all in one place
+              including documents, payroll information, attendance records and
+              third party integrations. You will be able to manage or update the
+              employee data easily because you will have excellent visibility
+              into employee data.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -70,27 +76,32 @@
           <div class="product-features-item-body mr-8">
             <h1>Customise your employee digital profile</h1>
             <p class="mb-10">
-              Every company is different and has its own requirements when it comes to employee information. RadixHR offers a great deal of flexibility with employee profiles, with ability to create custom record fields like T-Shirt size, favorite sports, or even a custom bio about the employee. You don’t need a separate spreadsheet anymore to keep track of additional data.
+              Every company is different and has its own requirements when it
+              comes to employee information. RadixHR offers a great deal of
+              flexibility with employee profiles, with ability to create custom
+              record fields like T-Shirt size, favorite sports, or even a custom
+              bio about the employee. You don’t need a separate spreadsheet
+              anymore to keep track of additional data.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -100,7 +111,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Invoice-amico.svg" alt="" />
+              <img src="~/assets/icons/Invoice-amico.svg" alt="" />
             </div>
           </div>
         </div>
@@ -109,34 +120,37 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/banks.png" alt="" />
+              <img src="~/assets/icons/banks.png" alt="" />
             </div>
           </div>
 
           <div class="product-features-item-body">
-            <h1>Fully compliant </h1>
+            <h1>Fully compliant</h1>
             <p class="mb-10">
-              Not everybody needs to know everything and keeping data confidential is important for each company. As we offer different levels of access rights and role management,   you can prevent leaks of information while streamlining your work.
+              Not everybody needs to know everything and keeping data
+              confidential is important for each company. As we offer different
+              levels of access rights and role management, you can prevent leaks
+              of information while streamlining your work.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -146,29 +160,32 @@
         <!-- Feature 4 -->
         <div class="product-features-item">
           <div class="product-features-item-body mr-8">
-            <h1 class="text-3xl mb-10">Customisable organisation structure </h1>
+            <h1 class="text-3xl mb-10">Customisable organisation structure</h1>
             <p class="mb-10">
-               Having an organisational structure is critical to all HR processes. Using our highly intuitive graphical interface, you can easily move your organisations and employees to provide a better overview of your organisation structure.
+              Having an organisational structure is critical to all HR
+              processes. Using our highly intuitive graphical interface, you can
+              easily move your organisations and employees to provide a better
+              overview of your organisation structure.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -177,7 +194,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Data extraction-pana.png" alt="" />
+              <img src="~/assets/icons/Data extraction-pana.png" alt="" />
             </div>
           </div>
         </div>
@@ -193,43 +210,43 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/salary-types.png" alt="" />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Salary Revision</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/salary-types.png" alt="" />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Salary Revision</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
         </div>
@@ -261,7 +278,6 @@ export default Vue.extend({
   },
 })
 </script>
-
 
 <style lang="postcss">
 .product-banner {

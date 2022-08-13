@@ -2,26 +2,29 @@
   <div class="product product-payroll">
     <div class="container m-auto">
       <div class="product-banner">
-    <div class="product-banner-body">
-      <div class="product-banner-content">
-        <h2>Payroll</h2>
-        <h1 class="pb-7 pt-0">
-          Payroll
-        </h1>
-        <p class="pb-7 leading-7">
-          It doesn't take hours or days to process your monthly payroll, you can do it with RadixHR in minutes with just one click from our payroll page.
-        </p>
+        <div class="product-banner-body">
+          <div class="product-banner-content">
+            <h2>Payroll</h2>
+            <h1 class="pb-7 pt-0">Payroll</h1>
+            <p class="pb-7 leading-7">
+              It doesn't take hours or days to process your monthly payroll, you
+              can do it with RadixHR in minutes with just one click from our
+              payroll page.
+            </p>
 
-        <Button>Know More</Button>
+            <Button>Know More</Button>
+          </div>
+        </div>
+        <div class="md:w-1/2 w-full hidden md:block">
+          <div class="product-banner-img">
+            <img
+              src="~/assets/icons/payroll.png"
+              class="h-full w-full"
+              alt=""
+            />
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="md:w-1/2 w-full hidden md:block">
-      <div class="product-banner-img">
-        <img src="@/static/icons/payroll.png" class="h-full w-full" alt="" />
-      </div>
-    </div>
-  </div>
-     
 
       <!-- Features -->
       <div class="product-features">
@@ -29,34 +32,36 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/Accountant-bro.png" alt="" />
+              <img src="~/assets/icons/Accountant-bro.png" alt="" />
             </div>
           </div>
 
           <div class="product-features-item-body">
             <h1 class="">Automated payrolls</h1>
             <p class="mb-10">
-              Each month's payroll can be calculated automatically as well as edited or deleted.You can see all the payroll related data for your organization at a glance using our intuitive interface.
+              Each month's payroll can be calculated automatically as well as
+              edited or deleted.You can see all the payroll related data for
+              your organization at a glance using our intuitive interface.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -66,29 +71,31 @@
         <!-- Feature 2 -->
         <div class="product-features-item">
           <div class="product-features-item-body mr-8">
-            <h1>Payroll groups </h1>
+            <h1>Payroll groups</h1>
             <p class="mb-10">
-               Create custom payroll groups to customize your employee's salary calculation. Payroll groups provide a range of customizable payroll options that can meet the majority of your payroll needs.
+              Create custom payroll groups to customize your employee's salary
+              calculation. Payroll groups provide a range of customizable
+              payroll options that can meet the majority of your payroll needs.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -98,7 +105,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Invoice-amico.svg" alt="" />
+              <img src="~/assets/icons/Invoice-amico.svg" alt="" />
             </div>
           </div>
         </div>
@@ -107,34 +114,37 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/banks.png" alt="" />
+              <img src="~/assets/icons/banks.png" alt="" />
             </div>
           </div>
 
           <div class="product-features-item-body">
             <h1>Payslips</h1>
             <p class="mb-10">
-              Payslips can be automatically generated and sent to employees via email, web portal, or mobile application. With our Flows engine, payslips can even be sent via communication apps like WhatsApp, Messenger, Microsoft Teams, Slack, etc.
+              Payslips can be automatically generated and sent to employees via
+              email, web portal, or mobile application. With our Flows engine,
+              payslips can even be sent via communication apps like WhatsApp,
+              Messenger, Microsoft Teams, Slack, etc.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -144,29 +154,31 @@
         <!-- Feature 4 -->
         <div class="product-features-item">
           <div class="product-features-item-body mr-8">
-            <h1 class="text-3xl mb-10">Employee loans </h1>
+            <h1 class="text-3xl mb-10">Employee loans</h1>
             <p class="mb-10">
-              RadixHR offers employee loans and repayment schedules and history management. With our payroll portal, employee loans can be easily managed and various reporting options are available.
+              RadixHR offers employee loans and repayment schedules and history
+              management. With our payroll portal, employee loans can be easily
+              managed and various reporting options are available.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -175,7 +187,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Data extraction-pana.png" alt="" />
+              <img src="~/assets/icons/Data extraction-pana.png" alt="" />
             </div>
           </div>
         </div>
@@ -191,43 +203,43 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/salary-types.png" alt="" />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Salary Revision</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/salary-types.png" alt="" />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Salary Revision</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
         </div>

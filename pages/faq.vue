@@ -12,7 +12,7 @@
           <ButtonVue>Contact us</ButtonVue>
         </div>
         <div class="pricing-header-banner">
-          <img src="@/static/icons/Consulting-rafiki.png" alt="" />
+          <img src="~/assets/icons/Consulting-rafiki.png" alt="" />
         </div>
       </div>
       <div class="section-body">

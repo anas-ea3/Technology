@@ -2,27 +2,31 @@
   <div class="product product-payroll">
     <div class="container m-auto">
       <div class="product-banner">
-    <div class="product-banner-body">
-      <div class="product-banner-content">
-        <h2>Reports</h2>
-        <h1 class="pb-7 pt-0">
-          Customized Reports & Analytics
-        </h1>
-        <p class="pb-7 leading-7">
-           Build your data pipelines easily and centralize all your data for your team to gain better insight faster. The RadixHR custom report design interface gives you unparalleled access to RadixHR data so that you can generate a wide range of analytics and reports without a lot of effort.
-        </p>
+        <div class="product-banner-body">
+          <div class="product-banner-content">
+            <h2>Reports</h2>
+            <h1 class="pb-7 pt-0">Customized Reports & Analytics</h1>
+            <p class="pb-7 leading-7">
+              Build your data pipelines easily and centralize all your data for
+              your team to gain better insight faster. The RadixHR custom report
+              design interface gives you unparalleled access to RadixHR data so
+              that you can generate a wide range of analytics and reports
+              without a lot of effort.
+            </p>
 
-        <Button>Know More</Button>
+            <Button>Know More</Button>
+          </div>
+        </div>
+        <div class="md:w-1/2 w-full hidden md:block">
+          <div class="product-banner-img">
+            <img
+              src="~/assets/icons/payroll.png"
+              class="h-full w-full"
+              alt=""
+            />
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="md:w-1/2 w-full hidden md:block">
-      <div class="product-banner-img">
-        <img src="@/static/icons/payroll.png" class="h-full w-full" alt="" />
-      </div>
-    </div>
-  </div>
-
-      
 
       <!-- Features -->
       <div class="product-features">
@@ -30,7 +34,7 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/Accountant-bro.png" alt="" />
+              <img src="~/assets/icons/Accountant-bro.png" alt="" />
             </div>
           </div>
 
@@ -47,23 +51,23 @@
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -85,23 +89,23 @@
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -111,7 +115,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Invoice-amico.svg" alt="" />
+              <img src="~/assets/icons/Invoice-amico.svg" alt="" />
             </div>
           </div>
         </div>
@@ -120,7 +124,7 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/banks.png" alt="" />
+              <img src="~/assets/icons/banks.png" alt="" />
             </div>
           </div>
 
@@ -137,23 +141,23 @@
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -175,23 +179,23 @@
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -200,7 +204,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Data extraction-pana.png" alt="" />
+              <img src="~/assets/icons/Data extraction-pana.png" alt="" />
             </div>
           </div>
         </div>
@@ -216,43 +220,43 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/salary-types.png" alt="" />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Salary Revision</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/salary-types.png" alt="" />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Salary Revision</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
         </div>

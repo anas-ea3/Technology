@@ -5,7 +5,7 @@
         <div class="flex items-center">
           <div class="w-1/2 pt-10">
             <div class="contact-banner">
-              <img src="@/static/icons/contact-us.png" alt="" />
+              <img src="~/assets/icons/contact-us.png" alt="" />
             </div>
           </div>
           <div class="w-1/2">
@@ -75,7 +75,7 @@
           <div>
             <div class="contact-icon">
               <a class="mr-2">
-                <img src="@/static/svg/location.svg" class="w-full h-full" />
+                <img src="~/assets/svg/location.svg" class="w-full h-full" />
               </a>
             </div>
             <h3>Address</h3>
@@ -97,7 +97,7 @@
           <div>
             <div class="contact-icon">
               <a class="mr-2">
-                <img src="@/static/svg/phone.svg" class="w-full h-full" />
+                <img src="~/assets/svg/phone.svg" class="w-full h-full" />
               </a>
             </div>
             <h3>Office Numbers</h3>
@@ -112,7 +112,7 @@
           <div>
             <div class="contact-icon">
               <a class="mr-2">
-                <img src="@/static/svg/time.svg" class="w-full h-full" />
+                <img src="~/assets/svg/time.svg" class="w-full h-full" />
               </a>
             </div>
             <h3>Office Hours</h3>
@@ -127,35 +127,35 @@
           <div>
             <div class="contact-icon">
               <a class="mr-2">
-                <img src="@/static/svg/chatbox.svg" class="w-full h-full" />
+                <img src="~/assets/svg/chatbox.svg" class="w-full h-full" />
               </a>
             </div>
             <h3>Social</h3>
             <div class="social-icons items-center">
               <div class="social-icon-icon flex items-center">
                 <a class="mr-2">
-                  <img src="@/static/svg/facebook.svg" class="w-full h-full" />
+                  <img src="~/assets/svg/facebook.svg" class="w-full h-full" />
                 </a>
                 <a
                   class="mr-2"
                   href="https://twitter.com/radixhr"
                   target="_blank"
                 >
-                  <img src="@/static/svg/twitter.svg" class="w-full h-full" />
+                  <img src="~/assets/svg/twitter.svg" class="w-full h-full" />
                 </a>
                 <a
                   class="mr-2"
                   href="https://www.instagram.com/radixhr_/"
                   target="_blank"
                 >
-                  <img src="@/static/svg/instagram.svg" class="w-full h-full" />
+                  <img src="~/assets/svg/instagram.svg" class="w-full h-full" />
                 </a>
                 <a
                   href="https://www.linkedin.com/in/radix-hr"
                   target="_blank"
                   class="mr-2"
                 >
-                  <img src="@/static/svg/linked.svg" class="w-full h-full" />
+                  <img src="~/assets/svg/linked.svg" class="w-full h-full" />
                 </a>
               </div>
             </div>

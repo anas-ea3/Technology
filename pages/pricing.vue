@@ -13,7 +13,7 @@
           <Button type="gray-border">View Plans</Button>
         </div>
         <div class="pricing-header-banner">
-          <img src="@/static/icons/pricing.png" alt="" />
+          <img src="~/assets/icons/pricing.png" alt="" />
         </div>
       </div>
     </div>
@@ -27,322 +27,306 @@
           </h1>
         </div>
         <div class="flex">
-        <div class="m-auto md:flex justify-center items-center">
-          <div class="pricing-list-item">
-            <div class="pricing-list-item-popular text-center">
-              <h3>Most Popular</h3>
-            </div>
-            <h2 class="text-2xl font-semibold mb-2">Starter</h2>
-            <p class="text-gray-500 pricing-list-item-desc">
-              For smaller businesses with simple salaries, wages, and pay
-              schedules.
-            </p>
-            <div class="my-4 py-4 text-center border-t border-b">
-              <h1 class="text-primary text-3xl">
-                AED 50 <sup>/ user/ mo</sup>
-              </h1>
-              <p class="text-gray-500 mt-3">Starts at AED 8 Includes 5 users</p>
-            </div>
-            <h3 class="mb-5 font-medium text-gray-600">Plan Detail:</h3>
-            <ul>
-              <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Full-service payroll including W-2s and 1099s
+          <div class="m-auto md:flex justify-center items-center">
+            <div class="pricing-list-item">
+              <div class="pricing-list-item-popular text-center">
+                <h3>Most Popular</h3>
+              </div>
+              <h2 class="text-2xl font-semibold mb-2">Starter</h2>
+              <p class="text-gray-500 pricing-list-item-desc">
+                For smaller businesses with simple salaries, wages, and pay
+                schedules.
+              </p>
+              <div class="my-4 py-4 text-center border-t border-b">
+                <h1 class="text-primary text-3xl">
+                  AED 50 <sup>/ user/ mo</sup>
+                </h1>
+                <p class="text-gray-500 mt-3">
+                  Starts at AED 8 Includes 5 users
                 </p>
-              </li>
-              <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Employee profiles and self-service
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Gusto-brokered health insurance administration
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Employee health and financial benefits
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Integrations for accounting, time tracking, and more
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                 Friendly support
-                </p>
-              </li>
-               
-            </ul>
-
-            <div class="text-center my-10">
-              <Button class="text-center" type="gray-border">
-                Get Started
-              </Button>
-            </div>
-          </div>
-        </div>
-         <div class="m-auto md:flex justify-center items-center">
-          <div class="pricing-list-item">
-            <div class="pricing-list-item-popular text-center">
-              <h3>Most Popular</h3>
-            </div>
-            <h2 class="text-2xl font-semibold mb-2">Premium</h2>
-            <p class="text-gray-500 pricing-list-item-desc">
-              For businesses with complex hiring, payroll, and team management needs.
-            </p>
-            <div class="my-4 py-4 text-center border-t border-b">
-              <h1 class="text-primary text-3xl">
-                AED 80 <sup>/ user/ mo</sup>
-              </h1>
-              <p class="text-gray-500 mt-3">Starts at AED 8 Includes 10 users</p>
-            </div>
-            <h3 class="mb-5 font-medium text-gray-600">Plan Detail:</h3>
-            <ul>
-              <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Everything in our Core plan, plus:
-                </p>
-              </li>
-              <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Next-day direct deposit
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Time tracking and PTO management
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Hiring and onboarding tools
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Project tracking and workforce cost reports
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                 Team management tools
-                </p>
-              </li>
+              </div>
+              <h3 class="mb-5 font-medium text-gray-600">Plan Detail:</h3>
+              <ul>
                 <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                 Performance reviews
-                </p>
-              </li>
-            </ul>
-
-            <div class="text-center my-10">
-              <Button class="text-center" type="gray-border">
-                Get Started
-              </Button>
-            </div>
-          </div>
-        </div>
-         <div class="m-auto md:flex justify-center items-center">
-          <div class="pricing-list-item">
-            <div class="pricing-list-item-popular text-center">
-              <h3>Most Popular</h3>
-            </div>
-            <h2 class="text-2xl font-semibold mb-2">Starter</h2>
-            <p class="text-gray-500 pricing-list-item-desc">
-              For smaller businesses with simple salaries, wages, and pay
-              schedules.
-            </p>
-            <div class="my-4 py-4 text-center border-t border-b">
-              <h1 class="text-primary text-3xl">
-                AED 50 <sup>/ user/ mo</sup>
-              </h1>
-              <p class="text-gray-500 mt-3">Starts at AED 8 Includes 5 users</p>
-            </div>
-            <h3 class="mb-5 font-medium text-gray-600">Plan Detail:</h3>
-            <ul>
-              <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Full-service payroll including W-2s and 1099s
-                </p>
-              </li>
-              <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Employee profiles and self-service
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Gusto-brokered health insurance administration
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Employee health and financial benefits
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Integrations for accounting, time tracking, and more
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                 Friendly support
-                </p>
-              </li>
-               
-            </ul>
-
-            <div class="text-center my-10">
-              <Button class="text-center" type="gray-border">
-                Get Started
-              </Button>
-            </div>
-          </div>
-        </div>
-        <div class="m-auto md:flex justify-center items-center">
-          <div class="pricing-list-item">
-            <div class="pricing-list-item-popular text-center">
-              <h3>Most Popular</h3>
-            </div>
-            <h2 class="text-2xl font-semibold mb-2">Premium</h2>
-            <p class="text-gray-500 pricing-list-item-desc">
-              For businesses with complex hiring, payroll, and team management needs.
-            </p>
-            <div class="my-4 py-4 text-center border-t border-b">
-              <h1 class="text-primary text-3xl">
-                AED 80 <sup>/ user/ mo</sup>
-              </h1>
-              <p class="text-gray-500 mt-3">Starts at AED 8 Includes 10 users</p>
-            </div>
-            <h3 class="mb-5 font-medium text-gray-600">Plan Detail:</h3>
-            <ul>
-              <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Everything in our Core plan, plus:
-                </p>
-              </li>
-              <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Next-day direct deposit
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Time tracking and PTO management
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Hiring and onboarding tools
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                  Project tracking and workforce cost reports
-                </p>
-              </li>
-               <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                 Team management tools
-                </p>
-              </li>
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Full-service payroll including W-2s and 1099s
+                  </p>
+                </li>
                 <li class="mb-3">
-                <div>
-                  <div class="feature-icon"></div>
-                </div>
-                <p class="text-gray-600">
-                 Performance reviews
-                </p>
-              </li>
-            </ul>
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Employee profiles and self-service
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Gusto-brokered health insurance administration
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Employee health and financial benefits
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Integrations for accounting, time tracking, and more
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Friendly support</p>
+                </li>
+              </ul>
 
-            <div class="text-center my-10">
-              <Button class="text-center" type="gray-border">
-                Get Started
-              </Button>
+              <div class="text-center my-10">
+                <Button class="text-center" type="gray-border">
+                  Get Started
+                </Button>
+              </div>
             </div>
           </div>
-        </div>
+          <div class="m-auto md:flex justify-center items-center">
+            <div class="pricing-list-item">
+              <div class="pricing-list-item-popular text-center">
+                <h3>Most Popular</h3>
+              </div>
+              <h2 class="text-2xl font-semibold mb-2">Premium</h2>
+              <p class="text-gray-500 pricing-list-item-desc">
+                For businesses with complex hiring, payroll, and team management
+                needs.
+              </p>
+              <div class="my-4 py-4 text-center border-t border-b">
+                <h1 class="text-primary text-3xl">
+                  AED 80 <sup>/ user/ mo</sup>
+                </h1>
+                <p class="text-gray-500 mt-3">
+                  Starts at AED 8 Includes 10 users
+                </p>
+              </div>
+              <h3 class="mb-5 font-medium text-gray-600">Plan Detail:</h3>
+              <ul>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Everything in our Core plan, plus:
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Next-day direct deposit</p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Time tracking and PTO management</p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Hiring and onboarding tools</p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Project tracking and workforce cost reports
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Team management tools</p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Performance reviews</p>
+                </li>
+              </ul>
+
+              <div class="text-center my-10">
+                <Button class="text-center" type="gray-border">
+                  Get Started
+                </Button>
+              </div>
+            </div>
+          </div>
+          <div class="m-auto md:flex justify-center items-center">
+            <div class="pricing-list-item">
+              <div class="pricing-list-item-popular text-center">
+                <h3>Most Popular</h3>
+              </div>
+              <h2 class="text-2xl font-semibold mb-2">Starter</h2>
+              <p class="text-gray-500 pricing-list-item-desc">
+                For smaller businesses with simple salaries, wages, and pay
+                schedules.
+              </p>
+              <div class="my-4 py-4 text-center border-t border-b">
+                <h1 class="text-primary text-3xl">
+                  AED 50 <sup>/ user/ mo</sup>
+                </h1>
+                <p class="text-gray-500 mt-3">
+                  Starts at AED 8 Includes 5 users
+                </p>
+              </div>
+              <h3 class="mb-5 font-medium text-gray-600">Plan Detail:</h3>
+              <ul>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Full-service payroll including W-2s and 1099s
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Employee profiles and self-service
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Gusto-brokered health insurance administration
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Employee health and financial benefits
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Integrations for accounting, time tracking, and more
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Friendly support</p>
+                </li>
+              </ul>
+
+              <div class="text-center my-10">
+                <Button class="text-center" type="gray-border">
+                  Get Started
+                </Button>
+              </div>
+            </div>
+          </div>
+          <div class="m-auto md:flex justify-center items-center">
+            <div class="pricing-list-item">
+              <div class="pricing-list-item-popular text-center">
+                <h3>Most Popular</h3>
+              </div>
+              <h2 class="text-2xl font-semibold mb-2">Premium</h2>
+              <p class="text-gray-500 pricing-list-item-desc">
+                For businesses with complex hiring, payroll, and team management
+                needs.
+              </p>
+              <div class="my-4 py-4 text-center border-t border-b">
+                <h1 class="text-primary text-3xl">
+                  AED 80 <sup>/ user/ mo</sup>
+                </h1>
+                <p class="text-gray-500 mt-3">
+                  Starts at AED 8 Includes 10 users
+                </p>
+              </div>
+              <h3 class="mb-5 font-medium text-gray-600">Plan Detail:</h3>
+              <ul>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Everything in our Core plan, plus:
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Next-day direct deposit</p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Time tracking and PTO management</p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Hiring and onboarding tools</p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">
+                    Project tracking and workforce cost reports
+                  </p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Team management tools</p>
+                </li>
+                <li class="mb-3">
+                  <div>
+                    <div class="feature-icon"></div>
+                  </div>
+                  <p class="text-gray-600">Performance reviews</p>
+                </li>
+              </ul>
+
+              <div class="text-center my-10">
+                <Button class="text-center" type="gray-border">
+                  Get Started
+                </Button>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -382,18 +366,14 @@
               <h2 class="font-medium">$39 + $6 per person</h2>
             </div>
           </div>
-          <div
-            class="feature-table-list"
-          >
+          <div class="feature-table-list">
             <div
               class="pricing-features-card-table-body p-3"
               style="background: var(--light-gray-color)"
             >
               <h2 class="font-semibold">Full Payroll Service</h2>
             </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -402,29 +382,27 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -433,29 +411,27 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -464,29 +440,27 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -495,29 +469,27 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -526,29 +498,27 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -557,432 +527,35 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-            </div>
-          <div
-            class="feature-table-list"
-          >
-            <div
-              class="pricing-features-card-table-body p-3"
-              style="background: var(--light-gray-color)"
-            >
-              <h2 class="font-semibold">Next-day direct deposit</h2>
-            </div>
-           <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Next-day direct deposit</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Time tracking and PTO management</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Hiring and onboarding tools</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Project tracking and workforce cost reports</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Team management tools</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Performance reviews</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-
           </div>
-          <div
-            class="feature-table-list"
-          >
-            <div
-              class="pricing-features-card-table-body p-3"
-              style="background: var(--light-gray-color)"
-            >
-              <h2 class="font-semibold">Full Payroll Service</h2>
-            </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Full-service payroll including W-2s and 1099s</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Employee profiles and self-service</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Gusto-brokered health insurance administration</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Employee health and financial benefits</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Integrations for accounting, time tracking, and more</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
-              <div
-                class="pricing-features-card-table-header-item"
-                style="text-align: left"
-              >
-                <h2>Friendly support</h2>
-              </div>
-              <div class="pricing-features-card-table-header-item text-center">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-              <div class="pricing-features-card-table-header-item">
-                <img
-                  src="@/static/icons/check.png"
-                  class="w-4 h-4 m-auto"
-                  alt=""
-                />
-              </div>
-            </div>
-            </div>
-            <div
-            class="feature-table-list"
-          >
+          <div class="feature-table-list">
             <div
               class="pricing-features-card-table-body p-3"
               style="background: var(--light-gray-color)"
             >
               <h2 class="font-semibold">Next-day direct deposit</h2>
             </div>
-           <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -991,29 +564,27 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -1022,29 +593,27 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -1053,29 +622,27 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -1084,29 +651,27 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -1115,29 +680,27 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-            <div
-              class="pricing-features-card-table-body"
-            >
+            <div class="pricing-features-card-table-body">
               <div
                 class="pricing-features-card-table-header-item"
                 style="text-align: left"
@@ -1146,27 +709,390 @@
               </div>
               <div class="pricing-features-card-table-header-item text-center">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
-                  src="@/static/icons/check.png"
+                  src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
                   alt=""
                 />
               </div>
             </div>
-
+          </div>
+          <div class="feature-table-list">
+            <div
+              class="pricing-features-card-table-body p-3"
+              style="background: var(--light-gray-color)"
+            >
+              <h2 class="font-semibold">Full Payroll Service</h2>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Full-service payroll including W-2s and 1099s</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Employee profiles and self-service</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Gusto-brokered health insurance administration</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Employee health and financial benefits</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Integrations for accounting, time tracking, and more</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Friendly support</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div class="feature-table-list">
+            <div
+              class="pricing-features-card-table-body p-3"
+              style="background: var(--light-gray-color)"
+            >
+              <h2 class="font-semibold">Next-day direct deposit</h2>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Next-day direct deposit</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Time tracking and PTO management</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Hiring and onboarding tools</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Project tracking and workforce cost reports</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Team management tools</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="pricing-features-card-table-body">
+              <div
+                class="pricing-features-card-table-header-item"
+                style="text-align: left"
+              >
+                <h2>Performance reviews</h2>
+              </div>
+              <div class="pricing-features-card-table-header-item text-center">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+              <div class="pricing-features-card-table-header-item">
+                <img
+                  src="~/assets/icons/check.png"
+                  class="w-4 h-4 m-auto"
+                  alt=""
+                />
+              </div>
+            </div>
           </div>
           <div class="flex items-center">
             <div
@@ -1229,7 +1155,7 @@
           <div class="pricing-subscribe-banner md:w-1/2 ml-4">
             <div class="pricing-subscribe-banner-img">
               <img
-                src="@/static/icons/Update-pana.png"
+                src="~/assets/icons/Update-pana.png"
                 class="h-full w-full"
                 alt=""
               />
@@ -1253,7 +1179,7 @@
             </div>
             <div class="pricing-add-ons-banner-img">
               <img
-                src="@/static/icons/Market launch-bro.png"
+                src="~/assets/icons/Market launch-bro.png"
                 class="h-full w-full"
                 alt=""
               />
@@ -1320,7 +1246,7 @@
           <div class="pricing-subscribe-banner md:w-1/2 mr-4">
             <div class="pricing-subscribe-banner-img">
               <img
-                src="@/static/icons/Subscriber-bro.png"
+                src="~/assets/icons/Subscriber-bro.png"
                 class="h-full w-full"
                 alt=""
               />

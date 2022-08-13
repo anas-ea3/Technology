@@ -2,26 +2,30 @@
   <div class="product product-payroll">
     <div class="container m-auto">
       <div class="product-banner">
-    <div class="product-banner-body">
-      <div class="product-banner-content">
-        <h2>Leave management</h2>
-        <h1 class="pb-7 pt-0">
-         Leave management
-        </h1>
-        <p class="pb-7 leading-7">
-          Employees and management can submit leave requests quickly and easily using RadixHR’s leave management system. It is transparent to management what their employees are doing when it comes to their leave and schedules.
-        </p>
+        <div class="product-banner-body">
+          <div class="product-banner-content">
+            <h2>Leave management</h2>
+            <h1 class="pb-7 pt-0">Leave management</h1>
+            <p class="pb-7 leading-7">
+              Employees and management can submit leave requests quickly and
+              easily using RadixHR’s leave management system. It is transparent
+              to management what their employees are doing when it comes to
+              their leave and schedules.
+            </p>
 
-        <Button>Know More</Button>
+            <Button>Know More</Button>
+          </div>
+        </div>
+        <div class="md:w-1/2 w-full hidden md:block">
+          <div class="product-banner-img">
+            <img
+              src="~/assets/icons/payroll.png"
+              class="h-full w-full"
+              alt=""
+            />
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="md:w-1/2 w-full hidden md:block">
-      <div class="product-banner-img">
-        <img src="@/static/icons/payroll.png" class="h-full w-full" alt="" />
-      </div>
-    </div>
-  </div>
-      
 
       <!-- Features -->
       <div class="product-features">
@@ -29,34 +33,40 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/Accountant-bro.png" alt="" />
+              <img src="~/assets/icons/Accountant-bro.png" alt="" />
             </div>
           </div>
 
           <div class="product-features-item-body">
-            <h1 class=""> Easy & accurate</h1>
+            <h1 class="">Easy & accurate</h1>
             <p class="mb-10">
-              RadixHR leave management system is simple and intuitive by design.With just a few clicks, employees can request for vacation or time-off from the portal or mobile application.Managers then sees the conflicts and employee schedules to approve the requests even more quickly. Each action is notified to the employee and management that can even be customized to meet your company ‘s requirements
+              RadixHR leave management system is simple and intuitive by
+              design.With just a few clicks, employees can request for vacation
+              or time-off from the portal or mobile application.Managers then
+              sees the conflicts and employee schedules to approve the requests
+              even more quickly. Each action is notified to the employee and
+              management that can even be customized to meet your company ‘s
+              requirements
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -68,27 +78,31 @@
           <div class="product-features-item-body mr-8">
             <h1>Customisable leave policies</h1>
             <p class="mb-10">
-             RadixHR’s  flexibility allows you to set your own leave policies according to the needs of your organization or group of people. It is possible to set the leave policy for allocation or accrual on our UI. The time for accrual can also be customized.Calculation of leave balances is automatic based on the leave policy.
+              RadixHR’s flexibility allows you to set your own leave policies
+              according to the needs of your organization or group of people. It
+              is possible to set the leave policy for allocation or accrual on
+              our UI. The time for accrual can also be customized.Calculation of
+              leave balances is automatic based on the leave policy.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -98,7 +112,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Invoice-amico.svg" alt="" />
+              <img src="~/assets/icons/Invoice-amico.svg" alt="" />
             </div>
           </div>
         </div>
@@ -107,34 +121,39 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/banks.png" alt="" />
+              <img src="~/assets/icons/banks.png" alt="" />
             </div>
           </div>
 
           <div class="product-features-item-body">
             <h1>Approval chain & third party integration</h1>
             <p class="mb-10">
-              With RadixHR, you have a flexible approval process that can be customized to reflect your organization structure. Employees and approvers will be notified of each step in the approval process. Our flow engine makes it easy to customize the notification or approval process action, and we support more than 100 external integrations.
+              With RadixHR, you have a flexible approval process that can be
+              customized to reflect your organization structure. Employees and
+              approvers will be notified of each step in the approval process.
+              Our flow engine makes it easy to customize the notification or
+              approval process action, and we support more than 100 external
+              integrations.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -146,27 +165,29 @@
           <div class="product-features-item-body mr-8">
             <h1 class="text-3xl mb-10">Supporting documents</h1>
             <p class="mb-10">
-              Uploading supporting documents for leave is possible from the leave request screen. The leave policy can be customized so that the document and request for leave are enabled or disabled.
+              Uploading supporting documents for leave is possible from the
+              leave request screen. The leave policy can be customized so that
+              the document and request for leave are enabled or disabled.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -175,7 +196,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Data extraction-pana.png" alt="" />
+              <img src="~/assets/icons/Data extraction-pana.png" alt="" />
             </div>
           </div>
         </div>
@@ -191,43 +212,43 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/salary-types.png" alt="" />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Salary Revision</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/salary-types.png" alt="" />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Salary Revision</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
         </div>
@@ -259,7 +280,6 @@ export default Vue.extend({
   },
 })
 </script>
-
 
 <style lang="postcss">
 .product-banner {
