@@ -19,7 +19,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="@/static/icons/slack.png"
+              src="~/assets/icons/slack.png"
               alt=""
               class="w-full h-full rounded-md p-3"
             />
@@ -29,7 +29,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="@/static/icons/office.png"
+              src="~/assets/icons/office.png"
               alt=""
               class="w-full h-full rounded-md p-3"
             />
@@ -39,7 +39,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="@/static/icons/teams.png"
+              src="~/assets/icons/teams.png"
               alt=""
               class="w-full h-full rounded-md p-3"
             />
@@ -49,7 +49,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="@/static/icons/search.png"
+              src="~/assets/icons/search.png"
               alt=""
               class="w-full h-full rounded-md p-3"
             />
@@ -59,7 +59,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="@/static/icons/excel.png"
+              src="~/assets/icons/excel.png"
               alt=""
               class="w-full h-full rounded-md p-3"
             />
@@ -69,7 +69,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="@/static/svg/airtable-icon.svg"
+              src="~/assets/svg/airtable-icon.svg"
               alt=""
               class="w-full h-full rounded-md p-3"
             />
@@ -79,7 +79,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="@/static/svg/airtable-icon.svg"
+              src="~/assets/svg/airtable-icon.svg"
               alt=""
               class="w-full h-full rounded-md p-3"
             />
@@ -89,7 +89,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="@/static/icons/sap.png"
+              src="~/assets/icons/sap.png"
               alt=""
               class="w-full h-full rounded-md p-3"
             />
@@ -99,7 +99,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="@/static/icons/zoom.png"
+              src="~/assets/icons/zoom.png"
               alt=""
               class="w-full h-full rounded-md p-3"
             />
@@ -109,7 +109,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="@/static/svg/twilio-icon.svg"
+              src="~/assets/svg/twilio-icon.svg"
               alt=""
               class="w-full h-full rounded-md p-3"
             />
@@ -119,7 +119,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="@/static/svg/sendgrid-icon.svg"
+              src="~/assets/svg/sendgrid-icon.svg"
               alt=""
               class="w-full h-full rounded-md p-3"
             />

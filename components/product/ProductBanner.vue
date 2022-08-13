@@ -17,7 +17,7 @@
     </div>
     <div class="md:w-1/2 w-full hidden md:block">
       <div class="product-banner-img">
-        <img src="@/static/icons/payroll.png" class="h-full w-full" alt="" />
+        <img src="~/assets/icons/payroll.png" class="h-full w-full" alt="" />
       </div>
     </div>
   </div>

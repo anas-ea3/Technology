@@ -35,12 +35,12 @@
       <div class="flex items-center justify-center">
         <img
           style="bottom: 36px"
-          src="@/static/icons/Content team-cuate.png"
+          src="~/assets/icons/Content team-cuate.png"
           alt=""
           class="product-overview-banner-img"
         />
         <img
-          src="@/static/icons/Content team-pana.png"
+          src="~/assets/icons/Content team-pana.png"
           alt=""
           class="product-overview-banner-img"
         />
@@ -74,7 +74,7 @@
             <div class="product-features-section-wrapper">
               <BackgroundBanner />
             </div>
-            <img src="@/static/payroll-screen.png" alt="" />
+            <img src="~/assets/payroll-screen.png" alt="" />
           </div>
         </div>
         <div class="product-features-section-item">
@@ -82,7 +82,7 @@
             <div class="product-features-section-wrapper">
               <BackgroundBanner />
             </div>
-            <img src="@/static/meeting-feature-1.png" alt="" />
+            <img src="~/assets/meeting-feature-1.png" alt="" />
           </div>
           <div class="product-features-section-item-left">
             <div class="product-features-section-body">
@@ -125,12 +125,12 @@
             <div class="product-features-section-wrapper">
               <BackgroundBanner />
             </div>
-            <img src="@/static/document-screenshot.png" alt="" />
+            <img src="~/assets/document-screenshot.png" alt="" />
           </div>
         </div>
         <div class="product-features-section-item">
           <div class="product-features-section-item-right relative">
-            <img src="@/static/meeting-feature-7.png" alt="" />
+            <img src="~/assets/meeting-feature-7.png" alt="" />
           </div>
           <div class="product-features-section-item-left">
             <div class="product-features-section-body">
@@ -159,14 +159,14 @@
 <script lang="ts">
 import Vue from 'vue'
 import BackgroundBanner from '~/components/BackgroundBanner.vue'
-import payroll from '@/static/icons/salary.png'
-import attendance from '@/static/icons/schedule.png'
-import Leave from '@/static/icons/calendar.png'
-import Employee from '@/static/icons/team-management.png'
-import Document from '@/static/icons/manage.png'
-import Workflow from '@/static/icons/agile.png'
-import Reports from '@/static/icons/analysis.png'
-import Email from '@/static/icons/notification.png'
+import payroll from '~/assets/icons/salary.png'
+import attendance from '~/assets/icons/schedule.png'
+import Leave from '~/assets/icons/calendar.png'
+import Employee from '~/assets/icons/team-management.png'
+import Document from '~/assets/icons/manage.png'
+import Workflow from '~/assets/icons/agile.png'
+import Reports from '~/assets/icons/analysis.png'
+import Email from '~/assets/icons/notification.png'
 
 export default Vue.extend({
   components: {

@@ -2,28 +2,30 @@
   <div class="product product-payroll">
     <div class="container m-auto">
       <div class="product-banner">
-    <div class="product-banner-body">
-      <div class="product-banner-content">
-        <h2> Document Management System</h2>
-        <h1 class="pb-7 pt-0">
-          Documents
-        </h1>
-        <p class="pb-7 leading-7">
-           Organise your company and employee documents and folders in one central, easily accessible place. All information concerning the document is available to everyone in real time through the collaborative workspace.
-        </p>
+        <div class="product-banner-body">
+          <div class="product-banner-content">
+            <h2>Document Management System</h2>
+            <h1 class="pb-7 pt-0">Documents</h1>
+            <p class="pb-7 leading-7">
+              Organise your company and employee documents and folders in one
+              central, easily accessible place. All information concerning the
+              document is available to everyone in real time through the
+              collaborative workspace.
+            </p>
 
-        <Button>Know More</Button>
+            <Button>Know More</Button>
+          </div>
+        </div>
+        <div class="md:w-1/2 w-full hidden md:block">
+          <div class="product-banner-img">
+            <img
+              src="~/assets/icons/document-banner.png"
+              class="h-full w-full"
+              alt=""
+            />
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="md:w-1/2 w-full hidden md:block">
-      <div class="product-banner-img">
-        <img src="@/static/icons/payroll.png" class="h-full w-full" alt="" />
-      </div>
-    </div>
-  </div>
-
-     
-      
 
       <!-- Features -->
       <div class="product-features">
@@ -31,34 +33,39 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/Accountant-bro.png" alt="" />
+              <img src="~/assets/icons/folder-management.png" alt="" />
             </div>
           </div>
 
           <div class="product-features-item-body">
-            <h1 class="">Folder & document management </h1>
+            <h1 class="">Folder & document management</h1>
             <p class="mb-10">
-              Stop spending hours searching for the right document or managing one by one! You can now manage everything from a single dashboard. You may organise your documents in different folders, and practically any sort of document or file can be used. Document and folder level permissions can be set to make sure that only those users are able to access your data.
+              Stop spending hours searching for the right document or managing
+              one by one! You can now manage everything from a single dashboard.
+              You may organise your documents in different folders, and
+              practically any sort of document or file can be used. Document and
+              folder level permissions can be set to make sure that only those
+              users are able to access your data.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -70,27 +77,32 @@
           <div class="product-features-item-body mr-8">
             <h1>Missing documents & document expiry</h1>
             <p class="mb-10">
-              The system will alert you and each employee to any missing documents that are required by the company. When current documents are about to expire, you can receive reminders through email, web portal, mobile application, or any other channel you've set up in the system. This way, you'll never miss a document's expiration or replacement.
+              The system will alert you and each employee to any missing
+              documents that are required by the company. When current documents
+              are about to expire, you can receive reminders through email, web
+              portal, mobile application, or any other channel you've set up in
+              the system. This way, you'll never miss a document's expiration or
+              replacement.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -100,7 +112,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Invoice-amico.svg" alt="" />
+              <img src="~/assets/icons/Invoice-amico.svg" alt="" />
             </div>
           </div>
         </div>
@@ -109,34 +121,36 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/banks.png" alt="" />
+              <img src="~/assets/icons/banks.png" alt="" />
             </div>
           </div>
 
           <div class="product-features-item-body">
             <h1>Shared documents</h1>
             <p class="mb-10">
-              Give your team the ability to to share documents with our document sharing feature. You can share both documents and folders unlimited times and make it accessible to all your team members.
+              Give your team the ability to to share documents with our document
+              sharing feature. You can share both documents and folders
+              unlimited times and make it accessible to all your team members.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -146,29 +160,36 @@
         <!-- Feature 4 -->
         <div class="product-features-item">
           <div class="product-features-item-body mr-8">
-            <h1 class="text-3xl mb-10">Document types and custom data fields</h1>
+            <h1 class="text-3xl mb-10">
+              Document types and custom data fields
+            </h1>
             <p class="mb-10">
-             In addition to folders, document types are another way for you to organize your documents. RadixHR provides custom document types that you can set up on the admin panel. As each document attribute differs, the associated data may change based on the document type. We provide a custom form designer that can be customized to add as many dynamic fields as needed for each document type.
+              In addition to folders, document types are another way for you to
+              organize your documents. RadixHR provides custom document types
+              that you can set up on the admin panel. As each document attribute
+              differs, the associated data may change based on the document
+              type. We provide a custom form designer that can be customized to
+              add as many dynamic fields as needed for each document type.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-breakdowns.png" alt="" />
+                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
                 <p>Salary Breakdowns</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/process-salary.png" alt="" />
+                <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
               </div>
               <div class="product-features-item-body-icons-item">
-                <img src="@/static/icons/salary-types.png" alt="" />
+                <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
             </div>
@@ -177,7 +198,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="@/static/icons/Data extraction-pana.png" alt="" />
+              <img src="~/assets/icons/Data extraction-pana.png" alt="" />
             </div>
           </div>
         </div>
@@ -193,43 +214,43 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/salary-types.png" alt="" />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Salary Revision</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/salary-types.png" alt="" />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Salary Revision</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="@/static/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Leave Encash</p>
           </div>
         </div>
@@ -261,7 +282,6 @@ export default Vue.extend({
   },
 })
 </script>
-
 
 <style lang="postcss">
 .product-banner {

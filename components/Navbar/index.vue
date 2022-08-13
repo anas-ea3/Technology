@@ -3,7 +3,7 @@
     <div class="container flex items-center m-auto">
       <div class="navbar-brand mr-10" @click="isOpen = false">
         <NuxtLink to="/">
-          <img class="h-full w-full" src="@/static/logo.svg" />
+          <img class="h-full w-full" src="~/assets/logo.svg" />
         </NuxtLink>
       </div>
       <div class="navbar-menus flex-1 md:block hidden">
@@ -22,7 +22,7 @@
             >
               Product
 
-              <img src="@/static/svg/chevron-down-outline.svg" alt="" />
+              <img src="~/assets/svg/chevron-down-outline.svg" alt="" />
             </a>
             <ProductMenus v-if="isOpen" @onClick="toggleDropdown" />
           </li>

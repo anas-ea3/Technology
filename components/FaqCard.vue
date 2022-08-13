@@ -2,8 +2,8 @@
   <div class="faq-card" @click="toggleOpen()">
     <div class="flex items-center mb-3 cursor-pointer">
       <h1>{{ question }}</h1>
-      <img src="@/static/svg/chevron-down-outline.svg" alt="" v-if="isOpen" />
-      <img src="@/static/svg/chevron-forward-outline.svg" alt="" v-else />
+      <img src="~/assets/svg/chevron-down-outline.svg" alt="" v-if="isOpen" />
+      <img src="~/assets/svg/chevron-forward-outline.svg" alt="" v-else />
     </div>
     <div class="faq-answer" v-if="isOpen">
       <p>

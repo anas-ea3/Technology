@@ -36,7 +36,7 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/fast-effortless.png" alt="" />
+              <img src="~/assets/icons/fast-effortless.png" alt="" />
             </div>
           </div>
 
@@ -139,7 +139,7 @@
 
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/seamless-export.png" alt="" />
+              <img src="~/assets/icons/seamless-export.png" alt="" />
             </div>
           </div>
         </div>
@@ -156,7 +156,7 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="@/static/icons/secure-data.png" alt="" />
+              <img src="~/assets/icons/secure-data.png" alt="" />
             </div>
           </div>
 
@@ -229,7 +229,7 @@ export default Vue.extend({
 
 <style>
 .about-data {
-  background-image: url('@/static/svg/Banner-7.png');
+  background-image: url('~/assets/svg/Banner-7.png');
   background-position: bottom;
   background-size: cover;
   background-repeat: no-repeat;

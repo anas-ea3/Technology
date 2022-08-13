@@ -48,7 +48,9 @@
               <NuxtLink to="/product/reports">Reports & Analytics</NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/product/leave-management">Leave Management</NuxtLink>
+              <NuxtLink to="/product/leave-management"
+                >Leave Management</NuxtLink
+              >
             </li>
           </ul>
         </div>
@@ -103,28 +105,28 @@
           <span class="mr-4">Visit us on social networks</span>
           <div class="social-icon-icons flex items-center">
             <a class="mr-2">
-              <img src="@/static/svg/facebook.svg" class="w-full h-full" />
+              <img src="~/assets/svg/facebook.svg" class="w-full h-full" />
             </a>
             <a class="mr-2" href="https://twitter.com/radixhr" target="_blank">
-              <img src="@/static/svg/twitter.svg" class="w-full h-full" />
+              <img src="~/assets/svg/twitter.svg" class="w-full h-full" />
             </a>
             <a
-                  class="mr-2"
-                  href="https://www.instagram.com/radixhr_/"
-                  target="_blank"
-                >
-                  <img src="@/static/svg/instagram.svg" class="w-full h-full" />
-                </a>
+              class="mr-2"
+              href="https://www.instagram.com/radixhr_/"
+              target="_blank"
+            >
+              <img src="~/assets/svg/instagram.svg" class="w-full h-full" />
+            </a>
             <a
               href="https://www.linkedin.com/in/radix-hr"
               target="_blank"
               class="mr-2"
             >
-              <img src="@/static/svg/linked.svg" class="w-full h-full" />
+              <img src="~/assets/svg/linked.svg" class="w-full h-full" />
             </a>
-            
+
             <!-- <div class="mr-2">
-              <img src="@/static/svg/google.svg" class="w-full h-full" />
+              <img src="~/assets/svg/google.svg" class="w-full h-full" />
             </div> -->
           </div>
         </div>

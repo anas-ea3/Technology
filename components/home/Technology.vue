@@ -16,7 +16,7 @@
       <div class="home-technology-right">
         <div class="home-technology-right-img">
           <img
-            src="@/static/integration.png"
+            src="~/assets/integration.png"
             class="h-full w-full object-cover"
             alt=""
           />

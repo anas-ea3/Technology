@@ -12,14 +12,14 @@
       <div class="about-modules-list mt-14">
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
-            <img src="@/static/icons/salary.png" alt="" class="w-full h-full" />
+            <img src="~/assets/icons/salary.png" alt="" class="w-full h-full" />
           </div>
           <h2>Payroll Management</h2>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
-              src="@/static/icons/calendar.png"
+              src="~/assets/icons/calendar.png"
               alt=""
               class="w-full h-full"
             />
@@ -29,7 +29,7 @@
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
-              src="@/static/icons/onboarding.png"
+              src="~/assets/icons/onboarding.png"
               alt=""
               class="w-full h-full"
             />
@@ -39,7 +39,7 @@
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
-              src="@/static/icons/team-management.png"
+              src="~/assets/icons/team-management.png"
               alt=""
               class="w-full h-full"
             />
@@ -49,7 +49,7 @@
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
-              src="@/static/icons/schedule.png"
+              src="~/assets/icons/schedule.png"
               alt=""
               class="w-full h-full"
             />
@@ -59,7 +59,7 @@
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
-              src="@/static/icons/analysis.png"
+              src="~/assets/icons/analysis.png"
               alt=""
               class="w-full h-full"
             />
@@ -69,7 +69,7 @@
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
-              src="@/static/icons/approval.png"
+              src="~/assets/icons/approval.png"
               alt=""
               class="w-full h-full"
             />
@@ -78,26 +78,26 @@
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
-            <img src="@/static/icons/agile.png" alt="" class="w-full h-full" />
+            <img src="~/assets/icons/agile.png" alt="" class="w-full h-full" />
           </div>
           <h2>Workflow Automation</h2>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
-            <img src="@/static/icons/agile.png" alt="" class="w-full h-full" />
+            <img src="~/assets/icons/agile.png" alt="" class="w-full h-full" />
           </div>
           <h2>Custom Form & Extension</h2>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
-            <img src="@/static/icons/manage.png" alt="" class="w-full h-full" />
+            <img src="~/assets/icons/manage.png" alt="" class="w-full h-full" />
           </div>
           <h2>Document Management</h2>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
-              src="@/static/icons/employee.png"
+              src="~/assets/icons/employee.png"
               alt=""
               class="w-full h-full"
             />
@@ -107,7 +107,7 @@
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
-              src="@/static/icons/to-do-list.png"
+              src="~/assets/icons/to-do-list.png"
               alt=""
               class="w-full h-full"
             />
