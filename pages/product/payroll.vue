@@ -32,7 +32,7 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Accountant-bro.png" alt="" />
+              <img src="~/assets/icons/autoamte-payroll.png" alt="" />
             </div>
           </div>
 
@@ -105,7 +105,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Invoice-amico.svg" alt="" />
+              <img src="~/assets/icons/Metrics-pana.png" alt="" />
             </div>
           </div>
         </div>
@@ -114,7 +114,7 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/banks.png" alt="" />
+              <img src="~/assets/icons/Emails-cuate.png" alt="" />
             </div>
           </div>
 
@@ -187,7 +187,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Data extraction-pana.png" alt="" />
+              <img src="~/assets/icons/Investment data-rafiki.png" alt="" />
             </div>
           </div>
         </div>
