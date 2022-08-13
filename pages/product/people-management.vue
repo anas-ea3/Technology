@@ -19,7 +19,7 @@
         <div class="md:w-1/2 w-full hidden md:block">
           <div class="product-banner-img">
             <img
-              src="~/assets/icons/payroll.png"
+              src="~/assets/icons/Profile data-amico.png"
               class="h-full w-full"
               alt=""
             />
@@ -33,7 +33,7 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Accountant-bro.png" alt="" />
+              <img src="~/assets/icons/Connected world-rafiki.png" alt="" />
             </div>
           </div>
 
@@ -111,7 +111,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Invoice-amico.svg" alt="" />
+              <img src="~/assets/icons/Personal data-rafiki.png" alt="" />
             </div>
           </div>
         </div>
@@ -120,7 +120,7 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/banks.png" alt="" />
+              <img src="~/assets/icons/secure-data.png" alt="" />
             </div>
           </div>
 
@@ -194,7 +194,7 @@
             class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Data extraction-pana.png" alt="" />
+              <img src="~/assets/icons/org-structure.png" alt="" />
             </div>
           </div>
         </div>
