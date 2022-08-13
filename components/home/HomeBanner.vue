@@ -38,7 +38,7 @@ export default Vue.extend({
   components: { Button, GetStarted },
   data() {
     return {
-      showModal: true,
+      showModal: false,
     }
   },
 })
