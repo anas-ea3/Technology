@@ -201,7 +201,7 @@
       </div>
     </div>
 
-    <div class="about-pricing text-center">
+    <!-- <div class="about-pricing text-center">
       <div class="about-pricing-container section-header">
         <h1>Dedicated customer support</h1>
         <p style="color: white" class="mb-4">
@@ -211,7 +211,7 @@
         </p>
         <Button type="gray">Get Started</Button>
       </div>
-    </div>
+    </div> -->
   </div>
 </template>
 

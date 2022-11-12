@@ -1,135 +1,212 @@
 <template>
-  <div class="footer w-full pt-10">
-    <div class="m-auto container">
-      <div class="justify-start flex flex-col md:flex-row md:mr-8 md:px-0 px-3">
-        <div class="footer-list-item">
-          <h4>Company</h4>
-          <ul>
-            <li>
-              <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/news">News</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/teams&service">Terms & Service</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/licence">License</NuxtLink>
-            </li>
-          </ul>
-        </div>
+  <div class="w-full pt-10">
+    <div class="footer" aria-labelledby="footer-heading">
+      <h2 id="footer-heading" class="sr-only">Footer</h2>
+      <div class="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:py-8 lg:px-8">
+        <div class="xl:grid xl:grid-cols-3 xl:gap-8">
+          <div class="grid grid-cols-2 gap-8 xl:col-span-2">
+            <div class="md:grid md:grid-cols-2 md:gap-8">
+              <div>
+                <h3 class="text-base font-medium text-white">Solutions</h3>
+                <ul role="list" class="mt-4 space-y-4">
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/product/attendance"
+                      >Attendance</NuxtLink
+                    >
+                  </li>
 
-        <div class="footer-list-item">
-          <h4>Product</h4>
-          <ul>
-            <li>
-              <NuxtLink to="/product/attendance">Attendance</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/product/payroll">Payroll</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/product/document-management"
-                >Document Management</NuxtLink
-              >
-            </li>
-            <li>
-              <NuxtLink to="/product/people-management"
-                >People Management</NuxtLink
-              >
-            </li>
-            <li>
-              <NuxtLink to="/product/workflows"
-                >Workflows & Automations</NuxtLink
-              >
-            </li>
-            <li>
-              <NuxtLink to="/product/reports">Reports & Analytics</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/product/leave-management"
-                >Leave Management</NuxtLink
-              >
-            </li>
-          </ul>
-        </div>
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/product/payroll"
+                      >Payroll</NuxtLink
+                    >
+                  </li>
 
-        <div class="footer-list-item">
-          <h4>Contact us</h4>
-          <ol>
-            <li>
-              335 South 560 West
-              <br />
-              Lindon,UT 84042-1911
-              <br />
-              USA
-            </li>
-            <li>Toll Free:1-856-387-9595</li>
-            <li>Phone:801-724-6600</li>
-          </ol>
-        </div>
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/product/people-management"
+                      >People Management</NuxtLink
+                    >
+                  </li>
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/product/reports"
+                      >Reports & Analytics</NuxtLink
+                    >
+                  </li>
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/product/leave-management"
+                      >Leave Management</NuxtLink
+                    >
+                  </li>
+                </ul>
+              </div>
+              <div class="mt-12 md:mt-0">
+                <h3 class="text-base font-medium text-white">Support</h3>
+                <ul role="list" class="mt-4 space-y-4">
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/faq"
+                      >FAQ</NuxtLink
+                    >
+                  </li>
 
-        <!-- <div class="footer-list-item">
-          <h4>Support</h4>
-          <ul>
-            <li>
-              <NuxtLink to="/faq">FAQ</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/api">API</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/partner-withus">Partner Withus</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/help-center">Help Center</NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/talk-to-support">Talk to Support</NuxtLink>
-            </li>
-          </ul>
-        </div> -->
-      </div>
-    </div>
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/partner-withus"
+                      >Partner Withus</NuxtLink
+                    >
+                  </li>
 
-    <div class="footer-social-media text-gray-500 mt-6 bg-gray-100 p-3 text-sm">
-      <div
-        class="container m-auto justify-between flex items-center w-full md:flex-row flex-col-reverse"
-      >
-        <span>
-          <strong>© 2021 RadixHR</strong>. All rights reserved. Read our Privacy
-          Policy & Terms& Conditions for more</span
-        >
-        <div class="social-icons flex items-center mb-4 md:mb-0">
-          <span class="mr-4">Visit us on social networks</span>
-          <div class="social-icon-icons flex items-center">
-            <a class="mr-2">
-              <img src="~/assets/svg/facebook.svg" class="w-full h-full" />
-            </a>
-            <a class="mr-2" href="https://twitter.com/radixhr" target="_blank">
-              <img src="~/assets/svg/twitter.svg" class="w-full h-full" />
-            </a>
-            <a
-              class="mr-2"
-              href="https://www.instagram.com/radixhr_/"
-              target="_blank"
-            >
-              <img src="~/assets/svg/instagram.svg" class="w-full h-full" />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/radix-hr"
-              target="_blank"
-              class="mr-2"
-            >
-              <img src="~/assets/svg/linked.svg" class="w-full h-full" />
-            </a>
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/help-center"
+                      >Help Center</NuxtLink
+                    >
+                  </li>
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/talk-to-support"
+                      >Talk to Support</NuxtLink
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="md:grid md:grid-cols-2 md:gap-8">
+              <div>
+                <h3 class="text-base font-medium text-white">Company</h3>
+                <ul role="list" class="mt-4 space-y-4">
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/about"
+                      >About</NuxtLink
+                    >
+                  </li>
 
-            <!-- <div class="mr-2">
-              <img src="~/assets/svg/google.svg" class="w-full h-full" />
-            </div> -->
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/why-radixhr">Why RadixHR</NuxtLink
+                    >
+                  </li>
+
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/news">News</NuxtLink
+                    >
+                  </li>
+                </ul>
+              </div>
+              <div class="mt-12 md:mt-0">
+                <h3 class="text-base font-medium text-white">Legal</h3>
+                <ul role="list" class="mt-4 space-y-4">
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/licence">License</NuxtLink
+                    >
+                  </li>
+
+                  <li>
+                    <NuxtLink
+                      class="text-base text-gray-300 hover:text-white"
+                      to="/teams&service">Terms & Service</NuxtLink
+                    >
+                  </li>
+
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="mt-8 xl:mt-0">
+            <h3 class="text-base font-medium text-white">
+              Subscribe to our newsletter
+            </h3>
+            <p class="mt-4 text-base text-gray-300">
+              The latest news, articles, and resources, sent to your inbox
+              weekly.
+            </p>
+            <form class="mt-4 sm:flex sm:max-w-md">
+              <label for="email-address" class="sr-only">Email address</label>
+              <input
+                type="email"
+                name="email-address"
+                id="email-address"
+                autocomplete="email"
+                required
+                class="w-full min-w-0 appearance-none rounded-md border border-transparent bg-white py-2 px-4 text-base text-gray-900 placeholder-gray-500 focus:border-white focus:placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800"
+                placeholder="Enter your email"
+              />
+              <div class="mt-3 rounded-md sm:mt-0 sm:ml-3 sm:flex-shrink-0">
+                <Button type="gray">Submit</Button>
+              </div>
+            </form>
           </div>
         </div>
+      </div>
+    </div>
+    <div class="footer-social-media text-gray-500 bg-gray-100 p-3 text-sm">
+      <div class="container m-auto md:flex md:items-center md:justify-between">
+        <div class="flex space-x-6 md:order-2">
+          <a
+            class="text-gray-400 hover:text-gray-300"
+            href="https://www.facebook.com/radixhrapps"
+            target="_blank"
+          >
+            <span class="sr-only">Facebook</span>
+            <img class="h-6 w-6" src="~/assets/svg/facebook.svg" />
+          </a>
+          <a
+            class="text-gray-400 hover:text-gray-300"
+            href="https://twitter.com/radix_hr"
+            target="_blank"
+          >
+            <span class="sr-only">Twitter</span>
+            <img class="h-6 w-6" src="~/assets/svg/twitter.svg" />
+          </a>
+          <a
+            class="text-gray-400 hover:text-gray-300"
+            href="https://www.instagram.com/radix_hr/"
+            target="_blank"
+          >
+            <span class="sr-only">Instagram</span>
+            <img class="h-6 w-6" src="~/assets/svg/instagram.svg" />
+          </a>
+          <a
+            href="https://www.linkedin.com/in/radix-hr"
+            target="_blank"
+            class="text-gray-400 hover:text-gray-300"
+          >
+            <span class="sr-only">Linkedin</span>
+            <img class="h-6 w-6" src="~/assets/svg/linked.svg" />
+          </a>
+        </div>
+        <p class="mt-8 text-base text-gray-800 md:order-1 md:mt-0">
+          <span class="">&copy; {{ currentYear }} RadixHR</span>. All rights
+          reserved. Read our
+          <NuxtLink class="cursor-pointer hover:underline" to="/pricing"
+            >Privacy Policy</NuxtLink
+          >
+          &
+          <NuxtLink class="cursor-pointer hover:underline" to="/terms"
+            >Terms & Conditions</NuxtLink
+          >
+          for more
+        </p>
       </div>
     </div>
   </div>
@@ -138,10 +215,20 @@
 <script lang="ts">
 import Vue from 'vue'
 import Button from './ux/Button.vue'
-export default Vue.extend({ components: { Button } })
+export default Vue.extend({
+  components: { Button },
+  data() {
+    return {
+      currentYear: new Date().getFullYear(),
+    }
+  },
+})
 </script>
 
-<style lang="postcss">
+<style scoped lang="postcss">
+.footer {
+  background-color: var(--primary-color);
+}
 .footer h4 {
   font-size: 20px;
   margin-bottom: 10px;

@@ -2,13 +2,13 @@
   <div class="contact">
     <div class="container m-auto">
       <div class="contact-form-section">
-        <div class="flex items-center">
-          <div class="w-1/2 pt-10">
+        <div class="xl:flex xl:items-center">
+          <div class="xl:w-1/2 pt-10">
             <div class="contact-banner">
               <img src="~/assets/icons/contact-us.png" alt="" />
             </div>
           </div>
-          <div class="w-1/2">
+          <div class="xl:w-1/2 sm:p-3">
             <div
               class="contact-form-card border border-gray-100 shadow-md rounded-md p-5"
             >
@@ -71,7 +71,9 @@
         </div>
       </div>
       <div class="page-section contact-details">
-        <div class="contact-details-items justify-between flex mr-8">
+        <div
+          class="contact-details-items item-center grid grid-cols-2 gap-5 sm:gap-6 lg:grid-cols-4"
+        >
           <div>
             <div class="contact-icon">
               <a class="mr-2">
@@ -81,17 +83,12 @@
             <h3>Address</h3>
             <ul>
               <li>
-                335 South 560 West
+                PO Box 91954,
                 <br />
-                Lindon,UT 84042-1911
+                United Arab Emirates
                 <br />
-                USA
+                Dubai
               </li>
-              <div class="mt-2 text-primary">
-                <a href="#" target="_blank" class="text-primary underline"
-                  >View on map</a
-                >
-              </div>
             </ul>
           </div>
           <div>
@@ -102,11 +99,7 @@
             </div>
             <h3>Office Numbers</h3>
             <ul>
-              <li>
-                Toll Free:1-856-387-9595
-                <br />
-                Phone:801-724-6600
-              </li>
+              <li>Phone:+971 55 55 23570</li>
             </ul>
           </div>
           <div>
@@ -117,11 +110,7 @@
             </div>
             <h3>Office Hours</h3>
             <ul>
-              <li>
-                Mon-Fri,8am-5pm(MST)
-                <br />
-                it's 11:42 am on Thursday in Lindon.
-              </li>
+              <li>Mon-Fri,8am-5pm (MST)</li>
             </ul>
           </div>
           <div>
@@ -130,22 +119,26 @@
                 <img src="~/assets/svg/chatbox.svg" class="w-full h-full" />
               </a>
             </div>
-            <h3>Social</h3>
+            <h3>Reach us on</h3>
             <div class="social-icons items-center">
               <div class="social-icon-icon flex items-center">
-                <a class="mr-2">
+                <a
+                  class="mr-2"
+                  href="https://www.facebook.com/radixhrapps"
+                  target="_blank"
+                >
                   <img src="~/assets/svg/facebook.svg" class="w-full h-full" />
                 </a>
                 <a
                   class="mr-2"
-                  href="https://twitter.com/radixhr"
+                  href="https://twitter.com/radix_hr"
                   target="_blank"
                 >
                   <img src="~/assets/svg/twitter.svg" class="w-full h-full" />
                 </a>
                 <a
                   class="mr-2"
-                  href="https://www.instagram.com/radixhr_/"
+                  href="https://www.instagram.com/radix_hr/"
                   target="_blank"
                 >
                   <img src="~/assets/svg/instagram.svg" class="w-full h-full" />
@@ -162,7 +155,7 @@
           </div>
         </div>
       </div>
-      <div class="product-container m-auto page-section">
+      <!-- <div class="product-container m-auto page-section">
         <div class="product-faq section-header text-center">
           <h1>Frequently Asked Questions</h1>
           <p>
@@ -187,9 +180,21 @@
             />
           </div>
         </div>
+      </div> -->
+      <div class="page-section">
+        <h1 class="text-primary text-xl p-3">Location</h1>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d1845476.4333020241!2d55.443052!3d25.389872!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1620197100389!5m2!1sen!2sus"
+          width="100%"
+          height="100%"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          class="map"
+        ></iframe>
       </div>
     </div>
-    <div class="about-pricing text-center">
+    <!-- <div class="about-pricing text-center">
       <div class="about-pricing-container section-header">
         <h1>Schedule Online Demo</h1>
         <p style="color: white" class="mb-4">
@@ -198,7 +203,7 @@
         </p>
         <Button type="gray">Schedule Demo</Button>
       </div>
-    </div>
+    </div> -->
   </div>
 </template>
 
@@ -245,7 +250,7 @@ export default Vue.extend({
 })
 </script>
 
-<style>
+<style lang="postcss">
 .contact {
   padding-top: 20px;
 }
