@@ -4,7 +4,7 @@
     <ModulesList />
     <ProductDetaills />
     <Features />
-    <Technology />
+    <IntegrationHome />
     <!-- <div class="home-pricing hidden">
       <h2>Prices start at AED 5 / employee / month</h2>
       <h1>Get your team working with RadixHR</h1>
@@ -25,6 +25,7 @@ import Testmonials from '../components/home/Testmonials.vue'
 import Button from '~/components/ux/Button.vue'
 import ProductDetaills from '~/components/home/ProductDetaills.vue'
 import ModulesList from '~/components/whyRadixHr/ModulesList.vue'
+import IntegrationHome from '~/components/home/IntegrationHome.vue'
 
 export default Vue.extend({
   name: 'IndexPage',
@@ -39,6 +40,7 @@ export default Vue.extend({
     Button,
     ProductDetaills,
     ModulesList,
+    IntegrationHome,
   },
 })
 </script>
