@@ -215,43 +215,43 @@
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Fines Management</p>
+            <p>Safe & Secure</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
+            <p>Document Request</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/salary-types.png" alt="" />
-            <p>Final Settlement</p>
+            <p>Shared Document</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Salary Revision</p>
+            <p>Document Expire Reminders</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Fines Management</p>
+            <p>Document Approvals</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
+            <p>Document Generations</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/salary-types.png" alt="" />
-            <p>Final Settlement</p>
+            <p>Document Management</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Salary Revision</p>
+            <p>Folder Management</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Fines Management</p>
+            <p>Customizable Document Template</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
+            <p>Interactive Document Dashboard</p>
           </div>
         </div>
       </div>

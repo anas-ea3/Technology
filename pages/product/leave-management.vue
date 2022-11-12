@@ -213,43 +213,27 @@
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Fines Management</p>
+            <p>Leave Types</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
+            <p>Manage Leave</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/salary-types.png" alt="" />
-            <p>Final Settlement</p>
+            <p>Leave Accurals</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Salary Revision</p>
+            <p>Leave Allocations</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Fines Management</p>
+            <p>Leave Rollover</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-types.png" alt="" />
-            <p>Final Settlement</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Salary Revision</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Fines Management</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
+            <p>Leave Approvals</p>
           </div>
         </div>
       </div>

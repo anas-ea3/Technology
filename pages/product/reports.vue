@@ -221,11 +221,11 @@
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Fines Management</p>
+            <p>Management Reports</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
+            <p>Real Time Reports</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/salary-types.png" alt="" />
@@ -238,26 +238,6 @@
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/process-salary.png" alt="" />
             <p>Fines Management</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-types.png" alt="" />
-            <p>Final Settlement</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Salary Revision</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Fines Management</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
           </div>
         </div>
       </div>
