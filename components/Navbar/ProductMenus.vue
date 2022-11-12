@@ -2,7 +2,7 @@
   <div class="product-menus">
     <div class="product-menus-list" @click="clickMenu">
       <NuxtLink to="/product/attendance" class="product-menus-list-item">
-        <span>Attendance</span>
+        <span>Attendance </span>
         <p>Automatic attendance processing directly from your attendance devices and post to the payroll.</p>
       </NuxtLink>
       <NuxtLink to="/product/payroll" class="product-menus-list-item">
