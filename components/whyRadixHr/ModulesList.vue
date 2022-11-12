@@ -1,5 +1,5 @@
 <template>
-  <div class="about-modules page-section">
+  <div class="about-modules page-section relative">
     <div class="container m-auto">
       <div class="about-modules-container-body section-header">
         <h1>All your organisation needs under single platform</h1>
@@ -146,5 +146,21 @@
 
 .about-modules-list-item h2 {
   @apply text-gray-600;
+}
+
+.ser_shap_l {
+  position: absolute;
+  left: 0;
+  bottom: 30%;
+  z-index: -1;
+  -webkit-transition: all 5s ease;
+  -o-transition: all 5s ease;
+  transition: all 5s ease;
+}
+
+.ser_shap_r {
+  position: absolute;
+  right: 0;
+  top: 25%;
 }
 </style>

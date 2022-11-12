@@ -1,7 +1,9 @@
 <template>
-  <div class="home-banner">
-    <div class="container m-auto md:flex items-center justify-center">
-      <div class="home-banner-caption md:w-1/2">
+  <div class="home-banner relative">
+    <div
+      class="container home-banner-ct flex items-center justify-center mx-auto"
+    >
+      <div class="home-banner-caption w-1/2">
         <div
           class="fadeInUp"
           v-wow
@@ -9,7 +11,8 @@
           data-wow-duration="2s"
         >
           <h1 class="text-5xl font-semibold">
-            The one-stop shop for all your organisation needs
+            The <span class="col-primary">one-stop shop </span>for all your
+            organisation needs
           </h1>
           <p class="py-8 text-gray-500 text-lg">
             RadixHR is the modern all in one HR, people, process management
@@ -22,10 +25,29 @@
           </div>
         </div>
       </div>
-      <div class="home-banner-img md:w-1/2 flex mt-14">
-        <img src="~/assets/home-banner-screenshot1.png" alt="app-screenshot" />
+      <div class="home-banner-img w-1/2 flex mt-14 relative">
+        <img src="~/assets/images/about_s5_1_1.png" alt="" class="sm-circle" />
+        <img
+          src="~/assets/home-banner-screenshot1.png"
+          alt="app-screenshot"
+          class="banner"
+          style="width: 800px; max-width: 800px"
+        />
+        <img src="~/assets/images/about_s5_1_5.png" alt="" class="lg-circle hidden" />
       </div>
     </div>
+    <img
+      src="~/assets/images/head_shape_r.png"
+      alt=""
+      class="head-shape-r wow animated"
+      style="visibility: visible"
+    />
+    <img
+      src="~/assets/images/head_shape_l.png"
+      alt=""
+      class="head-shape-l wow animated"
+      style="visibility: visible"
+    />
   </div>
 </template>
 
@@ -40,27 +62,122 @@ export default Vue.extend({
 })
 </script>
 
-<style lang="postcss">
+<style lang="postcss" scoped>
 .home-banner {
   min-height: 40vh;
-  @apply flex items-center;
 }
 
-.home-banner::before {
-  content: '';
-  display: block;
-  position: absolute;
-  top: 0;
-  left: calc(50vw + 44px);
-  width: 1143px;
-  height: 900px;
+.home-banner-ct {
+  z-index: 10;
+}
+
+.col-primary {
+  color: var(--primary-color);
 }
 
 .home-banner-caption h2 {
   color: var(--primary-color);
 }
 
-.home-banner-img img {
-  min-width: 880px;
+.head-shape-r {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 40%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  -o-object-position: right;
+  object-position: right;
+  z-index: -1;
+}
+.animated {
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  -webkit-animation-fill-mode: both;
+  animation-fill-mode: both;
+}
+
+.head-shape-l {
+  position: absolute;
+  left: 0;
+  top: 25%;
+  height: 40%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  -o-object-position: left;
+  object-position: left;
+  z-index: -1;
+}
+
+img.sm-circle {
+  left: -50px;
+  top: -50px;
+  -webkit-animation: rotate-center-data-v-74549250 20s linear infinite both
+    reverse;
+  animation: rotate-center-data-v-74549250 20s linear infinite both reverse;
+  position: absolute;
+  -o-object-fit: contain;
+  object-fit: contain;
+  z-index: -1;
+}
+
+@-webkit-keyframes rotate-center {
+  0% {
+    -webkit-transform: rotate(0);
+    transform: rotate(0);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotate-center {
+  0% {
+    -webkit-transform: rotate(0);
+    transform: rotate(0);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@-webkit-keyframes scale_up_down {
+  0% {
+    -webkit-transform: scale(0.9);
+    transform: scale(0.9);
+  }
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+@keyframes scale_up_down {
+  0% {
+    -webkit-transform: scale(0.9);
+    transform: scale(0.9);
+  }
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+img.lg-circle {
+  left: 40px;
+  bottom: -50px;
+  z-index: -1;
+  -webkit-animation: rotate-center 50s linear infinite both;
+  animation: rotate-center 50s linear infinite both;
+  position: absolute;
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+.banner {
+  z-index: 3;
+  /* -webkit-animation: scale_up_down 5s ease-in-out infinite alternate both;
+  animation: scale_up_down 5s ease-in-out infinite alternate both; */
 }
 </style>

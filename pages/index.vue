@@ -1,16 +1,16 @@
 <template>
   <div class="home">
     <HomeBanner />
-    <Product />
-    <Features />
+    <ModulesList />
     <ProductDetaills />
+    <Features />
     <Technology />
-    <ClientLogos />
-    <div class="home-pricing">
+    <!-- <div class="home-pricing hidden">
       <h2>Prices start at AED 5 / employee / month</h2>
       <h1>Get your team working with RadixHR</h1>
       <Button>Get Started</Button>
-    </div>
+    </div> -->
+    <ClientLogos />
   </div>
 </template>
 
@@ -24,6 +24,7 @@ import Technology from '~/components/home/Technology.vue'
 import Testmonials from '../components/home/Testmonials.vue'
 import Button from '~/components/ux/Button.vue'
 import ProductDetaills from '~/components/home/ProductDetaills.vue'
+import ModulesList from '~/components/whyRadixHr/ModulesList.vue'
 
 export default Vue.extend({
   name: 'IndexPage',
@@ -37,6 +38,7 @@ export default Vue.extend({
     Testmonials,
     Button,
     ProductDetaills,
+    ModulesList,
   },
 })
 </script>

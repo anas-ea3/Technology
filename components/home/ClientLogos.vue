@@ -1,10 +1,6 @@
 <template>
   <div class="home-clients">
-    <div class="container m-auto">
-      <h1>
-        Companies Powered with
-        <strong style="color: var(--primary-color)">RadixHR</strong>
-      </h1>
+    <div class="container mx-auto">
       <div class="home-clients-list">
         <div class="home-clients-list-item" v-for="item in clients" :key="item">
           <img :src="item" alt="" class="w-full h-full" />
@@ -31,7 +27,7 @@ export default Vue.extend({
 
 <style lang="postcss">
 .home-clients {
-  padding: 20px 0px;
+  padding: 20px 0;
 }
 
 .home-clients-list {

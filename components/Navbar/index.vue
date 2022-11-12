@@ -1,48 +1,49 @@
 <template>
-  <div>
-    <div :class="'navbar w-full px-12 py-5' + navClass">
-      <div class="flex items-center m-auto">
-        <div class="navbar-brand mr-10" @click="isOpen = false">
-          <NuxtLink to="/">
-            <img class="h-full w-full" src="~/assets/logo.svg" />
-          </NuxtLink>
-        </div>
-        <div class="navbar-menus flex-1 md:block hidden">
-          <ul class="flex items-center">
-            <li @click="isOpen = false">
-              <NuxtLink to="/">Home</NuxtLink>
-            </li>
-            <li @click="isOpen = false">
-              <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
-            </li>
-            <li class="navbar-product-menu cursor-pointer">
-              <a
-                class="flex items-center"
-                @mouseover="toggleDropdown"
-                @click.prevent="isOpen = true"
-              >
-                Product
+  <nav :class="'navbar py-5 container mx-auto' + navClass">
+    <div class="flex justify-between items-center m-auto">
+      <div class="navbar-brand mr-5" @click="isOpen = false">
+        <NuxtLink to="/">
+          <img class="h-full w-full" src="~/assets/logo.svg" />
+        </NuxtLink>
+      </div>
+      <div class="navbar-menus flex-1 md:block hidden">
+        <ul class="flex items-center">
+          <li @click="isOpen = false">
+            <NuxtLink to="/">Home</NuxtLink>
+          </li>
+          <li @click="isOpen = false">
+            <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
+          </li>
+          <li class="navbar-product-menu cursor-pointer">
+            <a
+              class="flex items-center"
+              @mouseover="toggleDropdown"
+              @click.prevent="isOpen = true"
+            >
+              Product
 
-                <img src="~/assets/svg/chevron-down-outline.svg" alt="" />
-              </a>
-              <ProductMenus v-if="isOpen" @onClick="toggleDropdown" />
-            </li>
-            <li @click="isOpen = false">
-              <NuxtLink to="/pricing">Pricing</NuxtLink>
-            </li>
-            <li @click="isOpen = false">
-              <NuxtLink to="/contact">Contact us</NuxtLink>
-            </li>
-          </ul>
+              <img src="~/assets/svg/chevron-down-outline.svg" alt="" />
+            </a>
+            <ProductMenus v-if="isOpen" @onClick="toggleDropdown" />
+          </li>
+          <li @click="isOpen = false">
+            <NuxtLink to="/pricing">Pricing</NuxtLink>
+          </li>
+          <li @click="isOpen = false">
+            <NuxtLink to="/contact">Contact us</NuxtLink>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right side menu section -->
+      <div class="md:block hidden">
+        <div class="inline-flex items-stretch shadow-md font-semibold">
+          <button class="but1">+971 528670788</button>
+          <button class="but2">Book A Demo</button>
         </div>
-        <div class="mr-3 md:block hidden">
-          <Button type="gray" @onClick="showModal = true">Sign In</Button>
-        </div>
-        <Button class="md:block hidden">Get Started</Button>
       </div>
     </div>
-    <GetStarted v-if="showModal" @onClose="showModal = false" />
-  </div>
+  </nav>
 </template>
 
 <script lang="ts">
@@ -101,18 +102,16 @@ export default Vue.extend({
 
 <style lang="postcss">
 .navbar {
-  @apply fixed top-0;
   z-index: 10;
 }
 
 .navbar-brand {
   width: 250px;
   @apply sticky top-0 left-0;
-  margin-right: 150px;
 }
 
 .navbar-menus ul li {
-  @apply mr-8 relative flex items-center;
+  @apply relative flex items-center px-3;
 }
 .navbar-menus ul li img {
   width: 20px;
@@ -132,6 +131,27 @@ export default Vue.extend({
 
 .nuxt-link-exact-active {
   color: var(--primary-color);
+}
+
+.but1 {
+  padding: 10px 12px;
+  background: #fff;
+  color: var(--primary-color);
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  font-size: 14px;
+  border-right: solid 1px #ddd;
+  border: none;
+}
+
+.but2 {
+  padding: 10px 12px;
+  background: var(--primary-color);
+  color: white;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  font-size: 14px;
+  border: none;
 }
 
 @media screen and (max-width: 768px) {
