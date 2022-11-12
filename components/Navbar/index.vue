@@ -1,7 +1,7 @@
 <template>
   <div>
-    <div :class="'navbar w-full p-2 py-5' + navClass">
-      <div class="container flex items-center m-auto">
+    <div :class="'navbar w-full px-12 py-5' + navClass">
+      <div class="flex items-center m-auto">
         <div class="navbar-brand mr-10" @click="isOpen = false">
           <NuxtLink to="/">
             <img class="h-full w-full" src="~/assets/logo.svg" />
@@ -106,8 +106,9 @@ export default Vue.extend({
 }
 
 .navbar-brand {
-  width: 200px;
+  width: 250px;
   @apply sticky top-0 left-0;
+  margin-right: 150px;
 }
 
 .navbar-menus ul li {

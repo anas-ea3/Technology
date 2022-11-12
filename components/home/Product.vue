@@ -20,7 +20,12 @@
       </div>
       <div class="m-auto container">
         <div
-          class="product-overview-list flex flex-wrap items-center justify-center"
+          class="
+            product-overview-list
+            flex flex-wrap
+            items-center
+            justify-center
+          "
         >
           <div
             class="product-overview-list-item about-modules-list-item"
@@ -44,113 +49,6 @@
           alt=""
           class="product-overview-banner-img"
         />
-      </div>
-    </div>
-
-    <div class="container m-auto">
-      <div class="product-features-section">
-        <div class="product-features-section-item">
-          <div class="product-features-section-item-left">
-            <div class="product-features-section-body">
-              <h2>Payroll</h2>
-              <h1>Smart & easy to use payroll</h1>
-              <p>
-                Our smart and intuitive user interface lets you handle your
-                payroll in as much detail as you need. It only takes a few
-                clicks to pay your employees. By using our automation engine,
-                you can make the platform work for you on a monthly basis. It
-                supports multiple custom salary types that can be used in your
-                own custom formulas. Create your own custom payroll export files
-                and payslips using our custom reporting engine and integrate
-                them into the payroll workflow.
-              </p>
-              <nuxt-link to="/product/payroll">
-                Learn More
-                <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
-              /></nuxt-link>
-            </div>
-          </div>
-          <div class="product-features-section-item-right relative">
-            <div class="product-features-section-wrapper">
-              <BackgroundBanner />
-            </div>
-            <img src="~/assets/payroll-screen.png" alt="" />
-          </div>
-        </div>
-        <div class="product-features-section-item">
-          <div class="product-features-section-item-right relative">
-            <div class="product-features-section-wrapper">
-              <BackgroundBanner />
-            </div>
-            <img src="~/assets/meeting-feature-1.png" alt="" />
-          </div>
-          <div class="product-features-section-item-left">
-            <div class="product-features-section-body">
-              <h2>Attendance</h2>
-              <h1>Track your attendance with confidence</h1>
-              <p>
-                Our attendance module provides easy management of employee
-                schedules, absences, and calendars. The schedule can be
-                customized to fit the working patterns of your employees to the
-                extent that you desire. Receive real-time alerts and
-                notifications about attendance and calendar events.
-              </p>
-              <nuxt-link to="/product/attendance">
-                Learn More
-                <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
-              /></nuxt-link>
-            </div>
-          </div>
-        </div>
-        <div class="product-features-section-item">
-          <div class="product-features-section-item-left">
-            <div class="product-features-section-body">
-              <h2>Documents</h2>
-              <h1>Centralized access to employee documents</h1>
-              <p>
-                One place to access employee documents. Listed and unlisted
-                documents are displayed in each employee's document explorer.
-                This document explorer screen allows you to access all types of
-                documents that are uploaded or generated. In addition, it
-                provides insight into missing documents and document expiry
-                notifications when the document status changes.
-              </p>
-              <a href="">
-                Learn More
-                <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
-              /></a>
-            </div>
-          </div>
-          <div class="product-features-section-item-right relative">
-            <div class="product-features-section-wrapper">
-              <BackgroundBanner />
-            </div>
-            <img src="~/assets/icons/doc-screen.png" alt="" />
-          </div>
-        </div>
-        <div class="product-features-section-item">
-          <div class="product-features-section-item-right relative">
-            <img src="~/assets/meeting-feature-7.png" alt="" />
-          </div>
-          <div class="product-features-section-item-left">
-            <div class="product-features-section-body">
-              <h2>Workflows</h2>
-              <h1>Workflows & Automations</h1>
-              <p>
-                Use our powerful workflow and automation engine to automate your
-                daily processes. The platform can be customized through the
-                workflow engine, which allows you to change any default flow to
-                make it your own. Various workflows and automations are
-                available, such as automating document movements and alerting
-                you if a document expires.
-              </p>
-              <a href="">
-                Learn More
-                <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
-              /></a>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
   </div>
@@ -260,57 +158,5 @@ export default Vue.extend({
   width: 50px;
   height: 50px;
   @apply mb-3;
-}
-
-.product-features-section {
-  margin-top: 150px;
-}
-
-.product-features-section-item {
-  @apply flex items-center;
-  margin-top: 100px;
-}
-
-.product-features-section-item-left,
-.product-features-section-item-right {
-  @apply w-1/2;
-}
-
-.product-features-section-item-left {
-  @apply pr-10;
-}
-
-.product-features-section-item h2,
-.product-features-item h2 {
-  color: var(--primary-color);
-  font-weight: 500;
-}
-
-.product-features-section-item h1 {
-  @apply text-4xl pb-5 pt-1;
-  font-weight: 500;
-}
-
-.product-features-section-item p {
-  @apply text-base text-gray-500 leading-7 mb-5;
-}
-
-.product-features-section-item a {
-  @apply underline flex items-center;
-  color: var(--primary-color);
-  font-weight: 500;
-}
-
-.product-features-section-wrapper {
-  position: absolute;
-  transform: scale(1.8);
-  opacity: 1;
-  z-index: -3;
-  left: 100px;
-}
-
-.product-features-section-body {
-  width: 80%;
-  margin: auto;
 }
 </style>

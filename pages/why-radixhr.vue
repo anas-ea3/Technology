@@ -31,7 +31,7 @@
       </div>
     </div>
 
-    <div class="container m-auto">
+    <div class="container m-auto page-section">
       <div class="product-features product-features-section">
         <div class="product-features-item">
           <div class="product-features-item-banner">

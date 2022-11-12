@@ -22,6 +22,10 @@
           />
         </div>
       </div>
+
+      <div class="home-technology-brand-edge">
+        <img src="~/assets/brand-icon-edge-img-right.svg" alt="" />
+      </div>
     </div>
   </div>
 </template>
@@ -30,6 +34,7 @@
 .home-technology {
   background-color: var(--primary-color);
   padding: 0;
+  @apply relative;
 }
 
 .home-technology-right {
@@ -53,5 +58,15 @@
 
 .home-technology p {
   @apply text-base leading-7 mb-5;
+}
+
+.home-technology-brand-edge {
+  @apply absolute bottom-0 right-0 bg-white;
+  width: 100px;
+  height: 100px;
+}
+
+.home-technology-brand-edge img {
+  @apply w-full h-full object-cover;
 }
 </style>

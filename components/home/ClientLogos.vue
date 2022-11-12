@@ -1,6 +1,10 @@
 <template>
-  <div class="home-clients page-section">
+  <div class="home-clients">
     <div class="container m-auto">
+      <h1>
+        Companies Powered with
+        <strong style="color: var(--primary-color)">RadixHR</strong>
+      </h1>
       <div class="home-clients-list">
         <div class="home-clients-list-item" v-for="item in clients" :key="item">
           <img :src="item" alt="" class="w-full h-full" />
@@ -27,7 +31,7 @@ export default Vue.extend({
 
 <style lang="postcss">
 .home-clients {
-  background: #f5f6fa;
+  padding: 20px 0px;
 }
 
 .home-clients-list {
@@ -38,5 +42,15 @@ export default Vue.extend({
   width: 120px;
   height: 120px;
   @apply mr-20;
+}
+
+.home-clients h1 {
+  text-align: center;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 500;
+  color: var(--primary-color);
+  padding: 15px 0px;
+  color: #666;
 }
 </style>

@@ -8,10 +8,10 @@
           data-wow-delay="0.2s"
           data-wow-duration="2s"
         >
-          <h1 class="text-6xl font-semibold">
+          <h1 class="text-5xl font-semibold">
             The one-stop shop for all your organisation needs
           </h1>
-          <p class="py-8 text-gray-500 text-xl">
+          <p class="py-8 text-gray-500 text-lg">
             RadixHR is the modern all in one HR, people, process management
             solution for SMEs. Reduce daily hassle for managing your processes
             and automate them.
@@ -54,13 +54,6 @@ export default Vue.extend({
   left: calc(50vw + 44px);
   width: 1143px;
   height: 900px;
-  background: url(~/assets/22.png) no-repeat top right/cover;
-  -webkit-transform: translate(0, -28.5%);
-  -ms-transform: translate(0, -28.5%);
-  transform: translate(0, -28.5%);
-  background-position: bottom;
-  transition: unset;
-  z-index: -2;
 }
 
 .home-banner-caption h2 {
