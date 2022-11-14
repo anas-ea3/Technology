@@ -184,11 +184,11 @@ export default Vue.extend({
   position: absolute;
   left: 0;
   right: 0;
-  background: #f3f3f3;
   width: 100%;
   height: 416px;
   z-index: -1;
   bottom: 0;
+  @apply bg-gray-100;
 }
 
 .product-features-section-item {

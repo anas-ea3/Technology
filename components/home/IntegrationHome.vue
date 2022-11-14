@@ -1,11 +1,9 @@
 <template>
-  <div class="integrated-with page-section relative">
+  <div class="integrated-with">
     <div class="container mx-auto b1">
       <div class="integrated-with-body">
         <div class="integrated-with-header section-header">
-          <h1>
-            Integrate with<span class="col-pr"> other applications</span>
-          </h1>
+          <h1>Integrate with<span class="col-pr"> other applications</span></h1>
           <p>
             Connecting your organization with day to day apps are important.
             RadixHR provides integrations to most of your day to day apps.

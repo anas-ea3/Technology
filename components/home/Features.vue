@@ -1,6 +1,17 @@
 <template>
   <div class="features">
     <div class="container m-auto">
+      <div class="features-body">
+        <div class="features-body-header section-header">
+          <h1>Other awesome<span class="col-pr"> features</span></h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum
+            alias ullam tempora, amet minima neque autem maiores molestiae,
+            quas, necessitatibus nesciunt ipsam itaque eveniet. Blanditiis
+            tenetur id suscipit quia quas!
+          </p>
+        </div>
+      </div>
       <div class="features-list">
         <div
           class="features-list-item"
@@ -11,7 +22,7 @@
             <font-awesome-icon :icon="['fas', item.icon]" />
           </div>
           <h1 class="my-4">{{ item.text }}</h1>
-          <p class="text-gray-500 leading-6">
+          <p class="text-gray-500 leading-6 p-4 text-center">
             {{ item.description }}
           </p>
         </div>
@@ -81,23 +92,46 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss">
+.features {
+  padding-top: 80px;
+  padding-bottom: 60px;
+}
 .features-list {
-  @apply flex items-start flex-wrap;
+  @apply flex items-start flex-wrap justify-center;
+  margin-top: 60px !important;
 }
 
 .features-list-item {
-  @apply w-1/4 pr-5 mb-10;
+  @apply mr-5 flex flex-col items-center py-3 border border-gray-100 shadow-md rounded-md mb-5;
+  height: 390px;
+  max-width: 22%;
+  width: 22%;
+}
+
+.features-body {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.features-body-header {
+  @apply text-center;
 }
 
 .features-list-icon {
-  @apply rounded-md bg-gray-100 border-gray-300 flex items-center justify-center;
-  width: 45px;
-  height: 45px;
-  background-color: var(--primary-light);
+  @apply rounded-md border-gray-300 flex items-center justify-center;
+  width: 85px;
+  height: 85px;
+  /* background-color: var(--primary-light); */
+}
+
+.features-list-icon svg {
+  width: 50px !important;
+  height: 50px;
 }
 
 .features-list-item h1 {
   font-weight: 500;
+  @apply text-center;
 }
 
 .features-list-icon {

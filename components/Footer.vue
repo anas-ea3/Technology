@@ -1,5 +1,5 @@
 <template>
-  <div class="w-full pt-10">
+  <div class="w-full">
     <div class="footer" aria-labelledby="footer-heading">
       <h2 id="footer-heading" class="sr-only">Footer</h2>
       <div class="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:py-8 lg:px-8">
@@ -99,14 +99,16 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/why-radixhr">Why RadixHR</NuxtLink
+                      to="/why-radixhr"
+                      >Why RadixHR</NuxtLink
                     >
                   </li>
 
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/news">News</NuxtLink
+                      to="/news"
+                      >News</NuxtLink
                     >
                   </li>
                 </ul>
@@ -117,17 +119,18 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/licence">License</NuxtLink
+                      to="/licence"
+                      >License</NuxtLink
                     >
                   </li>
 
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/teams&service">Terms & Service</NuxtLink
+                      to="/teams&service"
+                      >Terms & Service</NuxtLink
                     >
                   </li>
-
                 </ul>
               </div>
             </div>
@@ -148,7 +151,25 @@
                 id="email-address"
                 autocomplete="email"
                 required
-                class="w-full min-w-0 appearance-none rounded-md border border-transparent bg-white py-2 px-4 text-base text-gray-900 placeholder-gray-500 focus:border-white focus:placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800"
+                class="
+                  w-full
+                  min-w-0
+                  appearance-none
+                  rounded-md
+                  border border-transparent
+                  bg-white
+                  py-2
+                  px-4
+                  text-base text-gray-900
+                  placeholder-gray-500
+                  focus:border-white
+                  focus:placeholder-gray-400
+                  focus:outline-none
+                  focus:ring-2
+                  focus:ring-white
+                  focus:ring-offset-2
+                  focus:ring-offset-gray-800
+                "
                 placeholder="Enter your email"
               />
               <div class="mt-3 rounded-md sm:mt-0 sm:ml-3 sm:flex-shrink-0">
