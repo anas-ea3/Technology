@@ -20,8 +20,11 @@
             and automate them.
           </p>
           <div class="flex items-center">
-            <Button>Get Started</Button>
-            <Button type="gray" class="ml-4">Learn More</Button>
+            <Button><NuxtLink to="/contact">Get Started</NuxtLink></Button>
+            <Button type="gray" class="ml-4"><a href="">
+              <NuxtLink to="/why-radixhr">Learn More</NuxtLink>
+              <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
+            /></a></Button>
           </div>
         </div>
       </div>

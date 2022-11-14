@@ -255,7 +255,9 @@
         Schedule a demo to learn more about HR Management.You can always count
         on us for assistance.
       </p>
-      <Button>Schedule Demo</Button>
+      <Button>
+        <NuxtLink to="/contact">Schedule Demo</NuxtLink>
+      </Button>
     </div>
   </div>
 </template>

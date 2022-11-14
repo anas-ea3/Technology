@@ -14,7 +14,7 @@
           <li @click="isOpen = false">
             <NuxtLink to="/why-radixhr">Why RadixHR</NuxtLink>
           </li>
-          <li class="navbar-product-menu cursor-pointer">
+          <li class="navbar-product-menu cursor-pointer" style="z-index: 5">
             <a
               class="flex items-center"
               @mouseover="toggleDropdown"
@@ -26,9 +26,9 @@
             </a>
             <ProductMenus v-if="isOpen" @onClick="toggleDropdown" />
           </li>
-          <li @click="isOpen = false">
+          <!-- <li @click="isOpen = false">
             <NuxtLink to="/pricing">Pricing</NuxtLink>
-          </li>
+          </li> -->
           <li @click="isOpen = false">
             <NuxtLink to="/contact">Contact us</NuxtLink>
           </li>
@@ -38,8 +38,13 @@
       <!-- Right side menu section -->
       <div class="md:block hidden">
         <div class="inline-flex items-stretch shadow-md font-semibold">
-          <button class="but1">+971 528670788</button>
-          <button class="but2">Book A Demo</button>
+          <button class="but1">+971 55 55 23 570</button>
+          <button class="but2">
+            <a href="">
+              <font-awesome-icon class="mr-1" :icon="['fas', 'play']" />
+              <NuxtLink to="/contact">Book A Demo</NuxtLink>
+            </a>
+          </button>
         </div>
       </div>
     </div>

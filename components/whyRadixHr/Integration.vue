@@ -49,16 +49,6 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
-              src="~/assets/icons/search.png"
-              alt=""
-              class="w-full h-full rounded-md p-3"
-            />
-          </div>
-          <h1 class="">Google Workspace</h1>
-        </div>
-        <div class="integrated-with-list-item">
-          <div class="integrated-with-list-item-icon mb-4 shadow-md">
-            <img
               src="~/assets/icons/excel.png"
               alt=""
               class="w-full h-full rounded-md p-3"
@@ -76,17 +66,7 @@
           </div>
           <h1 class="">Air Table</h1>
         </div>
-        <div class="integrated-with-list-item">
-          <div class="integrated-with-list-item-icon mb-4 shadow-md">
-            <img
-              src="~/assets/svg/airtable-icon.svg"
-              alt=""
-              class="w-full h-full rounded-md p-3"
-            />
-          </div>
-          <h1 class="">Air Table</h1>
-        </div>
-        <div class="integrated-with-list-item">
+        <!-- <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
               src="~/assets/icons/sap.png"
@@ -95,7 +75,7 @@
             />
           </div>
           <h1 class="">SAP</h1>
-        </div>
+        </div> -->
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
@@ -125,6 +105,16 @@
             />
           </div>
           <h1 class="">SendGrid</h1>
+        </div>
+        <div class="integrated-with-list-item">
+          <div class="integrated-with-list-item-icon mt-6 shadow-md">
+            <img
+              src="~/assets/icons/search.png"
+              alt=""
+              class="w-full h-full rounded-md p-3"
+            />
+          </div>
+          <h1 class="mt-4">Google Workspace</h1>
         </div>
       </div>
     </div>

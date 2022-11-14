@@ -58,12 +58,10 @@
                   </select>
                   <textarea text="text" placeholder="Your Message"></textarea>
                   <p class="py-3 text-gray-500 leading-6">
-                    By submitting this form I confirm that I have read the
-                    privacy policy and agree with the processing of my personal
-                    data for the above mentioned purposes. The consent can be
-                    revoked any time.
+                    
                   </p>
-                  <Button>Send Request</Button>
+                  <Button><font-awesome-icon class="mr-2" :icon="['fas', 'envelope']" />Send Request</Button>
+            
                 </form>
               </div>
             </div>

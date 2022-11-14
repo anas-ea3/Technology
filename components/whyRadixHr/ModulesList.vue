@@ -64,7 +64,7 @@
               class="w-full h-full"
             />
           </div>
-          <h2>Reports & Analysis</h2>
+          <h2>Reports & Analytics</h2>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">

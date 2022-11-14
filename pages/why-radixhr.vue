@@ -15,7 +15,7 @@
             processes in an efficient and effective way, no matter where they
             work.
           </p>
-          <Button>Get Started</Button>
+          <Button><NuxtLink to="/contact">Get Started</NuxtLink></Button>
         </div>
       </div>
     </div>
@@ -27,7 +27,7 @@
           Prices start at just 5 AED / Employee / Month
         </h5>
         <h1>Get your team working with RadixHR.</h1>
-        <Button type="gray">Get Started</Button>
+        <Button type="gray"><NuxtLink to="/contact">Get Started</NuxtLink></Button>
       </div>
     </div>
 
@@ -53,14 +53,12 @@
               <br />
               <br />
               During the implementation phase, you will be able to create your
-              own process and workflows customized for your organization. During
-              the implementation phase, you will be able to create your own
-              process and workflows customized for your organization.
+              own process and workflows customized for your organization
             </p>
             <ul>
               <li>
                 <div class="feature-icon"></div>
-                Dedicated contact person
+                Dedicated account manager
               </li>
 
               <li>
@@ -209,7 +207,7 @@
           success manager for expert guidance, data-migration, tips, training,
           and more. Find out more about the right plans for your business
         </p>
-        <Button type="gray">Get Started</Button>
+        <Button type="gray"><NuxtLink to="/contact">Get Started</NuxtLink></Button>
       </div>
     </div> -->
   </div>
