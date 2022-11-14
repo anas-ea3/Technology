@@ -104,7 +104,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/partner-withus"
+                      to="/"
                       >Partner Withus</NuxtLink
                     >
                   </li>
@@ -112,14 +112,14 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/help-center"
+                      to="/"
                       >Help Center</NuxtLink
                     >
                   </li>
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/talk-to-support"
+                      to="/"
                       >Talk to Support</NuxtLink
                     >
                   </li>
@@ -133,7 +133,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/about"
+                      to="/"
                       >About</NuxtLink
                     >
                   </li>
@@ -149,7 +149,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/news"
+                      to="/"
                       >News</NuxtLink
                     >
                   </li>
@@ -161,7 +161,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/licence"
+                      to="/"
                       >License</NuxtLink
                     >
                   </li>
@@ -169,7 +169,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/teams&service"
+                      to="/"
                       >Terms & Service</NuxtLink
                     >
                   </li>
@@ -188,7 +188,7 @@
           >Privacy Policy</NuxtLink
         >
         &
-        <NuxtLink class="cursor-pointer hover:underline" to="/terms"
+        <NuxtLink class="cursor-pointer hover:underline" to="/"
           >Terms & Conditions</NuxtLink
         >
         for more

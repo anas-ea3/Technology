@@ -75,4 +75,10 @@ export default {
   build: {
     vendor: ['aframe'],
   },
+
+  // Build directory file
+  buildDir: 'dist',
+
+  // Static site
+  target: 'static',
 }
