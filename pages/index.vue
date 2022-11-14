@@ -10,7 +10,7 @@
       <h1>Get your team working with RadixHR</h1>
       <Button>Get Started</Button>
     </div> -->
-    <ClientLogos />
+    <!-- <ClientLogos /> -->
   </div>
 </template>
 

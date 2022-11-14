@@ -12,21 +12,29 @@
           </p>
         </div>
       </div>
-      <div class="features-list">
-        <div
-          class="features-list-item"
+
+      <ul
+        role="list"
+        class="features-list grid mx-5 grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4"
+      >
+        <li
+          class="flex flex-col rounded-lg bg-white text-center border border-gray-100 shadow-md rounded-md"
           v-for="(item, index) in features"
           :key="index"
         >
-          <div class="features-list-icon">
+          <div class="features-list-icon mx-auto">
             <font-awesome-icon :icon="['fas', item.icon]" />
           </div>
-          <h1 class="my-4">{{ item.text }}</h1>
+          <h3 class="my-3 text-sm font-medium text-gray-900">
+            {{ item.text }}
+          </h3>
           <p class="text-gray-500 leading-6 p-4 text-center">
             {{ item.description }}
           </p>
-        </div>
-      </div>
+        </li>
+
+        <!-- More people... -->
+      </ul>
     </div>
   </div>
 </template>
@@ -97,7 +105,6 @@ export default Vue.extend({
   padding-bottom: 60px;
 }
 .features-list {
-  @apply flex items-start flex-wrap justify-center;
   margin-top: 60px !important;
 }
 

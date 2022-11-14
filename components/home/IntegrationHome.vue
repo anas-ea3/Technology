@@ -1,5 +1,5 @@
 <template>
-  <div class="integrated-with">
+  <div class="integrated-with relative">
     <div class="container mx-auto b1">
       <div class="integrated-with-body">
         <div class="integrated-with-header section-header">
@@ -90,7 +90,7 @@
   max-height: unset;
   -o-object-fit: cover;
   object-fit: cover;
-  z-index: 0;
+  z-index: 3;
 }
 
 .col-pr {
