@@ -104,7 +104,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/#"
                       >Partner Withus</NuxtLink
                     >
                   </li>
@@ -112,14 +112,14 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/#"
                       >Help Center</NuxtLink
                     >
                   </li>
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/#"
                       >Talk to Support</NuxtLink
                     >
                   </li>
@@ -133,7 +133,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/#"
                       >About</NuxtLink
                     >
                   </li>
@@ -149,7 +149,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/#"
                       >News</NuxtLink
                     >
                   </li>
@@ -161,7 +161,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/#"
                       >License</NuxtLink
                     >
                   </li>
@@ -169,7 +169,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/#"
                       >Terms & Service</NuxtLink
                     >
                   </li>
@@ -184,11 +184,11 @@
       <p class="text-base text-white xl:text-center">
         <span class="">&copy; {{ currentYear }} RadixHR</span>. All rights
         reserved. Read our
-        <NuxtLink class="cursor-pointer hover:underline" to="/pricing"
+        <NuxtLink class="cursor-pointer underline" to="/pricing"
           >Privacy Policy</NuxtLink
         >
         &
-        <NuxtLink class="cursor-pointer hover:underline" to="/"
+        <NuxtLink class="cursor-pointer underline" to="/#"
           >Terms & Conditions</NuxtLink
         >
         for more
