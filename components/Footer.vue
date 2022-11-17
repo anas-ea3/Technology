@@ -104,22 +104,14 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/partners"
                       >Partner Withus</NuxtLink
                     >
                   </li>
-
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
-                      >Help Center</NuxtLink
-                    >
-                  </li>
-                  <li>
-                    <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/support"
                       >Talk to Support</NuxtLink
                     >
                   </li>
@@ -133,7 +125,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/about"
                       >About</NuxtLink
                     >
                   </li>
@@ -149,7 +141,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/news"
                       >News</NuxtLink
                     >
                   </li>
@@ -161,7 +153,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/license"
                       >License</NuxtLink
                     >
                   </li>
@@ -169,7 +161,7 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/"
+                      to="/terms"
                       >Terms & Service</NuxtLink
                     >
                   </li>
@@ -184,11 +176,11 @@
       <p class="text-base text-white xl:text-center">
         <span class="">&copy; {{ currentYear }} RadixHR</span>. All rights
         reserved. Read our
-        <NuxtLink class="cursor-pointer hover:underline" to="/pricing"
+        <NuxtLink class="cursor-pointer hover:underline" to="/policy"
           >Privacy Policy</NuxtLink
         >
         &
-        <NuxtLink class="cursor-pointer hover:underline" to="/"
+        <NuxtLink class="cursor-pointer hover:underline" to="/terms"
           >Terms & Conditions</NuxtLink
         >
         for more
@@ -220,6 +212,15 @@ export default Vue.extend({
 .footer h4 {
   font-size: 20px;
   margin-bottom: 10px;
+}
+
+.nuxt-link-exact-active {
+  padding: 5px 6px;
+  background: #fff;
+  color: var(--primary-color);
+  border-radius: 6px;
+  font-size: 14px;
+  border: none;
 }
 
 .about-modules-list {

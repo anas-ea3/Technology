@@ -2,7 +2,7 @@
   <div class="about-modules page-section relative">
     <div class="container m-auto">
       <div class="about-modules-container-body section-header">
-        <h1>All your organisation needs under single platform</h1>
+        <h1>All your organisation needs under one platform</h1>
         <p>
           Regardless of the size of your organization, RadixHR offers an
           all-in-one platform that manages all of your organisation's people,

@@ -10,7 +10,7 @@
               We make managing employee information easier than ever before. No
               matter if it’s standard categories like payment information,
               personal details, or any custom data fields, you can store as much
-              as information that you want.
+              information as you want.
             </p>
 
             <!-- <Button>Know More</Button> -->
@@ -40,11 +40,11 @@
           <div class="product-features-item-body">
             <h1 class="">All data in one place</h1>
             <p class="mb-10">
-              RadixHR manages your entire employee profile all in one place
-              including documents, payroll information, attendance records and
-              third party integrations. You will be able to manage or update the
-              employee data easily because you will have excellent visibility
-              into employee data.
+              RadixHR manages your employee profile, including documents,
+              payroll information, attendance records, and third-party
+              integrations, all in one place. You will be able to manage or
+              update employee data easily because you will have excellent
+              visibility into employee data.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -204,9 +204,6 @@
       <div class="container m-auto">
         <div class="text-center section-header product-section-header">
           <h1>More Features</h1>
-          <p class="mb-11" style="color: white">
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
-          </p>
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
@@ -260,7 +257,12 @@
         always count on us for assistance.
       </p>
       <Button>
-        <NuxtLink to="/contact"><font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />Schedule Demo</NuxtLink>
+        <NuxtLink to="/contact"
+          ><font-awesome-icon
+            class="mr-2"
+            :icon="['fas', 'circle-play']"
+          />Schedule Demo</NuxtLink
+        >
       </Button>
     </div>
   </div>
@@ -313,5 +315,9 @@ export default Vue.extend({
 
 .product-banner-content p {
   @apply text-base text-gray-500 leading-7;
+}
+.product-more-feature-list-item {
+  padding: 10px 5px;
+  margin-top: 35px;
 }
 </style>

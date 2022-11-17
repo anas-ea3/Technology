@@ -40,13 +40,12 @@
           <div class="product-features-item-body">
             <h1 class="">Easy & accurate</h1>
             <p class="mb-10">
-              RadixHR leave management system is simple and intuitive by
-              design.With just a few clicks, employees can request for vacation
-              or time-off from the portal or mobile application.Managers then
-              sees the conflicts and employee schedules to approve the requests
-              even more quickly. Each action is notified to the employee and
-              management that can even be customized to meet your company ‘s
-              requirements
+              The RadixHR leave management system is simple and easy to use.
+              With just a few clicks, employees can request vacation or time-off
+              from the portal or mobile application. Managers can then see the
+              conflicts and employee schedules to approve the requests even more
+              quickly. Each action is notified to the employee and management
+              that can even be customized to meet your company ‘s requirements
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -81,8 +80,8 @@
               RadixHR’s flexibility allows you to set your own leave policies
               according to the needs of your organization or group of people. It
               is possible to set the leave policy for allocation or accrual on
-              our UI. The time for accrual can also be customized.Calculation of
-              leave balances is automatic based on the leave policy.
+              our UI. The time for accrual can also be customized.Calculations
+              of leave balances are automatic, based on the leave policy.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -132,7 +131,7 @@
               customized to reflect your organization structure. Employees and
               approvers will be notified of each step in the approval process.
               Our flow engine makes it easy to customize the notification or
-              approval process action, and we support more than 100 external
+              approval process action, and we support 100 + external
               integrations.
             </p>
             <div class="product-features-item-body-icons">
@@ -165,9 +164,9 @@
           <div class="product-features-item-body mr-8">
             <h1 class="text-3xl mb-10">Supporting documents</h1>
             <p class="mb-10">
-              Uploading supporting documents for leave is possible from the
-              leave request screen. The leave policy can be customized so that
-              the document and request for leave are enabled or disabled.
+              You can upload supporting documents for leave from the leave
+              request screen. The leave policy can be customized to enable or
+              disable the document and request for leave.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -206,9 +205,6 @@
       <div class="container m-auto">
         <div class="text-center section-header product-section-header">
           <h1>More Features</h1>
-          <p class="mb-11" style="color: white">
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
-          </p>
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
@@ -246,7 +242,12 @@
         on us for assistance.
       </p>
       <Button>
-        <NuxtLink to="/contact"><font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />Schedule Demo</NuxtLink>
+        <NuxtLink to="/contact"
+          ><font-awesome-icon
+            class="mr-2"
+            :icon="['fas', 'circle-play']"
+          />Schedule Demo</NuxtLink
+        >
       </Button>
     </div>
   </div>
@@ -299,5 +300,9 @@ export default Vue.extend({
 
 .product-banner-content p {
   @apply text-base text-gray-500 leading-7;
+}
+.product-more-feature-list-item {
+  padding: 10px 5px;
+  margin-top: 35px;
 }
 </style>

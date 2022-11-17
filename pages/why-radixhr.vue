@@ -5,7 +5,7 @@
         <div class="about-container-body section-header">
           <h2>The RadixHR Platform</h2>
           <h1>
-            All-in-one platform for managing your people, process, payroll,
+            An all-in-one platform for managing your people, process, payroll,
             documents, and more.
           </h1>
           <p class="mb-5">
@@ -13,9 +13,14 @@
             business success. RadixHR provides all the tools you need to support
             your workforce in managing all your organisation's data and
             processes in an efficient and effective way, no matter where they
-            work.
+            are located.
           </p>
-          <Button><NuxtLink to="/contact">Get Started</NuxtLink></Button>
+          <Button
+            ><NuxtLink to="/contact"
+              ><font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />
+              Get Started</NuxtLink
+            ></Button
+          >
         </div>
       </div>
     </div>
@@ -23,11 +28,16 @@
 
     <div class="about-pricing text-center">
       <div class="section-header">
-        <h5 style="color: white" class="mb-2 font-medium">
+        <!-- <h5 style="color: white" class="mb-2 font-medium">
           Prices start at just 5 AED / Employee / Month
-        </h5>
+        </h5> -->
         <h1>Get your team working with RadixHR.</h1>
-        <Button type="gray"><NuxtLink to="/contact">Get Started</NuxtLink></Button>
+        <Button type="gray"
+          ><NuxtLink to="/contact">
+            <font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />
+            Get Started</NuxtLink
+          ></Button
+        >
       </div>
     </div>
 
@@ -45,11 +55,10 @@
             <h1 class="text-3xl mb-10">Fast & Effortless Implementation</h1>
             <p>
               With RadixHR, you can set up your organization instantly and have
-              access to it immediately. We will support you all through the
+              access to it immediately. We will support you throughout the
               implementation process, and you can import your data to the
               platform using our pre-built tools for onboarding. Managing access
-              rights and setting up your users is a simple process, so you can
-              start using the platform quickly.
+              rights and setting up your users.
               <br />
               <br />
               During the implementation phase, you will be able to create your
@@ -58,7 +67,7 @@
             <ul>
               <li>
                 <div class="feature-icon"></div>
-                Dedicated account manager
+                Dedicated support team
               </li>
 
               <li>
@@ -93,10 +102,10 @@
               structure you want.
               <br />
               <br />
-              Several customized data workflows can be created to transform your
-              data however you wish. You can save and run these workflows at any
-              time to export/import your data. The export format can be excel,
-              csv, or even to an external database
+              You can create several customized data workflows to transform your
+              data however you wish. You can save these workflows and run them
+              at any time to export/import your data. The export format can be
+              excel, csv, or even to an external database.
             </p>
             <ul>
               <li>

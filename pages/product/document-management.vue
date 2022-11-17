@@ -38,14 +38,14 @@
           </div>
 
           <div class="product-features-item-body">
-            <h1 class="">document management</h1>
+            <h1 class="">Document management</h1>
             <p class="mb-10">
               Stop spending hours searching for the right document or managing
-              one by one! You can now manage everything from a single dashboard.
-              You may organise your documents in different folders, and
-              practically any sort of document or file can be used. Document and
-              folder level permissions can be set to make sure that only those
-              users are able to access your data.
+              them one by one! You can now manage everything from a single
+              dashboard. You may organise your documents in different folders,
+              and practically any sort of document or file can be used. Document
+              and folder level permissions can be set to ensure that only
+              authorized users can access your data.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -128,7 +128,7 @@
           <div class="product-features-item-body">
             <h1>Shared documents</h1>
             <p class="mb-10">
-              Give your team the ability to to share documents with our document
+              Give your team the ability to share documents with our document
               sharing feature. You can share both documents and folders
               unlimited times and make it accessible to all your team members.
             </p>
@@ -164,12 +164,12 @@
               Document types and custom data fields
             </h1>
             <p class="mb-10">
-              In addition to folders, document types are another way for you to
-              organize your documents. RadixHR provides custom document types
-              that you can set up on the admin panel. As each document attribute
-              differs, the associated data may change based on the document
-              type. We provide a custom form designer that can be customized to
-              add as many dynamic fields as needed for each document type.
+              In addition to folders, document types are another way to organize
+              your documents. RadixHR provides custom document types that you
+              can set up on the admin panel. As each document attribute differs,
+              the associated data may change based on the document type. We
+              provide a custom form designer that can be used to add as many
+              dynamic fields as needed for each document type.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -208,9 +208,6 @@
       <div class="container m-auto">
         <div class="text-center section-header product-section-header">
           <h1>More Features</h1>
-          <p class="mb-11" style="color: white">
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
-          </p>
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
@@ -264,7 +261,12 @@
         can always count on us for assistance.
       </p>
       <Button>
-        <NuxtLink to="/contact"><font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />Schedule Demo</NuxtLink>
+        <NuxtLink to="/contact"
+          ><font-awesome-icon
+            class="mr-2"
+            :icon="['fas', 'circle-play']"
+          />Schedule Demo</NuxtLink
+        >
       </Button>
     </div>
   </div>
@@ -317,5 +319,9 @@ export default Vue.extend({
 
 .product-banner-content p {
   @apply text-base text-gray-500 leading-7;
+}
+.product-more-feature-list-item {
+  padding: 10px 5px;
+  margin-top: 35px;
 }
 </style>

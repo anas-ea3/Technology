@@ -5,12 +5,11 @@
         <div class="integrated-with-header section-header">
           <h1>Integration With Other Applications</h1>
           <p>
-            Connecting your organization with day to day apps are important.
-            RadixHR provides integrations to most of your day to day apps.
-            Without our internal process management system you can customize the
-            integration and can re-design the way RadixHR is talking to the
-            external systems. The number of integrations are keep growing day by
-            day
+            It is important for your organization to be connected with everyday
+            apps. RadixHR provides integrations for most of your everyday apps.
+            Without our internal process management system, you can customize
+            the integration and redesign the way RadixHR talks to external
+            systems. The number of integrations are keep growing day by day.
           </p>
         </div>
       </div>

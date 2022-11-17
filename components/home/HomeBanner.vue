@@ -15,38 +15,49 @@
             organisation needs
           </h1>
           <p class="py-8 text-gray-500 text-lg">
-            RadixHR is the modern all in one HR, people, process management
-            solution for SMEs. Reduce daily hassle for managing your processes
-            and automate them.
+            RadixHR is a modern, all-in-one HR and people management solution
+            for SMEs. It reduces the daily hassle of managing your processes and
+            automates them.
           </p>
           <div class="flex items-center">
-            <Button><NuxtLink to="/contact">Get Started</NuxtLink></Button>
-            <Button type="gray" class="ml-4"><a href="">
+            <Button
+              ><NuxtLink to="/contact">
+                <font-awesome-icon
+                  class="mr-2"
+                  :icon="['fas', 'circle-play']"
+                />Get Started</NuxtLink
+              ></Button
+            >
+            <!-- <Button type="gray" class="ml-4">
               <NuxtLink to="/why-radixhr">Learn More</NuxtLink>
               <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
-            /></a></Button>
+            /></Button> -->
           </div>
         </div>
       </div>
       <div class="home-banner-img w-1/2 flex mt-14 relative">
-        <img src="~/assets/images/about_s5_1_1.png" alt="" class="sm-circle" />
+        <img src="~/assets/head_shape_t.png" alt="" class="sm-circle" />
         <img
           src="~/assets/home-banner-screenshot1.png"
           alt="app-screenshot"
           class="banner"
           style="width: 800px; max-width: 800px"
         />
-        <img src="~/assets/images/about_s5_1_5.png" alt="" class="lg-circle hidden" />
+        <img
+          src="~/assets/images/about_s5_1_5.png"
+          alt=""
+          class="lg-circle hidden"
+        />
       </div>
     </div>
     <img
-      src="~/assets/images/head_shape_r.png"
+      src="~/assets/head_shape_r.png"
       alt=""
       class="head-shape-r wow animated"
       style="visibility: visible"
     />
     <img
-      src="~/assets/images/head_shape_l.png"
+      src="~/assets/head_shape_l.png"
       alt=""
       class="head-shape-l wow animated"
       style="visibility: visible"

@@ -124,9 +124,9 @@
             <h1>Connect with your key applications</h1>
             <p class="mb-10">
               RadixHR can be integrated with other applications in your
-              organization.Using RadixHR, you can create workflows that trigger
-              your external applications to support your operations. More than
-              100 applications can be integrated with RadixHR
+              organization to create workflows that trigger your external
+              applications to support your operations. 100 +
+              applications can be integrated with RadixHR.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -158,10 +158,10 @@
           <div class="product-features-item-body mr-8">
             <h1 class="text-3xl mb-10">Approval chains</h1>
             <p class="mb-10">
-              Design your own approval flows for the employee requests and
-              documents. It lets you design the flow diagrams with our intuitive
-              user interface and then connect to our flow engine to do some
-              additional work on approvals.
+              Design your own approval flows for employee requests and
+              documents. You can design flow diagrams with our intuitive user
+              interface and then connect to our flow engine to do additional
+              work on approvals.
             </p>
             <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -200,9 +200,6 @@
       <div class="container m-auto">
         <div class="text-center section-header product-section-header">
           <h1>More Features</h1>
-          <p class="mb-11" style="color: white">
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
-          </p>
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
@@ -213,7 +210,6 @@
             <img src="~/assets/icons/salary-breakdowns.png" alt="" />
             <p>Workflow Chains</p>
           </div>
-          
         </div>
       </div>
     </div>
@@ -225,7 +221,12 @@
         for assistance.
       </p>
       <Button>
-        <NuxtLink to="/contact"><font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />Schedule Demo</NuxtLink>
+        <NuxtLink to="/contact"
+          ><font-awesome-icon
+            class="mr-2"
+            :icon="['fas', 'circle-play']"
+          />Schedule Demo</NuxtLink
+        >
       </Button>
     </div>
   </div>
@@ -278,5 +279,9 @@ export default Vue.extend({
 
 .product-banner-content p {
   @apply text-base text-gray-500 leading-7;
+}
+.product-more-feature-list-item {
+  padding: 10px 5px;
+  margin-top: 35px;
 }
 </style>

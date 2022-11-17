@@ -9,7 +9,7 @@
           <div class="product-features-section-body">
             <div class="section-body-header">
               <h2>Attendance</h2>
-              <h1>Track your attendance with confidence</h1>
+              <h1>Track your attendance with ease</h1>
             </div>
             <p>
               Our attendance module provides easy management of employee
@@ -61,7 +61,7 @@
 
         <div class="product-features-section-item-right relative">
           <div class="product-features-section-item-right-space" />
-          <img src="~/assets/meeting-feature-1.png" alt="" />
+          <img src="~/assets/payroll-screen.png" alt="" />
         </div>
       </div>
 
@@ -93,7 +93,7 @@
 
         <div class="product-features-section-item-right relative">
           <div class="product-features-section-item-right-space" />
-          <img src="~/assets/meeting-feature-1.png" alt="" />
+          <img src="~/assets/document-screen.png" alt="" />
         </div>
       </div>
 
@@ -125,7 +125,7 @@
 
         <div class="product-features-section-item-right relative">
           <div class="product-features-section-item-right-space" />
-          <img src="~/assets/meeting-feature-1.png" alt="" />
+          <img src="~/assets/integration.png" alt="" />
         </div>
       </div>
 
@@ -203,8 +203,10 @@ export default Vue.extend({
 
 .product-features-section-item-right img {
   position: relative;
-  top: 80px;
-  left: 90px;
+  height: 460px;
+  width: 720px;
+  top: 100px;
+  left: 100px;
 }
 
 .product-features-section-item-right::before {

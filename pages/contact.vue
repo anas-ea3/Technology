@@ -57,11 +57,13 @@
                     <option value="Others">Others</option>
                   </select>
                   <textarea text="text" placeholder="Your Message"></textarea>
-                  <p class="py-3 text-gray-500 leading-6">
-                    
-                  </p>
-                  <Button><font-awesome-icon class="mr-2" :icon="['fas', 'envelope']" />Send Request</Button>
-            
+                  <p class="py-3 text-gray-500 leading-6"></p>
+                  <Button
+                    ><font-awesome-icon
+                      class="mr-2"
+                      :icon="['fas', 'envelope']"
+                    />Send Request</Button
+                  >
                 </form>
               </div>
             </div>

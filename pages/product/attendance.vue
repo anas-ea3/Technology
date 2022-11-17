@@ -7,10 +7,9 @@
             <h2>Attendance</h2>
             <h1 class="pb-7 pt-0">Time & Attendance</h1>
             <p class="pb-7 leading-7">
-              The attendance tracking is seamlessly integrated with attendance
-              devices and mobile apps. You can manage your attendance data and
-              attendance exceptions easily, and your payroll can be integrated
-              if needed.
+              The attendance tracking is integrated with attendance devices and
+              mobile apps. You can manage your attendance data and attendance
+              exceptions easily, and your payroll can be integrated if needed.
             </p>
 
             <!-- <Button>Know More</Button> -->
@@ -104,7 +103,10 @@
               </div>
               <div class="about-modules-list-item">
                 <div class="about-modules-list-item-icon">
-                  <img src="~/assets/icons/integration-time-system.png" alt="" />
+                  <img
+                    src="~/assets/icons/integration-time-system.png"
+                    alt=""
+                  />
                 </div>
                 <p>Integration with Time Off Systems</p>
               </div>
@@ -219,9 +221,6 @@
       <div class="container m-auto">
         <div class="text-center section-header product-section-header">
           <h1>More Features</h1>
-          <p class="mb-11" style="color: white">
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
-          </p>
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
@@ -230,7 +229,7 @@
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/request.png" alt="" />
-            <p>Attendance Request</p>
+            <p>Exceptions Request</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/attendance-feature.png" alt="" />
@@ -241,12 +240,8 @@
             <p>Overtime Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/day-off.png" alt="" />
-            <p>Weekly Off</p>
-          </div>
-          <div class="product-more-feature-list-item">
             <img src="~/assets/icons/holidays.png" alt="" />
-            <p>Holiday Management</p>
+            <p>Weekly Off & Holiday</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/payment-method.png" alt="" />
@@ -324,6 +319,7 @@ export default Vue.extend({
 }
 .product-more-feature-list-item {
   padding: 10px 5px;
+  margin-top: 35px;
 }
 .about-modules-list {
   @apply flex items-center flex-wrap justify-center;
