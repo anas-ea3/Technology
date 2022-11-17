@@ -84,7 +84,7 @@
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
-            <img src="~/assets/icons/agile.png" alt="" class="w-full h-full" />
+            <img src="~/assets/icons/computer.png" alt="" class="w-full h-full" />
           </div>
           <h2>Custom Form & Extension</h2>
         </div>

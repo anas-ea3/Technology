@@ -38,7 +38,7 @@
           </div>
 
           <div class="product-features-item-body">
-            <h1 class="">Folder & document management</h1>
+            <h1 class="">document management</h1>
             <p class="mb-10">
               Stop spending hours searching for the right document or managing
               one by one! You can now manage everything from a single dashboard.
