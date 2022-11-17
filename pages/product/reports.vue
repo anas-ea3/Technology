@@ -14,7 +14,7 @@
               without a lot of effort.
             </p>
 
-            <Button>Know More</Button>
+            <!-- <Button>Know More</Button> -->
           </div>
         </div>
         <div class="md:w-1/2 w-full hidden md:block">
@@ -238,7 +238,7 @@
         for assistance.
       </p>
       <Button>
-        <NuxtLink to="/contact">Schedule Demo</NuxtLink>
+        <NuxtLink to="/contact"><font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />Schedule Demo</NuxtLink>
       </Button>
     </div>
   </div>

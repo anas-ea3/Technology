@@ -9,7 +9,7 @@
             the answer to your question, please contact us. We are here to help
             you at any time.
           </p>
-          <ButtonVue>Contact us</ButtonVue>
+          <ButtonVue><NuxtLink to="/contact"><font-awesome-icon class="mr-2" :icon="['fas', 'envelope']" />Contact us</NuxtLink></ButtonVue>
         </div>
         <div class="pricing-header-banner">
           <img src="~/assets/icons/Consulting-rafiki.png" alt="" />

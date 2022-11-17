@@ -256,7 +256,7 @@
         on us for assistance.
       </p>
       <Button>
-        <NuxtLink to="/contact">Schedule Demo</NuxtLink>
+        <NuxtLink to="/contact"><font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />Schedule Demo</NuxtLink>
       </Button>
     </div>
   </div>
