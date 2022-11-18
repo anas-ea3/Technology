@@ -122,8 +122,6 @@
 
 <style lang="postcss">
 .integrated-with {
-  padding-top: 80px;
-  padding-bottom: 60px;
   @apply bg-gray-100;
 }
 

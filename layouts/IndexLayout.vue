@@ -1,7 +1,7 @@
 <template>
   <div class="app-page">
     <Navbar />
-    <div class="app-body mt-20">
+    <div class="app-body">
       <Nuxt />
     </div>
     <Footer />

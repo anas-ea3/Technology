@@ -17,7 +17,8 @@ body {
 
 .page-section {
   margin-top: 2rem !important;
-  margin-bottom:2rem !important;
+  margin-bottom: 2rem !important;
+  padding: 60px 0px;
 }
 
 /* Layout */
@@ -61,7 +62,9 @@ textarea {
 }
 
 .product-features-item {
-  @apply flex items-center mb-20;
+  @apply flex items-center;
+  margin-bottom: 2rem;
+  padding-bottom: 60px;
 }
 
 .product-features-item-banner {
@@ -75,6 +78,7 @@ textarea {
 .product-features-item-img {
   width: 550px;
   height: 550px;
+  margin: auto;
 }
 
 .product-features-item-body {

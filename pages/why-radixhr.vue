@@ -90,7 +90,10 @@
           </div>
         </div>
 
-        <div class="product-features-item">
+        <div
+          class="product-features-item product-features-item-data-import"
+          style="padding-bottom: 0px; margin-bottom: 0px"
+        >
           <div class="product-features-item-body">
             <h2>Perfomance</h2>
             <h1 class="text-3xl mb-10">Seamless Data Import & Export</h1>
@@ -160,7 +163,7 @@
         class="product-features product-features-section"
         style="margin-top: 0px"
       >
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-security">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/secure-data.png" alt="" />
@@ -256,8 +259,8 @@ export default Vue.extend({
 }
 
 .about-pricing {
-  padding-top: 70px;
-  padding-bottom: 70px;
+  padding-top: 50px;
+  padding-bottom: 50px;
   background-color: var(--primary-color);
   color: white;
 }

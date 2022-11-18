@@ -1,5 +1,5 @@
 <template>
-  <nav :class="'navbar py-5 container mx-auto' + navClass">
+  <nav :class="'navbar px-5 xl:px-0 py-5 container mx-auto' + navClass">
     <div class="flex justify-between items-center m-auto">
       <div class="navbar-brand mr-5" @click="isOpen = false">
         <NuxtLink to="/">
@@ -35,17 +35,22 @@
         </ul>
       </div>
 
+      <div class="flex-1 md:hidden"></div>
+
+      <button class="but3 flex items-center mr-3 md:hidden shadow-md">
+        <font-awesome-icon :icon="['fas', 'bars']" />
+      </button>
+
       <!-- Right side menu section -->
-      <div class="md:block hidden">
-        <div class="inline-flex items-stretch shadow-md font-semibold">
-          <button class="but1"><font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />+971 55 55 23 570</button>
-          <button class="but2">
-            <a href="">
-              <font-awesome-icon class="mr-1" :icon="['fas', 'circle-play']" />
-              <NuxtLink to="/contact">Book A Demo</NuxtLink>
-            </a>
-          </button>
-        </div>
+      <div class="inline-flex items-stretch shadow-md font-semibold">
+        <button class="but1 flex items-center">
+          <font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />
+          <span class="lg:flex hidden"> +971 55 55 23 570 </span>
+        </button>
+        <button class="but2 flex items-center">
+          <font-awesome-icon class="mr-1" :icon="['fas', 'circle-play']" />
+          <NuxtLink to="/contact" class="lg:flex hidden">Book A Demo</NuxtLink>
+        </button>
       </div>
     </div>
   </nav>
@@ -118,6 +123,7 @@ export default Vue.extend({
 .navbar-menus ul li {
   @apply relative flex items-center px-3;
 }
+
 .navbar-menus ul li img {
   width: 20px;
   height: 20px;
@@ -159,18 +165,37 @@ export default Vue.extend({
   border: none;
 }
 
+.but3 {
+  padding: 10px 12px;
+  background: var(--primary-color);
+  color: white;
+  border-radius: 4px;
+  font-size: 14px;
+  border: none;
+}
+
 @media screen and (max-width: 768px) {
+  .navbar-brand {
+    width: 200px;
+  }
+
   .about-data {
     background-size: contain !important;
-    height: 650px !important;
+    height: 600px !important;
   }
 
   .about-modules-list-item {
-    margin-right: 10px;
+    margin-right: 10px !important;
+    margin-bottom: 10px !important;
   }
 
   .product-features-item {
     flex-direction: column;
+    margin-bottom: 0rem;
+  }
+
+  .product-features-item-data-import {
+    flex-direction: column-reverse !important;
   }
 
   .product-features-item-body,
@@ -178,10 +203,7 @@ export default Vue.extend({
   .product-features-section ul li,
   .product-banner-body {
     width: 100% !important;
-  }
-
-  .product-features-section {
-    margin-top: 50px;
+    margin-right: 0px;
   }
 
   .product-features-item-img {
@@ -196,17 +218,17 @@ export default Vue.extend({
   }
 
   .about-container-body {
-    padding-top: 60px !important;
-    padding-bottom: 60px !important;
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
     padding-left: 20px;
     padding-right: 20px;
   }
 
-  .page-section,
-  .product-features-section,
-  .product-features-item {
-    padding-left: 20px;
-    padding-right: 20px;
+  .page-section {
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 30px !important;
+    padding-bottom: 30px !important;
   }
 
   .product-banner {
@@ -233,6 +255,23 @@ export default Vue.extend({
 
   .product-features-item-body-icons-item p {
     font-size: 14px;
+  }
+
+  .section-header h1,
+  .product-features-item-body h1 {
+    margin-bottom: 0.75rem;
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    margin-top: 0px;
+  }
+
+  .about-pricing {
+    padding: 30px 0px;
+  }
+
+  .product-features-item-security {
+    padding-left: 10px;
+    padding-right: 10px;
   }
 }
 </style>
