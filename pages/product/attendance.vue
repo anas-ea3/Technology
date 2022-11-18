@@ -1,35 +1,17 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <div class="product-banner">
-        <div class="product-banner-body">
-          <div class="product-banner-content">
-            <h2>Attendance</h2>
-            <h1 class="pb-7 pt-0">Time & Attendance</h1>
-            <p class="pb-7 leading-7">
-              The attendance tracking is integrated with attendance devices and
-              mobile apps. You can manage your attendance data and attendance
-              exceptions easily, and your payroll can be integrated if needed.
-            </p>
-
-            <!-- <Button>Know More</Button> -->
-          </div>
-        </div>
-        <div class="md:w-1/2 w-full hidden md:block">
-          <div class="product-banner-img">
-            <img
-              src="~/assets/icons/attendance.png"
-              class="h-full w-full"
-              alt=""
-            />
-          </div>
-        </div>
-      </div>
+      <ProductBanner
+        :subTitle="'Attendance'"
+        :title="'Time & Attendance'"
+        :desc="'The attendance tracking is integrated with attendance devices and mobile apps. You can manage your attendance data and attendance exceptions easily, and your payroll can be integrated if needed.'"
+        :imageName="'attendance.png'"
+      />
 
       <!-- Features -->
       <div class="product-features">
         <!-- Feature 1  -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/attendance-management.png" alt="" />
@@ -47,27 +29,27 @@
               formats, our engine also allows you to export standard reports.
             </p>
 
-            <div class="about-modules-list mt-14">
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+            <div class="product-features-list mt-14">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/daily-notification.png" alt="" />
                 </div>
                 <p>Daily Attendance Notification</p>
               </div>
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/daily-policy.png" alt="" />
                 </div>
                 <p>Daily Attendance Policy</p>
               </div>
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/analytics.png" alt="" />
                 </div>
                 <p>Advanced Analytics</p>
               </div>
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/cloud.png" alt="" />
                 </div>
                 <p>Mobile & Cloud Support</p>
@@ -88,21 +70,21 @@
               you can customize the timing of the attendance process as well as
               the leave management.
             </p>
-            <div class="about-modules-list mt-14">
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+            <div class="product-features-list mt-14">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/consistency.png" alt="" />
                 </div>
                 <p>Schedule Consistency</p>
               </div>
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/manage-assign.png" alt="" />
                 </div>
                 <p>Easily Manage and Assign</p>
               </div>
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img
                     src="~/assets/icons/integration-time-system.png"
                     alt=""
@@ -110,8 +92,8 @@
                 </div>
                 <p>Integration with Time Off Systems</p>
               </div>
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/shift-rotating.png" alt="" />
                 </div>
                 <p>Avoid Rotating Shifts</p>
@@ -120,7 +102,9 @@
           </div>
 
           <div
-            class="product-features-item-banner product-features-item-banner-right"
+            class="
+              product-features-item-banner product-features-item-banner-right
+            "
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/shift.png" alt="" />
@@ -129,7 +113,7 @@
         </div>
 
         <!-- Feature 3 -->
-        <div class="product-features-item flex-col-reverse md:flex-row">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/weekly-off.png" alt="" />
@@ -145,21 +129,21 @@
               even if the user's shift is not defined, the weekly off can be
               added dynamically for that user.
             </p>
-            <div class="about-modules-list mt-14">
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+            <div class="product-features-list mt-14">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/calendar-integration.png" alt="" />
                 </div>
                 <p>Third Party Integration</p>
               </div>
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/automate-notification.png" alt="" />
                 </div>
                 <p>Automated Notifications</p>
               </div>
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/custom-calendar.png" alt="" />
                 </div>
                 <p>Customisable Calenadr</p>
@@ -179,27 +163,27 @@
               details. The payroll process can be updated with the overtime
               information by using an integrated approval process.
             </p>
-            <div class="about-modules-list mt-14">
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+            <div class="product-features-list mt-14">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/approve.png" alt="" />
                 </div>
                 <p>Overtime Approval</p>
               </div>
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/notification-bell.png" alt="" />
                 </div>
                 <p>Overtime Notifications</p>
               </div>
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/overtime-policy.png" alt="" />
                 </div>
                 <p>Overtime Limits & Thresholds</p>
               </div>
-              <div class="about-modules-list-item">
-                <div class="about-modules-list-item-icon">
+              <div class="product-features-list-item">
+                <div class="product-features-list-item-icon">
                   <img src="~/assets/icons/time-limit.png" alt="" />
                 </div>
                 <p>Overtime Policy System</p>
@@ -208,7 +192,9 @@
             <!-- </div> -->
           </div>
           <div
-            class="product-features-item-banner product-features-item-banner-right"
+            class="
+              product-features-item-banner product-features-item-banner-right
+            "
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/overtime.png" alt="" />
@@ -217,6 +203,7 @@
         </div>
       </div>
     </div>
+
     <div class="product-more-feature">
       <div class="container m-auto">
         <div class="text-center section-header product-section-header">
@@ -246,6 +233,7 @@
         </div>
       </div>
     </div>
+
     <div class="home-pricing">
       <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
@@ -279,56 +267,4 @@ export default Vue.extend({
 })
 </script>
 
-<style lang="postcss">
-.product-banner {
-  @apply flex items-center pt-10;
-}
 
-.product-banner-body {
-  @apply w-1/2;
-}
-
-.product-banner-content {
-  max-width: 600px;
-  margin: auto;
-}
-
-.product-banner-content h1 {
-  @apply text-4xl;
-  font-weight: 500;
-}
-
-.product-banner-img {
-  height: 500px;
-  width: 500px;
-  margin: auto;
-}
-
-.product-banner-content h2 {
-  @apply font-medium;
-  color: var(--primary-color);
-}
-
-.product-banner-content p {
-  @apply text-base text-gray-500 leading-7;
-}
-.product-more-feature-list-item {
-  padding: 10px 5px;
-  margin-top: 35px;
-}
-.about-modules-list {
-  @apply flex items-center flex-wrap justify-center;
-  max-width: 1200px;
-  margin: auto;
-}
-.about-modules-list-item {
-  @apply flex flex-col items-center mr-2 mb-5  text-center cursor-pointer hover:shadow-md py-3 rounded-md;
-  width: 140px;
-}
-
-.about-modules-list-item-icon {
-  width: 50px;
-  height: 50px;
-  @apply mb-3;
-}
-</style>

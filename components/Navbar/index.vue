@@ -1,5 +1,5 @@
 <template>
-  <nav :class="'navbar px-5 xl:px-0 py-5 container mx-auto' + navClass">
+  <nav :class="'navbar px-3 xl:px-0 py-5 container mx-auto' + navClass">
     <div class="flex justify-between items-center m-auto">
       <div class="navbar-brand mr-5" @click="isOpen = false">
         <NuxtLink to="/">
@@ -64,6 +64,7 @@ import GetStarted from '../../components/home/GetStarted.vue'
 import Vue from 'vue'
 import Button from '../ux/Button.vue'
 import ProductMenus from './ProductMenus.vue'
+
 export default Vue.extend({
   components: { Button, ProductMenus, GetStarted },
   data() {
@@ -189,32 +190,14 @@ export default Vue.extend({
     margin-bottom: 10px !important;
   }
 
-  .product-features-item {
-    flex-direction: column;
-    margin-bottom: 0rem;
-  }
-
   .product-features-item-data-import {
     flex-direction: column-reverse !important;
   }
 
-  .product-features-item-body,
   .product-features-item-banner,
-  .product-features-section ul li,
-  .product-banner-body {
+  .product-features-section ul li {
     width: 100% !important;
     margin-right: 0px;
-  }
-
-  .product-features-item-img {
-    width: 100%;
-    margin-bottom: 20px;
-    height: 300px;
-  }
-
-  .product-features-item-img img {
-    height: 100%;
-    margin: auto;
   }
 
   .about-container-body {
@@ -229,12 +212,6 @@ export default Vue.extend({
     padding-right: 10px;
     padding-top: 30px !important;
     padding-bottom: 30px !important;
-  }
-
-  .product-banner {
-    flex-direction: column;
-    padding-left: 20px;
-    padding-right: 20px;
   }
 
   .product-features-item-body-icons {
@@ -258,7 +235,8 @@ export default Vue.extend({
   }
 
   .section-header h1,
-  .product-features-item-body h1 {
+  .product-features-item-body h1,
+  .product-banner-content h1 {
     margin-bottom: 0.75rem;
     font-size: 1.875rem;
     line-height: 2.25rem;

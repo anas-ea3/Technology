@@ -1,37 +1,17 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <div class="product-banner">
-        <div class="product-banner-body">
-          <div class="product-banner-content">
-            <h2>Reports</h2>
-            <h1 class="pb-7 pt-0">Customized Reports & Analytics</h1>
-            <p class="pb-7 leading-7">
-              Build your data pipelines easily and centralize all your data for
-              your team to gain better insight faster. The RadixHR custom report
-              design interface gives you unparalleled access to RadixHR data so
-              that you can generate a wide range of analytics and reports
-              without a lot of effort.
-            </p>
-
-            <!-- <Button>Know More</Button> -->
-          </div>
-        </div>
-        <div class="md:w-1/2 w-full hidden md:block">
-          <div class="product-banner-img">
-            <img
-              src="~/assets/icons/payroll.png"
-              class="h-full w-full"
-              alt=""
-            />
-          </div>
-        </div>
-      </div>
+      <ProductBanner
+        :subTitle="'Reports'"
+        :title="'Customized Reports & Analytics'"
+        :desc="'Build your data pipelines easily and centralize all your data for your team to gain better insight faster. The RadixHR custom report design interface gives you unparalleled access to RadixHR data so that you can generate a wide range of analytics and reports without a lot of effort.'"
+        :imageName="'payroll.png'"
+      />
 
       <!-- Features -->
       <div class="product-features">
         <!-- Feature 1  -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/Accountant-bro.png" alt="" />
@@ -112,7 +92,9 @@
           </div>
 
           <div
-            class="product-features-item-banner product-features-item-banner-right"
+            class="
+              product-features-item-banner product-features-item-banner-right
+            "
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/Invoice-amico.svg" alt="" />
@@ -121,14 +103,14 @@
         </div>
 
         <!-- Feature 3 -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/banks.png" alt="" />
             </div>
           </div>
 
-          <!-- <div class="product-features-item-body">
+          <div class="product-features-item-body">
             <h1>Banks</h1>
             <p class="mb-10">
               Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
@@ -161,7 +143,7 @@
                 <p>Salary Types</p>
               </div>
             </div>
-          </div> -->
+          </div>
         </div>
 
         <!-- Feature 4 -->
@@ -201,7 +183,9 @@
             </div> -->
           </div>
           <div
-            class="product-features-item-banner product-features-item-banner-right"
+            class="
+              product-features-item-banner product-features-item-banner-right
+            "
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/Data extraction-pana.png" alt="" />
@@ -234,7 +218,12 @@
         for assistance.
       </p>
       <Button>
-        <NuxtLink to="/contact"><font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />Schedule Demo</NuxtLink>
+        <NuxtLink to="/contact"
+          ><font-awesome-icon
+            class="mr-2"
+            :icon="['fas', 'circle-play']"
+          />Schedule Demo</NuxtLink
+        >
       </Button>
     </div>
   </div>
@@ -251,7 +240,7 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss">
-.product-more-feature-list-item{
+.product-more-feature-list-item {
   padding: 10px 5px;
   margin-top: 10px 5px;
 }

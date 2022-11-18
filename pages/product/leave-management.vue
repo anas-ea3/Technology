@@ -1,36 +1,17 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <div class="product-banner">
-        <div class="product-banner-body">
-          <div class="product-banner-content">
-            <h2>Leave management</h2>
-            <h1 class="pb-7 pt-0">Leave management</h1>
-            <p class="pb-7 leading-7">
-              Employees and management can submit leave requests quickly and
-              easily using RadixHR’s leave management system. It is transparent
-              to management what their employees are doing when it comes to
-              their leave and schedules.
-            </p>
-
-            <!-- <Button>Know More</Button> -->
-          </div>
-        </div>
-        <div class="md:w-1/2 w-full hidden md:block">
-          <div class="product-banner-img">
-            <img
-              src="~/assets/icons/payroll.png"
-              class="h-full w-full"
-              alt=""
-            />
-          </div>
-        </div>
-      </div>
+      <ProductBanner
+        :subTitle="'Leave management'"
+        :title="'Leave management'"
+        :desc="'Employees and management can submit leave requests quickly and easily using RadixHR’s leave management system. It is transparent to management what their employees are doing when it comes to their leave and schedules.'"
+        :imageName="'payroll.png'"
+      />
 
       <!-- Features -->
       <div class="product-features">
         <!-- Feature 1  -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/Accountant-bro.png" alt="" />
@@ -108,7 +89,9 @@
           </div>
 
           <div
-            class="product-features-item-banner product-features-item-banner-right"
+            class="
+              product-features-item-banner product-features-item-banner-right
+            "
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/Invoice-amico.svg" alt="" />
@@ -117,7 +100,7 @@
         </div>
 
         <!-- Feature 3 -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/banks.png" alt="" />
@@ -192,7 +175,9 @@
             </div> -->
           </div>
           <div
-            class="product-features-item-banner product-features-item-banner-right"
+            class="
+              product-features-item-banner product-features-item-banner-right
+            "
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/Data extraction-pana.png" alt="" />
@@ -262,42 +247,3 @@ export default Vue.extend({
   },
 })
 </script>
-
-<style lang="postcss">
-.product-banner {
-  @apply flex items-center pt-10;
-}
-
-.product-banner-body {
-  @apply w-1/2;
-}
-
-.product-banner-content {
-  max-width: 600px;
-  margin: auto;
-}
-
-.product-banner-content h1 {
-  @apply text-4xl;
-  font-weight: 500;
-}
-
-.product-banner-img {
-  height: 500px;
-  width: 500px;
-  margin: auto;
-}
-
-.product-banner-content h2 {
-  @apply font-medium;
-  color: var(--primary-color);
-}
-
-.product-banner-content p {
-  @apply text-base text-gray-500 leading-7;
-}
-.product-more-feature-list-item {
-  padding: 10px 5px;
-  margin-top: 35px;
-}
-</style>

@@ -108,7 +108,9 @@
           </div>
 
           <div
-            class="product-features-item-banner product-features-item-banner-right"
+            class="
+              product-features-item-banner product-features-item-banner-right
+            "
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/Personal data-rafiki.png" alt="" />
@@ -191,7 +193,9 @@
             </div> -->
           </div>
           <div
-            class="product-features-item-banner product-features-item-banner-right"
+            class="
+              product-features-item-banner product-features-item-banner-right
+            "
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/org-structure.png" alt="" />
@@ -262,41 +266,3 @@ export default Vue.extend({
 })
 </script>
 
-<style lang="postcss">
-.product-banner {
-  @apply flex items-center pt-10;
-}
-
-.product-banner-body {
-  @apply w-1/2;
-}
-
-.product-banner-content {
-  max-width: 600px;
-  margin: auto;
-}
-
-.product-banner-content h1 {
-  @apply text-4xl;
-  font-weight: 500;
-}
-
-.product-banner-img {
-  height: 500px;
-  width: 500px;
-  margin: auto;
-}
-
-.product-banner-content h2 {
-  @apply font-medium;
-  color: var(--primary-color);
-}
-
-.product-banner-content p {
-  @apply text-base text-gray-500 leading-7;
-}
-.product-more-feature-list-item {
-  padding: 10px 5px;
-  margin-top: 35px;
-}
-</style>
