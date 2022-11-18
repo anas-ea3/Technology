@@ -243,16 +243,11 @@
             <img src="~/assets/icons/holidays.png" alt="" />
             <p>Weekly Off & Holiday</p>
           </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/payment-method.png" alt="" />
-            <p>Final Settlement</p>
-          </div>
         </div>
       </div>
     </div>
     <div class="home-pricing">
-      <h2>Get started with <span class="text-primary">Attendance</span></h2>
-      <h1>Schedule Online Demo</h1>
+      <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
         Schedule a demo to learn more about attendance.You can always count on
         us for assistance.

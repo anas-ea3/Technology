@@ -1,7 +1,7 @@
 <template>
   <div class="faq-data">
     <div class="container m-auto page-section">
-      <div class="section-header pricing-header">
+      <div class="section-header pricing-header xl:flex xl:items-center">
         <div class="pricing-header-caption">
           <h1>FAQ</h1>
           <p class="mb-4">
@@ -18,7 +18,7 @@
             ></ButtonVue
           >
         </div>
-        <div class="pricing-header-banner">
+        <div class="pricing-header-banner xl:w-1/2">
           <img src="~/assets/icons/Consulting-rafiki.png" alt="" />
         </div>
       </div>
@@ -113,4 +113,10 @@ export default Vue.extend({
   },
 })
 </script>
-<style></style>
+<style>
+
+.pricing-header-caption {
+  max-width: 600px;
+  margin: auto;
+}
+</style>

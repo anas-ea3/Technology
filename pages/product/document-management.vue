@@ -47,7 +47,7 @@
               and folder level permissions can be set to ensure that only
               authorized users can access your data.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -68,7 +68,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
 
@@ -84,7 +84,7 @@
               the system. This way, you'll never miss a document's expiration or
               replacement.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -105,7 +105,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
 
           <div
@@ -132,7 +132,7 @@
               sharing feature. You can share both documents and folders
               unlimited times and make it accessible to all your team members.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -153,7 +153,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
 
@@ -171,7 +171,7 @@
               provide a custom form designer that can be used to add as many
               dynamic fields as needed for each document type.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -192,7 +192,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
           <div
             class="product-features-item-banner product-features-item-banner-right"
@@ -211,51 +211,50 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/doc-safe-secure.png" alt="" />
             <p>Safe & Secure</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/doc-request.png" alt="" />
             <p>Document Request</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/shared-doc.png" alt="" />
             <p>Shared Document</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Document Expire Reminders</p>
+            <img src="~/assets/icons/doc-reminder.png" alt="" />
+            <p>Document Reminders</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/approval-doc.png" alt="" />
             <p>Document Approvals</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/doc-generation.png" alt="" />
             <p>Document Generations</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/management-doc.png" alt="" />
             <p>Document Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/folder-file.png" alt="" />
             <p>Folder Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Customizable Document Template</p>
+            <img src="~/assets/icons/doc-template.png" alt="" />
+            <p>Document Template</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Interactive Document Dashboard</p>
+            <img src="~/assets/icons/process.png" alt="" />
+            <p>Interactive Document</p>
           </div>
         </div>
       </div>
     </div>
     <div class="home-pricing">
-      <h2>Get started with <span class="text-primary">DMS</span></h2>
-      <h1>Schedule Online Demo</h1>
+      <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
         Schedule a demo to learn more about our document management system.You
         can always count on us for assistance.

@@ -43,7 +43,7 @@
               edited or deleted.You can see all the payroll related data for
               your organization at a glance using our intuitive interface.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -64,7 +64,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
 
@@ -77,7 +77,7 @@
               calculation. Payroll groups provide a range of customizable
               payroll options that can meet the majority of your payroll needs.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -98,7 +98,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
 
           <div
@@ -126,7 +126,7 @@
               payslips can even be sent via communication apps like WhatsApp,
               Messenger, Microsoft Teams, Slack, etc.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -147,7 +147,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
 
@@ -160,7 +160,7 @@
               management. With our payroll portal, employee loans can be easily
               managed and various reporting options are available.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -181,7 +181,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
           <div
             class="product-features-item-banner product-features-item-banner-right"
@@ -200,57 +200,37 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/fines.png" alt="" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
+            <img src="~/assets/icons/loan.png" alt="" />
+            <p>Loans Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/payment-method.png" alt="" />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/salary-revision.png" alt="" />
             <p>Salary Revision</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Fines Management</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-types.png" alt="" />
-            <p>Final Settlement</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Salary Revision</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Fines Management</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Encash</p>
           </div>
         </div>
       </div>
     </div>
     <div class="home-pricing">
-      <h2>Get started with <span class="text-primary">Payroll</span></h2>
-      <h1>Schedule Online Demo</h1>
+      <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
         Schedule a demo to learn more about payroll.You can always count on us
         for assistance.
       </p>
       <Button>
-        <NuxtLink to="/contact"><font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />Schedule Demo</NuxtLink>
+        <NuxtLink to="/contact"
+          ><font-awesome-icon
+            class="mr-2"
+            :icon="['fas', 'circle-play']"
+          />Schedule Demo</NuxtLink
+        >
       </Button>
     </div>
   </div>
@@ -305,7 +285,7 @@ export default Vue.extend({
 .product-banner-content p {
   @apply text-base text-gray-500 leading-7;
 }
-.product-more-feature-list-item{
+.product-more-feature-list-item {
   padding: 10px 5px;
   margin-top: 35px;
 }

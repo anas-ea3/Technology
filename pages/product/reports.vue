@@ -49,7 +49,7 @@
               ratione vel nobis totam molestias id exercitationem explicabo
               harum architecto ab nulla possimus veritatis quis.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -70,7 +70,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
 
@@ -87,7 +87,7 @@
               ratione vel nobis totam molestias id exercitationem explicabo
               harum architecto ab nulla possimus veritatis quis.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -108,7 +108,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
 
           <div
@@ -128,7 +128,7 @@
             </div>
           </div>
 
-          <div class="product-features-item-body">
+          <!-- <div class="product-features-item-body">
             <h1>Banks</h1>
             <p class="mb-10">
               Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut,
@@ -161,7 +161,7 @@
                 <p>Salary Types</p>
               </div>
             </div>
-          </div>
+          </div> -->
         </div>
 
         <!-- Feature 4 -->
@@ -177,7 +177,7 @@
               ratione vel nobis totam molestias id exercitationem explicabo
               harum architecto ab nulla possimus veritatis quis.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -198,7 +198,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
           <div
             class="product-features-item-banner product-features-item-banner-right"
@@ -217,19 +217,18 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/management-reports.png" alt="" />
             <p>Management Reports</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/time-report.png" alt="" />
             <p>Real Time Reports</p>
           </div>
         </div>
       </div>
     </div>
     <div class="home-pricing">
-      <h2>Get started with <span class="text-primary">Reports</span></h2>
-      <h1>Schedule Online Demo</h1>
+      <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
         Schedule a demo to learn more about reports.You can always count on us
         for assistance.

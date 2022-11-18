@@ -47,7 +47,7 @@
               quickly. Each action is notified to the employee and management
               that can even be customized to meet your company ‘s requirements
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -68,7 +68,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
 
@@ -83,7 +83,7 @@
               our UI. The time for accrual can also be customized.Calculations
               of leave balances are automatic, based on the leave policy.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -104,7 +104,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
 
           <div
@@ -134,7 +134,7 @@
               approval process action, and we support 100 + external
               integrations.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -155,7 +155,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
 
@@ -168,7 +168,7 @@
               request screen. The leave policy can be customized to enable or
               disable the document and request for leave.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -189,7 +189,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
           <div
             class="product-features-item-banner product-features-item-banner-right"
@@ -208,35 +208,30 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/leave-type.png" alt="" />
             <p>Leave Types</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
+            <img src="~/assets/icons/manage-leave.png" alt="" />
             <p>Manage Leave</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/leave-accural.png" alt="" />
             <p>Leave Accurals</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/leave-allocation.png" alt="" />
             <p>Leave Allocations</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/leave-rollover.png" alt="" />
             <p>Leave Rollover</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Leave Approvals</p>
           </div>
         </div>
       </div>
     </div>
     <div class="home-pricing">
-      <h2>Get started with <span class="text-primary">HR Management</span></h2>
-      <h1>Schedule Online Demo</h1>
+      <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
         Schedule a demo to learn more about HR Management.You can always count
         on us for assistance.
