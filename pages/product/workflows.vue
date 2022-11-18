@@ -13,7 +13,7 @@
               system and it will perform them at specified intervals or events.
             </p>
 
-            <Button>Know More</Button>
+            <!-- <Button>Know More</Button> -->
           </div>
         </div>
         <div class="md:w-1/2 w-full hidden md:block">
@@ -44,7 +44,7 @@
               effectively, freeing up the time you would otherwise spend on
               productive work. Your business' core is what you should focus on.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -65,7 +65,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
 
@@ -79,7 +79,7 @@
               office activities and people management tasks in coordination with
               your team.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -100,7 +100,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
 
           <div
@@ -124,11 +124,11 @@
             <h1>Connect with your key applications</h1>
             <p class="mb-10">
               RadixHR can be integrated with other applications in your
-              organization.Using RadixHR, you can create workflows that trigger
-              your external applications to support your operations. More than
-              100 applications can be integrated with RadixHR
+              organization to create workflows that trigger your external
+              applications to support your operations. 100 + applications can be
+              integrated with RadixHR.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -149,7 +149,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
 
@@ -158,12 +158,12 @@
           <div class="product-features-item-body mr-8">
             <h1 class="text-3xl mb-10">Approval chains</h1>
             <p class="mb-10">
-              Design your own approval flows for the employee requests and
-              documents. It lets you design the flow diagrams with our intuitive
-              user interface and then connect to our flow engine to do some
-              additional work on approvals.
+              Design your own approval flows for employee requests and
+              documents. You can design flow diagrams with our intuitive user
+              interface and then connect to our flow engine to do additional
+              work on approvals.
             </p>
-            <div class="product-features-item-body-icons">
+            <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
                 <img src="~/assets/icons/process-salary.png" alt="" />
                 <p>Process Salary</p>
@@ -184,7 +184,7 @@
                 <img src="~/assets/icons/salary-types.png" alt="" />
                 <p>Salary Types</p>
               </div>
-            </div>
+            </div> -->
           </div>
           <div
             class="product-features-item-banner product-features-item-banner-right"
@@ -194,38 +194,40 @@
             </div>
           </div>
         </div>
-      </div>
-    </div>
-    <div class="product-more-feature">
-      <div class="container m-auto">
-        <div class="text-center section-header product-section-header">
-          <h1>More Features</h1>
-          <p class="mb-11" style="color: white">
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
-          </p>
-        </div>
-        <div class="product-more-feature-list">
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Cron Jobs</p>
+
+        <!-- Feature 5 -->
+        <div class="product-features-item">
+          <div class="product-features-item-banner">
+            <div class="product-features-item-img">
+              <img src="~/assets/icons/banks.png" alt="" />
+            </div>
           </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Workflow Chains</p>
+
+          <div class="product-features-item-body">
+            <h1>Cron Jobs</h1>
+            <p class="mb-10">
+              RadixHR can be integrated with other applications in your
+              organization to create workflows that trigger your external
+              applications to support your operations. 100 + applications can be
+              integrated with RadixHR.
+            </p>
           </div>
-          
         </div>
       </div>
     </div>
     <div class="home-pricing">
-      <h2>Get started with <span class="text-primary">Workflows</span></h2>
-      <h1>Schedule Online Demo</h1>
+      <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
         Schedule a demo to learn more about workflows.You can always count on us
         for assistance.
       </p>
       <Button>
-        <NuxtLink to="/contact">Schedule Demo</NuxtLink>
+        <NuxtLink to="/contact"
+          ><font-awesome-icon
+            class="mr-2"
+            :icon="['fas', 'circle-play']"
+          />Schedule Demo</NuxtLink
+        >
       </Button>
     </div>
   </div>
@@ -278,5 +280,9 @@ export default Vue.extend({
 
 .product-banner-content p {
   @apply text-base text-gray-500 leading-7;
+}
+.product-more-feature-list-item {
+  padding: 10px 5px;
+  margin-top: 35px;
 }
 </style>

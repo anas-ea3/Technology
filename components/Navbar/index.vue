@@ -38,10 +38,10 @@
       <!-- Right side menu section -->
       <div class="md:block hidden">
         <div class="inline-flex items-stretch shadow-md font-semibold">
-          <button class="but1">+971 55 55 23 570</button>
+          <button class="but1"><font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />+971 55 55 23 570</button>
           <button class="but2">
             <a href="">
-              <font-awesome-icon class="mr-1" :icon="['fas', 'play']" />
+              <font-awesome-icon class="mr-1" :icon="['fas', 'circle-play']" />
               <NuxtLink to="/contact">Book A Demo</NuxtLink>
             </a>
           </button>

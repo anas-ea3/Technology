@@ -7,13 +7,12 @@
             <h2>Attendance</h2>
             <h1 class="pb-7 pt-0">Time & Attendance</h1>
             <p class="pb-7 leading-7">
-              The attendance tracking is seamlessly integrated with attendance
-              devices and mobile apps. You can manage your attendance data and
-              attendance exceptions easily, and your payroll can be integrated
-              if needed.
+              The attendance tracking is integrated with attendance devices and
+              mobile apps. You can manage your attendance data and attendance
+              exceptions easily, and your payroll can be integrated if needed.
             </p>
 
-            <Button>Know More</Button>
+            <!-- <Button>Know More</Button> -->
           </div>
         </div>
         <div class="md:w-1/2 w-full hidden md:block">
@@ -47,26 +46,31 @@
               for attendance data. In addition to presenting data in various
               formats, our engine also allows you to export standard reports.
             </p>
-            <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
+
+            <div class="about-modules-list mt-14">
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/daily-notification.png" alt="" />
+                </div>
+                <p>Daily Attendance Notification</p>
               </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/daily-policy.png" alt="" />
+                </div>
+                <p>Daily Attendance Policy</p>
               </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/analytics.png" alt="" />
+                </div>
+                <p>Advanced Analytics</p>
               </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/cloud.png" alt="" />
+                </div>
+                <p>Mobile & Cloud Support</p>
               </div>
             </div>
           </div>
@@ -84,26 +88,33 @@
               you can customize the timing of the attendance process as well as
               the leave management.
             </p>
-            <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
+            <div class="about-modules-list mt-14">
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/consistency.png" alt="" />
+                </div>
+                <p>Schedule Consistency</p>
               </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/manage-assign.png" alt="" />
+                </div>
+                <p>Easily Manage and Assign</p>
               </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img
+                    src="~/assets/icons/integration-time-system.png"
+                    alt=""
+                  />
+                </div>
+                <p>Integration with Time Off Systems</p>
               </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/shift-rotating.png" alt="" />
+                </div>
+                <p>Avoid Rotating Shifts</p>
               </div>
             </div>
           </div>
@@ -121,7 +132,7 @@
         <div class="product-features-item flex-col-reverse md:flex-row">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/holiday.png" alt="" />
+              <img src="~/assets/icons/weekly-off.png" alt="" />
             </div>
           </div>
 
@@ -134,26 +145,24 @@
               even if the user's shift is not defined, the weekly off can be
               added dynamically for that user.
             </p>
-            <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
+            <div class="about-modules-list mt-14">
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/calendar-integration.png" alt="" />
+                </div>
+                <p>Third Party Integration</p>
               </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/automate-notification.png" alt="" />
+                </div>
+                <p>Automated Notifications</p>
               </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/custom-calendar.png" alt="" />
+                </div>
+                <p>Customisable Calenadr</p>
               </div>
             </div>
           </div>
@@ -170,28 +179,33 @@
               details. The payroll process can be updated with the overtime
               information by using an integrated approval process.
             </p>
-            <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
+            <div class="about-modules-list mt-14">
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/approve.png" alt="" />
+                </div>
+                <p>Overtime Approval</p>
               </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/notification-bell.png" alt="" />
+                </div>
+                <p>Overtime Notifications</p>
               </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/overtime-policy.png" alt="" />
+                </div>
+                <p>Overtime Limits & Thresholds</p>
               </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
+              <div class="about-modules-list-item">
+                <div class="about-modules-list-item-icon">
+                  <img src="~/assets/icons/time-limit.png" alt="" />
+                </div>
+                <p>Overtime Policy System</p>
               </div>
             </div>
+            <!-- </div> -->
           </div>
           <div
             class="product-features-item-banner product-features-item-banner-right"
@@ -207,51 +221,44 @@
       <div class="container m-auto">
         <div class="text-center section-header product-section-header">
           <h1>More Features</h1>
-          <p class="mb-11" style="color: white">
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
-          </p>
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/policy.png" alt="" />
             <p>Multiple Attendance Policy</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Attendance Request</p>
+            <img src="~/assets/icons/request.png" alt="" />
+            <p>Exceptions Request</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-types.png" alt="" />
+            <img src="~/assets/icons/attendance-feature.png" alt="" />
             <p>Daily Attendance Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
+            <img src="~/assets/icons/overtime-feature.png" alt="" />
             <p>Overtime Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process-salary.png" alt="" />
-            <p>Weekly Off</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-            <p>Holiday Management</p>
-          </div>
-          <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-types.png" alt="" />
-            <p>Final Settlement</p>
+            <img src="~/assets/icons/holidays.png" alt="" />
+            <p>Weekly Off & Holiday</p>
           </div>
         </div>
       </div>
     </div>
     <div class="home-pricing">
-      <h2>Get started with <span class="text-primary">Attendance</span></h2>
-      <h1>Schedule Online Demo</h1>
+      <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
         Schedule a demo to learn more about attendance.You can always count on
         us for assistance.
       </p>
       <Button>
-        <NuxtLink to="/contact">Schedule Demo</NuxtLink>
+        <NuxtLink to="/contact"
+          ><font-awesome-icon
+            class="mr-2"
+            :icon="['fas', 'circle-play']"
+          />Schedule Demo</NuxtLink
+        >
       </Button>
     </div>
   </div>
@@ -304,5 +311,24 @@ export default Vue.extend({
 
 .product-banner-content p {
   @apply text-base text-gray-500 leading-7;
+}
+.product-more-feature-list-item {
+  padding: 10px 5px;
+  margin-top: 35px;
+}
+.about-modules-list {
+  @apply flex items-center flex-wrap justify-center;
+  max-width: 1200px;
+  margin: auto;
+}
+.about-modules-list-item {
+  @apply flex flex-col items-center mr-2 mb-5  text-center cursor-pointer hover:shadow-md py-3 rounded-md;
+  width: 140px;
+}
+
+.about-modules-list-item-icon {
+  width: 50px;
+  height: 50px;
+  @apply mb-3;
 }
 </style>

@@ -200,9 +200,6 @@
       <div class="container m-auto">
         <div class="text-center section-header product-section-header">
           <h1>More Features</h1>
-          <p class="mb-11" style="color: white">
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
-          </p>
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
@@ -249,14 +246,13 @@
       </div>
     </div>
     <div class="home-pricing">
-      <h2>Get started with <span class="text-primary">HR Management</span></h2>
-      <h1>Schedule Online Demo</h1>
+      <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
         Schedule a demo to learn more about HR Management.You can always count
         on us for assistance.
       </p>
       <Button>
-        <NuxtLink to="/contact">Schedule Demo</NuxtLink>
+        <NuxtLink to="/contact"><font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />Schedule Demo</NuxtLink>
       </Button>
     </div>
   </div>
@@ -271,3 +267,9 @@ export default Vue.extend({
   components: { ProductBanner, Button },
 })
 </script>
+<style lang="postcss">
+.product-more-feature-list-item{
+  padding: 10px 5px;
+  margin-top: 10px 5px;
+}
+</style>
