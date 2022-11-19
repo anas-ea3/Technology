@@ -1,35 +1,17 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <div class="product-banner">
-        <div class="product-banner-body">
-          <div class="product-banner-content">
-            <h2>Payroll</h2>
-            <h1 class="pb-7 pt-0">Payroll</h1>
-            <p class="pb-7 leading-7">
-              It doesn't take hours or days to process your monthly payroll, you
-              can do it with RadixHR in minutes with just one click from our
-              payroll page.
-            </p>
-
-            <!-- <Button>Know More</Button> -->
-          </div>
-        </div>
-        <div class="md:w-1/2 w-full hidden md:block">
-          <div class="product-banner-img">
-            <img
-              src="~/assets/icons/payroll.png"
-              class="h-full w-full"
-              alt=""
-            />
-          </div>
-        </div>
-      </div>
+      <ProductBanner
+        :subTitle="'Payroll'"
+        :title="'Payroll'"
+        :desc="' It doesnt take hours or days to process your monthly payroll, you can do it with RadixHR in minutes with just one click from our payroll page.'"
+        :imageName="'payroll.png'"
+      />
 
       <!-- Features -->
       <div class="product-features">
         <!-- Feature 1  -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/autoamte-payroll.png" alt="" />
@@ -113,7 +95,7 @@
         </div>
 
         <!-- Feature 3 -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/Emails-cuate.png" alt="" />

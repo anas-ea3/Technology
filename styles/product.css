@@ -216,8 +216,7 @@
 
   .product-features-item {
     flex-direction: column;
-    margin-bottom: 0rem;
-    padding-bottom: 0rem;
+    padding-bottom: 2rem;
   }
 
   .product-features-list-item {

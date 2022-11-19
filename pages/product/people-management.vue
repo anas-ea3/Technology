@@ -1,36 +1,17 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <div class="product-banner">
-        <div class="product-banner-body">
-          <div class="product-banner-content">
-            <h2>People Management System</h2>
-            <h1 class="pb-7 pt-0">Employee management & Core HR</h1>
-            <p class="pb-7 leading-7">
-              We make managing employee information easier than ever before. No
-              matter if it’s standard categories like payment information,
-              personal details, or any custom data fields, you can store as much
-              information as you want.
-            </p>
-
-            <!-- <Button>Know More</Button> -->
-          </div>
-        </div>
-        <div class="md:w-1/2 w-full hidden md:block">
-          <div class="product-banner-img">
-            <img
-              src="~/assets/icons/Profile data-amico.png"
-              class="h-full w-full"
-              alt=""
-            />
-          </div>
-        </div>
-      </div>
+      <ProductBanner
+        :subTitle="'People Management System'"
+        :title="'Employee management & Core HR'"
+        :desc="'We make managing employee information easier than ever before. No matter if it’s standard categories like payment information, personal details, or any custom data fields, you can store as much information as you want.'"
+        :imageName="'Profile data-amico.png'"
+      />
 
       <!-- Features -->
       <div class="product-features">
         <!-- Feature 1  -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/Connected world-rafiki.png" alt="" />
@@ -119,7 +100,7 @@
         </div>
 
         <!-- Feature 3 -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/secure-data.png" alt="" />

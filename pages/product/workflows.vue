@@ -1,36 +1,17 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <div class="product-banner">
-        <div class="product-banner-body">
-          <div class="product-banner-content">
-            <h2>Workflows</h2>
-            <h1 class="pb-7 pt-0">Flows & Approval process</h1>
-            <p class="pb-7 leading-7">
-              The RadixHR Flows engine allows you to automate your business
-              processes with over 100 external integrations. You don't have to
-              worry about repetitive tasks. Just configure them in our flows
-              system and it will perform them at specified intervals or events.
-            </p>
-
-            <!-- <Button>Know More</Button> -->
-          </div>
-        </div>
-        <div class="md:w-1/2 w-full hidden md:block">
-          <div class="product-banner-img">
-            <img
-              src="~/assets/icons/payroll.png"
-              class="h-full w-full"
-              alt=""
-            />
-          </div>
-        </div>
-      </div>
+      <ProductBanner
+        :subTitle="'Workflows'"
+        :title="'Flows & Approval process'"
+        :desc="'The RadixHR Flows engine allows you to automate your business processes with over 100 external integrations. You dont have to worry about repetitive tasks. Just configure them in our flow system and it will perform them at specified intervals or events.'"
+        :imageName="'payroll.png'"
+      />
 
       <!-- Features -->
       <div class="product-features">
         <!-- Feature 1  -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/Accountant-bro.png" alt="" />
@@ -115,7 +96,7 @@
         </div>
 
         <!-- Feature 3 -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/banks.png" alt="" />
@@ -200,7 +181,7 @@
         </div>
 
         <!-- Feature 5 -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/icons/banks.png" alt="" />
