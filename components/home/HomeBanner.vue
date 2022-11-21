@@ -12,7 +12,7 @@
         >
           <h1 class="text-5xl font-semibold">
             The <span class="col-primary">one-stop shop </span>for all your
-            organisation needs
+            organization needs
           </h1>
           <p class="py-8 text-gray-500 text-lg">
             RadixHR is a modern, all-in-one HR and people management solution

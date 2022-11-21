@@ -9,7 +9,7 @@
             Connecting your other apps and systems is integral to your smooth
             operations. More than 200 integrations are available directly from
             your workflows, HR and payroll processes. Ensure uninterrupted
-            information flows between your organisation's apps.
+            information flows between your organization's apps.
           </p>
         </div>
       </div>

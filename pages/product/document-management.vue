@@ -7,7 +7,7 @@
             <h2>Document Management System</h2>
             <h1 class="pb-7 pt-0">Documents</h1>
             <p class="pb-7 leading-7">
-              Organise your company and employee documents and folders in one
+              Organize your company and employee documents and folders in one
               central, easily accessible place. All information concerning the
               document is available to everyone in real time through the
               collaborative workspace.
@@ -42,7 +42,7 @@
             <p class="mb-10">
               Stop spending hours searching for the right document or managing
               them one by one! You can now manage everything from a single
-              dashboard. You may organise your documents in different folders,
+              dashboard. You may organize your documents in different folders,
               and practically any sort of document or file can be used. Document
               and folder level permissions can be set to ensure that only
               authorized users can access your data.

@@ -37,9 +37,67 @@
 
       <div class="flex-1 md:hidden"></div>
 
-      <button class="but3 flex items-center mr-3 md:hidden shadow-md">
-        <font-awesome-icon :icon="['fas', 'bars']" />
-      </button>
+      <div class="sm:hidden" @click="showMenu = !showMenu">
+        <div>
+          <a href="#" class="flex-none">
+            <button class="but3 flex items-center mr-3 md:hidden">
+              <font-awesome-icon :icon="['fas', 'bars']" />
+            </button>
+          </a>
+          <div
+            class="absolute top-0 right-0 z-10 h-screen w-full bg-black transition"
+            :class="{
+              'invisible opacity-0': !showMenu,
+              'visible opacity-40': showMenu,
+            }"
+          ></div>
+          <div
+            class="absolute right-0 z-20 w-full px-5 transition"
+            :class="{
+              'invisible opacity-0': !showMenu,
+              'visible opacity-100': showMenu,
+            }"
+          >
+            <ul
+              class="flex flex-col bg-gray-100 w-full rounded shadow-md overflow-hidden"
+            >
+              <li class="flex">
+                <h3 class="flex flex-1 text-gray-600 font-semibold px-5 py-4">
+                  Menu
+                </h3>
+              </li>
+              <li class="flex border-t">
+                <NuxtLink
+                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
+                  to="/"
+                  >Home</NuxtLink
+                >
+              </li>
+              <li class="flex">
+                <NuxtLink
+                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
+                  to="/why-radixhr"
+                  >Why RadixHR</NuxtLink
+                >
+              </li>
+              <li class="flex">
+                <NuxtLink
+                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
+                  to="/product/people-management"
+                  >products</NuxtLink
+                >
+              </li>
+              <li class="flex">
+                <NuxtLink
+                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
+                  to="/contact"
+                  >Contact us</NuxtLink
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
 
       <!-- Right side menu section -->
       <div class="inline-flex items-stretch shadow-md font-semibold">
@@ -49,7 +107,7 @@
         </button>
         <button class="but2 flex items-center">
           <font-awesome-icon class="mr-1" :icon="['fas', 'circle-play']" />
-          <NuxtLink to="/contact" class="lg:flex hidden">Book A Demo</NuxtLink>
+          <NuxtLink to="/contact"  class="lg:flex hidden">Book A Demo</NuxtLink>
         </button>
       </div>
     </div>
@@ -70,6 +128,7 @@ export default Vue.extend({
   data() {
     return {
       isOpen: false,
+      showMenu: false,
       navClass: '',
       showModal: false,
     }

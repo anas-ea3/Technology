@@ -143,12 +143,12 @@
         <!-- Feature 4 -->
         <div class="product-features-item">
           <div class="product-features-item-body mr-8">
-            <h1 class="text-3xl mb-10">Customisable organisation structure</h1>
+            <h1 class="text-3xl mb-10">Customisable organization structure</h1>
             <p class="mb-10">
-              Having an organisational structure is critical to all HR
+              Having an organizational structure is critical to all HR
               processes. Using our highly intuitive graphical interface, you can
-              easily move your organisations and employees to provide a better
-              overview of your organisation structure.
+              easily move your organizations and employees to provide a better
+              overview of your organization structure.
             </p>
             <!-- <div class="product-features-item-body-icons">
               <div class="product-features-item-body-icons-item">
@@ -205,7 +205,7 @@
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/orginization- units.png" alt="" />
-            <p>Organisation Unit</p>
+            <p>Organization Unit</p>
           </div>
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/employee-group.png" alt="" />

@@ -21,7 +21,7 @@
       >
         <span> Document Management </span>
         <p>
-          Manage all your employee and organisation documents at single place.
+          Manage all your employee and organization documents at single place.
         </p>
       </NuxtLink>
       <NuxtLink to="/product/attendance" class="product-menus-list-item">
