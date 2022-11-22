@@ -39,18 +39,18 @@
       <div class="flex-1 md:hidden"></div>
 
       <!-- Right side menu section -->
-      <div class="inline-flex items-stretch shadow-md font-semibold">
+      <div class="lg:inline-flex hidden items-stretch shadow-md font-semibold">
         <button class="but1 flex items-center">
           <font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />
-          <span class="lg:flex hidden"> +971 55 55 23 570 </span>
+          <span class="lg:flex"> +971 55 55 23 570 </span>
         </button>
         <button class="but2 flex items-center">
           <font-awesome-icon class="mr-1" :icon="['fas', 'circle-play']" />
-          <NuxtLink to="/contact" class="lg:flex hidden">Book A Demo</NuxtLink>
+          <NuxtLink to="/contact" class="lg:flex">Book A Demo</NuxtLink>
         </button>
       </div>
 
-      <div class="sm:hidden">
+      <div class="md:hidden">
         <div>
           <a href="#" class="flex-none">
             <button
@@ -78,18 +78,30 @@
               class="flex flex-col bg-gray-100 w-full rounded shadow-md overflow-hidden"
             >
               <li class="flex justify-between">
-                <h3
+                <div
                   class="flex items-center text-gray-600 font-semibold px-5 py-3"
                 >
-                  Menu
-                </h3>
+                  <button class="but1 flex items-center">
+                    <font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />
+                    <span class="lg:flex"> +971 55 55 23 570 </span>
+                  </button>
+                  <button class="but2 flex items-center">
+                    <font-awesome-icon
+                      class="mr-1"
+                      :icon="['fas', 'circle-play']"
+                    />
+                    <NuxtLink to="/contact" class="lg:flex"
+                      >Book A Demo</NuxtLink
+                    >
+                  </button>
+                </div>
                 <a href="#" class="flex-none px-5 py-3">
-                  <button
-                    class="but3 flex items-center md:hidden"
+                  <div
+                    class="but4 bg-gray-200 p-2 flex items-center md:hidden"
                     @click="showMenu = false"
                   >
-                    <font-awesome-icon :icon="['fas', 'xmark']" />
-                  </button>
+                    <font-awesome-icon class="text-gray-500" :icon="['fas', 'xmark']" />
+                  </div>
                 </a>
               </li>
               <li class="flex border-t" @click="showMenu = false">
@@ -341,6 +353,13 @@ export default Vue.extend({
   padding: 10px 12px;
   background: var(--primary-color);
   color: white;
+  border-radius: 4px;
+  font-size: 14px;
+  border: none;
+}
+
+.but4 {
+  padding: 10px 12px;
   border-radius: 4px;
   font-size: 14px;
   border: none;
