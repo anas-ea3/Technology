@@ -6,6 +6,7 @@
           <img class="h-full w-full" src="~/assets/logo.svg" />
         </NuxtLink>
       </div>
+
       <div class="navbar-menus flex-1 md:block hidden">
         <ul class="flex items-center">
           <li @click="isOpen = false">
@@ -37,10 +38,25 @@
 
       <div class="flex-1 md:hidden"></div>
 
-      <div class="sm:hidden" @click="showMenu = !showMenu">
+      <!-- Right side menu section -->
+      <div class="inline-flex items-stretch shadow-md font-semibold">
+        <button class="but1 flex items-center">
+          <font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />
+          <span class="lg:flex hidden"> +971 55 55 23 570 </span>
+        </button>
+        <button class="but2 flex items-center">
+          <font-awesome-icon class="mr-1" :icon="['fas', 'circle-play']" />
+          <NuxtLink to="/contact" class="lg:flex hidden">Book A Demo</NuxtLink>
+        </button>
+      </div>
+
+      <div class="sm:hidden">
         <div>
           <a href="#" class="flex-none">
-            <button class="but3 flex items-center mr-3 md:hidden">
+            <button
+              class="but3 flex items-center ml-3 md:hidden"
+              @click="showMenu = true"
+            >
               <font-awesome-icon :icon="['fas', 'bars']" />
             </button>
           </a>
@@ -61,33 +77,136 @@
             <ul
               class="flex flex-col bg-gray-100 w-full rounded shadow-md overflow-hidden"
             >
-              <li class="flex">
-                <h3 class="flex flex-1 text-gray-600 font-semibold px-5 py-4">
+              <li class="flex justify-between">
+                <h3
+                  class="flex items-center text-gray-600 font-semibold px-5 py-3"
+                >
                   Menu
                 </h3>
+                <a href="#" class="flex-none px-5 py-3">
+                  <button
+                    class="but3 flex items-center md:hidden"
+                    @click="showMenu = false"
+                  >
+                    <font-awesome-icon :icon="['fas', 'xmark']" />
+                  </button>
+                </a>
               </li>
-              <li class="flex border-t">
+              <li class="flex border-t" @click="showMenu = false">
                 <NuxtLink
                   class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
                   to="/"
                   >Home</NuxtLink
                 >
               </li>
-              <li class="flex">
+              <li class="flex" @click="showMenu = false">
                 <NuxtLink
                   class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
                   to="/why-radixhr"
                   >Why RadixHR</NuxtLink
                 >
               </li>
-              <li class="flex">
-                <NuxtLink
-                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
-                  to="/product/people-management"
-                  >products</NuxtLink
+              <li>
+                <div
+                  class="text-lg flex justify-between text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
+                  @click="showSubMenu = !showSubMenu"
                 >
+                  <p>Products</p>
+                  <font-awesome-icon
+                    v-if="!showSubMenu"
+                    class="mr-2"
+                    :icon="['fas', 'arrow-right']"
+                  />
+                  <font-awesome-icon
+                    v-else
+                    class="mr-2"
+                    :icon="['fas', 'arrow-down']"
+                  />
+                </div>
+                <ul
+                  v-if="showSubMenu"
+                  class="right-0 w-full px-5 transition"
+                  :class="{
+                    'invisible opacity-0': !showSubMenu,
+                    'visible opacity-100': showSubMenu,
+                  }"
+                >
+                  <!-- Product list -->
+                  <li
+                    class="sub-menu hover:bg-gray-200"
+                    @click="showMenu = false"
+                  >
+                    <NuxtLink to="/product/people-management"
+                      ><font-awesome-icon
+                        class="mr-2"
+                        :icon="['fas', 'users-gear']"
+                      />
+                      People Management
+                    </NuxtLink>
+                  </li>
+                  <li
+                    class="sub-menu hover:bg-gray-200"
+                    @click="showMenu = false"
+                  >
+                    <NuxtLink to="/product/payroll"
+                      ><font-awesome-icon
+                        class="mr-2"
+                        :icon="['fas', 'money-check-dollar']"
+                      />
+                      Payroll</NuxtLink
+                    >
+                  </li>
+                  <li
+                    class="sub-menu hover:bg-gray-200"
+                    @click="showMenu = false"
+                  >
+                    <NuxtLink to="/product/document-management"
+                      ><font-awesome-icon
+                        class="mr-2"
+                        :icon="['fas', 'folder-tree']"
+                      />
+                      Document Management</NuxtLink
+                    >
+                  </li>
+                  <li
+                    class="sub-menu hover:bg-gray-200"
+                    @click="showMenu = false"
+                  >
+                    <NuxtLink to="/product/attendance"
+                      ><font-awesome-icon
+                        class="mr-2"
+                        :icon="['fas', 'calendar']"
+                      />
+                      Attendance</NuxtLink
+                    >
+                  </li>
+                  <li
+                    class="sub-menu hover:bg-gray-200"
+                    @click="showMenu = false"
+                  >
+                    <NuxtLink to="/product/workflows"
+                      ><font-awesome-icon
+                        class="mr-2"
+                        :icon="['fas', 'diagram-project']"
+                      />
+                      Workflows & Automations</NuxtLink
+                    >
+                  </li>
+                  <li
+                    class="sub-menu hover:bg-gray-200"
+                    @click="showMenu = false"
+                  >
+                    <NuxtLink to="/product/leave-management"
+                      ><font-awesome-icon
+                        class="mr-2"
+                        :icon="['fas', 'user-gear']"
+                      />
+                      Leave Management</NuxtLink
+                    >
+                  </li>
+                </ul>
               </li>
-              <li class="flex">
+              <li class="flex" @click="showMenu = false">
                 <NuxtLink
                   class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
                   to="/contact"
@@ -97,18 +216,6 @@
             </ul>
           </div>
         </div>
-      </div>
-
-      <!-- Right side menu section -->
-      <div class="inline-flex items-stretch shadow-md font-semibold">
-        <button class="but1 flex items-center">
-          <font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />
-          <span class="lg:flex hidden"> +971 55 55 23 570 </span>
-        </button>
-        <button class="but2 flex items-center">
-          <font-awesome-icon class="mr-1" :icon="['fas', 'circle-play']" />
-          <NuxtLink to="/contact"  class="lg:flex hidden">Book A Demo</NuxtLink>
-        </button>
       </div>
     </div>
   </nav>
@@ -129,6 +236,7 @@ export default Vue.extend({
     return {
       isOpen: false,
       showMenu: false,
+      showSubMenu: false,
       navClass: '',
       showModal: false,
     }
@@ -178,6 +286,10 @@ export default Vue.extend({
 .navbar-brand {
   width: 250px;
   @apply sticky top-0 left-0;
+}
+
+.sub-menu {
+  @apply group flex w-full items-center rounded-md py-3 pl-5 pr-2 text-sm font-medium text-gray-600;
 }
 
 .navbar-menus ul li {
