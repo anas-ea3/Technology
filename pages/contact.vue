@@ -124,7 +124,7 @@
               <div class="social-icon-icon flex items-center">
                 <a
                   class="mr-2"
-                  href="https://www.facebook.com/radixhrapps"
+                  href="https://www.facebook.com/radixhrapp"
                   target="_blank"
                 >
                   <img src="~/assets/svg/facebook.svg" class="w-full h-full" />
@@ -144,7 +144,7 @@
                   <img src="~/assets/svg/instagram.svg" class="w-full h-full" />
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/radix-hr"
+                  href="https://www.linkedin.com/company/radix-hr"
                   target="_blank"
                   class="mr-2"
                 >

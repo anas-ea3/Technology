@@ -18,7 +18,7 @@
               >
             </h2>
             <div class="flex space-x-6">
-              <a href="https://www.facebook.com/radixhrapps" target="_blank">
+              <a href="https://www.facebook.com/radixhrapp" target="_blank">
                 <span class="sr-only">Facebook</span>
                 <img class="h-6 w-6" src="~/assets/svg/facebook-reverse.svg" />
               </a>
@@ -33,7 +33,7 @@
                 <img class="h-6 w-6" src="~/assets/svg/instagram-reverse.svg" />
               </a>
 
-              <a href="https://www.linkedin.com/in/radix-hr" target="_blank">
+              <a href="https://www.linkedin.com/company/radix-hr" target="_blank">
                 <span class="sr-only">Linkedin</span>
                 <img class="h-6 w-6" src="~/assets/svg/linked-reverse.svg" />
               </a>

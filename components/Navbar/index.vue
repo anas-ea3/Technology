@@ -50,7 +50,7 @@
         </button>
       </div>
 
-      <div class="md:hidden">
+      <div class="sm:hidden">
         <div>
           <a href="#" class="flex-none">
             <button
@@ -81,11 +81,7 @@
                 <div
                   class="flex items-center text-gray-600 font-semibold px-5 py-3"
                 >
-                  <button class="but1 flex items-center">
-                    <font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />
-                    <span class="lg:flex"> +971 55 55 23 570 </span>
-                  </button>
-                  <button class="but2 flex items-center">
+                  <button class="but3 flex items-center">
                     <font-awesome-icon
                       class="mr-1"
                       :icon="['fas', 'circle-play']"
