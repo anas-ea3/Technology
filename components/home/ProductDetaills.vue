@@ -2,7 +2,7 @@
   <div class="product-details">
     <div class="product-features-section relative h-full">
       <div
-        class="product-features-section-item container m-auto"
+        class="product-features-section-item container m-auto flex-wrap"
         v-if="tabState === 0"
       >
         <div class="product-features-section-item-left">
@@ -32,7 +32,7 @@
       </div>
 
       <div
-        class="product-features-section-item container m-auto"
+        class="product-features-section-item container m-auto flex-wrap"
         v-if="tabState === 1"
       >
         <div class="product-features-section-item-left">
@@ -66,7 +66,7 @@
       </div>
 
       <div
-        class="product-features-section-item container m-auto"
+        class="product-features-section-item container m-auto flex-wrap"
         v-if="tabState === 2"
       >
         <div class="product-features-section-item-left">
@@ -98,7 +98,7 @@
       </div>
 
       <div
-        class="product-features-section-item container m-auto"
+        class="product-features-section-item container m-auto flex-wrap"
         v-if="tabState === 3"
       >
         <div class="product-features-section-item-left">
@@ -176,40 +176,26 @@ export default Vue.extend({
 
 <style lang="postcss">
 .product-details {
-  height: 700px;
-}
-
-.product-features-section-item::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  width: 100%;
-  height: 416px;
-  z-index: -1;
-  bottom: 0;
   @apply bg-gray-100;
 }
 
 .product-features-section-item {
   @apply flex items-center;
-  height: 90%;
+  padding: 10px 20px;
 }
 
 .product-features-section-item-left,
 .product-features-section-item-right {
-  @apply w-1/2;
+  @apply w-full md:w-1/2;
 }
 
 .product-features-section-item-right img {
   position: relative;
   height: 460px;
   width: 720px;
-  top: 100px;
-  left: 100px;
 }
 
-.product-features-section-item-right::before {
+/* .product-features-section-item-right::before {
   content: '';
   left: -60px;
   right: initial;
@@ -220,23 +206,7 @@ export default Vue.extend({
   bottom: 13.76rem;
   position: absolute;
   background-repeat: no-repeat;
-}
-
-.product-features-section-item-right::after {
-  content: '';
-  left: 70px;
-  right: 0;
-  background-color: #f3f3f3;
-  width: 100vh;
-  height: 190px;
-  z-index: -1;
-  bottom: 13.76rem;
-  position: absolute;
-}
-
-.product-features-section-item-left {
-  @apply pr-10;
-}
+} */
 
 .product-features-section-item h2,
 .product-features-item h2 {
@@ -262,21 +232,23 @@ export default Vue.extend({
   font-weight: 500;
 }
 
-.product-features-section-wrapper {
+/* .product-features-section-wrapper {
   position: absolute;
   transform: scale(1.8);
   opacity: 1;
   z-index: -3;
   left: 100px;
-}
+} */
 
 .product-features-section-body {
-  width: 80%;
-  margin: auto;
+  /* width: 80%; */
+  /* margin: auto; */
 }
 
 .product-details-dots {
   @apply flex items-center justify-center;
+  position: relative;
+  top: -20px;
 }
 
 .product-details-dot {
@@ -294,10 +266,18 @@ export default Vue.extend({
 }
 
 .section-body-header {
-  height: 190px;
+  /* height: 190px; */
   display: flex;
   align-items: flex-start;
   flex-direction: column;
   justify-content: center;
+}
+
+@media screen and (max-width: 768px) {
+  .product-features-section-item-right img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
 }
 </style>
