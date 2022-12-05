@@ -1,25 +1,33 @@
 <template>
   <div class="home-banner relative">
     <div
-      class="container home-banner-ct flex items-center justify-center mx-auto"
+      class="
+        container
+        home-banner-ct
+        flex
+        items-center
+        justify-center
+        mx-auto
+        flex-wrap
+      "
     >
-      <div class="home-banner-caption w-1/2">
+      <div class="home-banner-caption w-full md:w-1/2">
         <div
           class="fadeInUp"
           v-wow
           data-wow-delay="0.2s"
           data-wow-duration="2s"
         >
-          <h1 class="text-5xl font-semibold">
+          <h1 class="text-3xl sm:text-5xl font-semibold">
             The <span class="col-primary">one-stop shop </span>for all your
             organization needs
           </h1>
-          <p class="py-8 text-gray-500 text-lg">
+          <p class="py-8 text-gray-500 text-base sm:text-lg">
             RadixHR is a modern, all-in-one HR and people management solution
             for SMEs. It reduces the daily hassle of managing your processes and
             automates them.
           </p>
-          <div class="flex items-center">
+          <div class="items-center hidden md:flex">
             <Button
               ><NuxtLink to="/contact">
                 <font-awesome-icon
@@ -28,26 +36,30 @@
                 />Get Started</NuxtLink
               ></Button
             >
-            <!-- <Button type="gray" class="ml-4">
-              <NuxtLink to="/why-radixhr">Learn More</NuxtLink>
-              <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
-            /></Button> -->
           </div>
         </div>
       </div>
-      <div class="home-banner-img w-1/2 flex mt-14 relative">
+      <div class="home-banner-img w-full md:w-1/2 flex mt-0 md:mt-14 relative">
         <img src="~/assets/head_shape_t.png" alt="" class="sm-circle" />
         <img
           src="~/assets/home-banner-screenshot1.png"
           alt="app-screenshot"
           class="banner"
-          style="width: 800px; max-width: 800px"
         />
         <img
           src="~/assets/images/about_s5_1_5.png"
           alt=""
           class="lg-circle hidden"
         />
+      </div>
+
+      <div class="items-center flex md:hidden mt-5">
+        <Button
+          ><NuxtLink to="/contact">
+            <font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />Get
+            Started</NuxtLink
+          ></Button
+        >
       </div>
     </div>
     <img
@@ -79,6 +91,11 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 .home-banner {
   min-height: 40vh;
+}
+
+.app-screenshot {
+  width: 800px;
+  max-width: 800px;
 }
 
 .home-banner-ct {
@@ -193,5 +210,18 @@ img.lg-circle {
   z-index: 3;
   /* -webkit-animation: scale_up_down 5s ease-in-out infinite alternate both;
   animation: scale_up_down 5s ease-in-out infinite alternate both; */
+}
+
+@media screen and (max-width: 768px) {
+  .home-banner-ct {
+    padding: 40px 20px;
+    max-width: 100% !important;
+    text-align: center;
+  }
+
+  .app-screenshot {
+    width: 100%;
+    max-width: 100%;
+  }
 }
 </style>
