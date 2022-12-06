@@ -40,10 +40,12 @@
 
       <!-- Right side menu section -->
       <div class="lg:inline-flex hidden items-stretch shadow-md font-semibold">
-        <button class="but1 flex items-center">
-          <font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />
-          <span class="lg:flex"> +971 55 55 23 570 </span>
-        </button>
+        <a href="tel:+971555523570">
+          <button class="but1 flex items-center">
+            <font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />
+            <span class="lg:flex"> +971 55 55 23 570 </span>
+          </button>
+        </a>
         <button class="but2 flex items-center">
           <font-awesome-icon class="mr-1" :icon="['fas', 'circle-play']" />
           <NuxtLink to="/contact" class="lg:flex">Book A Demo</NuxtLink>
@@ -61,16 +63,7 @@
             </button>
           </a>
           <div
-            class="
-              absolute
-              top-0
-              right-0
-              z-10
-              h-screen
-              w-full
-              bg-black
-              transition
-            "
+            class="absolute top-0 right-0 z-10 h-screen w-full bg-black transition"
             :class="{
               'invisible opacity-0': !showMenu,
               'visible opacity-40': showMenu,
@@ -84,27 +77,16 @@
             }"
           >
             <ul
-              class="
-                flex flex-col
-                bg-gray-100
-                w-full
-                rounded
-                shadow-md
-                overflow-hidden
-              "
+              class="flex flex-col bg-gray-100 w-full rounded shadow-md overflow-hidden"
             >
               <li class="flex justify-between">
                 <div
-                  class="
-                    flex
-                    items-center
-                    text-gray-600
-                    font-semibold
-                    px-5
-                    py-3
-                  "
+                  class="flex items-center text-gray-600 font-semibold px-5 py-3"
                 >
-                  <button class="but3 flex items-center">
+                  <button
+                    class="but3 flex items-center"
+                    @click="showMenu = false"
+                  >
                     <font-awesome-icon
                       class="mr-1"
                       :icon="['fas', 'circle-play']"
@@ -136,44 +118,21 @@
               </li>
               <li class="flex border-t" @click="showMenu = false">
                 <NuxtLink
-                  class="
-                    flex flex-1
-                    text-lg text-gray-700
-                    hover:bg-gray-200
-                    font-semibold
-                    px-8
-                    py-4
-                  "
+                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
                   to="/"
                   >Home</NuxtLink
                 >
               </li>
               <li class="flex" @click="showMenu = false">
                 <NuxtLink
-                  class="
-                    flex flex-1
-                    text-lg text-gray-700
-                    hover:bg-gray-200
-                    font-semibold
-                    px-8
-                    py-4
-                  "
+                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
                   to="/why-radixhr"
                   >Why RadixHR</NuxtLink
                 >
               </li>
               <li>
                 <div
-                  class="
-                    text-lg
-                    flex
-                    justify-between
-                    text-gray-700
-                    hover:bg-gray-200
-                    font-semibold
-                    px-8
-                    py-4
-                  "
+                  class="text-lg flex justify-between text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
                   @click="showSubMenu = !showSubMenu"
                 >
                   <p>Products</p>
@@ -273,14 +232,7 @@
               </li>
               <li class="flex" @click="showMenu = false">
                 <NuxtLink
-                  class="
-                    flex flex-1
-                    text-lg text-gray-700
-                    hover:bg-gray-200
-                    font-semibold
-                    px-8
-                    py-4
-                  "
+                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
                   to="/contact"
                   >Contact us</NuxtLink
                 >
