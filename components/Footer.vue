@@ -8,34 +8,53 @@
             <img
               class="h-10"
               src="~/assets/images/footer-logo.svg"
-              alt="Company name"
+              alt="footer-logo"
             />
-            <h2 class="font-semibold text-md text-white">
+            <h1 class="font-semibold text-md text-white">
               A new way of cloud based <br />
               approach to<span class="text-purple-200">
                 HR , people &amp; <br />
                 process attendance</span
               >
-            </h2>
+            </h1>
             <div class="flex space-x-6">
               <a href="https://www.facebook.com/radixhrapp" target="_blank">
                 <span class="sr-only">Facebook</span>
-                <img class="h-6 w-6" src="~/assets/svg/facebook-reverse.svg" />
+                <img
+                  class="h-6 w-6"
+                  src="~/assets/svg/facebook-reverse.svg"
+                  alt="facebook"
+                />
               </a>
 
               <a href="https://twitter.com/radix_hr" target="_blank">
                 <span class="sr-only">Twitter</span>
-                <img class="h-6 w-6" src="~/assets/svg/twitter-reverse.svg" />
+                <img
+                  class="h-6 w-6"
+                  src="~/assets/svg/twitter-reverse.svg"
+                  alt="twitter"
+                />
               </a>
 
               <a href="https://www.instagram.com/radix_hr/" target="_blank">
                 <span class="sr-only">Instagram</span>
-                <img class="h-6 w-6" src="~/assets/svg/instagram-reverse.svg" />
+                <img
+                  class="h-6 w-6"
+                  src="~/assets/svg/instagram-reverse.svg"
+                  alt="instagram"
+                />
               </a>
 
-              <a href="https://www.linkedin.com/company/radix-hr" target="_blank">
+              <a
+                href="https://www.linkedin.com/company/radix-hr"
+                target="_blank"
+              >
                 <span class="sr-only">Linkedin</span>
-                <img class="h-6 w-6" src="~/assets/svg/linked-reverse.svg" />
+                <img
+                  class="h-6 w-6"
+                  src="~/assets/svg/linked-reverse.svg"
+                  alt="linkedin"
+                />
               </a>
             </div>
           </div>

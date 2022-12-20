@@ -21,7 +21,7 @@
             <img
               src="~/assets/icons/document-banner.png"
               class="h-full w-full"
-              alt=""
+              alt="document-banner"
             />
           </div>
         </div>
@@ -33,7 +33,10 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/folder-management.png" alt="" />
+              <img
+                src="~/assets/icons/folder-management.png"
+                alt="folder-management"
+              />
             </div>
           </div>
 
@@ -114,7 +117,7 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Invoice-amico.svg" alt="" />
+              <img src="~/assets/icons/Invoice-amico.svg" alt="invoice-amico" />
             </div>
           </div>
         </div>
@@ -123,7 +126,7 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/banks.png" alt="" />
+              <img src="~/assets/icons/banks.png" alt="banks" />
             </div>
           </div>
 
@@ -202,7 +205,10 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Data extraction-pana.png" alt="" />
+              <img
+                src="~/assets/icons/Data extraction-pana.png"
+                alt="extraction-pana"
+              />
             </div>
           </div>
         </div>
@@ -215,43 +221,46 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/doc-safe-secure.png" alt="" />
+            <img
+              src="~/assets/icons/doc-safe-secure.png"
+              alt="doc-safe-secure"
+            />
             <p>Safe & Secure</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/doc-request.png" alt="" />
+            <img src="~/assets/icons/doc-request.png" alt="doc-request" />
             <p>Document Request</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/shared-doc.png" alt="" />
+            <img src="~/assets/icons/shared-doc.png" alt="shared-doc" />
             <p>Shared Document</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/doc-reminder.png" alt="" />
+            <img src="~/assets/icons/doc-reminder.png" alt="doc-reminder" />
             <p>Document Reminders</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/approval-doc.png" alt="" />
+            <img src="~/assets/icons/approval-doc.png" alt="approval-doc" />
             <p>Document Approvals</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/doc-generation.png" alt="" />
+            <img src="~/assets/icons/doc-generation.png" alt="doc-generation" />
             <p>Document Generations</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/management-doc.png" alt="" />
+            <img src="~/assets/icons/management-doc.png" alt="management-doc" />
             <p>Document Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/folder-file.png" alt="" />
+            <img src="~/assets/icons/folder-file.png" alt="folder-file" />
             <p>Folder Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/doc-template.png" alt="" />
+            <img src="~/assets/icons/doc-template.png" alt="doc-template" />
             <p>Document Template</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/process.png" alt="" />
+            <img src="~/assets/icons/process.png" alt="process" />
             <p>Interactive Document</p>
           </div>
         </div>
@@ -281,6 +290,17 @@ import ProductBanner from '~/components/product/ProductBanner.vue'
 import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
+  head: {
+    title: 'RadixHR | Document Management System',
+    meta: [
+      {
+        hid: 'description',
+        name: 'description',
+        content:
+          'Organize your company and employee documents and folders in one central, easily accessible place. All information concerning the document is available to everyone in real time through the collaborative workspace.',
+      },
+    ],
+  },
   components: { ProductBanner, Button },
   props: {
     title: {

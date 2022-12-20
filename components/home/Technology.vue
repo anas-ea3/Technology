@@ -18,13 +18,16 @@
           <img
             src="~/assets/integration.png"
             class="h-full w-full object-cover"
-            alt=""
+            alt="technology"
           />
         </div>
       </div>
 
       <div class="home-technology-brand-edge">
-        <img src="~/assets/brand-icon-edge-img-right.svg" alt="" />
+        <img
+          src="~/assets/brand-icon-edge-img-right.svg"
+          alt="technology-edge"
+        />
       </div>
     </div>
   </div>

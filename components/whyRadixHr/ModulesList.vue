@@ -12,111 +12,123 @@
       <div class="about-modules-list mt-14">
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
-            <img src="~/assets/icons/salary.png" alt="" class="w-full h-full" />
+            <img
+              src="~/assets/icons/salary.png"
+              alt="salary"
+              class="w-full h-full"
+            />
           </div>
-          <h2>Payroll Management</h2>
+          <h1>Payroll Management</h1>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
               src="~/assets/icons/calendar.png"
-              alt=""
+              alt="calendar"
               class="w-full h-full"
             />
           </div>
-          <h2>Leave Management</h2>
+          <h1>Leave Management</h1>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
               src="~/assets/icons/onboarding.png"
-              alt=""
+              alt="onboarding"
               class="w-full h-full"
             />
           </div>
-          <h2>Onboarding & Offboarding</h2>
+          <h1>Onboarding & Offboarding</h1>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
               src="~/assets/icons/team-management.png"
-              alt=""
+              alt="team-management"
               class="w-full h-full"
             />
           </div>
-          <h2>People Management</h2>
+          <h1>People Management</h1>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
               src="~/assets/icons/schedule.png"
-              alt=""
+              alt="time-Attendance"
               class="w-full h-full"
             />
           </div>
-          <h2>Time & Attendance</h2>
+          <h1>Time & Attendance</h1>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
               src="~/assets/icons/analysis.png"
-              alt=""
+              alt="reports-analytics"
               class="w-full h-full"
             />
           </div>
-          <h2>Reports & Analytics</h2>
+          <h1>Reports & Analytics</h1>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
               src="~/assets/icons/approval.png"
-              alt=""
+              alt="approval-workflows"
               class="w-full h-full"
             />
           </div>
-          <h2>Approval Workflows</h2>
+          <h1>Approval Workflows</h1>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
-            <img src="~/assets/icons/agile.png" alt="" class="w-full h-full" />
+            <img
+              src="~/assets/icons/agile.png"
+              alt="Workflow"
+              class="w-full h-full"
+            />
           </div>
-          <h2>Workflow Automation</h2>
+          <h1>Workflow Automation</h1>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
               src="~/assets/icons/computer.png"
-              alt=""
+              alt="workflow-automation"
               class="w-full h-full"
             />
           </div>
-          <h2>Custom Form & Extension</h2>
+          <h1>Custom Form & Extension</h1>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
-            <img src="~/assets/icons/manage.png" alt="" class="w-full h-full" />
+            <img
+              src="~/assets/icons/manage.png"
+              alt="document"
+              class="w-full h-full"
+            />
           </div>
-          <h2>Document Management</h2>
+          <h1>Document Management</h1>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
               src="~/assets/icons/employee.png"
-              alt=""
+              alt="employee"
               class="w-full h-full"
             />
           </div>
-          <h2>Employee Self Service Portal</h2>
+          <h1>Employee Self Service Portal</h1>
         </div>
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
               src="~/assets/icons/to-do-list.png"
-              alt=""
+              alt="tasks"
               class="w-full h-full"
             />
           </div>
-          <h2>Task & Reminders</h2>
+          <h1>Task & Reminders</h1>
         </div>
       </div>
     </div>
@@ -148,7 +160,7 @@
   @apply mb-3;
 }
 
-.about-modules-list-item h2 {
+.about-modules-list-item h1 {
   @apply text-gray-600;
 }
 

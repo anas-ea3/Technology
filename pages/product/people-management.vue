@@ -14,7 +14,10 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Connected world-rafiki.png" alt="" />
+              <img
+                src="~/assets/icons/Connected world-rafiki.png"
+                alt="Employee management"
+              />
             </div>
           </div>
 
@@ -27,28 +30,6 @@
               update employee data easily because you will have excellent
               visibility into employee data.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
         </div>
 
@@ -64,28 +45,6 @@
               bio about the employee. You don’t need a separate spreadsheet
               anymore to keep track of additional data.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
 
           <div
@@ -94,7 +53,10 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Personal data-rafiki.png" alt="" />
+              <img
+                src="~/assets/icons/Personal data-rafiki.png"
+                alt="Customise your employee digital profile"
+              />
             </div>
           </div>
         </div>
@@ -103,7 +65,7 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/secure-data.png" alt="" />
+              <img src="~/assets/icons/secure-data.png" alt="Fully compliant" />
             </div>
           </div>
 
@@ -115,28 +77,6 @@
               levels of access rights and role management, you can prevent leaks
               of information while streamlining your work.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
         </div>
 
@@ -150,28 +90,6 @@
               easily move your organizations and employees to provide a better
               overview of your organization structure.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
           <div
             class="
@@ -179,7 +97,10 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/org-structure.png" alt="" />
+              <img
+                src="~/assets/icons/org-structure.png"
+                alt="Customisable organization structure"
+              />
             </div>
           </div>
         </div>
@@ -192,23 +113,35 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/employee-management.png" alt="" />
+            <img
+              src="~/assets/icons/employee-management.png"
+              alt="employee-management"
+            />
             <p>Employee Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/employee-request.png" alt="" />
+            <img
+              src="~/assets/icons/employee-request.png"
+              alt="employee-request"
+            />
             <p>Request Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/accessorie-management.png" alt="" />
+            <img
+              src="~/assets/icons/accessorie-management.png"
+              alt="accessorie-management"
+            />
             <p>Accessorie Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/orginization- units.png" alt="" />
+            <img
+              src="~/assets/icons/orginization- units.png"
+              alt="orginization- units"
+            />
             <p>Organization Unit</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/employee-group.png" alt="" />
+            <img src="~/assets/icons/employee-group.png" alt="employee-group" />
             <p>Employee Groups</p>
           </div>
         </div>
@@ -238,6 +171,17 @@ import ProductBanner from '~/components/product/ProductBanner.vue'
 import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
+  head: {
+    title: 'RadixHR | People Management',
+    meta: [
+      {
+        hid: 'description',
+        name: 'description',
+        content:
+          'We make managing employee information easier than ever before. No matter if it’s standard categories like payment information, personal details, or any custom data fields, you can store as much information as you want.',
+      },
+    ],
+  },
   components: { ProductBanner, Button },
   props: {
     title: {
@@ -246,4 +190,6 @@ export default Vue.extend({
   },
 })
 </script>
+
+
 

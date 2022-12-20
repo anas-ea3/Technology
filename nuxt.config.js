@@ -5,7 +5,7 @@ export default {
     meta: [
       { charset: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { hid: 'description', name: 'description', content: '' },
+      { hid: 'description', name: 'description', content: 'RadixHR is a modern, all-in-one HR and people management solution for SMEs. It reduces the daily hassle of managing your processes and automates them.' },
       { name: 'format-detection', content: 'telephone=no' },
     ],
     link: [

@@ -21,28 +21,28 @@
         >
           <img
             src="~/assets/icons/slack.png"
-            alt=""
+            alt="slack"
             class="w-full h-full rounded-md p-3"
           />
         </div>
         <div class="integrated-with-list-item" style="animation-delay: -1s">
           <img
             src="~/assets/icons/office.png"
-            alt=""
+            alt="office"
             class="w-full h-full rounded-md p-3"
           />
         </div>
         <div class="integrated-with-list-item" style="animation-delay: -1.5s">
           <img
             src="~/assets/icons/teams.png"
-            alt=""
+            alt="teams"
             class="w-full h-full rounded-md p-3"
           />
         </div>
         <div class="integrated-with-list-item" style="animation-delay: -2s">
           <img
             src="~/assets/icons/search.png"
-            alt=""
+            alt="search"
             class="w-full h-full rounded-md p-3"
           />
         </div>
@@ -50,13 +50,13 @@
         <div class="integrated-with-list-item" style="animation-delay: -3s">
           <img
             src="~/assets/svg/sendgrid-icon.svg"
-            alt=""
+            alt="sendgrid"
             class="w-full h-full rounded-md p-3"
           />
         </div>
       </div>
     </div>
-    <img src="~/assets/images/intg_back.png" class="bg" />
+    <img src="~/assets/images/intg_back.png" class="bg" alt="integration-bg" />
   </div>
 </template>
 

@@ -14,7 +14,10 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Accountant-bro.png" alt="" />
+              <img
+                src="~/assets/icons/Accountant-bro.png"
+                alt="Customized Reports and Analytics"
+              />
             </div>
           </div>
 
@@ -29,28 +32,6 @@
               ratione vel nobis totam molestias id exercitationem explicabo
               harum architecto ab nulla possimus veritatis quis.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
         </div>
 
@@ -67,28 +48,6 @@
               ratione vel nobis totam molestias id exercitationem explicabo
               harum architecto ab nulla possimus veritatis quis.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
 
           <div
@@ -97,7 +56,10 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Invoice-amico.svg" alt="" />
+              <img
+                src="~/assets/icons/Invoice-amico.svg"
+                alt="Loan Management"
+              />
             </div>
           </div>
         </div>
@@ -106,7 +68,7 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/banks.png" alt="" />
+              <img src="~/assets/icons/banks.png" alt="Banks" />
             </div>
           </div>
 
@@ -159,28 +121,6 @@
               ratione vel nobis totam molestias id exercitationem explicabo
               harum architecto ab nulla possimus veritatis quis.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
           <div
             class="

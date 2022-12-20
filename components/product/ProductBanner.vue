@@ -16,7 +16,7 @@
         <img
           :src="require('~/assets/icons/' + imageName)"
           class="h-full w-full"
-          alt=""
+          alt="product-banner"
         />
       </div>
     </div>

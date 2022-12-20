@@ -3,10 +3,22 @@
     <div class="modal">
       <div class="flex h-full">
         <div class="left_container bg-white w-2/5">
-          <img src="@/assets/icons/attendance-management.png" />
+          <img
+            src="@/assets/icons/attendance-management.png"
+            alt="attendance-management"
+          />
         </div>
         <div
-          class="right_container w-3/5 flex justify-center items-center p-10 flex-col relative"
+          class="
+            right_container
+            w-3/5
+            flex
+            justify-center
+            items-center
+            p-10
+            flex-col
+            relative
+          "
         >
           <div class="absolute right-10 top-5">
             <span
@@ -16,7 +28,11 @@
               >Close</span
             >
           </div>
-          <img class="w-20" src="@/assets/brand-icon-img.svg" />
+          <img
+            class="w-20"
+            src="@/assets/brand-icon-img.svg"
+            alt="welcome-icon"
+          />
           <h4 class="text-2xl font-semibold mt-4 mb-4" style="color: #284b64">
             Welcome to Radixhr
           </h4>

@@ -14,7 +14,10 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/attendance-management.png" alt="" />
+              <img
+                src="~/assets/icons/attendance-management.png"
+                alt="attendance-management"
+              />
             </div>
           </div>
 
@@ -32,25 +35,31 @@
             <div class="product-features-list mt-14">
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/daily-notification.png" alt="" />
+                  <img
+                    src="~/assets/icons/daily-notification.png"
+                    alt="daily-notification"
+                  />
                 </div>
                 <p>Daily Attendance Notification</p>
               </div>
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/daily-policy.png" alt="" />
+                  <img
+                    src="~/assets/icons/daily-policy.png"
+                    alt="daily-policy"
+                  />
                 </div>
                 <p>Daily Attendance Policy</p>
               </div>
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/analytics.png" alt="" />
+                  <img src="~/assets/icons/analytics.png" alt="analytics" />
                 </div>
                 <p>Advanced Analytics</p>
               </div>
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/cloud.png" alt="" />
+                  <img src="~/assets/icons/cloud.png" alt="cloud-support" />
                 </div>
                 <p>Mobile & Cloud Support</p>
               </div>
@@ -73,13 +82,16 @@
             <div class="product-features-list mt-14">
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/consistency.png" alt="" />
+                  <img src="~/assets/icons/consistency.png" alt="consistency" />
                 </div>
                 <p>Schedule Consistency</p>
               </div>
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/manage-assign.png" alt="" />
+                  <img
+                    src="~/assets/icons/manage-assign.png"
+                    alt="manage-assign"
+                  />
                 </div>
                 <p>Easily Manage and Assign</p>
               </div>
@@ -87,14 +99,17 @@
                 <div class="product-features-list-item-icon">
                   <img
                     src="~/assets/icons/integration-time-system.png"
-                    alt=""
+                    alt="integration-time-system"
                   />
                 </div>
                 <p>Integration with Time Off Systems</p>
               </div>
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/shift-rotating.png" alt="" />
+                  <img
+                    src="~/assets/icons/shift-rotating.png"
+                    alt="shift-rotating"
+                  />
                 </div>
                 <p>Avoid Rotating Shifts</p>
               </div>
@@ -107,7 +122,7 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/shift.png" alt="" />
+              <img src="~/assets/icons/shift.png" alt="shift" />
             </div>
           </div>
         </div>
@@ -116,7 +131,7 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/weekly-off.png" alt="" />
+              <img src="~/assets/icons/weekly-off.png" alt="weekly-off" />
             </div>
           </div>
 
@@ -132,19 +147,28 @@
             <div class="product-features-list mt-14">
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/calendar-integration.png" alt="" />
+                  <img
+                    src="~/assets/icons/calendar-integration.png"
+                    alt="calendar-integration"
+                  />
                 </div>
                 <p>Third Party Integration</p>
               </div>
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/automate-notification.png" alt="" />
+                  <img
+                    src="~/assets/icons/automate-notification.png"
+                    alt="automate-notification"
+                  />
                 </div>
                 <p>Automated Notifications</p>
               </div>
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/custom-calendar.png" alt="" />
+                  <img
+                    src="~/assets/icons/custom-calendar.png"
+                    alt="custom-calendar"
+                  />
                 </div>
                 <p>Customisable Calenadr</p>
               </div>
@@ -166,25 +190,31 @@
             <div class="product-features-list mt-14">
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/approve.png" alt="" />
+                  <img src="~/assets/icons/approve.png" alt="approve" />
                 </div>
                 <p>Overtime Approval</p>
               </div>
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/notification-bell.png" alt="" />
+                  <img
+                    src="~/assets/icons/notification-bell.png"
+                    alt="notification-bell"
+                  />
                 </div>
                 <p>Overtime Notifications</p>
               </div>
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/overtime-policy.png" alt="" />
+                  <img
+                    src="~/assets/icons/overtime-policy.png"
+                    alt="overtime-policy"
+                  />
                 </div>
                 <p>Overtime Limits & Thresholds</p>
               </div>
               <div class="product-features-list-item">
                 <div class="product-features-list-item-icon">
-                  <img src="~/assets/icons/time-limit.png" alt="" />
+                  <img src="~/assets/icons/time-limit.png" alt="time-limit" />
                 </div>
                 <p>Overtime Policy System</p>
               </div>
@@ -197,7 +227,7 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/overtime.png" alt="" />
+              <img src="~/assets/icons/overtime.png" alt="overtime" />
             </div>
           </div>
         </div>
@@ -211,23 +241,29 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/policy.png" alt="" />
+            <img src="~/assets/icons/policy.png" alt="policy" />
             <p>Multiple Attendance Policy</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/request.png" alt="" />
+            <img src="~/assets/icons/request.png" alt="request" />
             <p>Exceptions Request</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/attendance-feature.png" alt="" />
+            <img
+              src="~/assets/icons/attendance-feature.png"
+              alt="attendance-feature"
+            />
             <p>Daily Attendance Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/overtime-feature.png" alt="" />
+            <img
+              src="~/assets/icons/overtime-feature.png"
+              alt="overtime-feature"
+            />
             <p>Overtime Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/holidays.png" alt="" />
+            <img src="~/assets/icons/holidays.png" alt="holidays" />
             <p>Weekly Off & Holiday</p>
           </div>
         </div>
@@ -259,6 +295,17 @@ import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
   components: { ProductBanner, Button },
+  head: {
+    title: 'RadixHR | Attendance Management',
+    meta: [
+      {
+        hid: 'description',
+        name: 'description',
+        content:
+          'The attendance tracking is integrated with attendance devices and mobile apps. You can manage your attendance data and attendance exceptions easily, and your payroll can be integrated if needed.',
+      },
+    ],
+  },
   props: {
     title: {
       type: String,

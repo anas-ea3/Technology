@@ -19,7 +19,7 @@
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
               src="~/assets/icons/slack.png"
-              alt=""
+              alt="slack"
               class="w-full h-full rounded-md p-3"
             />
           </div>
@@ -29,7 +29,7 @@
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
               src="~/assets/icons/office.png"
-              alt=""
+              alt="office"
               class="w-full h-full rounded-md p-3"
             />
           </div>
@@ -39,7 +39,7 @@
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
               src="~/assets/icons/teams.png"
-              alt=""
+              alt="teams"
               class="w-full h-full rounded-md p-3"
             />
           </div>
@@ -49,7 +49,7 @@
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
               src="~/assets/icons/excel.png"
-              alt=""
+              alt="excel"
               class="w-full h-full rounded-md p-3"
             />
           </div>
@@ -59,7 +59,7 @@
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
               src="~/assets/svg/airtable-icon.svg"
-              alt=""
+              alt="airtable"
               class="w-full h-full rounded-md p-3"
             />
           </div>
@@ -69,7 +69,7 @@
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
               src="~/assets/icons/sap.png"
-              alt=""
+              alt="sap"
               class="w-full h-full rounded-md p-3"
             />
           </div>
@@ -79,7 +79,7 @@
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
               src="~/assets/icons/zoom.png"
-              alt=""
+              alt="zoom"
               class="w-full h-full rounded-md p-3"
             />
           </div>
@@ -89,7 +89,7 @@
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
               src="~/assets/svg/twilio-icon.svg"
-              alt=""
+              alt="twilio"
               class="w-full h-full rounded-md p-3"
             />
           </div>
@@ -99,7 +99,7 @@
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
             <img
               src="~/assets/svg/sendgrid-icon.svg"
-              alt=""
+              alt="sendgrid"
               class="w-full h-full rounded-md p-3"
             />
           </div>
@@ -109,7 +109,7 @@
           <div class="integrated-with-list-item-icon mt-6 shadow-md">
             <img
               src="~/assets/icons/search.png"
-              alt=""
+              alt="search"
               class="w-full h-full rounded-md p-3"
             />
           </div>

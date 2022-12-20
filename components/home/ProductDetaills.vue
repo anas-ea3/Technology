@@ -27,7 +27,7 @@
 
         <div class="product-features-section-item-right relative">
           <div class="product-features-section-item-right-space" />
-          <img src="~/assets/meeting-feature-1.png" alt="" />
+          <img src="~/assets/meeting-feature-1.png" alt="feature-1" />
         </div>
       </div>
 
@@ -61,7 +61,7 @@
 
         <div class="product-features-section-item-right relative">
           <div class="product-features-section-item-right-space" />
-          <img src="~/assets/payroll-screen.png" alt="" />
+          <img src="~/assets/payroll-screen.png" alt="feature-payroll" />
         </div>
       </div>
 
@@ -93,7 +93,7 @@
 
         <div class="product-features-section-item-right relative">
           <div class="product-features-section-item-right-space" />
-          <img src="~/assets/document-screen.png" alt="" />
+          <img src="~/assets/document-screen.png" alt="feature-document" />
         </div>
       </div>
 
@@ -125,7 +125,7 @@
 
         <div class="product-features-section-item-right relative">
           <div class="product-features-section-item-right-space" />
-          <img src="~/assets/integration.png" alt="" />
+          <img src="~/assets/integration.png" alt="feature-integration" />
         </div>
       </div>
 

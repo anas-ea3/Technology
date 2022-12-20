@@ -3,7 +3,7 @@
     <div class="container mx-auto">
       <div class="home-clients-list">
         <div class="home-clients-list-item" v-for="item in clients" :key="item">
-          <img :src="item" alt="" class="w-full h-full" />
+          <img :src="item" alt="client-logo" class="w-full h-full" />
         </div>
       </div>
     </div>

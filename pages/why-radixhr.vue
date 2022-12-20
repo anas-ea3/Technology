@@ -233,6 +233,17 @@ import Integration from '~/components/whyRadixHr/Integration.vue'
 import BackgroundBanner from '~/components/BackgroundBanner.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
+  head: {
+    title: 'The RadixHR Platform',
+    meta: [
+      {
+        hid: 'description',
+        name: 'description',
+        content:
+          'An all-in-one platform for managing your people, process, payroll, documents, and more.',
+      },
+    ],
+  },
   components: { Button, Integration, ModulesList, BackgroundBanner },
 })
 </script>

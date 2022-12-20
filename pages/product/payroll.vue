@@ -14,7 +14,10 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/autoamte-payroll.png" alt="" />
+              <img
+                src="~/assets/icons/autoamte-payroll.png"
+                alt="Automated payrolls"
+              />
             </div>
           </div>
 
@@ -25,28 +28,6 @@
               edited or deleted.You can see all the payroll related data for
               your organization at a glance using our intuitive interface.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
         </div>
 
@@ -59,28 +40,6 @@
               calculation. Payroll groups provide a range of customizable
               payroll options that can meet the majority of your payroll needs.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
 
           <div
@@ -89,7 +48,7 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Metrics-pana.png" alt="" />
+              <img src="~/assets/icons/Metrics-pana.png" alt="Payroll group" />
             </div>
           </div>
         </div>
@@ -98,7 +57,7 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Emails-cuate.png" alt="" />
+              <img src="~/assets/icons/Emails-cuate.png" alt="Payslips" />
             </div>
           </div>
 
@@ -110,28 +69,6 @@
               payslips can even be sent via communication apps like WhatsApp,
               Messenger, Microsoft Teams, Slack, etc.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
         </div>
 
@@ -144,28 +81,6 @@
               management. With our payroll portal, employee loans can be easily
               managed and various reporting options are available.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
           <div
             class="
@@ -173,7 +88,10 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Investment data-rafiki.png" alt="" />
+              <img
+                src="~/assets/icons/Investment data-rafiki.png"
+                alt="Employee loans"
+              />
             </div>
           </div>
         </div>
@@ -186,19 +104,25 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/fines.png" alt="" />
+            <img src="~/assets/icons/fines.png" alt="Fines Management" />
             <p>Fines Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/loan.png" alt="" />
+            <img src="~/assets/icons/loan.png" alt="Loans Management" />
             <p>Loans Management</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/payment-method.png" alt="" />
+            <img
+              src="~/assets/icons/payment-method.png"
+              alt="Final Settlement"
+            />
             <p>Final Settlement</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/salary-revision.png" alt="" />
+            <img
+              src="~/assets/icons/salary-revision.png"
+              alt="Salary Revision"
+            />
             <p>Salary Revision</p>
           </div>
         </div>
@@ -229,6 +153,17 @@ import FaqCard from '~/components/FaqCard.vue'
 import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
+  head: {
+    title: 'RadixHR | Payroll',
+    meta: [
+      {
+        hid: 'description',
+        name: 'description',
+        content:
+          'It doesnt take hours or days to process your monthly payroll, you can do it with RadixHR in minutes with just one click from our payroll page.',
+      },
+    ],
+  },
   components: { ProductBanner, FaqCard, Button },
   props: {
     title: {

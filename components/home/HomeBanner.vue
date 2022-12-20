@@ -40,7 +40,11 @@
         </div>
       </div>
       <div class="home-banner-img w-full md:w-1/2 flex mt-0 md:mt-14 relative">
-        <img src="~/assets/head_shape_t.png" alt="" class="sm-circle" />
+        <img
+          src="~/assets/head_shape_t.png"
+          alt="screenshot-shape"
+          class="sm-circle"
+        />
         <img
           src="~/assets/home-banner-screenshot1.png"
           alt="app-screenshot"
@@ -48,7 +52,7 @@
         />
         <img
           src="~/assets/images/about_s5_1_5.png"
-          alt=""
+          alt="app-screenshot-hidden"
           class="lg-circle hidden"
         />
       </div>
@@ -64,13 +68,13 @@
     </div>
     <img
       src="~/assets/head_shape_r.png"
-      alt=""
+      alt="home-head-shape"
       class="head-shape-r wow animated"
       style="visibility: visible"
     />
     <img
       src="~/assets/head_shape_l.png"
-      alt=""
+      alt="home-head-shape-animated"
       class="head-shape-l wow animated"
       style="visibility: visible"
     />

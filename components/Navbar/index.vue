@@ -3,7 +3,7 @@
     <div class="flex justify-between items-center m-auto">
       <div class="navbar-brand mr-5" @click="isOpen = false">
         <NuxtLink to="/">
-          <img class="h-full w-full" src="~/assets/logo.svg" />
+          <img class="h-full w-full" src="~/assets/logo.svg" alt="brand" />
         </NuxtLink>
       </div>
 
@@ -23,7 +23,10 @@
             >
               Product
 
-              <img src="~/assets/svg/chevron-down-outline.svg" alt="" />
+              <img
+                src="~/assets/svg/chevron-down-outline.svg"
+                alt="chevron-down-outline"
+              />
             </a>
             <ProductMenus v-if="isOpen" @onClick="toggleDropdown" />
           </li>
@@ -63,7 +66,16 @@
             </button>
           </a>
           <div
-            class="absolute top-0 right-0 z-10 h-screen w-full bg-black transition"
+            class="
+              absolute
+              top-0
+              right-0
+              z-10
+              h-screen
+              w-full
+              bg-black
+              transition
+            "
             :class="{
               'invisible opacity-0': !showMenu,
               'visible opacity-40': showMenu,
@@ -77,11 +89,25 @@
             }"
           >
             <ul
-              class="flex flex-col bg-gray-100 w-full rounded shadow-md overflow-hidden"
+              class="
+                flex flex-col
+                bg-gray-100
+                w-full
+                rounded
+                shadow-md
+                overflow-hidden
+              "
             >
               <li class="flex justify-between">
                 <div
-                  class="flex items-center text-gray-600 font-semibold px-5 py-3"
+                  class="
+                    flex
+                    items-center
+                    text-gray-600
+                    font-semibold
+                    px-5
+                    py-3
+                  "
                 >
                   <button
                     class="but3 flex items-center"
@@ -118,21 +144,44 @@
               </li>
               <li class="flex border-t" @click="showMenu = false">
                 <NuxtLink
-                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
+                  class="
+                    flex flex-1
+                    text-lg text-gray-700
+                    hover:bg-gray-200
+                    font-semibold
+                    px-8
+                    py-4
+                  "
                   to="/"
                   >Home</NuxtLink
                 >
               </li>
               <li class="flex" @click="showMenu = false">
                 <NuxtLink
-                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
+                  class="
+                    flex flex-1
+                    text-lg text-gray-700
+                    hover:bg-gray-200
+                    font-semibold
+                    px-8
+                    py-4
+                  "
                   to="/why-radixhr"
                   >Why RadixHR</NuxtLink
                 >
               </li>
               <li>
                 <div
-                  class="text-lg flex justify-between text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
+                  class="
+                    text-lg
+                    flex
+                    justify-between
+                    text-gray-700
+                    hover:bg-gray-200
+                    font-semibold
+                    px-8
+                    py-4
+                  "
                   @click="showSubMenu = !showSubMenu"
                 >
                   <p>Products</p>
@@ -232,7 +281,14 @@
               </li>
               <li class="flex" @click="showMenu = false">
                 <NuxtLink
-                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
+                  class="
+                    flex flex-1
+                    text-lg text-gray-700
+                    hover:bg-gray-200
+                    font-semibold
+                    px-8
+                    py-4
+                  "
                   to="/contact"
                   >Contact us</NuxtLink
                 >

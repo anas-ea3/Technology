@@ -14,7 +14,7 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Accountant-bro.png" alt="" />
+              <img src="~/assets/icons/Accountant-bro.png" alt="Workflows" />
             </div>
           </div>
 
@@ -25,28 +25,6 @@
               effectively, freeing up the time you would otherwise spend on
               productive work. Your business' core is what you should focus on.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
         </div>
 
@@ -60,28 +38,6 @@
               office activities and people management tasks in coordination with
               your team.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
 
           <div
@@ -90,7 +46,10 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Invoice-amico.svg" alt="" />
+              <img
+                src="~/assets/icons/Invoice-amico.svg"
+                alt="Orchestrate an efficient proces"
+              />
             </div>
           </div>
         </div>
@@ -99,7 +58,10 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/banks.png" alt="" />
+              <img
+                src="~/assets/icons/banks.png"
+                alt="Connect with your key applications"
+              />
             </div>
           </div>
 
@@ -111,28 +73,6 @@
               applications to support your operations. 100 + applications can be
               integrated with RadixHR.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
         </div>
 
@@ -146,28 +86,6 @@
               interface and then connect to our flow engine to do additional
               work on approvals.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
           <div
             class="
@@ -175,7 +93,10 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Data extraction-pana.png" alt="" />
+              <img
+                src="~/assets/icons/Data extraction-pana.png"
+                alt="Approval chains"
+              />
             </div>
           </div>
         </div>
@@ -184,7 +105,7 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/banks.png" alt="" />
+              <img src="~/assets/icons/banks.png" alt="Cron Jobs" />
             </div>
           </div>
 
@@ -225,6 +146,17 @@ import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
   components: { ProductBanner, Button },
+  head: {
+    title: 'RadixHR | Flows & Approval process',
+    meta: [
+      {
+        hid: 'description',
+        name: 'description',
+        content:
+          'The RadixHR Flows engine allows you to automate your business processes with over 100 external integrations. You dont have to worry about repetitive tasks. Just configure them in our flow system and it will perform them at specified intervals or events.',
+      },
+    ],
+  },
   props: {
     title: {
       type: String,

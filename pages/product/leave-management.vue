@@ -14,7 +14,10 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Accountant-bro.png" alt="" />
+              <img
+                src="~/assets/icons/Accountant-bro.png"
+                alt="accountant-bro"
+              />
             </div>
           </div>
 
@@ -28,28 +31,6 @@
               quickly. Each action is notified to the employee and management
               that can even be customized to meet your company ‘s requirements
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
         </div>
 
@@ -64,28 +45,6 @@
               our UI. The time for accrual can also be customized.Calculations
               of leave balances are automatic, based on the leave policy.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
 
           <div
@@ -94,7 +53,7 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Invoice-amico.svg" alt="" />
+              <img src="~/assets/icons/Invoice-amico.svg" alt="invoice-amico" />
             </div>
           </div>
         </div>
@@ -103,7 +62,7 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/banks.png" alt="" />
+              <img src="~/assets/icons/banks.png" alt="banks" />
             </div>
           </div>
 
@@ -117,28 +76,6 @@
               approval process action, and we support 100 + external
               integrations.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
         </div>
 
@@ -151,28 +88,6 @@
               request screen. The leave policy can be customized to enable or
               disable the document and request for leave.
             </p>
-            <!-- <div class="product-features-item-body-icons">
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-breakdowns.png" alt="" />
-                <p>Salary Breakdowns</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/process-salary.png" alt="" />
-                <p>Process Salary</p>
-              </div>
-              <div class="product-features-item-body-icons-item">
-                <img src="~/assets/icons/salary-types.png" alt="" />
-                <p>Salary Types</p>
-              </div>
-            </div> -->
           </div>
           <div
             class="
@@ -180,7 +95,10 @@
             "
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Data extraction-pana.png" alt="" />
+              <img
+                src="~/assets/icons/Data extraction-pana.png"
+                alt="extraction-pana"
+              />
             </div>
           </div>
         </div>
@@ -193,23 +111,26 @@
         </div>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/leave-type.png" alt="" />
+            <img src="~/assets/icons/leave-type.png" alt="leave-type" />
             <p>Leave Types</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/manage-leave.png" alt="" />
+            <img src="~/assets/icons/manage-leave.png" alt="manage-leave" />
             <p>Manage Leave</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/leave-accural.png" alt="" />
+            <img src="~/assets/icons/leave-accural.png" alt="leave-accural" />
             <p>Leave Accurals</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/leave-allocation.png" alt="" />
+            <img
+              src="~/assets/icons/leave-allocation.png"
+              alt="leave-allocation"
+            />
             <p>Leave Allocations</p>
           </div>
           <div class="product-more-feature-list-item">
-            <img src="~/assets/icons/leave-rollover.png" alt="" />
+            <img src="~/assets/icons/leave-rollover.png" alt="leave-rollover" />
             <p>Leave Rollover</p>
           </div>
         </div>
@@ -240,6 +161,17 @@ import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
   components: { ProductBanner, Button },
+  head: {
+    title: 'RadixHR | Leave management',
+    meta: [
+      {
+        hid: 'description',
+        name: 'description',
+        content:
+          'Employees and management can submit leave requests quickly and easily using RadixHR’s leave management system. It is transparent to management what their employees are doing when it comes to their leave and schedules.',
+      },
+    ],
+  },
   props: {
     title: {
       type: String,

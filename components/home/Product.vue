@@ -32,7 +32,7 @@
             v-for="item in modules"
             :key="item.title"
           >
-            <img :src="item.image" alt="" class="w-full h-full" />
+            <img :src="item.image" alt="module-icon" class="w-full h-full" />
             <h2>{{ item.title }}</h2>
           </div>
         </div>
@@ -41,12 +41,12 @@
         <img
           style="bottom: 36px"
           src="~/assets/icons/Content team-cuate.png"
-          alt=""
+          alt="team"
           class="product-overview-banner-img"
         />
         <img
           src="~/assets/icons/Content team-pana.png"
-          alt=""
+          alt="team-pana"
           class="product-overview-banner-img"
         />
       </div>

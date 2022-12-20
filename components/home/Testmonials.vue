@@ -12,9 +12,7 @@
         <div class="testmonials-card mr-4 mb-4" v-for="item in 5" :key="item">
           <div class="testmonials-card-header">
             <div class="testmonials-card-client">
-              <div class="avatar">
-                <img src="https://i.pravatar.cc/150?img=18" alt="" />
-              </div>
+              <div class="avatar"></div>
               <div class="ml-4 flex flex-col flex-1">
                 <h3 class="mb-0 text-lg">Hashim Ea</h3>
                 <p class="text-gray-500">Founder @GutWork</p>
@@ -22,7 +20,7 @@
               <div class="testmonials-card-logo">
                 <img
                   src="https://radixhr.com/assets/images/barakat-logo.svg"
-                  alt=""
+                  alt="client-logo"
                 />
               </div>
             </div>
