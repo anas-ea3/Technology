@@ -19,7 +19,7 @@
           >
         </div>
         <div class="pricing-header-banner xl:w-1/2">
-          <img src="~/assets/icons/Consulting-rafiki.png" alt="" />
+          <img src="~/assets/icons/Consulting-rafiki.png" alt="faq" />
         </div>
       </div>
       <div class="section-body">
@@ -83,8 +83,7 @@ export default Vue.extend({
         },
         {
           question: 'How do I logout?',
-          answer:
-            'To log out, you need to click on the "Logout" button.',
+          answer: 'To log out, you need to click on the "Logout" button.',
         },
         {
           question: 'How do I change my password?',
@@ -114,7 +113,6 @@ export default Vue.extend({
 })
 </script>
 <style>
-
 .pricing-header-caption {
   max-width: 600px;
   margin: auto;

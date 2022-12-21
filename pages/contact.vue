@@ -5,12 +5,18 @@
         <div class="xl:flex xl:items-center">
           <div class="xl:w-1/2 pt-10">
             <div class="contact-banner">
-              <img src="~/assets/icons/contact-us.png" alt="" />
+              <img src="~/assets/icons/contact-us.png" alt="contact-banner" />
             </div>
           </div>
           <div class="xl:w-1/2 sm:p-3">
             <div
-              class="contact-form-card border border-gray-100 shadow-md rounded-md p-5"
+              class="
+                contact-form-card
+                border border-gray-100
+                shadow-md
+                rounded-md
+                p-5
+              "
             >
               <div class="contact-form">
                 <h1 class="text-2xl">Talk to our experts</h1>
@@ -72,12 +78,23 @@
       </div>
       <div class="page-section contact-details">
         <div
-          class="contact-details-items item-center grid grid-cols-2 gap-5 sm:gap-6 lg:grid-cols-4"
+          class="
+            contact-details-items
+            item-center
+            grid grid-cols-2
+            gap-5
+            sm:gap-6
+            lg:grid-cols-4
+          "
         >
           <div>
             <div class="contact-icon">
               <a class="mr-2">
-                <img src="~/assets/svg/location.svg" class="w-full h-full" />
+                <img
+                  src="~/assets/svg/location.svg"
+                  class="w-full h-full"
+                  alt="location"
+                />
               </a>
             </div>
             <h3>Address</h3>
@@ -94,7 +111,11 @@
           <div>
             <div class="contact-icon">
               <a class="mr-2">
-                <img src="~/assets/svg/phone.svg" class="w-full h-full" />
+                <img
+                  src="~/assets/svg/phone.svg"
+                  class="w-full h-full"
+                  alt="phone"
+                />
               </a>
             </div>
             <h3>Office Numbers</h3>
@@ -105,7 +126,11 @@
           <div>
             <div class="contact-icon">
               <a class="mr-2">
-                <img src="~/assets/svg/time.svg" class="w-full h-full" />
+                <img
+                  src="~/assets/svg/time.svg"
+                  class="w-full h-full"
+                  alt="office-hours"
+                />
               </a>
             </div>
             <h3>Office Hours</h3>
@@ -116,7 +141,11 @@
           <div>
             <div class="contact-icon">
               <a class="mr-2">
-                <img src="~/assets/svg/chatbox.svg" class="w-full h-full" />
+                <img
+                  src="~/assets/svg/chatbox.svg"
+                  class="w-full h-full"
+                  alt="chat"
+                />
               </a>
             </div>
             <h3>Reach us on</h3>
@@ -127,28 +156,44 @@
                   href="https://www.facebook.com/radixhrapp"
                   target="_blank"
                 >
-                  <img src="~/assets/svg/facebook.svg" class="w-full h-full" />
+                  <img
+                    src="~/assets/svg/facebook.svg"
+                    class="w-full h-full"
+                    alt="facebook"
+                  />
                 </a>
                 <a
                   class="mr-2"
                   href="https://twitter.com/radix_hr"
                   target="_blank"
                 >
-                  <img src="~/assets/svg/twitter.svg" class="w-full h-full" />
+                  <img
+                    src="~/assets/svg/twitter.svg"
+                    class="w-full h-full"
+                    alt="twitter"
+                  />
                 </a>
                 <a
                   class="mr-2"
                   href="https://www.instagram.com/radix_hr/"
                   target="_blank"
                 >
-                  <img src="~/assets/svg/instagram.svg" class="w-full h-full" />
+                  <img
+                    src="~/assets/svg/instagram.svg"
+                    class="w-full h-full"
+                    alt="instagram"
+                  />
                 </a>
                 <a
                   href="https://www.linkedin.com/company/radix-hr"
                   target="_blank"
                   class="mr-2"
                 >
-                  <img src="~/assets/svg/linked.svg" class="w-full h-full" />
+                  <img
+                    src="~/assets/svg/linked.svg"
+                    class="w-full h-full"
+                    alt="linkedin"
+                  />
                 </a>
               </div>
             </div>

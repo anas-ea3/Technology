@@ -46,7 +46,7 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/fast-effortless.png" alt="" />
+              <img src="~/assets/icons/fast-effortless.png" alt="perfomance" />
             </div>
           </div>
 
@@ -149,7 +149,7 @@
 
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/seamless-export.png" alt="" />
+              <img src="~/assets/icons/seamless-export.png" alt="export" />
             </div>
           </div>
         </div>
@@ -166,7 +166,7 @@
         <div class="product-features-item product-features-item-security">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/secure-data.png" alt="" />
+              <img src="~/assets/icons/secure-data.png" alt="security" />
             </div>
           </div>
 

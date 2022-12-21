@@ -13,7 +13,7 @@
           <Button type="gray-border">View Plans</Button>
         </div>
         <div class="pricing-header-banner">
-          <img src="~/assets/icons/pricing.png" alt="" />
+          <img src="~/assets/icons/pricing.png" alt="pricing" />
         </div>
       </div>
     </div>
@@ -384,21 +384,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -413,21 +413,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -442,21 +442,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -471,21 +471,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -500,21 +500,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -529,21 +529,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -566,21 +566,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -595,21 +595,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -624,21 +624,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -653,21 +653,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -682,21 +682,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -711,21 +711,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -748,21 +748,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -777,21 +777,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -806,21 +806,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -835,21 +835,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -864,21 +864,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -893,21 +893,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -930,21 +930,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -959,21 +959,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -988,21 +988,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -1017,21 +1017,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -1046,21 +1046,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -1075,21 +1075,21 @@
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
               <div class="pricing-features-card-table-header-item">
                 <img
                   src="~/assets/icons/check.png"
                   class="w-4 h-4 m-auto"
-                  alt=""
+                  alt="pricing"
                 />
               </div>
             </div>
@@ -1157,7 +1157,7 @@
               <img
                 src="~/assets/icons/Update-pana.png"
                 class="h-full w-full"
-                alt=""
+                alt="pricing"
               />
             </div>
           </div>
@@ -1181,7 +1181,7 @@
               <img
                 src="~/assets/icons/Market launch-bro.png"
                 class="h-full w-full"
-                alt=""
+                alt="pricing"
               />
             </div>
           </div>
@@ -1248,7 +1248,7 @@
               <img
                 src="~/assets/icons/Subscriber-bro.png"
                 class="h-full w-full"
-                alt=""
+                alt="pricing"
               />
             </div>
           </div>
