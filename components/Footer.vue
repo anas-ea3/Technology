@@ -123,14 +123,14 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/partners"
+                      to="/"
                       >Partner Withus</NuxtLink
                     >
                   </li>
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/support"
+                      to="/"
                       >Talk to Support</NuxtLink
                     >
                   </li>
@@ -195,11 +195,11 @@
       <p class="text-base text-white xl:text-center">
         <span class="">&copy; {{ currentYear }} RadixHR</span>. All rights
         reserved. Read our
-        <NuxtLink class="cursor-pointer hover:underline" to="/policy"
+        <NuxtLink class="cursor-pointer hover:underline" to="/"
           >Privacy Policy</NuxtLink
         >
         &
-        <NuxtLink class="cursor-pointer hover:underline" to="/terms"
+        <NuxtLink class="cursor-pointer hover:underline" to="/"
           >Terms & Conditions</NuxtLink
         >
         for more

@@ -79,21 +79,9 @@ export default {
     '@nuxtjs/axios',
     // https://go.nuxtjs.dev/pwa
     '@nuxtjs/pwa',
-    '@nuxtjs/robots',
-    '@nuxtjs/sitemap'
   ],
 
-  robots: {
-    UserAgent: '*',
-    Disallow: '/cgi-bin/',
-    Disallow: '/assets/',
-    Disallow: '/styles/'
-  },
 
-  sitemap: {
-    gzip: true,
-    routes: ['/why-radixhr', '/contact', '/product/attendance', '/product/payroll', '/product/people-management', '/product/workflows', '/product/reports', '/product/leave-management', '/faq']
-  },
 
   // Axios module configuration: https://go.nuxtjs.dev/config-axios
   axios: {
