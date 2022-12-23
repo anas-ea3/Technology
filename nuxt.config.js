@@ -1,6 +1,7 @@
 export default {
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
+
     title: 'RadixHR - People, Process Management',
     meta: [
       { charset: 'utf-8' },
@@ -62,6 +63,7 @@ export default {
     // https://go.nuxtjs.dev/tailwindcss
     '@nuxtjs/tailwindcss',
     '@nuxtjs/fontawesome',
+    '@nuxtjs/google-analytics'
   ],
 
   fontawesome: {
@@ -102,4 +104,9 @@ export default {
 
   // Static site
   target: 'static',
+
+  googleAnalytics: {
+    // Options
+    id: 'G-0KQ6QVW09V'
+  }
 }
