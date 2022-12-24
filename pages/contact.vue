@@ -29,21 +29,40 @@
                       type="text"
                       class="input mr-2"
                       placeholder="First Name"
+                      v-model="form.firstName"
                     />
-                    <input type="text" class="input" placeholder="Last Name" />
+                    <input
+                      type="text"
+                      class="input"
+                      placeholder="Last Name"
+                      v-model="form.lastName"
+                    />
                   </div>
                   <input
                     type="text"
                     class="input mb-4"
                     placeholder="Company Name"
+                    v-model="form.companyName"
                   />
                   <input
                     type="text"
                     class="input mb-4"
                     placeholder="Company Email Address"
+                    v-model="form.companyMail"
                   />
-                  <select id="Company Size" class="mb-4">
-                    <option value="Company Size" selected>Company Size</option>
+
+                  <input
+                    type="number"
+                    class="input mb-4"
+                    placeholder="Contact Number"
+                    v-model="form.phone"
+                  />
+
+                  <select
+                    id="Company Size"
+                    class="mb-4"
+                    v-model="form.companySize"
+                  >
                     <option value="1-50">1-50</option>
                     <option value="51-200">51-200</option>
                     <option value="201-500">201-500</option>
@@ -51,8 +70,7 @@
                     <option value="1001-2000">1001-2000</option>
                     <option value="&gt;2000">&gt;2000</option>
                   </select>
-                  <select id="Country" class="mb-4">
-                    <option value="Country">Country</option>
+                  <select id="Country" class="mb-4" v-model="form.country">
                     <option value="UAE">UAE</option>
                     <option value="Usa">USA</option>
                     <option value="Uk">UK</option>
@@ -62,14 +80,18 @@
                     <option value="France">France</option>
                     <option value="Others">Others</option>
                   </select>
-                  <textarea text="text" placeholder="Your Message"></textarea>
+                  <textarea
+                    text="text"
+                    placeholder="Your Message"
+                    v-model="form.message"
+                  ></textarea>
                   <p class="py-3 text-gray-500 leading-6"></p>
-                  <Button
-                    ><font-awesome-icon
+                  <button @click="submitForm" class="btn btn-primary">
+                    <font-awesome-icon
                       class="mr-2"
                       :icon="['fas', 'envelope']"
-                    />Send Request</Button
-                  >
+                    />Send Request
+                  </button>
                 </form>
               </div>
             </div>
@@ -239,16 +261,6 @@
         ></iframe>
       </div>
     </div>
-    <!-- <div class="about-pricing text-center">
-      <div class="about-pricing-container section-header">
-        <h1>Schedule Online Demo</h1>
-        <p style="color: white" class="mb-4">
-          Schedule a demo with our teams and get an idea of how you can
-          integrate our system with your business.
-        </p>
-        <Button type="gray">Schedule Demo</Button>
-      </div>
-    </div> -->
   </div>
 </template>
 
@@ -290,7 +302,44 @@ export default Vue.extend({
             'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga. Exercitationem est suscipit rem, cumque commodi placeat porro perferendis provident ipsum, quibusdam atque veniam!',
         },
       ],
+      form: {
+        firstName: 'Hashim',
+        lastName: 'Ea',
+        phone: '3756487645',
+        companyName: 'Pulsestartech',
+        companyMail: 'hashim@radixhr.com',
+        companySize: '1-50',
+        country: 'UAE',
+        message: 'this is test message',
+      },
     }
+  },
+
+  methods: {
+    async submitForm(e: any) {
+      let errors: any = []
+      e.preventDefault()
+      Object.keys(this.form).map((key: any) => {
+        if (!this.form[key]) errors.push({ key: key })
+        return
+      })
+
+      if (errors.length > 0) {
+        alert('Please fill all fields')
+        return
+      }
+
+      const response = await fetch(
+        'https://radixhr.in/core/contact-us/send-mail',
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(this.form),
+        }
+      )
+
+      console.log(response)
+    },
   },
 })
 </script>
@@ -321,5 +370,16 @@ export default Vue.extend({
 }
 .social-icon-icon {
   width: 150px;
+}
+
+.btn {
+  color: #fff;
+  @apply py-3 px-7;
+  border-radius: 4px;
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: var(--primary-color);
 }
 </style>

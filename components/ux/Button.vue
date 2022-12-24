@@ -1,5 +1,5 @@
 <template>
-  <button :class="className" @click="$emit('onClick')">
+  <button :class="className" @click="onPressButton">
     <slot />
   </button>
 </template>
@@ -20,6 +20,11 @@ export default Vue.extend({
     onClick: {
       type: Function,
       default: () => {},
+    },
+  },
+  methods: {
+    onPressButton() {
+      this.$emit('onClick')
     },
   },
   computed: {
