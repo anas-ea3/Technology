@@ -351,6 +351,17 @@ export default Vue.extend({
         )
       }
 
+      this.form = {
+        firstName: '',
+        lastName: '',
+        phone: '',
+        companyName: '',
+        companyMail: '',
+        companySize: '1-50',
+        country: 'UAE',
+        message: '',
+      }
+
       this.loading = false
     },
   },

@@ -58,12 +58,12 @@
       <div class="md:hidden">
         <div>
           <a href="#" class="flex-none">
-            <button
+            <div
               class="but3 flex items-center ml-3 md:hidden"
               @click="showMenu = true"
             >
               <font-awesome-icon :icon="['fas', 'bars']" />
-            </button>
+            </div>
           </a>
           <div
             class="
