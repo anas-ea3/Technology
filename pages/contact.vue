@@ -86,11 +86,16 @@
                     v-model="form.message"
                   ></textarea>
                   <p class="py-3 text-gray-500 leading-6"></p>
-                  <button @click="submitForm" class="btn btn-primary">
+                  <button
+                    @click="submitForm"
+                    class="btn btn-primary"
+                    :disabled="loading"
+                  >
                     <font-awesome-icon
                       class="mr-2"
                       :icon="['fas', 'envelope']"
-                    />Send Request
+                    />
+                    {{ loading ? 'Sending...' : 'Send Request' }}
                   </button>
                 </form>
               </div>
@@ -303,24 +308,26 @@ export default Vue.extend({
         },
       ],
       form: {
-        firstName: 'Hashim',
-        lastName: 'Ea',
-        phone: '3756487645',
-        companyName: 'Pulsestartech',
-        companyMail: 'hashim@radixhr.com',
+        firstName: '',
+        lastName: '',
+        phone: '',
+        companyName: '',
+        companyMail: '',
         companySize: '1-50',
         country: 'UAE',
-        message: 'this is test message',
+        message: '',
       },
+      loading: false,
     }
   },
 
   methods: {
     async submitForm(e: any) {
+      this.loading = true
       let errors: any = []
       e.preventDefault()
       Object.keys(this.form).map((key: any) => {
-        if (!this.form[key]) errors.push({ key: key })
+        if (!this.form && this.form[key]) errors.push({ key: key })
         return
       })
 
@@ -338,7 +345,13 @@ export default Vue.extend({
         }
       )
 
-      console.log(response)
+      if (response.status === 201) {
+        alert(
+          'Thank you for submitting your details. You will hear from us soon'
+        )
+      }
+
+      this.loading = false
     },
   },
 })
