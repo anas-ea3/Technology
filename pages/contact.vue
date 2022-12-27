@@ -269,10 +269,11 @@
   </div>
 </template>
 
-<script lang="ts">
+<script >
 import Vue from 'vue'
 import Button from '~/components/ux/Button.vue'
 import FaqCard from '~/components/FaqCard.vue'
+
 export default Vue.extend({
   layout: 'IndexLayout',
   components: { Button, FaqCard },
@@ -322,12 +323,11 @@ export default Vue.extend({
   },
 
   methods: {
-    async submitForm(e: any) {
-      this.loading = true
-      let errors: any = []
+    async submitForm(e) {
+      let errors = []
       e.preventDefault()
-      Object.keys(this.form).map((key: any) => {
-        if (!this.form && this.form[key]) errors.push({ key: key })
+      Object.keys(this.form).map((key) => {
+        if (!this.form || !this.form[key]) errors.push({ key: key })
         return
       })
 
@@ -335,7 +335,7 @@ export default Vue.extend({
         alert('Please fill all fields')
         return
       }
-
+      this.loading = true
       const response = await fetch(
         'https://radixhr.in/core/contact-us/send-mail',
         {
