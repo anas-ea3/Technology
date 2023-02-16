@@ -1,15 +1,7 @@
 <template>
-  <div class="home-banner relative">
+  <div class="home-banner relative flex items-center justify-center">
     <div
-      class="
-        container
-        home-banner-ct
-        flex
-        items-center
-        justify-center
-        mx-auto
-        flex-wrap
-      "
+      class="container home-banner-ct flex items-center justify-center mx-auto flex-wrap"
     >
       <div class="home-banner-caption w-full md:w-1/2">
         <div
@@ -94,7 +86,7 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .home-banner {
-  min-height: 40vh;
+  height: 80vh;
 }
 
 .app-screenshot {
