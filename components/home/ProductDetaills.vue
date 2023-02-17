@@ -176,7 +176,7 @@ export default Vue.extend({
 
 <style lang="postcss">
 .product-details {
-  @apply bg-gray-100;
+  /* @apply bg-gray-100; */
 }
 
 .product-features-section-item {

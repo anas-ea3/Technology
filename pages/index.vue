@@ -2,8 +2,8 @@
   <div class="home">
     <HomeBanner />
     <ModulesList />
-    <ProductDetaills />
     <Features />
+    <ProductDetaills />
     <IntegrationHome />
     <!-- <div class="home-pricing hidden">
       <h2>Prices start at AED 5 / employee / month</h2>

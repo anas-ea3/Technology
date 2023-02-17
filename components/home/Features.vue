@@ -46,8 +46,10 @@
               <font-awesome-icon :icon="['fas', item.icon]" />
             </div>
 
-            <h1 class="font-semibold mb-3">{{ item.text }}</h1>
-            <p class="text-sm text-gray-500">{{ item.description }}</p>
+            <h1 class="font-semibold mb-2">{{ item.text }}</h1>
+            <p class="text-gray-500 leading-6">
+              {{ item.description }}
+            </p>
           </div>
         </div>
       </slick>
@@ -181,52 +183,6 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss">
-.features {
-  /* padding-top: 80px;
-  padding-bottom: 60px; */
-  margin: 30px 0px;
-}
-.features-list {
-  margin-top: 60px !important;
-}
-
-.features-list-item {
-  @apply mr-5 flex flex-col items-center py-3 border border-gray-100 shadow-md rounded-md mb-5;
-  height: 390px;
-  max-width: 22%;
-  width: 22%;
-}
-
-.features-body {
-  max-width: 1000px;
-  margin: 0 auto;
-}
-
-.features-body-header {
-  @apply text-center;
-}
-
-.features-list-icon {
-  @apply rounded-md border-gray-300 flex items-center justify-center;
-  width: 85px;
-  height: 85px;
-  /* background-color: var(--primary-light); */
-}
-
-.features-list-icon svg {
-  width: 50px !important;
-  height: 50px;
-}
-
-.features-list-item h1 {
-  font-weight: 500;
-  @apply text-center;
-}
-
-.features-list-icon {
-  color: var(--primary-color);
-}
-
 /* new */
 .featues-banner-img {
   width: 400px;
@@ -241,8 +197,7 @@ export default Vue.extend({
 
 .features-list-description {
   min-width: 300px;
-  height: 400px;
-  /* background-color: var(--primary-color); */
+  height: 450px;
   background-image: url('../../assets/images/computer-screen-2.jpg');
   background-size: cover;
 }
@@ -263,7 +218,7 @@ export default Vue.extend({
 
 .features-list-items {
   width: 300px;
-  height: 350px;
+  height: 400px;
   @apply border rounded-md border-gray-200 p-8;
 }
 
