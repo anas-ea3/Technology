@@ -10,13 +10,7 @@
           </div>
           <div class="xl:w-1/2 sm:p-3">
             <div
-              class="
-                contact-form-card
-                border border-gray-100
-                shadow-md
-                rounded-md
-                p-5
-              "
+              class="contact-form-card border border-gray-100 shadow-md rounded-md p-5"
             >
               <div class="contact-form">
                 <h1 class="text-2xl">Talk to our experts</h1>
@@ -105,14 +99,7 @@
       </div>
       <div class="page-section contact-details">
         <div
-          class="
-            contact-details-items
-            item-center
-            grid grid-cols-2
-            gap-5
-            sm:gap-6
-            lg:grid-cols-4
-          "
+          class="contact-details-items item-center grid grid-cols-2 gap-5 sm:gap-6 lg:grid-cols-4"
         >
           <div>
             <div class="contact-icon">
@@ -127,11 +114,9 @@
             <h3>Address</h3>
             <ul>
               <li>
-                PO Box 91954,
+                Tanvi Business Center Port Saeed
                 <br />
-                United Arab Emirates
-                <br />
-                Dubai
+                Dubai - United Arab Emirates
               </li>
             </ul>
           </div>
@@ -145,7 +130,7 @@
                 />
               </a>
             </div>
-            <h3>Office Numbers</h3>
+            <h3>Office Number</h3>
             <ul>
               <li>Phone:+971 55 55 23570</li>
             </ul>
@@ -162,7 +147,7 @@
             </div>
             <h3>Office Hours</h3>
             <ul>
-              <li>Mon-Fri,8am-5pm (MST)</li>
+              <li>Mon-Fri,9am-6pm</li>
             </ul>
           </div>
           <div>
@@ -254,22 +239,22 @@
         </div>
       </div> -->
       <div class="page-section">
-        <h1 class="text-primary text-xl p-3">Location</h1>
+        <h1 class="text-primary text-xl py-3">Location</h1>
         <iframe
-          src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d1845476.4333020241!2d55.443052!3d25.389872!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1620197100389!5m2!1sen!2sus"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3608.3854245113153!2d55.33100521518834!3d25.257616835444374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f5d3c0f84bf71%3A0xa03b43f8a38dabf4!2sRadixHR%20-%20All%20in%20one%20hr%20platform!5e0!3m2!1sen!2sin!4v1676633648679!5m2!1sen!2sin"
           width="100%"
           height="100%"
           style="border: 0"
           allowfullscreen=""
           loading="lazy"
-          class="map"
-        ></iframe>
+          referrerpolicy="no-referrer-when-downgrade"
+        />
       </div>
     </div>
   </div>
 </template>
 
-<script >
+<script>
 import Vue from 'vue'
 import Button from '~/components/ux/Button.vue'
 import FaqCard from '~/components/FaqCard.vue'
