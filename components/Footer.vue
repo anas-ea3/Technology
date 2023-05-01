@@ -172,15 +172,15 @@
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/#"
-                      >License</NuxtLink
+                      to="/help"
+                      >Help</NuxtLink
                     >
                   </li>
 
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="/#"
+                      to="/terms"
                       >Terms & Service</NuxtLink
                     >
                   </li>
@@ -195,11 +195,11 @@
       <p class="text-base text-white xl:text-center">
         <span class="">&copy; {{ currentYear }} RadixHR</span>. All rights
         reserved. Read our
-        <NuxtLink class="cursor-pointer hover:underline" to="#"
+        <NuxtLink class="cursor-pointer hover:underline" to="/policy"
           >Privacy Policy</NuxtLink
         >
-        &
-        <NuxtLink class="cursor-pointer hover:underline" to="#"
+        ,
+        <NuxtLink class="cursor-pointer hover:underline" to="/terms"
           >Terms & Conditions</NuxtLink
         >
         for more
