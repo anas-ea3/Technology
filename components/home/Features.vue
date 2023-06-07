@@ -133,7 +133,7 @@ export default Vue.extend({
         // },
       ],
       slickOptions: {
-        slidesToShow: 4,
+        slidesToShow: 3,
         infinite: false,
         responsive: [
           {

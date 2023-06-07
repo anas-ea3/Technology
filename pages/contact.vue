@@ -114,6 +114,10 @@
             <h3>Address</h3>
             <ul>
               <li>
+                Pulse Star
+                <br />
+                Technical Solutions L.L.C,
+                <br />
                 Tanvi Business Center Port Saeed
                 <br />
                 Dubai - United Arab Emirates
