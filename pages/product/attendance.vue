@@ -117,9 +117,7 @@
           </div>
 
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/shift.png" alt="shift" />
@@ -170,7 +168,7 @@
                     alt="custom-calendar"
                   />
                 </div>
-                <p>Customisable Calenadr</p>
+                <p>Customisable Calendar</p>
               </div>
             </div>
           </div>
@@ -222,9 +220,7 @@
             <!-- </div> -->
           </div>
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/overtime.png" alt="overtime" />
@@ -313,5 +309,3 @@ export default Vue.extend({
   },
 })
 </script>
-
-

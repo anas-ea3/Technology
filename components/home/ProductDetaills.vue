@@ -279,5 +279,11 @@ export default Vue.extend({
     height: 300px;
     object-fit: cover;
   }
+
+  .product-features-section-item h1 {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    padding-bottom: 0px;
+  }
 }
 </style>

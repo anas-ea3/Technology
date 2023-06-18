@@ -161,7 +161,7 @@
 }
 
 .about-modules-list-item h1 {
-  @apply text-gray-600;
+  @apply text-gray-600 text-sm;
 }
 
 .ser_shap_l {

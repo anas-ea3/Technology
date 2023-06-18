@@ -5,11 +5,6 @@
     <Features />
     <ProductDetaills />
     <IntegrationHome />
-    <!-- <div class="home-pricing hidden">
-      <h2>Prices start at AED 5 / employee / month</h2>
-      <h1>Get your team working with RadixHR</h1>
-      <Button>Get Started</Button>
-    </div> -->
     <!-- <ClientLogos /> -->
   </div>
 </template>

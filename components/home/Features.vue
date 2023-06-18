@@ -17,10 +17,9 @@
               Help your business with our awesome features
             </h1>
             <p class="text-gray-200 text-sm">
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Adipisci
-              provident, suscipit perferendis neque iure soluta amet unde modi
-              dolorum debitis, labore temporibus ea vero non tenetur at illo
-              nobis laudantium?
+              RadixHR is a cloud-based HR and payroll software that helps
+              businesses manage their HR operations, payroll processing, and
+              employee engagement efficiently from anywhere, anytime.
             </p>
           </div>
 

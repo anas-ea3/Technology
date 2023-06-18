@@ -16,7 +16,7 @@
 
       <div class="integrated-with-list content">
         <div
-          class="integrated-with-list-item mt-5"
+          class="integrated-with-list-item mt-5 sm:width-[80px]"
           style="animation-delay: -0.5s"
         >
           <img
@@ -163,6 +163,12 @@
   100% {
     -webkit-transform: translateY(-20px);
     transform: translateY(-20px);
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .integrated-with-list-item {
+    width: 80px !important;
   }
 }
 </style>

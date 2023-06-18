@@ -54,3 +54,9 @@ textarea {
 .section-header p {
   @apply text-base text-gray-500 leading-7;
 }
+
+@media screen and (max-width: 600px) {
+  .section-header p {
+    @apply px-2;
+  }
+}
