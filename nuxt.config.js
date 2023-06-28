@@ -1,13 +1,108 @@
 export default {
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
-
-    title: 'RadixHR - People, Process Management',
+    title: 'RadixHR -  The Ultimate HR Solution for UAE SMEs',
     meta: [
       { charset: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { hid: 'description', name: 'description', content: 'RadixHR is a modern, all-in-one HR and people management solution for SMEs. It reduces the daily hassle of managing your processes and automates them.' },
+      {
+        hid: 'description',
+        name: 'description',
+        content:
+          'Streamline your HR processes with RadixHR, the all-in-one solution designed specifically for small and medium-sized enterprises in the UAE. Automate and simplify your daily tasks for hassle-free management. Say goodbye to paperwork and hello to efficiency. Try RadixHR today!',
+      },
       { name: 'format-detection', content: 'telephone=no' },
+      {
+        name: 'keyword',
+        content:
+          'Best HR Software UAE, HR Payroll Software UAE,Free HR Software for UAE, easy HR Software UAE, HR Management Software UAE, HR & Payroll software Dubai, HR Payroll Software Dubai, HR Software Solutions Dubai, Best HR Solution for Small Business,  Cloud Based HR & Payroll Solution, People Management Solution In UAE',
+      },
+      {
+        property: 'og:locale',
+        content: 'en_US',
+      },
+      {
+        property: 'og:type',
+        content: 'website',
+      },
+      {
+        property: 'og:title',
+        content: 'RadixHR -  The Ultimate HR Solution for UAE SMEs',
+      },
+      {
+        property: 'og:description',
+        content:
+          'Streamline your HR processes with RadixHR, the all-in-one solution designed specifically for small and medium-sized enterprises in the UAE. Automate and simplify your daily tasks for hassle-free management. Say goodbye to paperwork and hello to efficiency. Try RadixHR today!',
+      },
+      {
+        property: 'og:url',
+        content: 'https://radixhr.com/',
+      },
+      {
+        property: 'og:site_name',
+        content: 'RadixHR',
+      },
+      {
+        property: 'og:image',
+        content:
+          'https://radixhr.com/_nuxt/img/home-banner-screenshot1.178d1c4.png',
+      },
+      {
+        property: 'og:image:secure_url',
+        content:
+          'https://radixhr.com/_nuxt/img/home-banner-screenshot1.178d1c4.png',
+      },
+      {
+        property: 'og:image:width',
+        content: '1200',
+      },
+      {
+        property: 'og:image:height',
+        content: '630',
+      },
+      {
+        name: 'twitter:card',
+        content: 'summary_large_image',
+      },
+      {
+        name: 'twitter:description',
+        content:
+          'Streamline your HR processes with RadixHR, the all-in-one solution designed specifically for small and medium-sized enterprises in the UAE. Automate and simplify your daily tasks for hassle-free management. Say goodbye to paperwork and hello to efficiency. Try RadixHR today!',
+      },
+      {
+        name: 'twitter:title',
+        content: 'RadixHR -  The Ultimate HR Solution for UAE SMEs',
+      },
+      {
+        name: 'twitter:image',
+        content:
+          'https://radixhr.com/_nuxt/img/home-banner-screenshot1.178d1c4.png',
+      },
+      {
+        name: 'twitter:image:secure_url',
+        content:
+          'https://radixhr.com/_nuxt/img/home-banner-screenshot1.178d1c4.png',
+      },
+      {
+        name: 'twitter:image:width',
+        content: '1200',
+      },
+      {
+        name: 'twitter:image:height',
+        content: '630',
+      },
+      {
+        name: 'twitter:image:alt',
+        content: 'RadixHR',
+      },
+      {
+        name: 'twitter:site',
+        content: '@radix_hr',
+      },
+      {
+        name: 'twitter:creator',
+        content: '@radix_hr',
+      },
     ],
     link: [
       { rel: 'icon', type: 'image/x-icon', href: '/public/favicon.ico' },
@@ -29,22 +124,22 @@ export default {
   tailwind: {
     theme: {
       screens: {
-        'sm': '640px',
+        sm: '640px',
         // => @media (min-width: 640px) { ... }
 
-        'md': '768px',
+        md: '768px',
         // => @media (min-width: 768px) { ... }
 
-        'lg': '999px',
+        lg: '999px',
         // => @media (min-width: 999px) { ... }
 
-        'xl': '1280px',
+        xl: '1280px',
         // => @media (min-width: 1280px) { ... }
 
         '2xl': '1536px',
         // => @media (min-width: 1536px) { ... }
-      }
-    }
+      },
+    },
   },
 
   // Global CSS: https://go.nuxtjs.dev/config-css
@@ -63,7 +158,7 @@ export default {
     // https://go.nuxtjs.dev/tailwindcss
     '@nuxtjs/tailwindcss',
     '@nuxtjs/fontawesome',
-    '@nuxtjs/google-analytics'
+    '@nuxtjs/google-analytics',
   ],
 
   fontawesome: {
@@ -80,8 +175,6 @@ export default {
     // https://go.nuxtjs.dev/pwa
     '@nuxtjs/pwa',
   ],
-
-
 
   // Axios module configuration: https://go.nuxtjs.dev/config-axios
   axios: {
@@ -108,6 +201,6 @@ export default {
   target: 'static',
 
   googleAnalytics: {
-    id: 'G-0KQ6QVW09V'
-  }
+    id: 'G-0KQ6QVW09V',
+  },
 }

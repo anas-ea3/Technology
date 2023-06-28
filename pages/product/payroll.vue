@@ -43,9 +43,7 @@
           </div>
 
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/Metrics-pana.png" alt="Payroll group" />
@@ -83,9 +81,7 @@
             </p>
           </div>
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
               <img
@@ -131,7 +127,7 @@
     <div class="home-pricing">
       <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
-        Schedule a demo to learn more about payroll.You can always count on us
+        Schedule a demo to learn more about payroll.You can always contact us
         for assistance.
       </p>
       <Button>
@@ -154,13 +150,62 @@ import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
   head: {
-    title: 'RadixHR | Payroll',
+    title:
+      'Efficient Payroll Software for Seamless Payroll Management | RadixHR',
     meta: [
       {
-        hid: 'description',
         name: 'description',
         content:
-          'It doesnt take hours or days to process your monthly payroll, you can do it with RadixHR in minutes with just one click from our payroll page.',
+          "Simplify payroll management in UAE with RadixHR's powerful payroll system software. Automate calculations, streamline processes, and ensure accurate and timely payroll processing. Experience seamless integration and compliance with RadixHR's tailored payroll software. Optimize your payroll operations with RadixHR, a trusted name in HR technology solutions in UAE",
+      },
+      {
+        name: 'keywords',
+        content:
+          'Payroll system UAE, Payroll software UAE, Payroll management UAE, Payroll processing UAE, UAE payroll solution, Payroll automation UAE, Employee payroll UAE, Payroll calculations UAE, Wage management software UAE, Tax compliance UAE',
+      },
+      {
+        name: 'canonical',
+        content: 'https://radixhr.com/product/payroll',
+      },
+      {
+        name: 'og:title',
+        content:
+          'Efficient Payroll Software for Seamless Payroll Management | RadixHR',
+      },
+      {
+        name: 'og:description',
+        content:
+          "Simplify payroll management in UAE with RadixHR's powerful payroll system software. Automate calculations, streamline processes, and ensure accurate and timely payroll processing. Experience seamless integration and compliance with RadixHR's tailored payroll software. Optimize your payroll operations with RadixHR, a trusted name in HR technology solutions in UAE",
+      },
+      {
+        name: 'og:url',
+        content: 'https://radixhr.com/product/payroll',
+      },
+      {
+        name: 'og:image',
+        content: 'https://radixhr.com/_nuxt/img/payroll.d892150.png',
+      },
+      {
+        name: 'twitter:title',
+        content:
+          'Efficient Payroll Software for Seamless Payroll Management | RadixHR',
+      },
+      {
+        name: 'twitter:description',
+        content:
+          "Simplify payroll management in UAE with RadixHR's powerful payroll system software. Automate calculations, streamline processes, and ensure accurate and timely payroll processing. Experience seamless integration and compliance with RadixHR's tailored payroll software. Optimize your payroll operations with RadixHR, a trusted name in HR technology solutions in UAE",
+      },
+      {
+        name: 'twitter:url',
+        content: 'https://radixhr.com/product/payroll',
+      },
+      {
+        name: 'twitter:image',
+        content: 'https://radixhr.com/_nuxt/img/payroll.d892150.png',
+      },
+      {
+        name: 'twitter:card',
+        content: 'summary_large_image',
       },
     ],
   },

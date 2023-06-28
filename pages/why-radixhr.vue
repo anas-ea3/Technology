@@ -32,11 +32,11 @@
           Prices start at just 5 AED / Employee / Month
         </h5> -->
         <h1>Get your team working with RadixHR.</h1>
-        <Button type="gray"
-          ><NuxtLink to="/contact">
+        <Button>
+          <NuxtLink to="/contact">
             <font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />
-            Get Started</NuxtLink
-          ></Button
+            Get Started
+          </NuxtLink></Button
         >
       </div>
     </div>

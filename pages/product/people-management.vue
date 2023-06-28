@@ -48,9 +48,7 @@
           </div>
 
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
               <img
@@ -92,9 +90,7 @@
             </p>
           </div>
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
               <img
@@ -151,7 +147,7 @@
       <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
         Schedule a demo to learn more about our people management system.You can
-        always count on us for assistance.
+        always contact us for assistance.
       </p>
       <Button>
         <NuxtLink to="/contact"
@@ -172,13 +168,61 @@ import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
   head: {
-    title: 'RadixHR | People Management',
+    title: 'People Management | Radix HR',
     meta: [
       {
-        hid: 'description',
         name: 'description',
         content:
-          'We make managing employee information easier than ever before. No matter if it’s standard categories like payment information, personal details, or any custom data fields, you can store as much information as you want.',
+          "Optimize people management in UAE with RadixHR's comprehensive software solution. Streamline HR processes, track employee data, and enhance productivity. Discover the power of RadixHR's tailored people management system software designed for businesses in UAE. Revolutionize your workforce management and drive success with RadixHR.",
+      },
+      {
+        name: 'keywords',
+        content:
+          'People management software UAE, HR management software UAE, Employee management software UAE, Human resources software UAE, HRMS UAE, HRIS UAE, Performance management software UAE, Time and attendance software UAE, Payroll software UAE, Talent management software UAE ',
+      },
+      {
+        name: 'canonical',
+        content: 'https://radixhr.com/product/people-management',
+      },
+      {
+        name: 'og:title',
+        content: 'People Management System | RadixHR',
+      },
+      {
+        name: 'og:description',
+        content:
+          "Optimize people management in UAE with RadixHR's comprehensive software solution. Streamline HR processes, track employee data, and enhance productivity. Discover the power of RadixHR's tailored people management system software designed for businesses in UAE. Revolutionize your workforce management and drive success with RadixHR.",
+      },
+      {
+        name: 'og:url',
+        content: 'https://radixhr.com/product/people-management',
+      },
+      {
+        name: 'og:image',
+        content:
+          'https://radixhr.com/_nuxt/img/Profile%20data-amico.60510f2.png',
+      },
+      {
+        name: 'twitter:title',
+        content: 'People Management System | RadixHR',
+      },
+      {
+        name: 'twitter:description',
+        content:
+          "Optimize people management in UAE with RadixHR's comprehensive software solution. Streamline HR processes, track employee data, and enhance productivity. Discover the power of RadixHR's tailored people management system software designed for businesses in UAE. Revolutionize your workforce management and drive success with RadixHR.",
+      },
+      {
+        name: 'twitter:url',
+        content: 'https://radixhr.com/product/people-management',
+      },
+      {
+        name: 'twitter:image',
+        content:
+          'https://radixhr.com/_nuxt/img/Profile%20data-amico.60510f2.png',
+      },
+      {
+        name: 'twitter:card',
+        content: 'summary_large_image',
       },
     ],
   },
@@ -190,6 +234,3 @@ export default Vue.extend({
   },
 })
 </script>
-
-
-

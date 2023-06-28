@@ -222,10 +222,10 @@ export default Vue.extend({
 }
 
 .feature-icon {
-  width: 50px;
-  height: 50px;
+  width: 15px;
+  height: 15px;
   background-color: var(--primary-color);
-  @apply border flex items-center justify-center border rounded-md;
+  @apply border flex items-center justify-center border rounded-full mr-2;
 }
 
 .feature-icon svg {

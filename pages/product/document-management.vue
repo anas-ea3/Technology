@@ -112,12 +112,10 @@
           </div>
 
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Invoice-amico.svg" alt="invoice-amico" />
+              <img src="~/assets/svg/documents-pana.svg" alt="invoice-amico" />
             </div>
           </div>
         </div>
@@ -126,7 +124,7 @@
         <div class="product-features-item">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/banks.png" alt="banks" />
+              <img src="~/assets/svg/file-transfer.svg" alt="banks" />
             </div>
           </div>
 
@@ -200,13 +198,11 @@
             </div> -->
           </div>
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
               <img
-                src="~/assets/icons/Data extraction-pana.png"
+                src="~/assets/svg/document-types.svg"
                 alt="extraction-pana"
               />
             </div>
@@ -270,7 +266,7 @@
       <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
         Schedule a demo to learn more about our document management system.You
-        can always count on us for assistance.
+        can always contact us for assistance.
       </p>
       <Button>
         <NuxtLink to="/contact"
@@ -291,13 +287,60 @@ import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
   head: {
-    title: 'RadixHR | Document Management System',
+    title: 'Document Management System | RadixHR',
     meta: [
       {
         hid: 'description',
         name: 'description',
         content:
-          'Organize your company and employee documents and folders in one central, easily accessible place. All information concerning the document is available to everyone in real time through the collaborative workspace.',
+          "Maximize productivity and streamline document management in UAE with RadixHR's advanced DMS software. Achieve seamless storage, access, and collaboration while ensuring compliance and data security. Discover the power of RadixHR's tailored document management system software for businesses in UAE. Revolutionize your workflow and boost efficiency with RadixHR.",
+      },
+      {
+        name: 'keywords',
+        content:
+          'Document Management System, Document Management System Software, Document Management System UAE, Document Management System Dubai, Document Management System Abu Dhabi, Document Management System Sharjah, Document Management System Ajman, Document Management System Fujairah, Document Management System Ras Al Khaimah, Document Management System Umm Al Quwain, Document Management System Al Ain',
+      },
+      {
+        name: 'canonical',
+        content: 'https://radixhr.com/product/document-management',
+      },
+      {
+        name: 'og:title',
+        content: 'Document Management System | RadixHR',
+      },
+      {
+        name: 'og:description',
+        content:
+          "Maximize productivity and streamline document management in UAE with RadixHR's advanced DMS software. Achieve seamless storage, access, and collaboration while ensuring compliance and data security. Discover the power of RadixHR's tailored document management system software for businesses in UAE. Revolutionize your workflow and boost efficiency with RadixHR.",
+      },
+      {
+        name: 'og:url',
+        content: 'https://radixhr.com/product/document-management',
+      },
+      {
+        name: 'og:image',
+        content: 'https://radixhr.com/_nuxt/img/document-banner.5a10b75.png',
+      },
+      {
+        name: 'twitter:title',
+        content: 'Document Management System | RadixHR',
+      },
+      {
+        name: 'twitter:description',
+        content:
+          "Maximize productivity and streamline document management in UAE with RadixHR's advanced DMS software. Achieve seamless storage, access, and collaboration while ensuring compliance and data security. Discover the power of RadixHR's tailored document management system software for businesses in UAE. Revolutionize your workflow and boost efficiency with RadixHR.",
+      },
+      {
+        name: 'twitter:url',
+        content: 'https://radixhr.com/product/document-management',
+      },
+      {
+        name: 'twitter:image',
+        content: 'https://radixhr.com/_nuxt/img/document-banner.5a10b75.png',
+      },
+      {
+        name: 'twitter:card',
+        content: 'summary_large_image',
       },
     ],
   },
@@ -309,4 +352,3 @@ export default Vue.extend({
   },
 })
 </script>
-

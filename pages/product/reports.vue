@@ -51,9 +51,7 @@
           </div>
 
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
               <img
@@ -123,9 +121,7 @@
             </p>
           </div>
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
               <img src="~/assets/icons/Data extraction-pana.png" alt="" />
@@ -154,7 +150,7 @@
     <div class="home-pricing">
       <h1>Schedule Demo</h1>
       <p class="text-gray-500 mb-5">
-        Schedule a demo to learn more about reports.You can always count on us
+        Schedule a demo to learn more about reports.You can always contact us
         for assistance.
       </p>
       <Button>

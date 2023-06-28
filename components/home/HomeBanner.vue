@@ -94,10 +94,6 @@ export default Vue.extend({
   max-width: 800px;
 }
 
-.home-banner-ct {
-  z-index: 10;
-}
-
 .col-primary {
   color: var(--primary-color);
 }
