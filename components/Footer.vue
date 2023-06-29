@@ -93,13 +93,13 @@
                       >Workflows & Automations</NuxtLink
                     >
                   </li>
-                  <li>
+                  <!-- <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
                       to="/product/reports"
                       >Reports & Analytics</NuxtLink
                     >
-                  </li>
+                  </li> -->
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
@@ -120,17 +120,17 @@
                     >
                   </li>
 
-                  <li>
+                  <!-- <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
                       to="#"
                       >Partner Withus</NuxtLink
                     >
-                  </li>
+                  </li> -->
                   <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
-                      to="#"
+                      to="/contact"
                       >Talk to Support</NuxtLink
                     >
                   </li>
@@ -157,13 +157,13 @@
                     >
                   </li>
 
-                  <li>
+                  <!-- <li>
                     <NuxtLink
                       class="text-base text-gray-300 hover:text-white"
                       to="/#"
                       >News</NuxtLink
                     >
-                  </li>
+                  </li> -->
                 </ul>
               </div>
               <div class="mt-12 md:mt-0">

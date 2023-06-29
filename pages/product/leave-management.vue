@@ -5,7 +5,7 @@
         :subTitle="'Leave management'"
         :title="'Leave management'"
         :desc="'Employees and management can submit leave requests quickly and easily using RadixHR’s leave management system. It is transparent to management what their employees are doing when it comes to their leave and schedules.'"
-        :imageName="'payroll.png'"
+        :imageName="'scheduler.svg'"
       />
 
       <!-- Features -->
@@ -14,10 +14,7 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img
-                src="~/assets/icons/Accountant-bro.png"
-                alt="accountant-bro"
-              />
+              <img src="~/assets/svg/easy-accurate.svg" alt="accountant-bro" />
             </div>
           </div>
 
@@ -48,12 +45,13 @@
           </div>
 
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
-              <img src="~/assets/icons/Invoice-amico.svg" alt="invoice-amico" />
+              <img
+                src="~/assets/svg/custom-leave-policy.svg"
+                alt="invoice-amico"
+              />
             </div>
           </div>
         </div>
@@ -62,7 +60,7 @@
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
-              <img src="~/assets/icons/banks.png" alt="banks" />
+              <img src="~/assets/svg/software-integration.svg" alt="banks" />
             </div>
           </div>
 
@@ -90,13 +88,11 @@
             </p>
           </div>
           <div
-            class="
-              product-features-item-banner product-features-item-banner-right
-            "
+            class="product-features-item-banner product-features-item-banner-right"
           >
             <div class="product-features-item-img">
               <img
-                src="~/assets/icons/Data extraction-pana.png"
+                src="~/assets/svg/folder-structure.svg"
                 alt="extraction-pana"
               />
             </div>
@@ -162,13 +158,60 @@ export default Vue.extend({
   layout: 'IndexLayout',
   components: { ProductBanner, Button },
   head: {
-    title: 'RadixHR | Leave management',
+    title: 'Leave management | RadixHR',
     meta: [
       {
         hid: 'description',
         name: 'description',
         content:
-          'Employees and management can submit leave requests quickly and easily using RadixHR’s leave management system. It is transparent to management what their employees are doing when it comes to their leave and schedules.',
+          "Streamline your leave management process with RadixHR's efficient and user-friendly leave management system. Simplify the submission of leave requests for both employees and management in the UAE. Enjoy complete transparency as management gains insight into their employees' leave and schedules. Experience the convenience and ease of RadixHR's leave management system, ensuring efficient tracking and seamless coordination of leave requests in your organization.",
+      },
+      {
+        name: 'keywords',
+        content:
+          'Leave management system UAE, Employee leave tracking UAE, Submit leave requests UAE, Transparent leave management UAE, Employee scheduling UAE, Efficient leave management UAE, User-friendly leave system UAE, Streamlined leave coordination UAE, Leave tracking software UAE, Centralized leave management UAE, Simplified leave request process UAE, Employee absence management UAE, Leave and schedule visibility UAE, Organizational leave coordination UAE, Automated leave management UAE',
+      },
+      {
+        name: 'canonical',
+        content: 'https://radixhr.com/product/leave-management',
+      },
+      {
+        name: 'og:title',
+        content: 'Leave management | RadixHR',
+      },
+      {
+        name: 'og:description',
+        content:
+          "Streamline your leave management process with RadixHR's efficient and user-friendly leave management system. Simplify the submission of leave requests for both employees and management in the UAE. Enjoy complete transparency as management gains insight into their employees' leave and schedules. Experience the convenience and ease of RadixHR's leave management system, ensuring efficient tracking and seamless coordination of leave requests in your organization.",
+      },
+      {
+        name: 'og:url',
+        content: 'https://radixhr.com/product/leave-management',
+      },
+      {
+        name: 'og:image',
+        content: 'https://radixhr.com/_nuxt/img/scheduler.svg',
+      },
+      {
+        name: 'twitter:title',
+        content: 'Leave management | RadixHR',
+      },
+      {
+        name: 'twitter:description',
+        content:
+          "Streamline your leave management process with RadixHR's efficient and user-friendly leave management system. Simplify the submission of leave requests for both employees and management in the UAE. Enjoy complete transparency as management gains insight into their employees' leave and schedules. Experience the convenience and ease of RadixHR's leave management system, ensuring efficient tracking and seamless coordination of leave requests in your organization.",
+      },
+      {
+        name: 'twitter:url',
+        content: 'https://radixhr.com/product/leave-management',
+      },
+      {
+        name: 'twitter:image',
+        content: 'https://radixhr.com/_nuxt/img/scheduler.svg',
+      },
+      {
+        name: 'twitter:card',
+        content: 'summary_large_image',
       },
     ],
   },

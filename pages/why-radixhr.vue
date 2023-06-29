@@ -234,13 +234,18 @@ import BackgroundBanner from '~/components/BackgroundBanner.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
   head: {
-    title: 'The RadixHR Platform',
+    title:
+      "Empower Your Business in the UAE with RadixHR's Comprehensive Tools and Infrastructure Support",
     meta: [
       {
         hid: 'description',
         name: 'description',
         content:
-          'An all-in-one platform for managing your people, process, payroll, documents, and more.',
+          "Set your business up for success in the UAE with RadixHR's comprehensive suite of tools and infrastructure support. Empower your workforce to efficiently manage all organizational data and processes, regardless of their location. With RadixHR, you gain access to a robust system that ensures seamless operations and enables effective collaboration. Whether your team is in the office or working remotely, our solution equips you with the necessary tools to streamline workflows and maximize productivity. Trust RadixHR to provide the essential infrastructure and support needed for your business to thrive in the UAE.",
+      },
+      {
+        name: 'canonical',
+        content: 'https://radixhr.com/product/why-radixhr',
       },
     ],
   },
