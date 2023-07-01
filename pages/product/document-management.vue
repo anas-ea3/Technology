@@ -1,36 +1,17 @@
 <template>
   <div class="product product-payroll">
     <div class="container m-auto">
-      <div class="product-banner">
-        <div class="product-banner-body">
-          <div class="product-banner-content">
-            <h2>Document Management System</h2>
-            <h1 class="pb-7 pt-0">Documents</h1>
-            <p class="pb-7 leading-7">
-              Organize your company and employee documents and folders in one
-              central, easily accessible place. All information concerning the
-              document is available to everyone in real time through the
-              collaborative workspace.
-            </p>
-
-            <!-- <Button>Know More</Button> -->
-          </div>
-        </div>
-        <div class="md:w-1/2 w-full hidden md:block">
-          <div class="product-banner-img">
-            <img
-              src="~/assets/icons/document-banner.png"
-              class="h-full w-full"
-              alt="document-banner"
-            />
-          </div>
-        </div>
-      </div>
+      <ProductBanner
+        :subTitle="'Document Management System'"
+        :title="'Documents'"
+        :desc="'Organize your company and employee documents and folders in one central, easily accessible place. All information concerning the document is available to everyone in real time through the collaborative workspace.'"
+        :imageName="'document-banner.png'"
+      />
 
       <!-- Features -->
       <div class="product-features">
         <!-- Feature 1  -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img
@@ -121,7 +102,7 @@
         </div>
 
         <!-- Feature 3 -->
-        <div class="product-features-item">
+        <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
             <div class="product-features-item-img">
               <img src="~/assets/svg/file-transfer.svg" alt="banks" />
@@ -264,7 +245,7 @@
     </div>
     <div class="home-pricing">
       <h1>Schedule Demo</h1>
-      <p class="text-gray-500 mb-5">
+      <p class="text-gray-600 mb-5">
         Schedule a demo to learn more about our document management system.You
         can always contact us for assistance.
       </p>

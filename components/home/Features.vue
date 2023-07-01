@@ -2,7 +2,7 @@
   <div class="features relative flex items-center bg-gray-100">
     <div class="featues-banner-img">
       <img
-        src="~/assets/images/computer-white-screen.jpg"
+        src="~/assets/images/computer-white-screen.webp"
         alt=""
         class="w-full h-full object-cover"
       />
@@ -34,7 +34,7 @@
         </div>
       </div>
 
-      <slick ref="slick" :options="slickOptions">
+      <slick ref="slick" :options="slickOptions" class="features-slick">
         <div
           class="features-list-items bg-white h-full mr-5"
           v-for="(item, index) in features"
@@ -118,18 +118,18 @@ export default Vue.extend({
           description:
             "It doesn't matter how big your organization is. With deep integration to existing tools, our platform can be scaled to meet any level of complexity.",
         },
-        // {
-        //   text: 'Customizable workflows',
-        //   icon: 'code-branch',
-        //   description:
-        //     "You don't need to change your workflow or patterns. We offer a platform that can be adapted to your current workflow and used with your own processes.",
-        // },
-        // {
-        //   text: 'Automations',
-        //   icon: 'users-gear',
-        //   description:
-        //     'Use our highly flexible automation engine to automate your daily tasks. With our simple automation designer UI, you can customize your work flow anytime and the platform will handle the rest.',
-        // },
+        {
+          text: 'Customizable workflows',
+          icon: 'code-branch',
+          description:
+            "You don't need to change your workflow or patterns. We offer a platform that can be adapted to your current workflow and used with your own processes.",
+        },
+        {
+          text: 'Automations',
+          icon: 'users-gear',
+          description:
+            'Use our highly flexible automation engine to automate your daily tasks. With our simple automation designer UI, you can customize your work flow anytime and the platform will handle the rest.',
+        },
       ],
       slickOptions: {
         slidesToShow: 3,
@@ -197,7 +197,7 @@ export default Vue.extend({
 .features-list-description {
   min-width: 300px;
   height: 450px;
-  background-image: url('../../assets/images/computer-screen-2.jpg');
+  background-image: url('../../assets/images/computer-screen-2.webp');
   background-size: cover;
 }
 
@@ -222,15 +222,15 @@ export default Vue.extend({
 }
 
 .feature-icon {
-  width: 15px;
-  height: 15px;
+  width: 35px;
+  height: 35px;
   background-color: var(--primary-color);
   @apply border flex items-center justify-center border rounded-full mr-2;
 }
 
 .feature-icon svg {
   color: var(--light-gray-color);
-  font-size: 30px;
+  width: 20px;
 }
 
 .slick-control {
@@ -255,5 +255,42 @@ export default Vue.extend({
 .slick-control-right {
   width: 30px;
   height: 30px;
+}
+
+@media screen and (max-width: 768px) {
+  .featues-banner-img {
+    display: none;
+  }
+
+  .features {
+    height: 750px;
+    margin-bottom: 40px;
+  }
+
+  .features-list-warpper {
+    right: 0px;
+    height: 100%;
+    width: 100%;
+  }
+
+  .features-slick {
+    position: absolute;
+    width: 97%;
+    top: 200px;
+    left: 10px;
+    z-index: 20;
+  }
+
+  .features-list-description {
+    width: 100%;
+    margin: 0;
+    height: 100%;
+  }
+
+  .slick-control {
+    left: 297px;
+    bottom: 80px;
+    z-index: 20;
+  }
 }
 </style>

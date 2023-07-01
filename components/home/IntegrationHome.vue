@@ -41,7 +41,7 @@
         </div>
         <div class="integrated-with-list-item" style="animation-delay: -2s">
           <img
-            src="~/assets/icons/search.png"
+            src="~/assets/icons/search.webp"
             alt="search"
             class="w-full h-full rounded-md p-3"
           />
@@ -56,7 +56,7 @@
         </div>
       </div>
     </div>
-    <img src="~/assets/images/intg_back.png" class="bg" alt="integration-bg" />
+    <img src="~/assets/images/intg_back.webp" class="bg" alt="integration-bg" />
   </div>
 </template>
 

@@ -4,12 +4,7 @@
       class="container home-banner-ct flex items-center justify-center mx-auto flex-wrap"
     >
       <div class="home-banner-caption w-full md:w-1/2">
-        <div
-          class="fadeInUp"
-          v-wow
-          data-wow-delay="0.2s"
-          data-wow-duration="2s"
-        >
+        <div class="fadeInUp">
           <h1 class="text-3xl sm:text-5xl font-semibold">
             The <span class="col-primary">one-stop shop </span>for all your
             organization needs
@@ -33,12 +28,12 @@
       </div>
       <div class="home-banner-img w-full md:w-1/2 flex mt-0 md:mt-14 relative">
         <img
-          src="~/assets/head_shape_t.png"
+          src="~/assets/icons/head_shape_t.webp"
           alt="screenshot-shape"
           class="sm-circle"
         />
         <img
-          src="~/assets/home-banner-screenshot1.png"
+          src="~/assets/images/home-banner-screenshot.webp"
           alt="app-screenshot"
           class="banner"
         />
@@ -59,7 +54,7 @@
       </div>
     </div>
     <img
-      src="~/assets/head_shape_r.png"
+      src="~/assets/images/head_shape_r.webp"
       alt="home-head-shape"
       class="head-shape-r wow animated"
       style="visibility: visible"

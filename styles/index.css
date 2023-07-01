@@ -21,6 +21,10 @@ body {
   padding: 60px 0px;
 }
 
+.page-section-container {
+  max-width: 1200px;
+}
+
 /* Layout */
 .container {
   max-width: 1300px !important;
@@ -52,7 +56,7 @@ textarea {
 }
 
 .section-header p {
-  @apply text-base text-gray-500 leading-7;
+  @apply text-base text-gray-600 leading-7;
 }
 
 @media screen and (max-width: 600px) {

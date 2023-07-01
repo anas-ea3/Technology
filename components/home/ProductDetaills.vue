@@ -2,7 +2,7 @@
   <div class="product-details">
     <div class="product-features-section relative h-full">
       <div
-        class="product-features-section-item container m-auto flex-wrap"
+        class="product-features-section-item m-auto flex-wrap"
         v-if="tabState === 0"
       >
         <div class="product-features-section-item-left">
@@ -19,20 +19,19 @@
               attendance and calendar events.
             </p>
             <nuxt-link to="/product/attendance">
-              Learn More
+              Learn More About Attendance
               <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
             /></nuxt-link>
           </div>
         </div>
 
         <div class="product-features-section-item-right relative">
-          <div class="product-features-section-item-right-space" />
-          <img src="~/assets/meeting-feature-1.png" alt="feature-1" />
+          <img src="~/assets/icons/attendance.png" alt="feature-1" />
         </div>
       </div>
 
       <div
-        class="product-features-section-item container m-auto flex-wrap"
+        class="product-features-section-item m-auto flex-wrap"
         v-if="tabState === 1"
       >
         <div class="product-features-section-item-left">
@@ -53,20 +52,19 @@
               payroll workflow.
             </p>
             <nuxt-link to="/product/payroll">
-              Learn More
+              Learn More About Payroll
               <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
             /></nuxt-link>
           </div>
         </div>
 
         <div class="product-features-section-item-right relative">
-          <div class="product-features-section-item-right-space" />
-          <img src="~/assets/payroll-screen.png" alt="feature-payroll" />
+          <img src="~/assets/icons/payroll.webp" alt="feature-payroll" />
         </div>
       </div>
 
       <div
-        class="product-features-section-item container m-auto flex-wrap"
+        class="product-features-section-item m-auto flex-wrap"
         v-if="tabState === 2"
       >
         <div class="product-features-section-item-left">
@@ -85,20 +83,22 @@
               when the document status changes.
             </p>
             <a href="">
-              Learn More
+              Learn More About Documents
               <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
             /></a>
           </div>
         </div>
 
         <div class="product-features-section-item-right relative">
-          <div class="product-features-section-item-right-space" />
-          <img src="~/assets/document-screen.png" alt="feature-document" />
+          <img
+            src="~/assets/icons/document-banner.png"
+            alt="feature-document"
+          />
         </div>
       </div>
 
       <div
-        class="product-features-section-item container m-auto flex-wrap"
+        class="product-features-section-item m-auto flex-wrap"
         v-if="tabState === 3"
       >
         <div class="product-features-section-item-left">
@@ -117,15 +117,14 @@
               document expires.
             </p>
             <a href="">
-              Learn More
+              Learn More About Workflows
               <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
             /></a>
           </div>
         </div>
 
         <div class="product-features-section-item-right relative">
-          <div class="product-features-section-item-right-space" />
-          <img src="~/assets/integration.png" alt="feature-integration" />
+          <img src="~/assets/icons/process.svg" alt="feature-integration" />
         </div>
       </div>
 
@@ -171,17 +170,20 @@ export default Vue.extend({
       tabState: 0,
     }
   },
+
+  mounted() {
+    setInterval(() => {
+      if (this.tabState === 3) this.tabState = 0
+      else this.tabState++
+    }, 30000)
+  },
 })
 </script>
 
 <style lang="postcss">
-.product-details {
-  /* @apply bg-gray-100; */
-}
-
 .product-features-section-item {
   @apply flex items-center;
-  padding: 10px 20px;
+  max-width: 1200px;
 }
 
 .product-features-section-item-left,
@@ -190,23 +192,9 @@ export default Vue.extend({
 }
 
 .product-features-section-item-right img {
-  position: relative;
-  height: 460px;
-  width: 720px;
+  height: 100%;
+  width: 100%;
 }
-
-/* .product-features-section-item-right::before {
-  content: '';
-  left: -60px;
-  right: initial;
-  background: url(../../assets/left-bg.svg);
-  width: 130px;
-  height: 190px;
-  z-index: -1;
-  bottom: 13.76rem;
-  position: absolute;
-  background-repeat: no-repeat;
-} */
 
 .product-features-section-item h2,
 .product-features-item h2 {
@@ -232,19 +220,6 @@ export default Vue.extend({
   font-weight: 500;
 }
 
-/* .product-features-section-wrapper {
-  position: absolute;
-  transform: scale(1.8);
-  opacity: 1;
-  z-index: -3;
-  left: 100px;
-} */
-
-.product-features-section-body {
-  /* width: 80%; */
-  /* margin: auto; */
-}
-
 .product-details-dots {
   @apply flex items-center justify-center;
   position: relative;
@@ -266,7 +241,6 @@ export default Vue.extend({
 }
 
 .section-body-header {
-  /* height: 190px; */
   display: flex;
   align-items: flex-start;
   flex-direction: column;
@@ -284,6 +258,14 @@ export default Vue.extend({
     font-size: 1.875rem;
     line-height: 2.25rem;
     padding-bottom: 0px;
+  }
+
+  .product-details {
+    padding: 20px;
+  }
+
+  .product-details-dots {
+    top: 8px;
   }
 }
 </style>

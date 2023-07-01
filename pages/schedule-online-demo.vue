@@ -6,7 +6,6 @@
           <div class="product-features-section-wrapper">
             <BackgroundBanner />
           </div>
-          <img src="~/assets/meeting-feature-1.png" alt="schedule-demo" />
         </div>
         <div class="product-features-section-item-left">
           <div class="product-features-section-body">

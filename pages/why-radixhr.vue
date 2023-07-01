@@ -66,24 +66,24 @@
             </p>
             <ul>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Dedicated support team
               </li>
 
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Training & Documentation
               </li>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Data import & export
               </li>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Account Setup
               </li>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Migration from your existing system
               </li>
             </ul>
@@ -112,36 +112,36 @@
             </p>
             <ul>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Workflow based data import/export
               </li>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Multiple file format for export
               </li>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Save & Re-run data jobs anytime
               </li>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Export to external database
               </li>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Export to external REST endpoint
               </li>
 
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Your data is available for you at any time
               </li>
               <li>
-                <div><div class="feature-icon"></div></div>
+                <div><div class="feature-icon-item"></div></div>
                 Design your own data transformation Documentation
               </li>
               <li>
-                <div><div class="feature-icon"></div></div>
+                <div><div class="feature-icon-item"></div></div>
                 Import From external database, file, & Rest Endpoint
               </li>
             </ul>
@@ -186,23 +186,23 @@
             </p>
             <ul>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Encrypted through TLS
               </li>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 2 Layer authentication system
               </li>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Enforces https
               </li>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Customer owns the data
               </li>
               <li>
-                <div class="feature-icon"></div>
+                <div class="feature-icon-item"></div>
                 Data stored in Azure/Aws data centers
               </li>
             </ul>
@@ -235,13 +235,13 @@ export default Vue.extend({
   layout: 'IndexLayout',
   head: {
     title:
-      "Empower Your Business in the UAE with RadixHR's Comprehensive Tools and Infrastructure Support",
+      "Empower Your Business with RadixHR's Comprehensive Tools and Infrastructure Support",
     meta: [
       {
         hid: 'description',
         name: 'description',
         content:
-          "Set your business up for success in the UAE with RadixHR's comprehensive suite of tools and infrastructure support. Empower your workforce to efficiently manage all organizational data and processes, regardless of their location. With RadixHR, you gain access to a robust system that ensures seamless operations and enables effective collaboration. Whether your team is in the office or working remotely, our solution equips you with the necessary tools to streamline workflows and maximize productivity. Trust RadixHR to provide the essential infrastructure and support needed for your business to thrive in the UAE.",
+          "Set your business up for success with RadixHR's comprehensive suite of tools and infrastructure support. Empower your workforce to efficiently manage all organizational data and processes, regardless of their location. With RadixHR, you gain access to a robust system that ensures seamless operations and enables effective collaboration. Whether your team is in the office or working remotely, our solution equips you with the necessary tools to streamline workflows and maximize productivity. Trust RadixHR to provide the essential infrastructure and support needed for your business to thrive.",
       },
       {
         name: 'canonical',
@@ -302,5 +302,17 @@ export default Vue.extend({
 .why-radixhr-banner img {
   width: 500px;
   height: 500px;
+}
+
+.feature-icon-item {
+  width: 15px;
+  height: 15px;
+  background-color: var(--primary-color);
+  margin-right: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100px;
+  border-width: 1px;
 }
 </style>

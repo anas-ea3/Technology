@@ -108,7 +108,7 @@
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mt-6 shadow-md">
             <img
-              src="~/assets/icons/search.png"
+              src="~/assets/icons/search.webp"
               alt="search"
               class="w-full h-full rounded-md p-3"
             />

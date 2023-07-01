@@ -1,7 +1,7 @@
 export default {
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
-    title: 'RadixHR -  The Ultimate HR Solution for UAE SMEs',
+    title: 'RadixHR - The All-in-One HR Solution for Your Business',
     meta: [
       { charset: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
@@ -9,7 +9,7 @@ export default {
         hid: 'description',
         name: 'description',
         content:
-          'Streamline your HR processes with RadixHR, the all-in-one solution designed specifically for small and medium-sized enterprises in the UAE. Automate and simplify your daily tasks for hassle-free management. Say goodbye to paperwork and hello to efficiency. Try RadixHR today!',
+          "A well-supported infrastructure and tools are essential to your business success. RadixHR provides all the tools you need to support your workforce in managing all your organisation's data and processes in an efficient and effective way, no matter where they are located",
       },
       { name: 'format-detection', content: 'telephone=no' },
       {
@@ -27,12 +27,12 @@ export default {
       },
       {
         property: 'og:title',
-        content: 'RadixHR -  The Ultimate HR Solution for UAE SMEs',
+        content: 'RadixHR - The All-in-One HR Solution for Your Business',
       },
       {
         property: 'og:description',
         content:
-          'Streamline your HR processes with RadixHR, the all-in-one solution designed specifically for small and medium-sized enterprises in the UAE. Automate and simplify your daily tasks for hassle-free management. Say goodbye to paperwork and hello to efficiency. Try RadixHR today!',
+          'Discover RadixHR, the all-in-one HR solution designed to streamline and optimize your organization’s processes. With our comprehensive platform, you can automate and simplify your daily HR tasks, paving the way for hassle-free management. Say goodbye to time-consuming paperwork and welcome a new era of efficiency.Optimize your HR processes, save time, and boost productivity with RadixHR. Take the first step towards streamlined HR management—try RadixHR today and unlock a world of efficiency.',
       },
       {
         property: 'og:url',
@@ -67,11 +67,11 @@ export default {
       {
         name: 'twitter:description',
         content:
-          'Streamline your HR processes with RadixHR, the all-in-one solution designed specifically for small and medium-sized enterprises in the UAE. Automate and simplify your daily tasks for hassle-free management. Say goodbye to paperwork and hello to efficiency. Try RadixHR today!',
+          'Discover RadixHR, the all-in-one HR solution designed to streamline and optimize your organization’s processes. With our comprehensive platform, you can automate and simplify your daily HR tasks, paving the way for hassle-free management. Say goodbye to time-consuming paperwork and welcome a new era of efficiency.Optimize your HR processes, save time, and boost productivity with RadixHR. Take the first step towards streamlined HR management—try RadixHR today and unlock a world of efficiency.',
       },
       {
         name: 'twitter:title',
-        content: 'RadixHR -  The Ultimate HR Solution for UAE SMEs',
+        content: 'RadixHR - The All-in-One HR Solution for Your Business',
       },
       {
         name: 'twitter:image',

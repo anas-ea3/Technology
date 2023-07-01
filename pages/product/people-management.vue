@@ -125,9 +125,9 @@
           <div class="product-more-feature-list-item">
             <img
               src="~/assets/icons/accessorie-management.png"
-              alt="accessorie-management"
+              alt="accessory-management"
             />
-            <p>Accessorie Management</p>
+            <p>Accessory Management</p>
           </div>
           <div class="product-more-feature-list-item">
             <img
@@ -145,7 +145,7 @@
     </div>
     <div class="home-pricing">
       <h1>Schedule Demo</h1>
-      <p class="text-gray-500 mb-5">
+      <p class="text-gray-600 mb-5">
         Schedule a demo to learn more about our people management system.You can
         always contact us for assistance.
       </p>

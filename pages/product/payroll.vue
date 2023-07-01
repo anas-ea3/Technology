@@ -5,7 +5,7 @@
         :subTitle="'Payroll'"
         :title="'Payroll'"
         :desc="' It doesnt take hours or days to process your monthly payroll, you can do it with RadixHR in minutes with just one click from our payroll page.'"
-        :imageName="'payroll.png'"
+        :imageName="'payroll.webp'"
       />
 
       <!-- Features -->
@@ -126,7 +126,7 @@
     </div>
     <div class="home-pricing">
       <h1>Schedule Demo</h1>
-      <p class="text-gray-500 mb-5">
+      <p class="text-gray-600 mb-5">
         Schedule a demo to learn more about payroll.You can always contact us
         for assistance.
       </p>

@@ -116,7 +116,7 @@
     </div>
     <div class="home-pricing">
       <h1>Schedule Demo</h1>
-      <p class="text-gray-500 mb-5">
+      <p class="text-gray-600 mb-5">
         Schedule a demo to learn more about workflows.You can always contact us
         for assistance.
       </p>

@@ -66,6 +66,7 @@
                   </select>
                   <select id="Country" class="mb-4" v-model="form.country">
                     <option value="UAE">UAE</option>
+                    <option value="KSA">KSA</option>
                     <option value="Usa">USA</option>
                     <option value="Uk">UK</option>
                     <option value="Belgium">Belgium</option>

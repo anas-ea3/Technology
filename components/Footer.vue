@@ -61,7 +61,7 @@
           <div class="mt-12 grid grid-cols-2 gap-8 xl:col-span-2 xl:mt-0">
             <div class="md:grid md:grid-cols-2 md:gap-8">
               <div>
-                <h3 class="text-base font-medium text-white">Solutions</h3>
+                <span class="text-base font-medium text-white">Solutions</span>
                 <ul role="list" class="mt-4 space-y-4">
                   <li>
                     <NuxtLink
@@ -110,7 +110,7 @@
                 </ul>
               </div>
               <div class="mt-12 md:mt-0">
-                <h3 class="text-base font-medium text-white">Support</h3>
+                <span class="text-base font-medium text-white">Support</span>
                 <ul role="list" class="mt-4 space-y-4">
                   <li>
                     <NuxtLink
@@ -139,7 +139,7 @@
             </div>
             <div class="md:grid md:grid-cols-2 md:gap-8">
               <div>
-                <h3 class="text-base font-medium text-white">Company</h3>
+                <span class="text-base font-medium text-white">Company</span>
                 <ul role="list" class="mt-4 space-y-4">
                   <li>
                     <NuxtLink
@@ -167,13 +167,14 @@
                 </ul>
               </div>
               <div class="mt-12 md:mt-0">
-                <h3 class="text-base font-medium text-white">Legal</h3>
+                <span class="text-base font-medium text-white">Legal</span>
                 <ul role="list" class="mt-4 space-y-4">
                   <li>
-                    <NuxtLink
+                    <a
                       class="text-base text-gray-300 hover:text-white"
-                      to="/help"
-                      >Help</NuxtLink
+                      href="https://help.radixhr.com"
+                      target="_blank"
+                      >Help</a
                     >
                   </li>
 

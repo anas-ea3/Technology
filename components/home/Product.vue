@@ -20,12 +20,7 @@
       </div>
       <div class="m-auto container">
         <div
-          class="
-            product-overview-list
-            flex flex-wrap
-            items-center
-            justify-center
-          "
+          class="product-overview-list flex flex-wrap items-center justify-center"
         >
           <div
             class="product-overview-list-item about-modules-list-item"
@@ -57,8 +52,8 @@
 <script lang="ts">
 import Vue from 'vue'
 import BackgroundBanner from '~/components/BackgroundBanner.vue'
-import payroll from '~/assets/icons/salary.png'
-import attendance from '~/assets/icons/schedule.png'
+import payroll from '~/assets/icons/salary.webp'
+import attendance from '~/assets/icons/schedule.webp'
 import Leave from '~/assets/icons/calendar.png'
 import Employee from '~/assets/icons/team-management.png'
 import Document from '~/assets/icons/manage.png'

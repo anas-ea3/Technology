@@ -13,7 +13,7 @@
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
-              src="~/assets/icons/salary.png"
+              src="~/assets/icons/salary.webp"
               alt="salary"
               class="w-full h-full"
             />
@@ -53,7 +53,7 @@
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
-              src="~/assets/icons/schedule.png"
+              src="~/assets/icons/schedule.webp"
               alt="time-Attendance"
               class="w-full h-full"
             />
@@ -123,7 +123,7 @@
         <div class="about-modules-list-item">
           <div class="about-modules-list-item-icon">
             <img
-              src="~/assets/icons/to-do-list.png"
+              src="~/assets/icons/to-do-list.webp"
               alt="tasks"
               class="w-full h-full"
             />
