@@ -201,6 +201,6 @@ export default {
   target: 'static',
 
   googleAnalytics: {
-    id: 'G-0KQ6QVW09V',
+    id: 'G-4XH1GEVBH0',
   },
 }
