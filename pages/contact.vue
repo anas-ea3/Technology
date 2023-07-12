@@ -100,7 +100,7 @@
       </div>
       <div class="page-section contact-details">
         <div
-          class="contact-details-items item-center grid grid-cols-2 gap-5 sm:gap-6 lg:grid-cols-4"
+          class="contact-details-items item-center grid grid-cols-1 gap-5 sm:gap-6 lg:grid-cols-4"
         >
           <div>
             <div class="contact-icon">
@@ -113,7 +113,7 @@
               </a>
             </div>
             <h3>Address</h3>
-            <ul>
+            <ul class="mb-2">
               <li>
                 Pulse Star Technical Solutions L.L.C,
                 <br />
@@ -122,22 +122,42 @@
                 Dubai - United Arab Emirates
               </li>
             </ul>
+
+            <a href="tel:+971 55 55 23570" class="mt-2 underline font-medium"
+              >+971 55 55 23570</a
+            >
           </div>
+
           <div>
             <div class="contact-icon">
               <a class="mr-2">
                 <img
-                  src="~/assets/svg/phone.svg"
+                  src="~/assets/svg/location.svg"
                   class="w-full h-full"
-                  alt="phone"
+                  alt="location"
                 />
               </a>
             </div>
-            <h3>Office Number</h3>
-            <ul>
-              <li>Phone:+971 55 55 23570</li>
+            <h3>Development Center</h3>
+            <ul class="mb-2">
+              <li>
+                Infopark TBC, JNI Stadium,
+                <br />
+                Kaloor Kochi
+                <br />
+                Kerala, India
+              </li>
             </ul>
+
+            <a href="tel:+91 7034 707071" class="mt-2 underline font-medium"
+              >+91 7034 707071</a
+            >
+
+            <a href="tel:+91 7034 707072" class="mt-2 underline font-medium"
+              >+91 7034 707072</a
+            >
           </div>
+
           <div>
             <div class="contact-icon">
               <a class="mr-2">
@@ -393,5 +413,13 @@ export default Vue.extend({
 .btn-primary {
   color: #fff;
   background-color: var(--primary-color);
+}
+
+@media screen and (max-width:768px) {
+  .contact-details {
+    margin: 10px;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
 }
 </style>
