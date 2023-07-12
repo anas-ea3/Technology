@@ -152,7 +152,7 @@
             <a href="tel:+91 7034 707071" class="mt-2 underline font-medium"
               >+91 7034 707071</a
             >
-
+            ,
             <a href="tel:+91 7034 707072" class="mt-2 underline font-medium"
               >+91 7034 707072</a
             >
@@ -415,7 +415,7 @@ export default Vue.extend({
   background-color: var(--primary-color);
 }
 
-@media screen and (max-width:768px) {
+@media screen and (max-width: 768px) {
   .contact-details {
     margin: 10px;
     padding-left: 1.5rem;
