@@ -15,7 +15,7 @@ export default {
       {
         name: 'keyword',
         content:
-          'Best HR Software UAE, HR Payroll Software UAE,Free HR Software for UAE, easy HR Software UAE, HR Management Software UAE, HR & Payroll software Dubai, HR Payroll Software Dubai, HR Software Solutions Dubai, Best HR Solution for Small Business,  Cloud Based HR & Payroll Solution, People Management Solution In UAE',
+          'Best HR Software in Duabi, HR Payroll Software in Duabi,Free HR Software for Dubai, easy HR Software Dubai, HR Management Software Dubai, HR & Payroll software Dubai, HR Payroll Software Dubai, HR Software Solutions Dubai, Best HR Solution for Small Business,  Cloud Based HR & Payroll Solution, People Management Solution In Dubai',
       },
       {
         property: 'og:locale',
@@ -153,9 +153,7 @@ export default {
 
   // Modules for dev and build (recommended): https://go.nuxtjs.dev/config-modules
   buildModules: [
-    // https://go.nuxtjs.dev/typescript
     '@nuxt/typescript-build',
-    // https://go.nuxtjs.dev/tailwindcss
     '@nuxtjs/tailwindcss',
     '@nuxtjs/fontawesome',
     '@nuxtjs/google-analytics',
