@@ -274,7 +274,7 @@ export default Vue.extend({
   }
 
   .features-slick {
-    position: absolute;
+    position: absolute !important;
     width: 97%;
     top: 200px;
     left: 10px;
