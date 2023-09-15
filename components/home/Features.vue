@@ -53,7 +53,7 @@
         </div>
       </slick>
 
-      <div class="slick-control flex items-center absolute">
+      <div class="slick-control sm:ml-[240px] flex items-center absolute">
         <div
           @click="prev()"
           class="bg-white cursor-pointer flex items-center justify-center mr-4 rounded-full slick-control-left"
@@ -291,6 +291,18 @@ export default Vue.extend({
     left: 297px;
     bottom: 80px;
     z-index: 20;
+    text-align: end;
+    justify-content: end;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .slick-control {
+    left: 200px;
+    bottom: 80px;
+    z-index: 20;
+    text-align: end;
+    justify-content: end;
   }
 }
 </style>

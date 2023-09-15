@@ -39,7 +39,7 @@
               RadixHR’s flexibility allows you to set your own leave policies
               according to the needs of your organization or group of people. It
               is possible to set the leave policy for allocation or accrual on
-              our UI. The time for accrual can also be customized.Calculations
+              our UI. The time for accrual can also be customized. Calculations
               of leave balances are automatic, based on the leave policy.
             </p>
           </div>
@@ -135,8 +135,8 @@
     <div class="home-pricing">
       <h1>Schedule Demo</h1>
       <p class="text-gray-600 mb-5">
-        Schedule a demo to learn more about HR Management.You can always count
-        on us for assistance.
+        Schedule a demo to learn more about HR Management.You can always contact
+        us for assistance.
       </p>
       <Button>
         <NuxtLink to="/contact"

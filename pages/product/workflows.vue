@@ -23,7 +23,7 @@
             <p class="mb-10">
               Workflows allow you to do a multitude of routine tasks
               effectively, freeing up the time you would otherwise spend on
-              productive work. Your business' core is what you should focus on.
+              productive work. Your business core is what you should focus on.
             </p>
           </div>
         </div>

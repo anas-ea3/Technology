@@ -81,7 +81,7 @@
         <!-- Feature 4 -->
         <div class="product-features-item">
           <div class="product-features-item-body mr-8">
-            <h1 class="text-3xl mb-10">Customisable organization structure</h1>
+            <h1>Customisable organization structure</h1>
             <p class="mb-10">
               Having an organizational structure is critical to all HR
               processes. Using our highly intuitive graphical interface, you can

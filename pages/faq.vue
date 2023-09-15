@@ -5,7 +5,7 @@
         <div class="pricing-header-caption">
           <h1>FAQ</h1>
           <p class="mb-4">
-            Frequently asked questions about the platform. If you coudn't find
+            Frequently asked questions about the platform. If you couldn't find
             the answer to your question, please contact us. We are here to help
             you at any time.
           </p>

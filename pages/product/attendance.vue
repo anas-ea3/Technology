@@ -269,8 +269,8 @@
     <div class="home-pricing">
       <h1>Schedule Demo</h1>
       <p class="text-gray-600 mb-5">
-        Schedule a demo to learn more about attendance.You can always count on
-        us for assistance.
+        Schedule a demo to learn more about attendance.You can always contact us
+        for assistance.
       </p>
       <Button>
         <NuxtLink to="/contact"
@@ -356,3 +356,11 @@ export default Vue.extend({
   },
 })
 </script>
+
+<style lang="postcss">
+@media screen and (max-width: 640px) {
+  .product-features-item-banner-right {
+    margin-left: -1rem !important;
+  }
+}
+</style>

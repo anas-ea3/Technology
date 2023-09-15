@@ -26,14 +26,14 @@
           <h1 class="">Slack</h1>
         </div>
         <div class="integrated-with-list-item">
-          <div class="integrated-with-list-item-icon mb-4 shadow-md">
+          <div class="integrated-with-list-item-icon mt-6 shadow-md">
             <img
               src="~/assets/icons/office.png"
               alt="office"
               class="w-full h-full rounded-md p-3"
             />
           </div>
-          <h1 class="">Office 365</h1>
+          <h1 class="mt-4">Microsoft <br />365</h1>
         </div>
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
@@ -151,5 +151,18 @@
 .integrated-with-body {
   max-width: 1000px;
   margin: 0 auto;
+}
+
+@media screen and (max-width: 640px) {
+  .integrated-with-list-item {
+    width: 70px !important;
+    margin-left: 20px;
+  }
+
+  .integrated-with-list-item-icon {
+    width: 70px;
+    height: 70px;
+    @apply rounded-md bg-white items-center;
+  }
 }
 </style>

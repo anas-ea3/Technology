@@ -252,6 +252,7 @@ export default Vue.extend({
     width: 100%;
     height: 300px;
     object-fit: cover;
+    margin-top: 5px;
   }
 
   .product-features-section-item h1 {
