@@ -36,7 +36,7 @@
 
       <slick ref="slick" :options="slickOptions" class="features-slick">
         <div
-          class="features-list-items bg-white h-full mr-5"
+          class="features-list-items bg-white h-full mr-5 md:ml-3"
           v-for="(item, index) in features"
           :key="index"
         >
@@ -256,6 +256,88 @@ export default Vue.extend({
   width: 30px;
   height: 30px;
 }
+@media screen and (max-width: 1024px) {
+  .features-list-items {
+    width: 300px;
+    height: 400px;
+    @apply border rounded-md border-gray-200 p-8;
+  }
+  .featues-banner-img {
+    display: none;
+  }
+
+  .features {
+    height: 750px;
+    margin-bottom: 40px;
+  }
+
+  .features-list-warpper {
+    right: 0px;
+    height: 100%;
+    width: 100%;
+  }
+
+  .features-slick {
+    position: absolute !important;
+    width: 97%;
+    top: 200px;
+    left: 10px;
+    z-index: 20;
+  }
+
+  .features-list-description {
+    width: 100%;
+    margin: 0;
+    height: 100%;
+  }
+
+  .slick-control {
+    right: 10px;
+    bottom: 80px;
+    z-index: 20;
+    text-align: end;
+    justify-content: end;
+  }
+}
+
+@media screen and (max-width: 999px) {
+  .featues-banner-img {
+    display: none;
+  }
+
+  .features {
+    height: 750px;
+    margin-bottom: 40px;
+  }
+
+  .features-list-warpper {
+    right: 0px;
+    height: 100%;
+    width: 100%;
+  }
+
+  .features-slick {
+    position: absolute !important;
+    width: 97%;
+    top: 200px;
+    left: 10px;
+    z-index: 20;
+  }
+
+  .features-list-description {
+    width: 100%;
+    margin: 0;
+    height: 100%;
+  }
+
+  .slick-control {
+    right: 10px;
+    bottom: 80px;
+    z-index: 20;
+    text-align: end;
+    justify-content: end;
+  }
+}
 
 @media screen and (max-width: 768px) {
   .featues-banner-img {
@@ -288,17 +370,7 @@ export default Vue.extend({
   }
 
   .slick-control {
-    left: 297px;
-    bottom: 80px;
-    z-index: 20;
-    text-align: end;
-    justify-content: end;
-  }
-}
-
-@media screen and (max-width: 640px) {
-  .slick-control {
-    left: 200px;
+    left: 10px;
     bottom: 80px;
     z-index: 20;
     text-align: end;

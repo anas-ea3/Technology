@@ -250,7 +250,7 @@ export default Vue.extend({
 @media screen and (max-width: 768px) {
   .product-features-section-item-right img {
     width: 100%;
-    height: 300px;
+    height: 100%;
     object-fit: cover;
     margin-top: 5px;
   }
@@ -267,6 +267,14 @@ export default Vue.extend({
 
   .product-details-dots {
     top: 8px;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .product-features-section-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
   }
 }
 </style>

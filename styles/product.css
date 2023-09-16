@@ -170,8 +170,22 @@
 .product-features-list-item h2 {
   @apply text-gray-600;
 }
+@media screen and (max-width: 1280px) {
+  .product-features-item {
+    padding: 2rem;
+  }
+  .product-banner {
+    padding: 2rem;
+  }
+  .product-more-feature-list-item {
+    @apply flex flex-col justify-center items-center mb-10 bg-white p-3 rounded-md shadow-md;
+    width: 150px;
+    height: 150px;
+    text-align: center;
+  }
+}
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1024px) {
   .product-banner-body {
     width: 100%;
     text-align: center;
@@ -234,9 +248,97 @@
     padding: 60px 0px !important;
     text-align: center;
   }
-}
-@media screen and (max-width: 600px) {
+  .product-more-feature-list-item {
+    @apply mr-2 ml-2 flex flex-col justify-center items-center mb-10 bg-white p-3 rounded-md shadow-md;
+    width: 150px;
+    height: 150px;
+    text-align: center;
+  }
   .product-features-item-banner-right {
     margin-left: -1rem !important;
+  }
+  .product-features-item-body {
+    width: 100% !important;
+    margin-right: 0px;
+    padding: 0px 15px;
+  }
+}
+
+@media screen and (max-width: 999px) {
+  .product-banner-body {
+    width: 100%;
+    text-align: center;
+  }
+
+  .product-banner-img {
+    height: 300px;
+    width: 100%;
+  }
+
+  .product-banner-img img {
+    object-fit: contain;
+  }
+
+  .product-features-item-body {
+    width: 100% !important;
+    margin-right: 0px;
+    padding: 0px 10px;
+  }
+
+  .product-features-item-img {
+    width: 100%;
+    margin-bottom: 0;
+    height: 350px;
+  }
+
+  .product-features-item-img img {
+    height: 100%;
+    margin: auto;
+  }
+
+  .product-features-item-reverse {
+    flex-direction: column-reverse !important;
+  }
+
+  .product-banner {
+    flex-direction: column;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 2.5rem;
+  }
+
+  .product-features-item {
+    flex-direction: column;
+    padding-bottom: 2rem;
+  }
+
+  .product-features-list-item {
+    width: 100px;
+    height: 100px;
+  }
+
+  .product-features-list-item-icon {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 12px;
+  }
+
+  .home-pricing {
+    padding: 60px 0px !important;
+    text-align: center;
+  }
+  .product-more-feature-list-item {
+    @apply mr-2 ml-2 flex flex-col justify-center items-center mb-10 bg-white p-3 rounded-md shadow-md;
+    width: 150px;
+    height: 150px;
+    text-align: center;
+  }
+  .product-features-item-banner-right {
+    margin-left: -1rem !important;
+  }
+  .product-features-item-body {
+    width: 100% !important;
+    margin-right: 0px;
+    padding: 0px 15px;
   }
 }

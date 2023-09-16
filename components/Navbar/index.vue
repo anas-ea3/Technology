@@ -7,7 +7,7 @@
         </NuxtLink>
       </div>
 
-      <div class="navbar-menus flex-1 md:block hidden">
+      <div class="navbar-menus flex-1 lg:block hidden">
         <ul class="flex items-center">
           <li @click="isOpen = false">
             <NuxtLink to="/">Home</NuxtLink>
@@ -38,7 +38,7 @@
         </ul>
       </div>
 
-      <div class="flex-1 md:hidden"></div>
+      <div class="flex-1 lg:hidden"></div>
 
       <!-- Right side menu section -->
       <div class="lg:inline-flex hidden items-stretch shadow-md font-semibold">
@@ -56,11 +56,11 @@
         </button>
       </div>
 
-      <div class="md:hidden">
+      <div class="lg:hidden">
         <div>
           <a href="#" class="flex-none">
             <div
-              class="but3 flex items-center ml-3 md:hidden"
+              class="but3 flex items-center ml-3 lg:hidden"
               @click="showMenu = true"
             >
               <font-awesome-icon :icon="['fas', 'bars']" />
@@ -110,7 +110,7 @@
                 </div>
                 <a href="#" class="flex-none px-5 py-3">
                   <div
-                    class="but4 bg-gray-200 p-2 flex items-center md:hidden"
+                    class="but4 bg-gray-200 p-2 flex items-center lg:hidden"
                     @click="showMenu = false"
                   >
                     <font-awesome-icon
