@@ -256,7 +256,7 @@ export default Vue.extend({
   width: 30px;
   height: 30px;
 }
-@media screen and (max-width: 1024px) {
+@media screen and (max-width: 1280px) {
   .features-list-items {
     width: 300px;
     height: 400px;

@@ -363,7 +363,7 @@ export default Vue.extend({
     margin-left: -1rem !important;
   }
 }
-@media screen and (max-width: 999px) {
+@media screen and (max-width: 1024px) {
   .product-features-list-item p {
     margin: 0;
     line-height: 1.3;

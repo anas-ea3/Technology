@@ -199,7 +199,10 @@ img.lg-circle {
   animation: scale_up_down 5s ease-in-out infinite alternate both; */
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1280px) {
+  .home-banner {
+    height: 100%;
+  }
   .home-banner-ct {
     padding: 40px 20px;
     max-width: 100% !important;

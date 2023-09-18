@@ -1,5 +1,5 @@
 <template>
-  <nav :class="'navbar px-3 xl:px-0 py-5 container mx-auto' + navClass">
+  <nav :class="'navbar px-3 xl:px-1 py-5 container mx-auto' + navClass">
     <div class="flex justify-between items-center m-auto">
       <div class="navbar-brand mr-5" @click="isOpen = false">
         <NuxtLink to="/">
