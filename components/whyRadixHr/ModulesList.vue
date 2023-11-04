@@ -1,135 +1,116 @@
 <template>
   <div class="about-modules page-section relative">
-    <div class="container m-auto">
-      <div class="about-modules-container-body section-header">
-        <h1>All your organization needs under one platform</h1>
-        <p>
-          Regardless of the size of your organization, RadixHR offers an
-          all-in-one platform that manages all of your organization's people,
-          processes, documents, and many more.
-        </p>
-      </div>
-      <div class="about-modules-list mt-14">
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
-            <img
-              src="~/assets/icons/salary.webp"
-              alt="salary"
-              class="w-full h-full"
-            />
-          </div>
-          <h1>Payroll Management</h1>
-        </div>
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
+    <div class="container m-auto flex flex-wrap">
+      <div class="module-icons w-1/2 flex flex-wrap justify-center">
+        <div class="mr-3 mt-[40px]">
+          <div
+            class="mb-3 module-icons-item border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+          >
             <img
               src="~/assets/icons/calendar.png"
               alt="calendar"
-              class="w-full h-full"
+              class="w-[45px] h-[45px]"
             />
+            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+              Leave <br />
+              Management
+            </h1>
           </div>
-          <h1>Leave Management</h1>
-        </div>
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
-            <img
-              src="~/assets/icons/onboarding.png"
-              alt="onboarding"
-              class="w-full h-full"
-            />
-          </div>
-          <h1>Onboarding & Offboarding</h1>
-        </div>
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
+
+          <div
+            class="module-icons-item border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+          >
             <img
               src="~/assets/icons/team-management.png"
-              alt="team-management"
-              class="w-full h-full"
+              alt="calendar"
+              class="w-[45px] h-[45px]"
             />
+            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+              People <br />
+              Management
+            </h1>
           </div>
-          <h1>People Management</h1>
         </div>
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
+
+        <div>
+          <div
+            class="module-icons-item mb-3 border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+          >
             <img
               src="~/assets/icons/schedule.webp"
-              alt="time-Attendance"
-              class="w-full h-full"
+              alt="calendar"
+              class="w-[45px] h-[45px]"
             />
+            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+              Time & <br />
+              Attendance
+            </h1>
           </div>
-          <h1>Time & Attendance</h1>
-        </div>
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
-            <img
-              src="~/assets/icons/analysis.png"
-              alt="reports-analytics"
-              class="w-full h-full"
-            />
-          </div>
-          <h1>Reports & Analytics</h1>
-        </div>
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
-            <img
-              src="~/assets/icons/approval.png"
-              alt="approval-workflows"
-              class="w-full h-full"
-            />
-          </div>
-          <h1>Approval Workflows</h1>
-        </div>
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
+
+          <div
+            class="module-icons-item border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+          >
             <img
               src="~/assets/icons/agile.png"
-              alt="Workflow"
-              class="w-full h-full"
+              alt="calendar"
+              class="w-[45px] h-[45px]"
             />
+            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+              Workflow <br />
+              Automation
+            </h1>
           </div>
-          <h1>Workflow Automation</h1>
         </div>
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
-            <img
-              src="~/assets/icons/computer.png"
-              alt="workflow-automation"
-              class="w-full h-full"
-            />
-          </div>
-          <h1>Custom Form & Extension</h1>
-        </div>
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
-            <img
-              src="~/assets/icons/manage.png"
-              alt="document"
-              class="w-full h-full"
-            />
-          </div>
-          <h1>Document Management</h1>
-        </div>
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
+
+        <div class="ml-3 mt-[-40px]">
+          <div
+            class="module-icons-item mb-3 border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+          >
             <img
               src="~/assets/icons/employee.png"
-              alt="employee"
-              class="w-full h-full"
+              alt="calendar"
+              class="w-[45px] h-[45px]"
             />
+            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+              Employee Self <br />
+              Service Portal
+            </h1>
           </div>
-          <h1>Employee Self Service Portal</h1>
-        </div>
-        <div class="about-modules-list-item">
-          <div class="about-modules-list-item-icon">
+
+          <div
+            class="module-icons-item border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+          >
             <img
-              src="~/assets/icons/to-do-list.webp"
-              alt="tasks"
-              class="w-full h-full"
+              src="~/assets/icons/salary.webp"
+              alt="calendar"
+              class="w-[45px] h-[45px]"
             />
+            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+              Payroll <br />
+              Management
+            </h1>
           </div>
-          <h1>Task & Reminders</h1>
         </div>
+      </div>
+
+      <div class="module-details w-1/2">
+        <h1 class="text-2xl font-semibold">
+          All your organization needs
+          <span class="text-primary">under one platform</span>
+        </h1>
+        <p class="text-gray-500 mt-3 leading-8 max-w-[500px]">
+          Regardless of the size of your organization, RadixHR offers an
+          all-in-one platform that manages all of your organization's people,
+          processes, documents, and many more. Regardless of the size of your
+          organization, RadixHR offers an all-in-one platform that manages all
+          of your organization's people, processes, documents, and many more.
+        </p>
+        <button class="btn btn-primary mt-5">
+          <NuxtLink to="/why-radixhr">
+            Know More
+            <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2" />
+          </NuxtLink>
+        </button>
       </div>
     </div>
   </div>

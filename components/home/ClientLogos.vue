@@ -12,13 +12,17 @@
 
 <script lang="ts">
 import Vue from 'vue'
+
 export default Vue.extend({
   data() {
     return {
       clients: [
-        'https://radixhr.com/assets/images/ogasco-logo.svg',
-        'https://radixhr.com/assets/images/majan-logo.svg',
-        'https://radixhr.com/assets/images/falconpack-logo.svg',
+        'https://palmhr.net/static/Slider4-5a2f6065662b964d4822b437bbe666fb.svg',
+        'https://palmhr.net/static/Slider6-9c31ad247243f16fae84d75c8eb8f11e.svg',
+        'https://palmhr.net/static/Slider7-1570613dba28fe904c948320c0b63511.svg',
+        'https://palmhr.net/static/Slider2-f84385dedd826cf5a7d4da35a099dd3f.svg',
+        'https://palmhr.net/static/Slider4-5a2f6065662b964d4822b437bbe666fb.svg',
+        'https://palmhr.net/static/Slider6-9c31ad247243f16fae84d75c8eb8f11e.svg',
       ],
     }
   },
@@ -26,27 +30,15 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss">
-.home-clients {
-  padding: 20px 0;
-}
-
 .home-clients-list {
-  @apply flex items-center justify-center;
+  @apply flex items-center justify-between;
 }
 
 .home-clients-list-item {
   width: 120px;
   height: 120px;
   @apply mr-20;
-}
-
-.home-clients h1 {
-  text-align: center;
-  font-size: 1.125rem;
-  line-height: 1.75rem;
-  font-weight: 500;
-  color: var(--primary-color);
-  padding: 15px 0px;
-  color: #666;
+  display: inline-block;
+  opacity: 0.5;
 }
 </style>

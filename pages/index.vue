@@ -1,11 +1,11 @@
 <template>
   <div class="home">
     <HomeBanner />
+    <ClientLogos />
     <ModulesList />
     <Features />
     <ProductDetaills />
     <IntegrationHome />
-    <!-- <ClientLogos /> -->
   </div>
 </template>
 

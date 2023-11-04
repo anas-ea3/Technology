@@ -16,7 +16,7 @@
     </p>
     <div class="mt-3">
       <button class="btn btn-primary">
-        Get Started
+        Learn More
         <font-awesome-icon
           :icon="['fas', 'arrow-right']"
           class="ml-2 text-sm"
