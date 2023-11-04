@@ -422,8 +422,8 @@ export default Vue.extend({
   .page-section {
     padding-left: 10px;
     padding-right: 10px;
-    padding-top: 30px !important;
-    padding-bottom: 30px !important;
+    padding-top: 50px !important;
+    padding-bottom: 50px !important;
   }
 
   .product-features-item-body-icons {
