@@ -404,17 +404,6 @@ export default Vue.extend({
   width: 150px;
 }
 
-.btn {
-  color: #fff;
-  @apply py-3 px-7;
-  border-radius: 4px;
-}
-
-.btn-primary {
-  color: #fff;
-  background-color: var(--primary-color);
-}
-
 @media screen and (max-width: 768px) {
   .contact-details {
     margin: 10px;

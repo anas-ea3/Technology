@@ -1,78 +1,43 @@
 <template>
-  <div class="home-banner relative flex items-center justify-center">
-    <div
-      class="container home-banner-ct flex items-center justify-center mx-auto flex-wrap"
-    >
-      <div class="home-banner-caption w-full md:w-1/2">
-        <div class="fadeInUp">
-          <h1 class="text-3xl sm:text-5xl font-semibold">
-            The <span class="col-primary">one-stop shop </span>for all your
-            organization needs
-          </h1>
-          <p class="py-8 text-gray-500 text-base sm:text-lg">
-            RadixHR is a modern, all-in-one HR and people management solution
-            for SMEs. It reduces the daily hassle of managing your processes and
-            automates them.
-          </p>
-          <div class="items-center hidden md:flex">
-            <Button
-              ><NuxtLink to="/contact">
-                <font-awesome-icon
-                  class="mr-2"
-                  :icon="['fas', 'circle-play']"
-                />Get Started</NuxtLink
-              ></Button
-            >
-          </div>
-        </div>
-      </div>
-      <div class="home-banner-img w-full md:w-1/2 flex mt-0 md:mt-14 relative">
-        <img
-          src="~/assets/icons/head_shape_t.webp"
-          alt="screenshot-shape"
-          class="sm-circle"
-        />
-        <img
-          src="~/assets/images/home-banner-screenshot.webp"
-          alt="app-screenshot"
-          class="banner"
-        />
-        <img
-          src="~/assets/images/about_s5_1_5.png"
-          alt="app-screenshot-hidden"
-          class="lg-circle hidden"
-        />
-      </div>
-
-      <div class="items-center flex md:hidden mt-5">
-        <Button
-          ><NuxtLink to="/contact">
-            <font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />Get
-            Started</NuxtLink
-          ></Button
-        >
-      </div>
+  <div class="home-banner relative flex flex-col items-center my-[2rem]">
+    <div class="bg-primaryLight px-4 py-1 rounded-xl">
+      <h5 class="text-primary text-sm font-medium">
+        People, Process Management
+      </h5>
     </div>
-    <img
-      src="~/assets/images/head_shape_r.webp"
-      alt="home-head-shape"
-      class="head-shape-r wow animated"
-      style="visibility: visible"
-    />
-    <img
-      src="~/assets/head_shape_l.png"
-      alt="home-head-shape-animated"
-      class="head-shape-l wow animated"
-      style="visibility: visible"
-    />
+    <h1 class="text-[60px] text-center font-bold leading-[65px] my-[1rem]">
+      The <span class="text-primary">one-stop shop</span> <br />
+      for all your organization needs
+    </h1>
+    <p class="text-center max-w-[600px] my-3 text-gray-500">
+      RadixHR is a modern, all-in-one HR and people management solution for
+      SMEs. It reduces the daily hassle of managing your processes and automates
+      them.
+    </p>
+    <div class="mt-3">
+      <button class="btn btn-primary">
+        Get Started
+        <font-awesome-icon
+          :icon="['fas', 'arrow-right']"
+          class="ml-2 text-sm"
+        />
+      </button>
+      <button class="btn btn-outline">Start Your 7 Days Free Trial</button>
+    </div>
+
+    <div class="w-[900px] mt-10">
+      <img
+        src="~/assets/images/home-banner-screenshot.webp"
+        alt="app-screenshot"
+        class="banner"
+      />
+    </div>
   </div>
 </template>
 
 <script lang="ts">
-import Button from '../ux/Button.vue'
 import Vue from 'vue'
 export default Vue.extend({
-  components: { Button },
   data() {
     return {}
   },
@@ -81,7 +46,6 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .home-banner {
-  height: 80vh;
 }
 
 .app-screenshot {
@@ -195,8 +159,7 @@ img.lg-circle {
 }
 .banner {
   z-index: 3;
-  /* -webkit-animation: scale_up_down 5s ease-in-out infinite alternate both;
-  animation: scale_up_down 5s ease-in-out infinite alternate both; */
+  animation: scale_up_down 5s ease-in-out alternate both;
 }
 
 @media screen and (max-width: 1280px) {

@@ -8,7 +8,7 @@
 
 *,
 html {
-  font-family: 'Rubik', sans-serif !important;
+  font-family: 'Asap', sans-serif;
 }
 
 body {
@@ -43,6 +43,23 @@ textarea {
   border-radius: 4px;
   width: 100%;
   outline: none;
+}
+
+/* Button */
+.btn {
+  @apply inline-block px-4 py-3 rounded-md text-sm shadow-xl;
+}
+
+.btn-primary {
+  @apply bg-primary text-white;
+}
+
+.btn-outline {
+  @apply border border-primary text-primary;
+}
+
+.btn-primary:hover {
+  @apply bg-primaryDark;
 }
 
 .section-header h1 {

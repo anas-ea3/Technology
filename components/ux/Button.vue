@@ -1,5 +1,8 @@
 <template>
-  <button :class="className" @click="$emit('onClick')">
+  <button
+    :class="'btn' + `btn-${type}` + `btn-${this.size}`"
+    @click="$emit('onClick')"
+  >
     <slot />
   </button>
 </template>
@@ -24,22 +27,15 @@ export default Vue.extend({
   },
   computed: {
     className() {
-      return `btn btn-${this.type} btn-${this.size}`
+      return `btn btn-${this.type}`
     },
   },
 })
 </script>
 
-<style lang="postcss">
+<style lang="postcss" scoped>
 .btn {
-  color: #fff;
-  @apply py-3 px-7;
-  border-radius: 4px;
-}
-
-.btn-primary {
-  color: #fff;
-  background-color: var(--primary-color);
+  @apply rounded-md shadow-md text-base;
 }
 
 .btn-gray {

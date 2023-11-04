@@ -111,6 +111,10 @@ export default {
         href: 'https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap',
       },
       {
+        rel: 'stylesheet',
+        href: 'https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=JetBrains+Mono&display=swap',
+      },
+      {
         rel: 'preconnect',
         href: 'https://fonts.gstatic.com',
       },
@@ -121,29 +125,10 @@ export default {
     ],
   },
 
-  tailwind: {
-    theme: {
-      screens: {
-        sm: '640px',
-        // => @media (min-width: 640px) { ... }
-
-        md: '768px',
-        // => @media (min-width: 768px) { ... }
-
-        lg: '999px',
-        // => @media (min-width: 999px) { ... }
-
-        xl: '1280px',
-        // => @media (min-width: 1280px) { ... }
-
-        '2xl': '1536px',
-        // => @media (min-width: 1536px) { ... }
-      },
-    },
-  },
+  tailwind: {},
 
   // Global CSS: https://go.nuxtjs.dev/config-css
-  css: ['~/styles/index.css', '~/styles/product.css'],
+  css: ['~/styles/index.css', '~/styles/product.css', '~/styles/main.css'],
 
   // Plugins to run before rendering page: https://go.nuxtjs.dev/config-plugins
   plugins: [],
@@ -200,5 +185,12 @@ export default {
 
   googleAnalytics: {
     id: 'G-4XH1GEVBH0',
+  },
+
+  postcss: {
+    plugins: {
+      tailwindcss: {},
+      autoprefixer: {},
+    },
   },
 }

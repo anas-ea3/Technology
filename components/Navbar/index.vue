@@ -7,7 +7,7 @@
         </NuxtLink>
       </div>
 
-      <div class="navbar-menus flex-1 lg:block hidden">
+      <div class="navbar-menus lg:block hidden">
         <ul class="flex items-center">
           <li @click="isOpen = false">
             <NuxtLink to="/">Home</NuxtLink>
@@ -29,9 +29,12 @@
             </div>
             <ProductMenus v-if="isOpen" @onClick="toggleDropdown" />
           </li>
-          <!-- <li @click="isOpen = false">
+          <li @click="isOpen = false">
             <NuxtLink to="/pricing">Pricing</NuxtLink>
-          </li> -->
+          </li>
+          <li @click="isOpen = false">
+            <NuxtLink to="/pricing">Blogs</NuxtLink>
+          </li>
           <li @click="isOpen = false">
             <NuxtLink to="/contact">Contact us</NuxtLink>
           </li>
@@ -45,12 +48,15 @@
         <a href="tel:+971555523570">
           <button class="but1 flex items-center">
             <font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />
-            <span class="lg:flex"> +971 55 55 23 570 </span>
+            <span class="lg:flex font-normal"> +971 55 55 23 570 </span>
           </button>
         </a>
         <button class="but2 flex items-center">
           <font-awesome-icon class="mr-1" :icon="['fas', 'circle-play']" />
-          <NuxtLink to="/contact" class="lg:flex" style="color: inherit"
+          <NuxtLink
+            to="/contact"
+            class="lg:flex font-normal"
+            style="color: inherit"
             >Book A Demo
           </NuxtLink>
         </button>
@@ -312,12 +318,12 @@ export default Vue.extend({
 }
 
 .navbar-brand {
-  width: 250px;
+  width: 230px;
   @apply sticky top-0 left-0;
 }
 
 .sub-menu {
-  @apply group flex w-full items-center rounded-md py-3 pl-5 pr-2 text-sm font-medium text-gray-600;
+  @apply flex w-full items-center rounded-md py-3 pl-5 pr-2 text-sm font-medium text-gray-600;
 }
 
 .navbar-menus ul li {
