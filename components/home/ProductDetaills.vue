@@ -1,162 +1,139 @@
 <template>
-  <div class="product-details">
-    <div class="product-features-section relative h-full">
-      <div
-        class="product-features-section-item m-auto flex-wrap"
-        v-if="tabState === 0"
-      >
-        <div class="product-features-section-item-left">
-          <div class="product-features-section-body">
-            <div class="section-body-header">
-              <h2>Attendance</h2>
-              <h1>Track your attendance with ease</h1>
-            </div>
-            <p>
-              Our attendance module provides easy management of employee
-              schedules, absences, and calendars. The schedule can be customized
-              to fit the working patterns of your employees to the extent that
-              you desire. Receive real-time alerts and notifications about
-              attendance and calendar events.
-            </p>
-            <nuxt-link to="/product/attendance">
-              Learn More About Attendance
-              <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
-            /></nuxt-link>
+  <div class="product-details page-section">
+    <div class="container m-auto">
+      <!-- Payroll -->
+      <div class="product-details-item product-details-item-border">
+        <div class="product-details-item-data">
+          <div class="product-details-item-data-tag">
+            <span> Payroll </span>
           </div>
-        </div>
+          <h1>Smart & easy to use payroll</h1>
+          <p>
+            Our smart and intuitive user interface lets you handle your payroll
+            in as much detail as you need. It only takes a few clicks to pay
+            your employees. By using our automation engine, you can make the
+            platform work for you on a monthly basis. It supports multiple
+            custom salary types that can be used in your own custom formulas.
+            Create your own custom payroll export files and payslips using our
+            custom reporting engine and integrate them into the payroll
+            workflow.
+          </p>
 
-        <div class="product-features-section-item-right relative">
-          <img src="~/assets/icons/attendance.png" alt="feature-1" />
+          <button class="btn btn-primary mt-3">
+            <span>Learn More</span>
+          </button>
+        </div>
+        <div class="product-details-item-image relative">
+          <div class="product-details-item-image-wrapper py-10 px-4">
+            <img
+              src="../../assets/images/payroll-screenshot.jpg"
+              alt="payroll-management-system"
+              class="w-[400px] h-[400px] rounded-md object-cover"
+            />
+          </div>
+
+          <div class="payroll-details">
+            <div class="flex items-center justify-between">
+              <h3 class="font-semibold">AED 45060.00</h3>
+              <font-awesome-icon icon="wallet" class="text-green-500" />
+            </div>
+            <p class="text-gray-500 text-xs mt-1">
+              Last Payroll Run (2 Mins Taken)
+            </p>
+          </div>
         </div>
       </div>
 
+      <!-- Attendance -->
       <div
-        class="product-features-section-item m-auto flex-wrap"
-        v-if="tabState === 1"
+        class="product-details-item product-details-item-border flex-row-reverse"
       >
-        <div class="product-features-section-item-left">
-          <div class="product-features-section-body">
-            <div class="section-body-header">
-              <h2>Payroll</h2>
-              <h1>Smart & easy to use payroll</h1>
-            </div>
-
-            <p>
-              Our smart and intuitive user interface lets you handle your
-              payroll in as much detail as you need. It only takes a few clicks
-              to pay your employees. By using our automation engine, you can
-              make the platform work for you on a monthly basis. It supports
-              multiple custom salary types that can be used in your own custom
-              formulas. Create your own custom payroll export files and payslips
-              using our custom reporting engine and integrate them into the
-              payroll workflow.
-            </p>
-            <nuxt-link to="/product/payroll">
-              Learn More About Payroll
-              <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
-            /></nuxt-link>
+        <div class="product-details-item-data">
+          <div class="product-details-item-data-tag">
+            <span> Attendance </span>
           </div>
-        </div>
+          <h1>Track your attendance with ease</h1>
+          <p>
+            Our attendance module provides easy management of employee
+            schedules, absences, and calendars. The schedule can be customized
+            to fit the working patterns of your employees to the extent that you
+            desire. Receive real-time alerts and notifications about attendance
+            and calendar events.
+          </p>
 
-        <div class="product-features-section-item-right relative">
-          <img src="~/assets/icons/payroll.webp" alt="feature-payroll" />
+          <button class="btn btn-primary mt-3">
+            <span>Learn More</span>
+          </button>
+        </div>
+        <div class="product-details-item-image !justify-start relative">
+          <div class="product-details-item-image-wrapper py-10 px-4">
+            <img
+              src="../../assets/images/payroll-screenshot.jpg"
+              alt="payroll-management-system"
+              class="w-[400px] h-[400px] rounded-md object-cover"
+            />
+          </div>
+
+          <div class="payroll-details !right-[70px] !left-[auto]">
+            <div class="flex items-center justify-between">
+              <h3 class="font-semibold">120 Employees</h3>
+              <font-awesome-icon icon="clock" class="text-blue-500" />
+            </div>
+            <p class="text-gray-500 text-xs mt-1">On Time (90% Employees)</p>
+          </div>
         </div>
       </div>
 
-      <div
-        class="product-features-section-item m-auto flex-wrap"
-        v-if="tabState === 2"
-      >
-        <div class="product-features-section-item-left">
-          <div class="product-features-section-body">
-            <div class="section-body-header">
-              <h2>Documents</h2>
-              <h1>Centralized access to employee documents</h1>
-            </div>
+      <!-- Workflows -->
+      <div class="product-details-item">
+        <div class="product-details-item-data">
+          <div class="product-details-item-data-tag">
+            <span> Workflows </span>
+          </div>
+          <h1>Workflows & Automations</h1>
+          <p>
+            Use our powerful workflow and automation engine to automate your
+            daily processes. The platform can be customized through the workflow
+            engine, which allows you to change any default flow to make it your
+            own. Various workflows and automations are available, such as
+            automating document movements and alerting you if a document
+            expires.
+          </p>
 
-            <p>
-              One place to access employee documents. Listed and unlisted
-              documents are displayed in each employee's document explorer. This
-              document explorer screen allows you to access all types of
-              documents that are uploaded or generated. In addition, it provides
-              insight into missing documents and document expiry notifications
-              when the document status changes.
-            </p>
-            <a href="">
-              Learn More About Documents
-              <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
-            /></a>
+          <button class="btn btn-primary mt-3">
+            <span>Learn More</span>
+          </button>
+        </div>
+        <div class="product-details-item-image relative">
+          <div class="product-details-item-image-wrapper py-10 px-4">
+            <img
+              src="../../assets/images/payroll-screenshot.jpg"
+              alt="payroll-management-system"
+              class="w-[400px] h-[400px] rounded-md object-cover"
+            />
+          </div>
+
+          <div class="workflow-details">
+            <h3 class="font-normal text-sm text-gray-500 flex-1">
+              <strong>John Doe</strong> has submitted a leave request for 2 days
+            </h3>
+            <div class="flex items-center">
+              <div
+                class="mr-2 w-[30px] h-[30px] bg-green-500 shadow-md rounded-full flex items-center justify-center"
+              >
+                <font-awesome-icon icon="check" class="text-white" />
+              </div>
+              <div
+                class="w-[30px] h-[30px] bg-red-500 shadow-md rounded-full flex items-center justify-center"
+              >
+                <font-awesome-icon
+                  icon="xmark"
+                  class="text-white cursor-pointer"
+                />
+              </div>
+            </div>
           </div>
         </div>
-
-        <div class="product-features-section-item-right relative">
-          <img
-            src="~/assets/icons/document-banner.png"
-            alt="feature-document"
-          />
-        </div>
-      </div>
-
-      <div
-        class="product-features-section-item m-auto flex-wrap"
-        v-if="tabState === 3"
-      >
-        <div class="product-features-section-item-left">
-          <div class="product-features-section-body">
-            <div class="section-body-header">
-              <h2>Workflows</h2>
-              <h1>Workflows & Automations</h1>
-            </div>
-
-            <p>
-              Use our powerful workflow and automation engine to automate your
-              daily processes. The platform can be customized through the
-              workflow engine, which allows you to change any default flow to
-              make it your own. Various workflows and automations are available,
-              such as automating document movements and alerting you if a
-              document expires.
-            </p>
-            <a href="">
-              Learn More About Workflows
-              <font-awesome-icon class="ml-2" :icon="['fas', 'arrow-right']"
-            /></a>
-          </div>
-        </div>
-
-        <div class="product-features-section-item-right relative">
-          <img src="~/assets/icons/process.svg" alt="feature-integration" />
-        </div>
-      </div>
-
-      <div class="product-details-dots">
-        <div
-          :class="{
-            'product-details-dot': true,
-            'dot-active': tabState === 0,
-          }"
-          @click="tabState = 0"
-        />
-        <div
-          :class="{
-            'product-details-dot': true,
-            'dot-active': tabState === 1,
-          }"
-          @click="tabState = 1"
-        />
-        <div
-          :class="{
-            'product-details-dot': true,
-            'dot-active': tabState === 2,
-          }"
-          @click="tabState = 2"
-        />
-        <div
-          :class="{
-            'product-details-dot': true,
-            'dot-active': tabState === 3,
-          }"
-          @click="tabState = 3"
-        />
       </div>
     </div>
   </div>
@@ -164,117 +141,50 @@
 
 <script>
 import Vue from 'vue'
-export default Vue.extend({
-  data() {
-    return {
-      tabState: 0,
-    }
-  },
-
-  mounted() {
-    setInterval(() => {
-      if (this.tabState === 3) this.tabState = 0
-      else this.tabState++
-    }, 30000)
-  },
-})
+export default Vue.extend({})
 </script>
 
 <style lang="postcss">
-.product-features-section-item {
-  @apply flex items-center;
-  max-width: 1200px;
+.product-details-item {
+  @apply flex flex-wrap max-w-[1100px] m-auto relative;
 }
 
-.product-features-section-item-left,
-.product-features-section-item-right {
-  @apply w-full md:w-1/2;
+.product-details-item-data,
+.product-details-item-image {
+  @apply w-1/2;
 }
 
-.product-features-section-item-right img {
-  height: 100%;
-  width: 100%;
+.product-details-item-border {
+  border-bottom: 3px solid #e2e8f0;
+  @apply pb-10 mb-10;
 }
 
-.product-features-section-item h2,
-.product-features-item h2 {
-  color: var(--primary-color);
-  font-weight: 500;
+.product-details-item-image-wrapper {
+  @apply bg-gray-100 w-[400px] h-[450px] flex justify-center items-center rounded-md shadow-md;
 }
 
-.product-features-section-item h1 {
-  @apply text-4xl pt-1;
-  font-weight: 500;
-  padding-bottom: 20px;
+.product-details-item-image {
+  @apply justify-end flex items-center;
 }
 
-.product-features-section-item p {
-  @apply text-base text-gray-500 leading-7 mb-5;
-  position: relative;
-  top: 14px;
+.product-details-item-data-tag {
+  @apply bg-primaryLight text-primary rounded-xl mb-3 px-4 p-1 text-sm;
+  width: fit-content;
 }
 
-.product-features-section-item a {
-  @apply underline flex items-center;
-  color: var(--primary-color);
-  font-weight: 500;
+.product-details-item-data h1 {
+  @apply text-2xl font-semibold mb-3;
 }
 
-.product-details-dots {
-  @apply flex items-center justify-center;
-  position: relative;
-  top: -20px;
+.product-details-item-data p {
+  @apply text-gray-500 mt-3 leading-8 max-w-[500px];
 }
 
-.product-details-dot {
-  width: 15px;
-  height: 15px;
-  background: #666;
-  border-radius: 100px;
-  margin-right: 10px;
-  cursor: pointer;
+.payroll-details {
+  @apply bg-white rounded-md shadow-md p-4 mt-4 w-[200px] absolute bottom-[30px] left-[70px];
 }
 
-.dot-active {
-  background-color: var(--primary-color);
-  border: 2px solid var(--primary-color);
-}
-
-.section-body-header {
-  display: flex;
-  align-items: flex-start;
-  flex-direction: column;
-  justify-content: center;
-}
-
-@media screen and (max-width: 768px) {
-  .product-features-section-item-right img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    margin-top: 5px;
-  }
-
-  .product-features-section-item h1 {
-    font-size: 1.875rem;
-    line-height: 2.25rem;
-    padding-bottom: 0px;
-  }
-
-  .product-details {
-    padding: 20px;
-  }
-
-  .product-details-dots {
-    top: 8px;
-  }
-}
-
-@media screen and (max-width: 1280px) {
-  .product-features-section-item {
-    display: flex;
-    align-items: center;
-    padding: 1rem;
-  }
+.workflow-details {
+  @apply bg-white rounded-md shadow-md p-4 mt-4 w-[78%] absolute bottom-[30px] flex items-center left-[25%];
 }
 </style>

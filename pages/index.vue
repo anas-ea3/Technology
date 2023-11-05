@@ -6,6 +6,22 @@
     <Features />
     <ProductDetaills />
     <IntegrationHome />
+    <HomeBlogs />
+
+    <div class="page-section">
+      <div class="coontainer mx-auto">
+        <div
+          class="max-w-[800px] m-auto bg-primaryLight rounded-xl py-11 shadow-md justify-center flex flex-col items-center"
+        >
+          <h1 class="text-center text-3xl font-semibold max-w-[500px] m-auto">
+            Ready to embark on the RadixHR journey for free? Initiate your
+            no-cost trial now
+          </h1>
+
+          <button class="btn btn-primary mt-8">Start Free Trial</button>
+        </div>
+      </div>
+    </div>
   </div>
 </template>
 
@@ -21,6 +37,7 @@ import Button from '~/components/ux/Button.vue'
 import ProductDetaills from '~/components/home/ProductDetaills.vue'
 import ModulesList from '~/components/whyRadixHr/ModulesList.vue'
 import IntegrationHome from '~/components/home/IntegrationHome.vue'
+import HomeBlogs from '~/components/home/HomeBlogs.vue'
 
 export default Vue.extend({
   name: 'IndexPage',
@@ -36,6 +53,7 @@ export default Vue.extend({
     ProductDetaills,
     ModulesList,
     IntegrationHome,
+    HomeBlogs,
   },
 })
 </script>
