@@ -47,11 +47,11 @@ export default Vue.extend({
 
 <style lang="postcss">
 .faq-card {
-  margin-bottom: 50px;
+  margin-bottom: 30px;
 }
 
 .faq-card h1 {
-  @apply text-2xl;
+  @apply text-xl font-medium hover:bg-gray-100 pl-1 px-3 py-1 rounded-md;
 }
 
 .faq-answer {

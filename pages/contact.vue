@@ -13,8 +13,8 @@
               class="contact-form-card border border-gray-100 shadow-md rounded-md p-5"
             >
               <div class="contact-form">
-                <h1 class="text-2xl">Talk to our experts</h1>
-                <p class="text-gray-500">
+                <h1 class="!text-2xl font-semibold">Talk to our experts</h1>
+                <p class="text-gray-500 text-sm">
                   All you need to do is complete the form below.
                 </p>
                 <form action="#" class="mt-5">
@@ -98,11 +98,38 @@
           </div>
         </div>
       </div>
-      <div class="page-section contact-details">
-        <div
-          class="contact-details-items item-center grid grid-cols-1 gap-5 sm:gap-6 lg:grid-cols-4"
-        >
-          <div>
+
+      <div class="product-container m-auto page-section">
+        <div class="product-faq section-header text-center">
+          <h1 class="!text-2xl font-semibold text-left">
+            Frequently Asked <span class="text-primary">Questions</span>
+          </h1>
+          <p class="text-gray-500 text-sm text-left">
+            Answers to Common Queries: Find solutions and insights to frequently
+            asked questions about RadixHR. Explore our FAQ section to gain
+            clarity on features, usage, and more
+          </p>
+        </div>
+
+        <div class="product-faq-list mt-10">
+          <div
+            class="product-faq-list-item"
+            v-for="(item, index) in faqs"
+            :key="index"
+          >
+            <FaqCard
+              :question="item.question"
+              :answer="item.answer"
+              :isOpen="selectedFaq === index ? true : false"
+              @toggle-open="selectedFaq = selectedFaq === index ? -1 : index"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-details">
+        <div class="contact-details-items flex flex-wrap">
+          <div class="w-1/2 pr-5">
             <div class="contact-icon">
               <a class="mr-2">
                 <img
@@ -123,12 +150,24 @@
               </li>
             </ul>
 
-            <a href="tel:+971 55 55 23570" class="mt-2 underline font-medium"
-              >+971 55 55 23570</a
-            >
+            <a href="tel:+971 55 55 23570" class="mt-2 underline font-medium">
+              +971 55 55 23570
+            </a>
+
+            <div class="mt-4 border rounded-xl shadow-md h-[400px]">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3608.3854245113153!2d55.33100521518834!3d25.257616835444374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f5d3c0f84bf71%3A0xa03b43f8a38dabf4!2sRadixHR%20-%20All%20in%20one%20hr%20platform!5e0!3m2!1sen!2sin!4v1676633648679!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                class="rounded-xl"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              />
+            </div>
           </div>
 
-          <div>
+          <div class="w-1/2">
             <div class="contact-icon">
               <a class="mr-2">
                 <img
@@ -156,122 +195,21 @@
             <a href="tel:+91 7034 707072" class="mt-2 underline font-medium"
               >+91 7034 707072</a
             >
-          </div>
 
-          <div>
-            <div class="contact-icon">
-              <a class="mr-2">
-                <img
-                  src="~/assets/svg/time.svg"
-                  class="w-full h-full"
-                  alt="office-hours"
-                />
-              </a>
-            </div>
-            <h3>Office Hours</h3>
-            <ul>
-              <li>Mon-Fri,9am-6pm</li>
-            </ul>
-          </div>
-          <div>
-            <div class="contact-icon">
-              <a class="mr-2">
-                <img
-                  src="~/assets/svg/chatbox.svg"
-                  class="w-full h-full"
-                  alt="chat"
-                />
-              </a>
-            </div>
-            <h3>Reach us on</h3>
-            <div class="social-icons items-center">
-              <div class="social-icon-icon flex items-center">
-                <a
-                  class="mr-2"
-                  href="https://www.facebook.com/radixhrapp"
-                  target="_blank"
-                >
-                  <img
-                    src="~/assets/svg/facebook.svg"
-                    class="w-full h-full"
-                    alt="facebook"
-                  />
-                </a>
-                <a
-                  class="mr-2"
-                  href="https://twitter.com/radix_hr"
-                  target="_blank"
-                >
-                  <img
-                    src="~/assets/svg/twitter.svg"
-                    class="w-full h-full"
-                    alt="twitter"
-                  />
-                </a>
-                <a
-                  class="mr-2"
-                  href="https://www.instagram.com/radix_hr/"
-                  target="_blank"
-                >
-                  <img
-                    src="~/assets/svg/instagram.svg"
-                    class="w-full h-full"
-                    alt="instagram"
-                  />
-                </a>
-                <a
-                  href="https://www.linkedin.com/company/radix-hr"
-                  target="_blank"
-                  class="mr-2"
-                >
-                  <img
-                    src="~/assets/svg/linked.svg"
-                    class="w-full h-full"
-                    alt="linkedin"
-                  />
-                </a>
-              </div>
+            <div class="mt-4 border rounded-xl shadow-md h-[400px]">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d125735.53384197998!2d76.21949019545583!3d9.997401469388194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x3b080d09f812a5cb%3A0x1bda5081812d4068!2sJawaharlal%20Nehru%20International%20Stadium%2C%20Kochi%2C%20Ernakulam%2C%20Kerala%20682017%2C%20India!3m2!1d9.9974116!2d76.3018921!5e0!3m2!1sen!2sae!4v1699707339511!5m2!1sen!2sae"
+                width="100%"
+                height="100%"
+                class="rounded-xl"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
             </div>
           </div>
         </div>
-      </div>
-      <!-- <div class="product-container m-auto page-section">
-        <div class="product-faq section-header text-center">
-          <h1>Frequently Asked Questions</h1>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat
-            laboriosam error, repudiandae ipsa obcaecati voluptatibus fuga.
-            Exercitationem est suscipit rem, cumque commodi placeat porro
-            perferendis provident ipsum, quibusdam atque veniam!
-          </p>
-        </div>
-
-        <div class="product-faq-list mt-20">
-          <div
-            class="product-faq-list-item"
-            v-for="(item, index) in faqs"
-            :key="index"
-          >
-            <FaqCard
-              :question="item.question"
-              :answer="item.answer"
-              :isOpen="selectedFaq === index ? true : false"
-              @toggle-open="selectedFaq = index"
-            />
-          </div>
-        </div>
-      </div> -->
-      <div class="page-section">
-        <h1 class="text-primary text-xl py-3">Location</h1>
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3608.3854245113153!2d55.33100521518834!3d25.257616835444374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f5d3c0f84bf71%3A0xa03b43f8a38dabf4!2sRadixHR%20-%20All%20in%20one%20hr%20platform!5e0!3m2!1sen!2sin!4v1676633648679!5m2!1sen!2sin"
-          width="100%"
-          height="100%"
-          style="border: 0"
-          allowfullscreen=""
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-        />
       </div>
     </div>
   </div>
@@ -386,16 +324,14 @@ export default Vue.extend({
 }
 
 .contact-details {
-  @apply shadow-md border border-gray-200 rounded-md bg-white p-14 px-10;
+  @apply shadow-md border border-gray-200 rounded-xl bg-white p-14 px-10;
 }
 
 .contact-details-items {
   @apply text-gray-500 mb-2;
 }
 .contact-details-items h3 {
-  font-size: 20px;
-  margin-bottom: 10px;
-  @apply mb-4 text-black;
+  @apply mb-4 text-black text-lg font-semibold;
 }
 .contact-icon {
   width: 30px;
@@ -410,5 +346,11 @@ export default Vue.extend({
     padding-left: 1.5rem;
     padding-right: 1.5rem;
   }
+}
+
+input,
+select,
+textarea {
+  @apply p-3 rounded-xl;
 }
 </style>

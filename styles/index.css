@@ -80,3 +80,15 @@ textarea {
     @apply px-2;
   }
 }
+
+.demo-container {
+  @apply bg-primary py-10 flex flex-col justify-center;
+}
+
+.demo-container h1 {
+  @apply text-white text-center font-semibold text-2xl;
+}
+
+.demo-container p {
+  @apply text-gray-100 text-center text-base mt-2;
+}

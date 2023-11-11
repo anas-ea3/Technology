@@ -107,7 +107,7 @@
         <div class="product-details-item-image relative">
           <div class="product-details-item-image-wrapper py-10 px-4">
             <img
-              src="../../assets/images/payroll-screenshot.jpg"
+              src="../../assets/images/workflow-screenshot.jpg"
               alt="payroll-management-system"
               class="w-[400px] h-[400px] rounded-md object-cover"
             />

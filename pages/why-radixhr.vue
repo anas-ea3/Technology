@@ -27,12 +27,18 @@
     </div>
     <AllModules />
 
-    <div class="about-pricing text-center">
+    <div class="about-pricing justify-center items-center flex-col">
       <h1
         class="text-center text-white text-3xl font-semibold max-w-[500px] m-auto"
       >
-        Get your team working with RadixHR.
+        Elevate Your Team's Performance with RadixHR
       </h1>
+      <p class="mb-4 text-gray-300 max-w-[500px] m-auto text-center">
+        Empower your team's success with RadixHR's all-in-one management
+        solution. Simplify HR processes, foster collaboration, and boost
+        productivity effortlessly. Start your free 7-day trial today to
+        experience the future of efficient HR management.
+      </p>
       <NuxtLink to="/contact">
         <button class="btn bg-white text-primary">
           <font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />
@@ -270,16 +276,19 @@
     </div>
 
     <div class="about-pricing text-center">
-      <div class="about-pricing-container section-header">
-        <h1>Dedicated customer support</h1>
-        <p style="color: white" class="mb-4">
-          With our selected plans you will get your own dedicated customer
-          success manager for expert guidance, data-migration, tips, training,
-          and more. Find out more about the right plans for your business
-        </p>
-        <Button type="gray"
-          ><NuxtLink to="/contact">Get Started</NuxtLink></Button
+      <div class="about-pricing-container">
+        <h1
+          class="text-center text-white text-3xl font-semibold max-w-[500px] m-auto"
         >
+          Discover the Future of HR Management with RadixHR
+        </h1>
+        <p class="mb-4 text-gray-300">
+          Join our platform today for a free 7-day trial and experience the
+          power of streamlined HR management firsthand
+        </p>
+        <NuxtLink to="/contact">
+          <button class="btn bg-white text-primary">Get Started</button>
+        </NuxtLink>
       </div>
     </div>
   </div>
@@ -335,7 +344,7 @@ export default Vue.extend({
 }
 
 .about-pricing {
-  @apply h-[250px] bg-primary text-white flex flex-col justify-center;
+  @apply min-h-[250px] bg-primary text-white flex flex-col justify-center py-10;
 }
 
 .about-pricing h1 {

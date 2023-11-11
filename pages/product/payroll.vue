@@ -95,9 +95,7 @@
     </div>
     <div class="product-more-feature">
       <div class="container m-auto">
-        <div class="text-center section-header product-section-header">
-          <h1>More Features</h1>
-        </div>
+        <h1 class="text-center text-2xl font-semibold">More Features</h1>
         <div class="product-more-feature-list">
           <div class="product-more-feature-list-item">
             <img src="~/assets/icons/fines.png" alt="Fines Management" />
@@ -124,20 +122,22 @@
         </div>
       </div>
     </div>
-    <div class="home-pricing">
-      <h1>Schedule Demo</h1>
-      <p class="text-gray-600 mb-5">
-        Schedule a demo to learn more about payroll.You can always contact us
-        for assistance.
-      </p>
-      <Button>
-        <NuxtLink to="/contact"
-          ><font-awesome-icon
-            class="mr-2"
-            :icon="['fas', 'circle-play']"
-          />Schedule Demo</NuxtLink
-        >
-      </Button>
+    <div class="demo-container">
+      <div class="container m-auto justify-center flex flex-col items-center">
+        <h1>Schedule Demo</h1>
+        <p>
+          Schedule a demo to learn more about payroll.You can always contact us
+          for assistance.
+        </p>
+        <NuxtLink to="/contact" class="mt-4">
+          <button class="btn bg-white text-primary">
+            <font-awesome-icon
+              class="mr-2"
+              :icon="['fas', 'circle-play']"
+            />Schedule Demo
+          </button>
+        </NuxtLink>
+      </div>
     </div>
   </div>
 </template>
