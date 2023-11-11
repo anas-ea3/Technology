@@ -20,7 +20,11 @@
             no-cost trial now
           </h1>
 
-          <button class="btn bg-white mt-8">Start Free Trial</button>
+          <NuxtLink to="/contact">
+            <button class="btn bg-white text-primary mt-8">
+              Start Free Trial
+            </button>
+          </NuxtLink>
         </div>
       </div>
     </div>

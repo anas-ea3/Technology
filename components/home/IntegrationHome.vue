@@ -43,7 +43,7 @@
 
         <div class="integration-item">
           <img
-            src="~/assets/icons/search.webp"
+            src="~/assets/icons/excel.png"
             alt="search"
             class="w-[100px] h-[100px] rounded-md p-3 object-cover"
           />
@@ -51,7 +51,7 @@
 
         <div class="integration-item">
           <img
-            src="~/assets/svg/sendgrid-icon.svg"
+            src="~/assets/svg/airtable-icon.svg"
             alt="sendgrid"
             class="w-[100px] h-[100px] rounded-md p-3 object-cover"
           />
@@ -59,7 +59,7 @@
 
         <div class="integration-item">
           <img
-            src="~/assets/icons/teams.png"
+            src="~/assets/icons/zoom.png"
             alt="teams"
             class="w-[100px] h-[100px] rounded-md p-3 object-cover"
           />
@@ -67,7 +67,7 @@
 
         <div class="integration-item">
           <img
-            src="~/assets/icons/search.webp"
+            src="~/assets/svg/twilio-icon.svg"
             alt="search"
             class="w-[100px] h-[100px] rounded-md p-3 object-cover"
           />
@@ -82,24 +82,8 @@
         </div>
         <div class="integration-item">
           <img
-            src="~/assets/icons/teams.png"
+            src="~/assets/icons/search.webp"
             alt="teams"
-            class="w-[100px] h-[100px] rounded-md p-3 object-cover"
-          />
-        </div>
-
-        <div class="integration-item">
-          <img
-            src="~/assets/icons/search.webp"
-            alt="search"
-            class="w-[100px] h-[100px] rounded-md p-3 object-cover"
-          />
-        </div>
-
-        <div class="integration-item">
-          <img
-            src="~/assets/svg/sendgrid-icon.svg"
-            alt="sendgrid"
             class="w-[100px] h-[100px] rounded-md p-3 object-cover"
           />
         </div>

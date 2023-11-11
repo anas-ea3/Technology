@@ -103,12 +103,14 @@
           all-in-one platform that manages all of your organization's people,
           processes, documents, and many more.
         </p>
-        <button class="btn btn-primary mt-5">
-          <NuxtLink to="/why-radixhr">
-            Know More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2" />
-          </NuxtLink>
-        </button>
+        <NuxtLink to="/why-radixhr">
+          <button class="btn btn-primary mt-5">
+            <NuxtLink to="/why-radixhr">
+              Know More
+              <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2" />
+            </NuxtLink>
+          </button>
+        </NuxtLink>
       </div>
     </div>
   </div>

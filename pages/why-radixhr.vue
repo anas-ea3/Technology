@@ -205,7 +205,7 @@
       </div>
     </div>
 
-    <Integration />
+    <IntegrationHome />
 
     <div class="container m-auto">
       <div
@@ -298,7 +298,7 @@
 import Vue from 'vue'
 import Button from '~/components/ux/Button.vue'
 import AllModules from '~/components/whyRadixHr/AllModules.vue'
-import Integration from '~/components/whyRadixHr/Integration.vue'
+import IntegrationHome from '~/components/home/IntegrationHome.vue'
 import BackgroundBanner from '~/components/BackgroundBanner.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
@@ -318,7 +318,7 @@ export default Vue.extend({
       },
     ],
   },
-  components: { Button, Integration, AllModules, BackgroundBanner },
+  components: { Button, IntegrationHome, AllModules, BackgroundBanner },
 })
 </script>
 

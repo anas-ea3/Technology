@@ -15,14 +15,18 @@
       them.
     </p>
     <div class="mt-3">
-      <button class="btn btn-primary">
-        Learn More
-        <font-awesome-icon
-          :icon="['fas', 'arrow-right']"
-          class="ml-2 text-sm"
-        />
-      </button>
-      <button class="btn btn-outline">Start Your 7 Days Free Trial</button>
+      <NuxtLink to="/why-radixhr">
+        <button class="btn btn-primary">
+          Learn More
+          <font-awesome-icon
+            :icon="['fas', 'arrow-right']"
+            class="ml-2 text-sm"
+          />
+        </button>
+      </NuxtLink>
+      <NuxtLink to="/contact">
+        <button class="btn btn-outline">Start Your 7 Days Free Trial</button>
+      </NuxtLink>
     </div>
 
     <div class="w-[900px] mt-10">

@@ -17,7 +17,9 @@
           manage their HR operations, payroll processing, and employee
           engagement efficiently from anywhere, anytime
         </p>
-        <button class="btn btn-primary mt-3">Book a demo</button>
+        <NuxtLink to="/contact">
+          <button class="btn btn-primary mt-3">Book a demo</button>
+        </NuxtLink>
       </div>
       <div class="w-1/2">
         <div class="flex flex-wrap">

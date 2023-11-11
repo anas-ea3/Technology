@@ -19,9 +19,11 @@
             workflow.
           </p>
 
-          <button class="btn btn-primary mt-3">
-            <span>Learn More</span>
-          </button>
+          <NuxtLink to="/product/payroll">
+            <button class="btn btn-primary mt-3">
+              <span>Learn More</span>
+            </button>
+          </NuxtLink>
         </div>
         <div class="product-details-item-image relative">
           <div class="product-details-item-image-wrapper py-10 px-4">
@@ -61,9 +63,11 @@
             and calendar events.
           </p>
 
-          <button class="btn btn-primary mt-3">
-            <span>Learn More</span>
-          </button>
+          <NuxtLink to="/product/attendance">
+            <button class="btn btn-primary mt-3">
+              <span>Learn More</span>
+            </button>
+          </NuxtLink>
         </div>
         <div class="product-details-item-image !justify-start relative">
           <div class="product-details-item-image-wrapper py-10 px-4">
@@ -100,9 +104,11 @@
             expires.
           </p>
 
-          <button class="btn btn-primary mt-3">
-            <span>Learn More</span>
-          </button>
+          <NuxtLink to="/product/workflows">
+            <button class="btn btn-primary mt-3">
+              <span>Learn More</span>
+            </button>
+          </NuxtLink>
         </div>
         <div class="product-details-item-image relative">
           <div class="product-details-item-image-wrapper py-10 px-4">
