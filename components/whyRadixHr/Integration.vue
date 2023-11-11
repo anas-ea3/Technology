@@ -3,7 +3,10 @@
     <div class="container m-auto">
       <div class="integrated-with-body">
         <div class="integrated-with-header section-header">
-          <h1>Integration With Other Applications</h1>
+          <h1>
+            Integration With Other
+            <span class="text-primary">Applications</span>
+          </h1>
           <p>
             It is important for your organization to be connected with everyday
             apps. RadixHR provides integrations for most of your everyday apps.
@@ -23,17 +26,17 @@
               class="w-full h-full rounded-md p-3"
             />
           </div>
-          <h1 class="">Slack</h1>
+          <h1>Slack</h1>
         </div>
         <div class="integrated-with-list-item">
-          <div class="integrated-with-list-item-icon mt-6 shadow-md">
+          <div class="integrated-with-list-item-icon shadow-md">
             <img
               src="~/assets/icons/office.png"
               alt="office"
               class="w-full h-full rounded-md p-3"
             />
           </div>
-          <h1 class="mt-4">Microsoft <br />365</h1>
+          <h1 class="mt-4">Microsoft 365</h1>
         </div>
         <div class="integrated-with-list-item">
           <div class="integrated-with-list-item-icon mb-4 shadow-md">
@@ -106,7 +109,7 @@
           <h1 class="">SendGrid</h1>
         </div>
         <div class="integrated-with-list-item">
-          <div class="integrated-with-list-item-icon mt-6 shadow-md">
+          <div class="integrated-with-list-item-icon shadow-md">
             <img
               src="~/assets/icons/search.webp"
               alt="search"
@@ -137,9 +140,12 @@
 }
 
 .integrated-with-list-item {
-  width: 130px;
-  @apply mb-8 flex flex-col items-center justify-center
-    text-center;
+  width: 120px;
+  @apply mb-8 flex flex-col items-center justify-center text-center;
+}
+
+.integrated-with-list-item h1 {
+  @apply text-sm;
 }
 
 .integrated-with-list-item-icon {

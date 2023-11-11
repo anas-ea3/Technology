@@ -228,12 +228,7 @@ export default Vue.extend({
 }
 
 .nuxt-link-exact-active {
-  padding: 5px 6px;
-  background: #fff;
   color: var(--primary-color);
-  border-radius: 6px;
-  font-size: 14px;
-  border: none;
 }
 
 .about-modules-list {

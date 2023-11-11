@@ -101,9 +101,7 @@
         <p class="text-gray-500 mt-3 leading-8 max-w-[500px]">
           Regardless of the size of your organization, RadixHR offers an
           all-in-one platform that manages all of your organization's people,
-          processes, documents, and many more. Regardless of the size of your
-          organization, RadixHR offers an all-in-one platform that manages all
-          of your organization's people, processes, documents, and many more.
+          processes, documents, and many more.
         </p>
         <button class="btn btn-primary mt-5">
           <NuxtLink to="/why-radixhr">

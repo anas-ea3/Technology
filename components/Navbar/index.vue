@@ -451,7 +451,6 @@ export default Vue.extend({
   .product-banner-content h1 {
     margin-bottom: 0.75rem;
     font-size: 1.875rem;
-    line-height: 2.25rem;
     margin-top: 0px;
   }
 

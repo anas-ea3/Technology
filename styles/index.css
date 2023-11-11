@@ -63,8 +63,7 @@ textarea {
 }
 
 .section-header h1 {
-  @apply text-4xl mb-3;
-  font-weight: 500;
+  @apply text-4xl mb-3 font-semibold;
 }
 
 .section-header h2 {

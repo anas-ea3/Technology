@@ -15,30 +15,30 @@
             processes in an efficient and effective way, no matter where they
             are located.
           </p>
-          <Button
-            ><NuxtLink to="/contact"
-              ><font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />
-              Get Started</NuxtLink
-            ></Button
-          >
+
+          <NuxtLink to="/contact">
+            <button class="btn btn-primary">
+              <font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />
+              Get Started
+            </button>
+          </NuxtLink>
         </div>
       </div>
     </div>
-    <ModulesList />
+    <AllModules />
 
     <div class="about-pricing text-center">
-      <div class="section-header">
-        <!-- <h5 style="color: white" class="mb-2 font-medium">
-          Prices start at just 5 AED / Employee / Month
-        </h5> -->
-        <h1>Get your team working with RadixHR.</h1>
-        <Button>
-          <NuxtLink to="/contact">
-            <font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />
-            Get Started
-          </NuxtLink></Button
-        >
-      </div>
+      <h1
+        class="text-center text-white text-3xl font-semibold max-w-[500px] m-auto"
+      >
+        Get your team working with RadixHR.
+      </h1>
+      <NuxtLink to="/contact">
+        <button class="btn bg-white text-primary">
+          <font-awesome-icon class="mr-2" :icon="['fas', 'circle-play']" />
+          Get Started
+        </button>
+      </NuxtLink>
     </div>
 
     <div class="container m-auto page-section">
@@ -52,7 +52,7 @@
 
           <div class="product-features-item-body">
             <h2>Perfomance</h2>
-            <h1 class="text-3xl mb-10">Fast & Effortless Implementation</h1>
+            <h1>Fast & Effortless Implementation</h1>
             <p>
               With RadixHR, you can set up your organization instantly and have
               access to it immediately. We will support you throughout the
@@ -66,24 +66,39 @@
             </p>
             <ul>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Dedicated support team
               </li>
 
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Training & Documentation
               </li>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Data import & export
               </li>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Account Setup
               </li>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Migration from your existing system
               </li>
             </ul>
@@ -112,36 +127,64 @@
             </p>
             <ul>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Workflow based data import/export
               </li>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Multiple file format for export
               </li>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Save & Re-run data jobs anytime
               </li>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Export to external database
               </li>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Export to external REST endpoint
               </li>
 
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Your data is available for you at any time
               </li>
               <li>
-                <div><div class="feature-icon-item"></div></div>
+                <div>
+                  <font-awesome-icon
+                    :icon="['fas', 'check']"
+                    class="text-primary mr-2"
+                  />
+                </div>
                 Design your own data transformation Documentation
               </li>
               <li>
-                <div><div class="feature-icon-item"></div></div>
+                <div>
+                  <font-awesome-icon
+                    :icon="['fas', 'check']"
+                    class="text-primary mr-2"
+                  />
+                </div>
                 Import From external database, file, & Rest Endpoint
               </li>
             </ul>
@@ -186,23 +229,38 @@
             </p>
             <ul>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Encrypted through TLS
               </li>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 2 Layer authentication system
               </li>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Enforces https
               </li>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Customer owns the data
               </li>
               <li>
-                <div class="feature-icon-item"></div>
+                <font-awesome-icon
+                  :icon="['fas', 'check']"
+                  class="text-primary mr-2"
+                />
                 Data stored in Azure/Aws data centers
               </li>
             </ul>
@@ -211,7 +269,7 @@
       </div>
     </div>
 
-    <!-- <div class="about-pricing text-center">
+    <div class="about-pricing text-center">
       <div class="about-pricing-container section-header">
         <h1>Dedicated customer support</h1>
         <p style="color: white" class="mb-4">
@@ -219,16 +277,18 @@
           success manager for expert guidance, data-migration, tips, training,
           and more. Find out more about the right plans for your business
         </p>
-        <Button type="gray"><NuxtLink to="/contact">Get Started</NuxtLink></Button>
+        <Button type="gray"
+          ><NuxtLink to="/contact">Get Started</NuxtLink></Button
+        >
       </div>
-    </div> -->
+    </div>
   </div>
 </template>
 
 <script lang="ts">
 import Vue from 'vue'
 import Button from '~/components/ux/Button.vue'
-import ModulesList from '~/components/whyRadixHr/ModulesList.vue'
+import AllModules from '~/components/whyRadixHr/AllModules.vue'
 import Integration from '~/components/whyRadixHr/Integration.vue'
 import BackgroundBanner from '~/components/BackgroundBanner.vue'
 export default Vue.extend({
@@ -249,7 +309,7 @@ export default Vue.extend({
       },
     ],
   },
-  components: { Button, Integration, ModulesList, BackgroundBanner },
+  components: { Button, Integration, AllModules, BackgroundBanner },
 })
 </script>
 
@@ -266,7 +326,7 @@ export default Vue.extend({
   max-width: 700px;
   margin: auto;
   text-align: center;
-  padding-top: 140px;
+  padding-top: 100px;
   padding-bottom: 140px;
 }
 
@@ -275,10 +335,7 @@ export default Vue.extend({
 }
 
 .about-pricing {
-  padding-top: 50px;
-  padding-bottom: 50px;
-  background-color: var(--primary-color);
-  color: white;
+  @apply h-[250px] bg-primary text-white flex flex-col justify-center;
 }
 
 .about-pricing h1 {
@@ -297,6 +354,7 @@ export default Vue.extend({
 
 .product-features-section ul li {
   @apply flex items-center w-1/2 mb-4;
+  font-size: 14px;
 }
 
 .why-radixhr-banner img {
