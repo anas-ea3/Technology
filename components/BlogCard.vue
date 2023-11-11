@@ -1,7 +1,7 @@
 <template>
   <div class="blog-card">
     <div class="blog-card-banner">
-      <img :src="blog.icon" alt="" class="w-full h-full object-cover" />
+      <img :src="blog.icon" alt="" class="w-full h-full object-cover rounded-lg" />
     </div>
 
     <h1 class="font-medium mb-4 text-lg cursor-pointer hover:text-primary">

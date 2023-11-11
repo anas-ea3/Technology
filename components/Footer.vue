@@ -5,17 +5,10 @@
       <div class="mx-auto max-w-7xl py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
         <div class="xl:grid xl:grid-cols-3 xl:gap-8">
           <div class="space-y-8 xl:col-span-1">
-            <img
-              class="h-10"
-              src="~/assets/images/footer-logo.svg"
-              alt="footer-logo"
-            />
-            <h1 class="font-semibold text-md text-white">
+            <img class="h-10" src="~/assets/logo.svg" alt="footer-logo" />
+            <h1 class="font-semibold text-md text-primary">
               A new way of cloud based <br />
-              approach to<span class="text-purple-200">
-                HR , people &amp; <br />
-                process attendance</span
-              >
+              approach to HR , people, process attendance
             </h1>
             <div class="flex space-x-6">
               <a href="https://www.facebook.com/radixhrapp" target="_blank">
@@ -61,11 +54,11 @@
           <div class="mt-12 grid grid-cols-2 gap-8 xl:col-span-2 xl:mt-0">
             <div class="md:grid md:grid-cols-2 md:gap-8">
               <div>
-                <span class="text-base font-medium text-white">Solutions</span>
+                <span class="text-base font-medium">Solutions</span>
                 <ul role="list" class="mt-4 space-y-4">
                   <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/product/attendance"
                       >Attendance</NuxtLink
                     >
@@ -73,7 +66,7 @@
 
                   <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/product/payroll"
                       >Payroll</NuxtLink
                     >
@@ -81,28 +74,28 @@
 
                   <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/product/people-management"
                       >People Management</NuxtLink
                     >
                   </li>
                   <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/product/workflows"
                       >Workflows & Automations</NuxtLink
                     >
                   </li>
                   <!-- <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/product/reports"
                       >Reports & Analytics</NuxtLink
                     >
                   </li> -->
                   <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/product/leave-management"
                       >Leave Management</NuxtLink
                     >
@@ -110,11 +103,11 @@
                 </ul>
               </div>
               <div class="mt-12 md:mt-0">
-                <span class="text-base font-medium text-white">Support</span>
+                <span class="text-base font-medium">Support</span>
                 <ul role="list" class="mt-4 space-y-4">
                   <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/faq"
                       >FAQ</NuxtLink
                     >
@@ -122,14 +115,14 @@
 
                   <!-- <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="#"
                       >Partner Withus</NuxtLink
                     >
                   </li> -->
                   <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/contact"
                       >Talk to Support</NuxtLink
                     >
@@ -139,11 +132,11 @@
             </div>
             <div class="md:grid md:grid-cols-2 md:gap-8">
               <div>
-                <span class="text-base font-medium text-white">Company</span>
+                <span class="text-base font-medium">Company</span>
                 <ul role="list" class="mt-4 space-y-4">
                   <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/#"
                       >About</NuxtLink
                     >
@@ -151,7 +144,7 @@
 
                   <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/why-radixhr"
                       >Why RadixHR</NuxtLink
                     >
@@ -159,7 +152,7 @@
 
                   <!-- <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/#"
                       >News</NuxtLink
                     >
@@ -167,11 +160,11 @@
                 </ul>
               </div>
               <div class="mt-12 md:mt-0">
-                <span class="text-base font-medium text-white">Legal</span>
+                <span class="text-base font-medium">Legal</span>
                 <ul role="list" class="mt-4 space-y-4">
                   <li>
                     <a
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       href="https://help.radixhr.com"
                       target="_blank"
                       >Help</a
@@ -180,7 +173,7 @@
 
                   <li>
                     <NuxtLink
-                      class="text-base text-gray-300 hover:text-white"
+                      class="text-sm text-gray-600 hover:text-primary"
                       to="/terms"
                       >Terms & Service</NuxtLink
                     >
@@ -193,7 +186,7 @@
       </div>
     </div>
     <div class="footer-social-media p-2 text-sm">
-      <p class="text-base text-white xl:text-center">
+      <p class="text-xs text-primary text-center">
         <span class="">&copy; {{ currentYear }} RadixHR</span>. All rights
         reserved. Read our
         <NuxtLink class="cursor-pointer hover:underline" to="/policy"
@@ -224,10 +217,10 @@ export default Vue.extend({
 
 <style scoped lang="postcss">
 .footer {
-  background-color: var(--primary-color);
+  @apply bg-white;
 }
 .footer-social-media {
-  background-color: var(--primary-dark);
+  @apply bg-primaryLight;
 }
 .footer h4 {
   font-size: 20px;

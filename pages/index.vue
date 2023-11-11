@@ -8,17 +8,19 @@
     <IntegrationHome />
     <HomeBlogs />
 
-    <div class="page-section">
-      <div class="coontainer mx-auto">
+    <div class="page-section bg-primary">
+      <div class="container mx-auto">
         <div
-          class="max-w-[800px] m-auto bg-primaryLight rounded-xl py-11 shadow-md justify-center flex flex-col items-center"
+          class="max-w-[800px] m-auto justify-center flex flex-col items-center"
         >
-          <h1 class="text-center text-3xl font-semibold max-w-[500px] m-auto">
+          <h1
+            class="text-center text-white text-3xl font-semibold max-w-[500px] m-auto"
+          >
             Ready to embark on the RadixHR journey for free? Initiate your
             no-cost trial now
           </h1>
 
-          <button class="btn btn-primary mt-8">Start Free Trial</button>
+          <button class="btn bg-white mt-8">Start Free Trial</button>
         </div>
       </div>
     </div>
