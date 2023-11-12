@@ -1,10 +1,12 @@
 <template>
   <div class="about-modules page-section relative">
-    <div class="container m-auto flex flex-wrap">
-      <div class="module-icons w-1/2 flex flex-wrap justify-center">
-        <div class="mr-3 mt-[40px]">
+    <div class="container m-auto flex flex-wrap-reverse">
+      <div
+        class="module-icons md:w-1/2 w-full flex flex-wrap justify-center mt-10 md:mt-0"
+      >
+        <div class="mr-3 md:mt-[40px]">
           <div
-            class="mb-3 module-icons-item border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+            class="mb-3 module-icons-item border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/calendar.png"
@@ -18,7 +20,7 @@
           </div>
 
           <div
-            class="module-icons-item border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+            class="module-icons-item border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/team-management.png"
@@ -34,7 +36,7 @@
 
         <div>
           <div
-            class="module-icons-item mb-3 border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+            class="module-icons-item mb-3 border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/schedule.webp"
@@ -48,7 +50,7 @@
           </div>
 
           <div
-            class="module-icons-item border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+            class="module-icons-item border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/agile.png"
@@ -62,9 +64,9 @@
           </div>
         </div>
 
-        <div class="ml-3 mt-[-40px]">
+        <div class="ml-3 md:mt-[-40px]">
           <div
-            class="module-icons-item mb-3 border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+            class="module-icons-item mb-3 border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/employee.png"
@@ -78,7 +80,7 @@
           </div>
 
           <div
-            class="module-icons-item border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center"
+            class="module-icons-item border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/salary.webp"
@@ -93,7 +95,7 @@
         </div>
       </div>
 
-      <div class="module-details w-1/2">
+      <div class="module-details md:w-1/2 w-full px-[20px] md:px-0">
         <h1 class="text-2xl font-semibold">
           All your organization needs
           <span class="text-primary">under one platform</span>

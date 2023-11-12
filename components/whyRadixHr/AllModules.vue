@@ -110,11 +110,11 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .module-icons {
-  @apply w-full  mt-10 max-w-[900px] m-auto grid grid-cols-6 gap-4;
+  @apply w-full  mt-10 max-w-[900px] m-auto grid md:grid-cols-6 grid-cols-3 gap-4;
 }
 
 .module-icons-item {
-  @apply border px-2 flex-col rounded-xl w-[130px] h-[130px] shadow-xl flex items-center justify-center;
+  @apply border px-2 flex-col rounded-xl w-[110px] h-[110px] md:w-[130px] md:h-[130px] shadow-xl flex items-center justify-center;
   transition: all 0.3s ease-in-out;
 }
 </style>

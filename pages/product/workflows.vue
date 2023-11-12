@@ -30,7 +30,7 @@
 
         <!-- Feature 2 -->
         <div class="product-features-item">
-          <div class="product-features-item-body mr-8">
+          <div class="product-features-item-body md:mr-8">
             <h1>Orchestrate an efficient process</h1>
             <p class="mb-10">
               Develop workflows that connect information across departments with
@@ -76,7 +76,7 @@
 
         <!-- Feature 4 -->
         <div class="product-features-item">
-          <div class="product-features-item-body mr-8">
+          <div class="product-features-item-body md:mr-8">
             <h1 class="text-3xl mb-10">Approval chains</h1>
             <p class="mb-10">
               Design your own approval flows for employee requests and

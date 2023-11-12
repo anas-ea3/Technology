@@ -129,7 +129,7 @@
 
       <div class="contact-details">
         <div class="contact-details-items flex flex-wrap">
-          <div class="w-1/2 pr-5">
+          <div class="md:w-1/2 w-full md:pr-5 mb-5 md:mb-0">
             <div class="contact-icon">
               <a class="mr-2">
                 <img
@@ -167,7 +167,7 @@
             </div>
           </div>
 
-          <div class="w-1/2">
+          <div class="md:w-1/2 w-full">
             <div class="contact-icon">
               <a class="mr-2">
                 <img

@@ -1,13 +1,15 @@
 <template>
-  <div class="features relative flex items-center bg-gray-50 min-h-[500px]">
+  <div
+    class="features relative flex items-center bg-gray-50 min-h-[500px] px-[20px] md:px-0 pt-[50px] pb-[50px] md:pt-0 md:pb-0"
+  >
     <img
       src="../../assets/logos/logo-icon-reverse.png"
       alt=""
-      class="w-[200px] absolute bottom-0 left-0"
+      class="md:block hidden w-[200px] absolute bottom-0 left-0"
     />
 
-    <div class="container m-auto flex">
-      <div class="w-1/2">
+    <div class="container m-auto flex flex-wrap">
+      <div class="md:w-1/2 w-full">
         <h1 class="text-2xl font-semibold">
           Help your business with
           <span class="text-primary">our awesome features</span>
@@ -21,7 +23,7 @@
           <button class="btn btn-primary mt-3">Book a demo</button>
         </NuxtLink>
       </div>
-      <div class="w-1/2">
+      <div class="md:w-1/2 w-full mt-8 md:mt-0">
         <div class="flex flex-wrap">
           <div class="feature-item">
             <span>01</span>
@@ -130,7 +132,7 @@ export default Vue.extend({
 
 <style lang="postcss">
 .feature-item {
-  @apply w-1/2 mb-5 pr-5;
+  @apply w-full md:w-1/2 mb-5 pr-5;
 }
 
 .feature-item span {

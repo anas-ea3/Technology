@@ -35,7 +35,7 @@
 
         <!-- Feature 2 -->
         <div class="product-features-item">
-          <div class="product-features-item-body mr-8">
+          <div class="product-features-item-body md:mr-8">
             <h1>Customise your employee digital profile</h1>
             <p class="mb-10">
               Every company is different and has its own requirements when it
@@ -80,7 +80,7 @@
 
         <!-- Feature 4 -->
         <div class="product-features-item pb-0">
-          <div class="product-features-item-body mr-8">
+          <div class="product-features-item-body md:mr-8">
             <h1>Customisable organization structure</h1>
             <p class="mb-10">
               Having an organizational structure is critical to all HR

@@ -58,7 +58,7 @@
 
         <!-- Feature 2 -->
         <div class="product-features-item">
-          <div class="product-features-item-body mr-8">
+          <div class="product-features-item-body md:mr-8">
             <h1>Missing documents & document expiry</h1>
             <p class="mb-10">
               The system will alert you and each employee to any missing
@@ -143,7 +143,7 @@
 
         <!-- Feature 4 -->
         <div class="product-features-item">
-          <div class="product-features-item-body mr-8">
+          <div class="product-features-item-body md:mr-8">
             <h1 class="text-3xl mb-10">
               Document types and custom data fields
             </h1>

@@ -78,7 +78,7 @@
             />
           </div>
 
-          <div class="payroll-details !right-[70px] !left-[auto]">
+          <div class="payroll-details md:!right-[70px] !left-[auto]">
             <div class="flex items-center justify-between">
               <h3 class="font-semibold">120 Employees</h3>
               <font-awesome-icon icon="clock" class="text-blue-500" />
@@ -157,7 +157,7 @@ export default Vue.extend({})
 
 .product-details-item-data,
 .product-details-item-image {
-  @apply w-1/2;
+  @apply md:w-1/2;
 }
 
 .product-details-item-border {
@@ -166,11 +166,11 @@ export default Vue.extend({})
 }
 
 .product-details-item-image-wrapper {
-  @apply bg-gray-100 w-[400px] h-[450px] flex justify-center items-center rounded-md shadow-md;
+  @apply bg-gray-100 w-[380px] md:w-[400px] h-[450px] flex justify-center items-center rounded-md shadow-md;
 }
 
 .product-details-item-image {
-  @apply justify-end flex items-center;
+  @apply justify-end flex items-center mt-5 md:mt-0;
 }
 
 .product-details-item-data-tag {
@@ -187,10 +187,10 @@ export default Vue.extend({})
 }
 
 .payroll-details {
-  @apply bg-white rounded-md shadow-md p-4 mt-4 w-[200px] absolute bottom-[30px] left-[70px];
+  @apply bg-white rounded-md shadow-md p-4 mt-4 w-[200px] absolute bottom-[30px] left-0 md:left-[70px];
 }
 
 .workflow-details {
-  @apply bg-white rounded-md shadow-md p-4 mt-4 w-[78%] absolute bottom-[30px] flex items-center left-[25%];
+  @apply bg-white rounded-md shadow-md p-4 mt-4 w-full md:w-[78%] absolute bottom-[30px] flex items-center left-0 md:left-[25%];
 }
 </style>

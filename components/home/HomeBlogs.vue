@@ -10,8 +10,12 @@
         <NuxtLink to="/blogs" class="text-primary"> View All </NuxtLink>
       </div>
 
-      <div class="flex items-center mt-5">
-        <div class="w-1/3 h-[400px] pr-5" v-for="item in blogs" :key="item">
+      <div class="flex items-center mt-5 flex-wrap">
+        <div
+          class="w-full md:w-1/3 md:h-[400px] mb-5 md:mb-0 pr-5"
+          v-for="item in blogs"
+          :key="item"
+        >
           <BlogCard :blog="item" />
         </div>
       </div>

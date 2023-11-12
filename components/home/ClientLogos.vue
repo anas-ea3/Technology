@@ -31,11 +31,11 @@ export default Vue.extend({
 
 <style lang="postcss">
 .home-clients-list {
-  @apply flex items-center justify-between;
+  @apply flex items-center justify-between overflow-auto;
 }
 
 .home-clients-list-item {
-  width: 120px;
+  min-width: 120px;
   height: 120px;
   @apply mr-20;
   display: inline-block;

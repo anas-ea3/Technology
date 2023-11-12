@@ -420,8 +420,8 @@ export default Vue.extend({
   }
 
   .page-section {
-    padding-left: 10px;
-    padding-right: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
     padding-top: 50px !important;
     padding-bottom: 50px !important;
   }
@@ -447,15 +447,10 @@ export default Vue.extend({
   }
 
   .section-header h1,
-  .product-features-item-body h1,
   .product-banner-content h1 {
     margin-bottom: 0.75rem;
     font-size: 1.875rem;
     margin-top: 0px;
-  }
-
-  .about-pricing {
-    padding: 30px 0px;
   }
 
   .product-features-item-security {

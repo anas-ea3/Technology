@@ -33,7 +33,7 @@
 
         <!-- Feature 2 -->
         <div class="product-features-item">
-          <div class="product-features-item-body mr-8">
+          <div class="product-features-item-body md:mr-8">
             <h1>Customisable leave policies</h1>
             <p class="mb-10">
               RadixHR’s flexibility allows you to set your own leave policies
@@ -79,7 +79,7 @@
 
         <!-- Feature 4 -->
         <div class="product-features-item">
-          <div class="product-features-item-body mr-8">
+          <div class="product-features-item-body md:mr-8">
             <h1 class="text-3xl mb-10">Supporting documents</h1>
             <p class="mb-10">
               You can upload supporting documents for leave from the leave

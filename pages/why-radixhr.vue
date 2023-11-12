@@ -27,7 +27,7 @@
     </div>
     <AllModules />
 
-    <div class="about-pricing justify-center items-center flex-col">
+    <div class="about-pricing justify-center items-center flex-col p-2 md:p-0">
       <h1
         class="text-center text-white text-3xl font-semibold max-w-[500px] m-auto"
       >
@@ -275,7 +275,7 @@
       </div>
     </div>
 
-    <div class="about-pricing text-center">
+    <div class="about-pricing text-center md:p-0 p-2">
       <div class="about-pricing-container">
         <h1
           class="text-center text-white text-3xl font-semibold max-w-[500px] m-auto"
