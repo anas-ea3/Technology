@@ -59,7 +59,7 @@
         <!-- Feature 3 -->
         <div class="product-features-item product-features-item-reverse">
           <div class="product-features-item-banner">
-            <div class="product-features-item-img">
+            <div class="product-features-item-img flex">
               <img src="~/assets/svg/software-integration.svg" alt="banks" />
             </div>
           </div>

@@ -24,13 +24,13 @@
       </p>
       <p style="text-align: left; padding-left: 30px">
         a. This Website with the URL of
-        <span>www.radixhr.com & www.radixhr.app</span> ("Website/Site") is operated by
-        <span>Radix-HR</span> ("We/Our/Us"). We are committed to protecting and
-        respecting your privacy. We do collect your personal information and
-        process your personal data in accordance with the IT Act, 2000 (21 of
-        2000) and other national and state laws which relate the processing of
-        personal data. Please read the following carefully to understand our
-        views and practices regarding your personal data.
+        <span>www.radixhr.com & www.radixhr.app</span> ("Website/Site") is
+        operated by <span>Radix-HR</span> ("We/Our/Us"). We are committed to
+        protecting and respecting your privacy. We do collect your personal
+        information and process your personal data in accordance with the IT
+        Act, 2000 (21 of 2000) and other national and state laws which relate
+        the processing of personal data. Please read the following carefully to
+        understand our views and practices regarding your personal data.
       </p>
       <p style="text-align: left; padding-left: 30px">
         b. We collect your personal information in order to provide and
@@ -318,8 +318,8 @@
         <strong><br />9. SHARING OF PERSONAL INFORMATION</strong>
       </p>
       <p style="text-align: left; padding-left: 30px">
-        We do not share your personal data with third parties without your
-        prior consent other than:
+        We do not share your personal data with third parties without your prior
+        consent other than:
       </p>
       <p style="text-align: left; padding-left: 60px">
         I. With third parties who work on our behalf provided such third parties

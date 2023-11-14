@@ -7,7 +7,7 @@
           <span class="text-primary">RadixHR</span> World
         </h1>
 
-        <NuxtLink to="/blogs" class="text-primary"> View All </NuxtLink>
+        <!-- <NuxtLink to="/blogs" class="text-primary"> View All </NuxtLink> -->
       </div>
 
       <div class="flex items-center mt-5 flex-wrap">
@@ -25,6 +25,7 @@
 
 <script>
 import BlogCard from '~/components/BlogCard.vue'
+import BlogIcon from '~/assets/images/revolutionizing-workplace-radixhr-hr-automation.png'
 
 export default {
   components: {
@@ -35,13 +36,11 @@ export default {
     return {
       blogs: [
         {
-          icon: 'https://images.pexels.com/photos/1595385/pexels-photo-1595385.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
-        },
-        {
-          icon: 'https://images.pexels.com/photos/3153207/pexels-photo-3153207.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
-        },
-        {
-          icon: 'https://images.pexels.com/photos/1181403/pexels-photo-1181403.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
+          icon: BlogIcon,
+          slug: 'revolutionizing-workplace-radixhr-hr-automation',
+          title:
+            "Revolutionizing the Workplace: How RadixHR's Automation is Changing the HR Game",
+          desc: "In today's rapidly evolving business landscape, where efficiency and agility are more than just buzzwords, the transformation of Human Resources through SaaS (Software as a Service) platforms is not just a trend, it's a revolution. Enter RadixHR, a modern, all-in-one HR and people management solution that is redefining how organizations handle their most valuable asset - their people.",
         },
       ],
     }

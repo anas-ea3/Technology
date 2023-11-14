@@ -9,16 +9,7 @@
           />
         </div>
         <div
-          class="
-            right_container
-            w-3/5
-            flex
-            justify-center
-            items-center
-            p-10
-            flex-col
-            relative
-          "
+          class="right_container w-3/5 flex justify-center items-center p-10 flex-col relative"
         >
           <div class="absolute right-10 top-5">
             <span

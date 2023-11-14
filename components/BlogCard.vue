@@ -1,21 +1,21 @@
 <template>
-  <div class="blog-card">
+  <NuxtLink class="blog-card" :to="'blogs/' + blog.slug">
     <div class="blog-card-banner">
-      <img :src="blog.icon" alt="" class="w-full h-full object-cover rounded-lg" />
+      <img
+        :src="blog.icon"
+        alt=""
+        class="w-full h-full object-cover rounded-lg"
+      />
     </div>
 
     <h1 class="font-medium mb-4 text-lg cursor-pointer hover:text-primary">
-      Revolutionizing the Workplace: How RadixHR's Automation is Changing the HR
-      Game
+      {{ blog.title }}
     </h1>
 
     <p class="text-gray-500 leading-7">
-      In today's rapidly evolving business landscape, where efficiency and
-      agility are more than just buzzwords, the transformation of Human
-      Resources through SaaS (Software as a Service) platforms is not just a
-      trend, it's a revolution. Enter RadixHR, a modern,
+      {{ blog.desc }}
     </p>
-  </div>
+  </NuxtLink>
 </template>
 
 <script>

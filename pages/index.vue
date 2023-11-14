@@ -1,7 +1,7 @@
 <template>
   <div class="home">
     <HomeBanner />
-    <ClientLogos />
+    <!-- <ClientLogos /> -->
     <ModulesList />
     <Features />
     <ProductDetaills />
