@@ -25,12 +25,11 @@
             </button>
           </NuxtLink>
         </div>
-        <div class="product-details-item-image relative">
-          <div class="product-details-item-image-wrapper py-10 px-4">
+        <div class="product-details-item-image relative w-full">
+          <div class="product-details-item-image-wrapper py-5 md:py-10 px-4">
             <img
               src="../../assets/images/payroll-screenshot.jpg"
               alt="payroll-management-system"
-              class="w-[400px] h-[400px] rounded-md object-cover"
             />
           </div>
 
@@ -69,12 +68,11 @@
             </button>
           </NuxtLink>
         </div>
-        <div class="product-details-item-image !justify-start relative">
-          <div class="product-details-item-image-wrapper py-10 px-4">
+        <div class="product-details-item-image !justify-start relative w-full">
+          <div class="product-details-item-image-wrapper py-5 md:py-10 px-4">
             <img
               src="../../assets/images/attendance-screenshot.jpg"
               alt="payroll-management-system"
-              class="w-[400px] h-[400px] rounded-md object-cover"
             />
           </div>
 
@@ -110,12 +108,11 @@
             </button>
           </NuxtLink>
         </div>
-        <div class="product-details-item-image relative">
-          <div class="product-details-item-image-wrapper py-10 px-4">
+        <div class="product-details-item-image relative w-full">
+          <div class="product-details-item-image-wrapper py-5 md:py-10 px-4">
             <img
               src="../../assets/images/workflow-screenshot.jpg"
               alt="payroll-management-system"
-              class="w-[400px] h-[400px] rounded-md object-cover"
             />
           </div>
 
@@ -166,7 +163,11 @@ export default Vue.extend({})
 }
 
 .product-details-item-image-wrapper {
-  @apply bg-gray-100 w-[380px] md:w-[400px] h-[450px] flex justify-center items-center rounded-md shadow-md;
+  @apply bg-gray-100 w-full md:w-[400px] h-[350px] md:h-[450px] flex justify-center items-center rounded-md shadow-md;
+}
+
+.product-details-item-image-wrapper img {
+  @apply h-full w-full md:w-[400px] md:h-[400px] rounded-md object-cover;
 }
 
 .product-details-item-image {
