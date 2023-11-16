@@ -10,7 +10,7 @@
         </div>
         <div class="blog-img h-[300px] md:h-[450px] my-10">
           <img
-            src="../../assets/images/revolutionizing-workplace-radixhr-hr-automation.png"
+            src="../../assets/images/revolutionizing-workplace-radixhr-hr-automation.jpg"
             alt="revolutionizing-workplace-radixhr-hr-automation"
             class="h-full w-full object-contain"
           />

@@ -25,7 +25,7 @@
 
 <script>
 import BlogCard from '~/components/BlogCard.vue'
-import BlogIcon from '~/assets/images/revolutionizing-workplace-radixhr-hr-automation.png'
+import BlogIcon from '~/assets/images/revolutionizing-workplace-radixhr-hr-automation.jpg'
 
 export default {
   components: {
