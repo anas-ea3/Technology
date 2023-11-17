@@ -26,7 +26,7 @@
             :alt="module.title"
             class="w-[45px] h-[45px]"
           />
-          <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+          <h1 class="text-center leading-5 text-xs md:text-sm mt-3 font-medium">
             {{ module.title }}
           </h1>
         </div>
@@ -114,7 +114,7 @@ export default Vue.extend({
 }
 
 .module-icons-item {
-  @apply border px-2 flex-col rounded-xl w-[110px] h-[110px] md:w-[130px] md:h-[130px] shadow-xl flex items-center justify-center;
+  @apply border px-2 py-3 flex-col rounded-xl w-[100px] h-[110px] md:w-[130px] md:h-[130px] shadow-xl flex items-center justify-center;
   transition: all 0.3s ease-in-out;
 }
 </style>

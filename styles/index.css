@@ -82,7 +82,7 @@ textarea {
 }
 
 .demo-container {
-  @apply bg-primary py-10 flex flex-col justify-center;
+  @apply bg-primary p-10 flex flex-col justify-center;
 }
 
 .demo-container h1 {

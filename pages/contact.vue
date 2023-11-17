@@ -99,7 +99,7 @@
         </div>
       </div>
 
-      <div class="product-container m-auto page-section">
+      <!-- <div class="product-container m-auto page-section">
         <div class="product-faq section-header text-center">
           <h1 class="!text-2xl font-semibold text-left">
             Frequently Asked <span class="text-primary">Questions</span>
@@ -125,7 +125,7 @@
             />
           </div>
         </div>
-      </div>
+      </div> -->
 
       <div class="contact-details">
         <div class="contact-details-items flex flex-wrap">

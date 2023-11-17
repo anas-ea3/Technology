@@ -1,10 +1,10 @@
 <template>
   <NuxtLink class="blog-card" :to="'blogs/' + blog.slug">
-    <div class="blog-card-banner">
+    <div class="blog-card-banner border rounded-md border-gray-50">
       <img
         :src="blog.icon"
         alt=""
-        class="w-full h-full object-cover rounded-lg"
+        class="w-full h-full object-contain rounded-lg"
       />
     </div>
 

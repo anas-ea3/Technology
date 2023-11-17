@@ -6,28 +6,32 @@
       >
         <div class="mr-3 md:mt-[40px]">
           <div
-            class="mb-3 module-icons-item border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
+            class="mb-3 module-icons-item border px-2 flex-col rounded-xl w-[100px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/calendar.png"
               alt="calendar"
               class="w-[45px] h-[45px]"
             />
-            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+            <h1
+              class="text-center leading-5 text-xs md:text-sm mt-3 font-medium"
+            >
               Leave <br />
               Management
             </h1>
           </div>
 
           <div
-            class="module-icons-item border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
+            class="module-icons-item border px-2 flex-col rounded-xl w-[100px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/team-management.png"
               alt="calendar"
               class="w-[45px] h-[45px]"
             />
-            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+            <h1
+              class="text-center leading-5 text-xs md:text-sm mt-3 font-medium"
+            >
               People <br />
               Management
             </h1>
@@ -36,28 +40,32 @@
 
         <div>
           <div
-            class="module-icons-item mb-3 border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
+            class="module-icons-item mb-3 border px-2 flex-col rounded-xl w-[100px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/schedule.webp"
               alt="calendar"
               class="w-[45px] h-[45px]"
             />
-            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+            <h1
+              class="text-center leading-5 text-xs md:text-sm mt-3 font-medium"
+            >
               Time & <br />
               Attendance
             </h1>
           </div>
 
           <div
-            class="module-icons-item border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
+            class="module-icons-item border px-2 flex-col rounded-xl w-[100px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/agile.png"
               alt="calendar"
               class="w-[45px] h-[45px]"
             />
-            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+            <h1
+              class="text-center leading-5 text-xs md:text-sm mt-3 font-medium"
+            >
               Workflow <br />
               Automation
             </h1>
@@ -66,28 +74,32 @@
 
         <div class="ml-3 md:mt-[-40px]">
           <div
-            class="module-icons-item mb-3 border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
+            class="module-icons-item mb-3 border px-2 flex-col rounded-xl w-[100px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/employee.png"
               alt="calendar"
               class="w-[45px] h-[45px]"
             />
-            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+            <h1
+              class="text-center leading-5 text-xs md:text-sm mt-3 font-medium"
+            >
               Employee Self <br />
               Service Portal
             </h1>
           </div>
 
           <div
-            class="module-icons-item border px-2 flex-col rounded-xl w-[120px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
+            class="module-icons-item border px-2 flex-col rounded-xl w-[100px] md:w-[130px] md:h-[130px] h-[120px] shadow-xl flex items-center justify-center"
           >
             <img
               src="~/assets/icons/salary.webp"
               alt="calendar"
               class="w-[45px] h-[45px]"
             />
-            <h1 class="text-center leading-5 text-sm mt-3 font-medium">
+            <h1
+              class="text-center leading-5 text-xs md:text-sm mt-3 font-medium"
+            >
               Payroll <br />
               Management
             </h1>
@@ -95,7 +107,7 @@
         </div>
       </div>
 
-      <div class="module-details md:w-1/2 w-full px-[20px] md:px-0">
+      <div class="module-details md:w-1/2 w-full">
         <h1 class="text-2xl font-semibold">
           All your organization needs
           <span class="text-primary">under one platform</span>
