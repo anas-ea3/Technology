@@ -71,7 +71,13 @@
                       >Payroll</NuxtLink
                     >
                   </li>
-
+                  <li>
+                    <NuxtLink
+                      class="text-sm text-gray-600 hover:text-primary"
+                      to="/product/document-management"
+                      >Document Management</NuxtLink
+                    >
+                  </li>
                   <li>
                     <NuxtLink
                       class="text-sm text-gray-600 hover:text-primary"
