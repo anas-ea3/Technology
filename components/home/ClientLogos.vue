@@ -12,21 +12,19 @@
 
 <script lang="ts">
 import Vue from 'vue'
-import UnitedISchool from '~/assets/clients/UIP-school.svg'
-import AlErshad from '~/assets/clients/Al-Ershad.svg'
-import Logo2 from '~/assets/clients/logos-02.svg'
+import JAM from '~/assets/clients/jumaalmajid.svg'
+import Barjeel from '~/assets/clients/barjeel.svg'
+import FalconPack from '~/assets/clients/falconpack.svg'
+import Ncs from '~/assets/clients/ncs.svg'
+import IvoryGrand from '~/assets/clients/ivorygrand.svg'
+import alWasl from '~/assets/clients/alwasl.svg'
+// import AlErshad from '~/assets/clients/Al-Ershad.svg'
+// import Logo2 from '~/assets/clients/logos-02.svg'
 
 export default Vue.extend({
   data() {
     return {
-      clients: [
-        UnitedISchool,
-        AlErshad,
-        Logo2,
-        'https://palmhr.net/static/Slider2-f84385dedd826cf5a7d4da35a099dd3f.svg',
-        'https://palmhr.net/static/Slider4-5a2f6065662b964d4822b437bbe666fb.svg',
-        'https://palmhr.net/static/Slider6-9c31ad247243f16fae84d75c8eb8f11e.svg',
-      ],
+      clients: [JAM, Barjeel, FalconPack, Ncs, IvoryGrand, alWasl],
     }
   },
 })
@@ -38,9 +36,9 @@ export default Vue.extend({
 }
 
 .home-clients-list-item {
-  min-width: 120px;
+  width: 120px;
   height: 120px;
-  @apply mr-20;
+  @apply mr-10;
   display: inline-block;
   opacity: 0.5;
 }
