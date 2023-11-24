@@ -3,7 +3,7 @@
     <div class="blog-card-banner border rounded-md border-gray-50">
       <img
         :src="blog.icon"
-        alt=""
+        :alt="blog.title"
         class="w-full h-full object-contain rounded-lg"
       />
     </div>

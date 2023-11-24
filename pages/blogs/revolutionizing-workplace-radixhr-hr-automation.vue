@@ -216,7 +216,8 @@ export default Vue.extend({
       },
       {
         name: 'og:image',
-        content: 'https://radixhr.com/_nuxt/img/attendance.ecd7b6f.png',
+        content:
+          'https://radixhr.com/_nuxt/img/revolutionizing-workplace-radixhr-hr-automation.8a3f468.jpg',
       },
       {
         name: 'twitter:title',
@@ -235,7 +236,8 @@ export default Vue.extend({
       },
       {
         name: 'twitter:image',
-        content: 'https://radixhr.com/_nuxt/img/attendance.ecd7b6f.png',
+        content:
+          'https://radixhr.com/_nuxt/img/revolutionizing-workplace-radixhr-hr-automation.8a3f468.jpg',
       },
       {
         name: 'twitter:card',
