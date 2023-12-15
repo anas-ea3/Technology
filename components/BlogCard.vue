@@ -1,6 +1,6 @@
 <template>
-  <NuxtLink class="blog-card" :to="'blogs/' + blog.slug">
-    <div class="blog-card-banner border rounded-md border-gray-50">
+  <NuxtLink class="blog-card" :to="'/blogs/' + blog.slug">
+    <div class="blog-card-banner border rounded-md border-gray-200">
       <img
         :src="blog.icon"
         :alt="blog.title"

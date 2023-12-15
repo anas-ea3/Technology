@@ -32,9 +32,9 @@
           <!-- <li @click="isOpen = false">
             <NuxtLink to="/pricing">Pricing</NuxtLink>
           </li> -->
-          <!-- <li @click="isOpen = false">
+          <li @click="isOpen = false">
             <NuxtLink to="/blogs">Blogs</NuxtLink>
-          </li> -->
+          </li>
           <li @click="isOpen = false">
             <NuxtLink to="/contact">Contact us</NuxtLink>
           </li>
@@ -239,6 +239,13 @@
                     >
                   </li>
                 </ul>
+              </li>
+              <li class="flex" @click="showMenu = false">
+                <NuxtLink
+                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
+                  to="/blogs"
+                  >Blogs</NuxtLink
+                >
               </li>
               <li class="flex" @click="showMenu = false">
                 <NuxtLink
