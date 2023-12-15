@@ -105,8 +105,7 @@ export default Vue.extend({
       },
       {
         name: 'og:image',
-        content:
-          'https://radixhr.com/_nuxt/img/modern-leave-management-radixhr-solutions.f5088db.png',
+        content: 'https://radixhr.com/_nuxt/img/blog-banner.d91898c.jpg',
       },
       {
         name: 'twitter:title',
@@ -124,8 +123,7 @@ export default Vue.extend({
       },
       {
         name: 'twitter:image',
-        content:
-          'https://radixhr.com/_nuxt/img/modern-leave-management-radixhr-solutions.f5088db.png',
+        content: 'https://radixhr.com/_nuxt/img/blog-banner.d91898c.jpg',
       },
       {
         name: 'twitter:card',
