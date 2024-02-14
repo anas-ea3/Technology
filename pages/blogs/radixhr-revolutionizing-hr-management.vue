@@ -106,7 +106,7 @@ export default Vue.extend({
   layout: 'IndexLayout',
   head: {
     title:
-      'Revolutionizing Business Efficiency: The RadixHR Approach to People Process Management',
+      'Revolutionizing business efficiency: The RadixHR approach to people process management',
     meta: [
       {
         hid: 'description',
@@ -127,7 +127,7 @@ export default Vue.extend({
       {
         name: 'og:title',
         content:
-          'Revolutionizing Business Efficiency: The RadixHR Approach to People Process Management',
+          'Revolutionizing business efficiency: The RadixHR approach to people process management',
       },
       {
         name: 'og:description',
@@ -147,7 +147,7 @@ export default Vue.extend({
       {
         name: 'twitter:title',
         content:
-          'Revolutionizing Business Efficiency: The RadixHR Approach to People Process Management',
+          'Revolutionizing business efficiency: The RadixHR approach to people process management',
       },
       {
         name: 'twitter:description',

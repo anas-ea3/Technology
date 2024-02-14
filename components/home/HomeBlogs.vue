@@ -41,7 +41,7 @@ export default {
           icon: LeaveBlog,
           slug: 'modern-leave-management-radixhr-solutions',
           title:
-            'Streamlining Leave Processes: A Deep Dive into Advanced Leave Management Solutions',
+            'Streamlining leave processes: A deep dive into advanced leave management solutions',
           desc: ' Your employees need to go on leave, what happens next? A leave management system is designed to make the answer to this question clear, easy and actionable. But, many organizations still struggle with a high volume of leave requests and complex approval processes. Here',
         },
         {
@@ -55,7 +55,7 @@ export default {
           icon: PayrollBlog,
           slug: 'radixhr-revolutionizing-hr-management',
           title:
-            'Revolutionizing Business Efficiency: The RadixHR Approach to People Process Management',
+            'Revolutionizing business efficiency: The RadixHR approach to people process management',
           desc: 'Revolutionizing the landscape of human resource management, RadixHR emerges as a beacon of innovation and efficiency, redefining the integration of technology and strategic HR practices for the modern business era.',
         },
       ],

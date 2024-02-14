@@ -4,8 +4,8 @@
       <div class="p-3 md:p-0 md:max-w-[900px] mx-auto !md:pr-10">
         <div class="blog-title">
           <h1 class="text-4xl font-bold">
-            Revolutionizing the Workplace: How RadixHR's Automation is Changing
-            the HR Game
+            Revolutionizing the workplace: How RadixHR's automation is changing
+            the HR game
           </h1>
         </div>
         <div class="blog-img h-[300px] md:h-[450px] my-10">
@@ -152,8 +152,8 @@
           >
             <span class="text-2xl font-semibold">{{ item }}</span>
             <h3 class="pl-5 text-base">
-              Revolutionizing the Workplace: How RadixHR's Automation is
-              Changing the HR Game
+              Revolutionizing the workplace: How radixHR's automation is
+              changing the HR game
             </h3>
           </div>
         </div>
@@ -181,7 +181,7 @@ export default Vue.extend({
   layout: 'IndexLayout',
   head: {
     title:
-      "Revolutionizing HR Management: RadixHR's Automation Reshaping Workplaces",
+      "Revolutionizing HR management: RadixHR's automation reshaping workplaces",
     meta: [
       {
         hid: 'description',
@@ -202,7 +202,7 @@ export default Vue.extend({
       {
         name: 'og:title',
         content:
-          "Revolutionizing HR Management: RadixHR's Automation Reshaping Workplaces",
+          "Revolutionizing HR management: RadixHR's automation reshaping workplaces",
       },
       {
         name: 'og:description',
@@ -222,7 +222,7 @@ export default Vue.extend({
       {
         name: 'twitter:title',
         content:
-          "Revolutionizing HR Management: RadixHR's Automation Reshaping Workplaces",
+          "Revolutionizing HR management: RadixHR's automation reshaping workplaces",
       },
       {
         name: 'twitter:description',

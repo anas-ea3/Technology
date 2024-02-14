@@ -7,7 +7,7 @@
         <div class="md:px-10">
           <h2 class="text-primary text-sm">Blogs</h2>
           <h1 class="text-2xl font-semibold">
-            Discover Expertise: RadixHR's Informative Blog Repository
+            Discover expertise: RadixHR's informative blog repository
           </h1>
           <p class="mt-2 text-gray-500 text-sm leading-6">
             RadixHR's blog repository is a treasure trove of information,
@@ -73,7 +73,7 @@ export default Vue.extend({
     BlogCard,
   },
   head: {
-    title: "Discover Expertise: RadixHR's Informative Blog Repository",
+    title: "Discover expertise: RadixHR's informative blog repository",
     meta: [
       {
         hid: 'description',
@@ -139,7 +139,7 @@ export default Vue.extend({
           icon: LeaveBlog,
           slug: 'modern-leave-management-radixhr-solutions',
           title:
-            'Streamlining Leave Processes: A Deep Dive into Advanced Leave Management Solutions',
+            'Streamlining leave processes: A deep dive into advanced leave management solutions',
           desc: ' Your employees need to go on leave, what happens next? A leave management system is designed to make the answer to this question clear, easy and actionable. But, many organizations still struggle with a high volume of leave requests and complex approval processes. Here',
         },
         {
@@ -153,14 +153,14 @@ export default Vue.extend({
           icon: PayrollBlog,
           slug: 'radixhr-revolutionizing-hr-management',
           title:
-            'Revolutionizing Business Efficiency: The RadixHR Approach to People Process Management',
+            'Revolutionizing business efficiency: The RadixHR approach to people process management',
           desc: 'Revolutionizing the landscape of human resource management, RadixHR emerges as a beacon of innovation and efficiency, redefining the integration of technology and strategic HR practices for the modern business era.',
         },
         {
           icon: HRBlog,
           slug: 'revolutionizing-workplace-radixhr-hr-automation',
           title:
-            "Revolutionizing HR Management: RadixHR's Automation Reshaping Workplaces",
+            "Revolutionizing HR management: RadixHR's automation reshaping workplaces",
           desc: "In today's rapidly evolving business landscape, where efficiency and agility are more than just buzzwords, the transformation of Human  Resources through SaaS (Software as a Service)",
         },
       ],

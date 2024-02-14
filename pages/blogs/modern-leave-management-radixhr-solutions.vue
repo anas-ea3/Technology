@@ -4,8 +4,8 @@
       <div class="p-3 md:p-0 md:max-w-[900px] mx-auto !md:pr-10">
         <div class="blog-title">
           <h1 class="text-4xl font-bold">
-            Streamlining Leave Processes: A Deep Dive into Advanced Leave
-            Management Solutions
+            Streamlining leave processes: A deep dive into advanced leave
+            management solutions
           </h1>
         </div>
         <div class="blog-img h-[300px] md:h-[450px] my-10">
@@ -120,7 +120,7 @@ export default Vue.extend({
   layout: 'IndexLayout',
   head: {
     title:
-      'Streamlining Leave Processes: A Deep Dive into Advanced Leave Management Solutions',
+      'Streamlining leave processes: A deep dive into advanced leave management solutions',
     meta: [
       {
         hid: 'description',
@@ -141,7 +141,7 @@ export default Vue.extend({
       {
         name: 'og:title',
         content:
-          'Streamlining Leave Processes: A Deep Dive into Advanced Leave Management Solutions',
+          'Streamlining leave Processes: A deep dive into advanced leave management solutions',
       },
       {
         name: 'og:description',
@@ -161,7 +161,7 @@ export default Vue.extend({
       {
         name: 'twitter:title',
         content:
-          'Streamlining Leave Processes: A Deep Dive into Advanced Leave Management Solutions',
+          'Streamlining leave processes: A deep dive into advanced leave management solutions',
       },
       {
         name: 'twitter:description',
