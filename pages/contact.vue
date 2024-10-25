@@ -150,8 +150,8 @@
               </li>
             </ul>
 
-            <a href="tel:+971 55 55 23570" class="mt-2 underline font-medium">
-              +971 55 55 23570
+            <a href="tel:+971 52 86 21714" class="mt-2 underline font-medium">
+              +971 52 86 21714
             </a>
 
             <div class="mt-4 border rounded-xl shadow-md h-[400px]">

@@ -374,7 +374,7 @@
       </p>
       <p style="text-align: left; padding-left: 30px">
         <span style="text-align: left">
-          Name: RADIX-HR<br />Ph: +971 55 55 23570<br />Email:
+          Name: RADIX-HR<br />Ph: +971 52 86 21714<br />Email:
           info@radixapps.com<br />Address: PO Box 91954, Dubai.United Arab
           Emirates.
         </span>

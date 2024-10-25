@@ -45,10 +45,10 @@
 
       <!-- Right side menu section -->
       <div class="lg:inline-flex hidden items-stretch shadow-md font-semibold">
-        <a href="tel:+971555523570">
+        <a href="tel:+971528621714">
           <button class="but1 flex items-center">
             <font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />
-            <span class="lg:flex font-normal"> +971 55 55 23 570 </span>
+            <span class="lg:flex font-normal"> +971 52 86 21714 </span>
           </button>
         </a>
         <button class="but2 flex items-center">
@@ -109,7 +109,7 @@
                   <a
                     class="but3 flex items-center ml-3"
                     style="width: 40px; height: 40px"
-                    href="tel:+971555523570"
+                    href="tel:+971528621714"
                   >
                     <font-awesome-icon class="mr-1" :icon="['fas', 'phone']" />
                   </a>

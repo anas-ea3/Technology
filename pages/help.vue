@@ -64,7 +64,7 @@
                   <a
                     href="tel:+1234567890"
                     class="text-primary hover:text-primary-dark"
-                    >+971 55 55 23570</a
+                    >+971 52 86 21714</a
                   >
                 </div>
                 <div class="flex items-center mt-2">
