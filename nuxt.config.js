@@ -53,12 +53,12 @@ export default {
         hid: 'og:image',
         property: 'og:image',
         content:
-          'https://radixhr.com/_nuxt/img/home-banner-screenshot1.178d1c4.png',
+          'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
       },
       {
         property: 'og:image:secure_url',
         content:
-          'https://radixhr.com/_nuxt/img/home-banner-screenshot1.178d1c4.png',
+          'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
       },
       {
         property: 'og:image:width',
@@ -88,12 +88,12 @@ export default {
         hid: 'twitter:image',
         name: 'twitter:image',
         content:
-          'https://radixhr.com/_nuxt/img/home-banner-screenshot1.178d1c4.png',
+          'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
       },
       {
         name: 'twitter:image:secure_url',
         content:
-          'https://radixhr.com/_nuxt/img/home-banner-screenshot1.178d1c4.png',
+          'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
       },
       {
         name: 'twitter:image:width',

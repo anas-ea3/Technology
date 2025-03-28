@@ -29,7 +29,7 @@
             </div>
             <ProductMenus v-if="isOpen" @onClick="toggleDropdown" />
           </li>
-          <!-- <li @click="isOpen = false">
+        <!-- <li @click="isOpen = false">
             <NuxtLink to="/pricing">Pricing</NuxtLink>
           </li> -->
           <li @click="isOpen = false">
@@ -240,6 +240,13 @@
                   </li>
                 </ul>
               </li>
+              <!-- <li class="flex" @click="showMenu = false">
+                <NuxtLink
+                  class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
+                  to="/pricing"
+                  >Pricing</NuxtLink
+                >
+              </li> -->
               <li class="flex" @click="showMenu = false">
                 <NuxtLink
                   class="flex flex-1 text-lg text-gray-700 hover:bg-gray-200 font-semibold px-8 py-4"
