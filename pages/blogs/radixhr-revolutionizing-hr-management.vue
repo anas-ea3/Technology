@@ -104,71 +104,83 @@ import Vue from 'vue'
 
 export default Vue.extend({
   layout: 'IndexLayout',
-  head: {
-    title:
-      'Revolutionizing business efficiency: The RadixHR approach to people process management',
-    meta: [
-      {
-        hid: 'description',
-        name: 'description',
-        content:
-          "Revolutionizing the landscape of human resource management, RadixHR emerges as a beacon of innovation and efficiency, redefining the integration of technology and strategic HR practices for the modern business era. Enhance business processes with RadixHR's cloud-based suite, addressing core HR functionalities for streamlined operations and enhanced decision-making capabilities.",
-      },
-      {
-        name: 'keywords',
-        content:
-          'UAE business management solutions, HR software UAE, People process management in UAE, UAE HR technology, Human resource management UAE, UAE workforce efficiency tools, Employee management software UAE, HR system UAE, HR trends in the UAE, Business process automation UAE, UAE HR software providers, Performance management tools UAE, Talent management solutions in UAE, UAE cloud-based HR systems, Payroll software UAE',
-      },
-      {
-        name: 'canonical',
-        content:
-          'https://radixhr.com/blogs/radixhr-revolutionizing-hr-management',
-      },
-      {
-        name: 'og:title',
-        content:
-          'Revolutionizing business efficiency: The RadixHR approach to people process management',
-      },
-      {
-        name: 'og:description',
-        content:
-          "Revolutionizing the landscape of human resource management, RadixHR emerges as a beacon of innovation and efficiency, redefining the integration of technology and strategic HR practices for the modern business era. Enhance business processes with RadixHR's cloud-based suite, addressing core HR functionalities for streamlined operations and enhanced decision-making capabilities",
-      },
-      {
-        name: 'og:url',
-        content:
-          'https://radixhr.com/blogs/radixhr-revolutionizing-hr-management',
-      },
-      {
-        name: 'og:image',
-        content:
-          'https://radixhr.com/_nuxt/img/revolutionizing-workplace-radixhr-hr-automation.8a3f468.jpg',
-      },
-      {
-        name: 'twitter:title',
-        content:
-          'Revolutionizing business efficiency: The RadixHR approach to people process management',
-      },
-      {
-        name: 'twitter:description',
-        content:
-          "Revolutionizing the landscape of human resource management, RadixHR emerges as a beacon of innovation and efficiency, redefining the integration of technology and strategic HR practices for the modern business era. Enhance business processes with RadixHR's cloud-based suite, addressing core HR functionalities for streamlined operations and enhanced decision-making capabilities.",
-      },
-      {
-        name: 'twitter:url',
-        content:
-          'https://radixhr.com/blogs/radixhr-revolutionizing-hr-management"',
-      },
-      {
-        name: 'twitter:image',
-        content:
-          'https://radixhr.com/_nuxt/img/revolutionizing-workplace-radixhr-hr-automation.8a3f468.jpg',
-      },
-      {
-        name: 'twitter:card',
-        content: 'summary_large_image',
-      },
-    ],
+  head() {
+    return {
+      title:
+        'Revolutionizing business efficiency: The RadixHR approach to people process management',
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content:
+            "Revolutionizing the landscape of human resource management, RadixHR emerges as a beacon of innovation and efficiency, redefining the integration of technology and strategic HR practices for the modern business era. Enhance business processes with RadixHR's cloud-based suite, addressing core HR functionalities for streamlined operations and enhanced decision-making capabilities.",
+        },
+        {
+          hid: 'keywords',
+          name: 'keywords',
+          content:
+            'UAE business management solutions, HR software UAE, People process management in UAE, UAE HR technology, Human resource management UAE, UAE workforce efficiency tools, Employee management software UAE, HR system UAE, HR trends in the UAE, Business process automation UAE, UAE HR software providers, Performance management tools UAE, Talent management solutions in UAE, UAE cloud-based HR systems, Payroll software UAE',
+        },
+        {
+          name: 'canonical',
+          content:
+            'https://radixhr.com/blogs/radixhr-revolutionizing-hr-management',
+        },
+        {
+          hid: 'og:title',
+          name: 'og:title',
+          content:
+            'Revolutionizing business efficiency: The RadixHR approach to people process management',
+        },
+        {
+          hid: 'og:description',
+          name: 'og:description',
+          content:
+            "Revolutionizing the landscape of human resource management, RadixHR emerges as a beacon of innovation and efficiency, redefining the integration of technology and strategic HR practices for the modern business era. Enhance business processes with RadixHR's cloud-based suite, addressing core HR functionalities for streamlined operations and enhanced decision-making capabilities",
+        },
+        {
+          hid: 'og:url',
+          name: 'og:url',
+          content:
+            'https://radixhr.com/blogs/radixhr-revolutionizing-hr-management',
+        },
+        {
+          hid: 'og:image',
+          name: 'og:image',
+          content:
+            'https://radixhr.com/_nuxt/img/revolutionizing-workplace-radixhr-hr-automation.8a3f468.jpg',
+        },
+        {
+          hid: 'twitter:title',
+          name: 'twitter:title',
+          content:
+            'Revolutionizing business efficiency: The RadixHR approach to people process management',
+        },
+        {
+          hid: 'twitter:description',
+          name: 'twitter:description',
+          content:
+            "Revolutionizing the landscape of human resource management, RadixHR emerges as a beacon of innovation and efficiency, redefining the integration of technology and strategic HR practices for the modern business era. Enhance business processes with RadixHR's cloud-based suite, addressing core HR functionalities for streamlined operations and enhanced decision-making capabilities.",
+        },
+        {
+          hid: 'twitter:url',
+          name: 'twitter:url',
+          content:
+            'https://radixhr.com/blogs/radixhr-revolutionizing-hr-management"',
+        },
+        {
+          hid: 'twitter:image',
+          name: 'twitter:image',
+          content:
+            'https://radixhr.com/_nuxt/img/revolutionizing-workplace-radixhr-hr-automation.8a3f468.jpg',
+        },
+        {
+          hid: 'twitter:card',
+          name: 'twitter:card',
+          content: 'summary_large_image',
+        },
+      ],
+    }
   },
 })
 </script>

@@ -142,64 +142,77 @@ import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
   components: { ProductBanner, Button },
-  head: {
-    title: 'Flows & Approval process | RadixHR',
-    meta: [
-      {
-        hid: 'description',
-        name: 'description',
-        content:
-          'Automate your business processes seamlessly with RadixHR Flows engine, equipped with over 100 external integrations in the UAE. Say goodbye to repetitive tasks as you effortlessly configure them within our flow system. Watch as your operations run smoothly, with tasks executed at specified intervals or events. Experience the power of streamlined efficiency and maximize productivity with RadixHR Flows in the UAE.',
-      },
-      {
-        hid: 'keywords',
-        name: 'keywords',
-        content:
-          'Business process automation UAE, Workflow automation UAE, External integrations UAE, Repetitive task automation UAE, Flow system UAE, Automated tasks UAE, Interval-based automation UAE, Event-based automation UAE, Streamlined efficiency UAE, Productivity optimization UAE, RadixHR Flows engine UAE, Business process optimization UAE, Task automation software UAE, Seamless workflow UAE,Integrated automation solutions UAE',
-      },
-      {
-        name: 'canonical',
-        content: 'https://radixhr.com/product/workflows',
-      },
-      {
-        name: 'og:title',
-        content: 'Flows & Approval process | RadixHR',
-      },
-      {
-        name: 'og:description',
-        content:
-          'Automate your business processes seamlessly with RadixHR Flows engine, equipped with over 100 external integrations in the UAE. Say goodbye to repetitive tasks as you effortlessly configure them within our flow system. Watch as your operations run smoothly, with tasks executed at specified intervals or events. Experience the power of streamlined efficiency and maximize productivity with RadixHR Flows in the UAE.',
-      },
-      {
-        name: 'og:url',
-        content: 'https://radixhr.com/product/workflows',
-      },
-      {
-        name: 'og:image',
-        content: 'https://radixhr.com/_nuxt/img/process.svg',
-      },
-      {
-        name: 'twitter:title',
-        content: 'Flows & Approval process | RadixHR',
-      },
-      {
-        name: 'twitter:description',
-        content:
-          'Automate your business processes seamlessly with RadixHR Flows engine, equipped with over 100 external integrations in the UAE. Say goodbye to repetitive tasks as you effortlessly configure them within our flow system. Watch as your operations run smoothly, with tasks executed at specified intervals or events. Experience the power of streamlined efficiency and maximize productivity with RadixHR Flows in the UAE.',
-      },
-      {
-        name: 'twitter:url',
-        content: 'https://radixhr.com/product/workflows',
-      },
-      {
-        name: 'twitter:image',
-        content: 'https://radixhr.com/_nuxt/img/process.svg',
-      },
-      {
-        name: 'twitter:card',
-        content: 'summary_large_image',
-      },
-    ],
+  head() {
+    return {
+      title: 'Flows & Approval process | RadixHR',
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content:
+            'Automate your business processes seamlessly with RadixHR Flows engine, equipped with over 100 external integrations in the UAE. Say goodbye to repetitive tasks as you effortlessly configure them within our flow system. Watch as your operations run smoothly, with tasks executed at specified intervals or events. Experience the power of streamlined efficiency and maximize productivity with RadixHR Flows in the UAE.',
+        },
+        {
+          hid: 'keywords',
+          name: 'keywords',
+          content:
+            'Business process automation UAE, Workflow automation UAE, External integrations UAE, Repetitive task automation UAE, Flow system UAE, Automated tasks UAE, Interval-based automation UAE, Event-based automation UAE, Streamlined efficiency UAE, Productivity optimization UAE, RadixHR Flows engine UAE, Business process optimization UAE, Task automation software UAE, Seamless workflow UAE,Integrated automation solutions UAE',
+        },
+        {
+          name: 'canonical',
+          content: 'https://radixhr.com/product/workflows',
+        },
+        {
+          hid: 'og:title',
+          name: 'og:title',
+          content: 'Flows & Approval process | RadixHR',
+        },
+        {
+          hid: 'og:description',
+          name: 'og:description',
+          content:
+            'Automate your business processes seamlessly with RadixHR Flows engine, equipped with over 100 external integrations in the UAE. Say goodbye to repetitive tasks as you effortlessly configure them within our flow system. Watch as your operations run smoothly, with tasks executed at specified intervals or events. Experience the power of streamlined efficiency and maximize productivity with RadixHR Flows in the UAE.',
+        },
+        {
+          hid: 'og:url',
+          name: 'og:url',
+          content: 'https://radixhr.com/product/workflows',
+        },
+        {
+          hid: 'og:image',
+          name: 'og:image',
+          content:
+            'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
+        },
+        {
+          hid: 'twitter:title',
+          name: 'twitter:title',
+          content: 'Flows & Approval process | RadixHR',
+        },
+        {
+          hid: 'twitter:description',
+          name: 'twitter:description',
+          content:
+            'Automate your business processes seamlessly with RadixHR Flows engine, equipped with over 100 external integrations in the UAE. Say goodbye to repetitive tasks as you effortlessly configure them within our flow system. Watch as your operations run smoothly, with tasks executed at specified intervals or events. Experience the power of streamlined efficiency and maximize productivity with RadixHR Flows in the UAE.',
+        },
+        {
+          hid: 'twitter:url',
+          name: 'twitter:url',
+          content: 'https://radixhr.com/product/workflows',
+        },
+        {
+          hid: 'twitter:image',
+          name: 'twitter:image',
+          content:
+            'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
+        },
+        {
+          hid: 'twitter:card',
+          name: 'twitter:card',
+          content: 'summary_large_image',
+        },
+      ],
+    }
   },
   props: {
     title: {

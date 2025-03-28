@@ -158,63 +158,77 @@ import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
   components: { ProductBanner, Button },
-  head: {
-    title: 'Leave management | RadixHR',
-    meta: [
-      {
-        hid: 'description',
-        name: 'description',
-        content:
-          "Streamline your leave management process with RadixHR's efficient and user-friendly leave management system. Simplify the submission of leave requests for both employees and management in the UAE. Enjoy complete transparency as management gains insight into their employees' leave and schedules. Experience the convenience and ease of RadixHR's leave management system, ensuring efficient tracking and seamless coordination of leave requests in your organization.",
-      },
-      {
-        name: 'keywords',
-        content:
-          'Leave management system UAE, Employee leave tracking UAE, Submit leave requests UAE, Transparent leave management UAE, Employee scheduling UAE, Efficient leave management UAE, User-friendly leave system UAE, Streamlined leave coordination UAE, Leave tracking software UAE, Centralized leave management UAE, Simplified leave request process UAE, Employee absence management UAE, Leave and schedule visibility UAE, Organizational leave coordination UAE, Automated leave management UAE',
-      },
-      {
-        name: 'canonical',
-        content: 'https://radixhr.com/product/leave-management',
-      },
-      {
-        name: 'og:title',
-        content: 'Leave management | RadixHR',
-      },
-      {
-        name: 'og:description',
-        content:
-          "Streamline your leave management process with RadixHR's efficient and user-friendly leave management system. Simplify the submission of leave requests for both employees and management in the UAE. Enjoy complete transparency as management gains insight into their employees' leave and schedules. Experience the convenience and ease of RadixHR's leave management system, ensuring efficient tracking and seamless coordination of leave requests in your organization.",
-      },
-      {
-        name: 'og:url',
-        content: 'https://radixhr.com/product/leave-management',
-      },
-      {
-        name: 'og:image',
-        content: 'https://radixhr.com/_nuxt/img/scheduler.svg',
-      },
-      {
-        name: 'twitter:title',
-        content: 'Leave management | RadixHR',
-      },
-      {
-        name: 'twitter:description',
-        content:
-          "Streamline your leave management process with RadixHR's efficient and user-friendly leave management system. Simplify the submission of leave requests for both employees and management in the UAE. Enjoy complete transparency as management gains insight into their employees' leave and schedules. Experience the convenience and ease of RadixHR's leave management system, ensuring efficient tracking and seamless coordination of leave requests in your organization.",
-      },
-      {
-        name: 'twitter:url',
-        content: 'https://radixhr.com/product/leave-management',
-      },
-      {
-        name: 'twitter:image',
-        content: 'https://radixhr.com/_nuxt/img/scheduler.svg',
-      },
-      {
-        name: 'twitter:card',
-        content: 'summary_large_image',
-      },
-    ],
+  head() {
+    return {
+      title: 'Leave management | RadixHR',
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content:
+            "Streamline your leave management process with RadixHR's efficient and user-friendly leave management system. Simplify the submission of leave requests for both employees and management in the UAE. Enjoy complete transparency as management gains insight into their employees' leave and schedules. Experience the convenience and ease of RadixHR's leave management system, ensuring efficient tracking and seamless coordination of leave requests in your organization.",
+        },
+        {
+          hid: 'keywords',
+          name: 'keywords',
+          content:
+            'Leave management system UAE, Employee leave tracking UAE, Submit leave requests UAE, Transparent leave management UAE, Employee scheduling UAE, Efficient leave management UAE, User-friendly leave system UAE, Streamlined leave coordination UAE, Leave tracking software UAE, Centralized leave management UAE, Simplified leave request process UAE, Employee absence management UAE, Leave and schedule visibility UAE, Organizational leave coordination UAE, Automated leave management UAE',
+        },
+        {
+          name: 'canonical',
+          content: 'https://radixhr.com/product/leave-management',
+        },
+        {
+          hid: 'og:title',
+          name: 'og:title',
+          content: 'Leave management | RadixHR',
+        },
+        {
+          hid: 'og:description',
+          name: 'og:description',
+          content:
+            "Streamline your leave management process with RadixHR's efficient and user-friendly leave management system. Simplify the submission of leave requests for both employees and management in the UAE. Enjoy complete transparency as management gains insight into their employees' leave and schedules. Experience the convenience and ease of RadixHR's leave management system, ensuring efficient tracking and seamless coordination of leave requests in your organization.",
+        },
+        {
+          hid: 'og:url',
+          name: 'og:url',
+          content: 'https://radixhr.com/product/leave-management',
+        },
+        {
+          hid: 'og:image',
+          name: 'og:image',
+          content:
+            'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
+        },
+        {
+          hid: 'twitter:title',
+          name: 'twitter:title',
+          content: 'Leave management | RadixHR',
+        },
+        {
+          hid: 'twitter:description',
+          name: 'twitter:description',
+          content:
+            "Streamline your leave management process with RadixHR's efficient and user-friendly leave management system. Simplify the submission of leave requests for both employees and management in the UAE. Enjoy complete transparency as management gains insight into their employees' leave and schedules. Experience the convenience and ease of RadixHR's leave management system, ensuring efficient tracking and seamless coordination of leave requests in your organization.",
+        },
+        {
+          hid: 'twitter:url',
+          name: 'twitter:url',
+          content: 'https://radixhr.com/product/leave-management',
+        },
+        {
+          hid: 'twitter:image',
+          name: 'twitter:image',
+          content:
+            'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
+        },
+        {
+          hid: 'twitter:card',
+          name: 'twitter:card',
+          content: 'summary_large_image',
+        },
+      ],
+    }
   },
   props: {
     title: {

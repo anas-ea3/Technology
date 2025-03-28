@@ -149,65 +149,80 @@ import FaqCard from '~/components/FaqCard.vue'
 import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
-  head: {
-    title:
-      'Efficient Payroll Software for Seamless Payroll Management | RadixHR',
-    meta: [
-      {
-        name: 'description',
-        content:
-          "Simplify payroll management in UAE with RadixHR's powerful payroll system software. Automate calculations, streamline processes, and ensure accurate and timely payroll processing. Experience seamless integration and compliance with RadixHR's tailored payroll software. Optimize your payroll operations with RadixHR, a trusted name in HR technology solutions in UAE",
-      },
-      {
-        name: 'keywords',
-        content:
-          'Payroll system UAE, Payroll software UAE, Payroll management UAE, Payroll processing UAE, UAE payroll solution, Payroll automation UAE, Employee payroll UAE, Payroll calculations UAE, Wage management software UAE, Tax compliance UAE',
-      },
-      {
-        name: 'canonical',
-        content: 'https://radixhr.com/product/payroll',
-      },
-      {
-        name: 'og:title',
-        content:
-          'Efficient Payroll Software for Seamless Payroll Management | RadixHR',
-      },
-      {
-        name: 'og:description',
-        content:
-          "Simplify payroll management in UAE with RadixHR's powerful payroll system software. Automate calculations, streamline processes, and ensure accurate and timely payroll processing. Experience seamless integration and compliance with RadixHR's tailored payroll software. Optimize your payroll operations with RadixHR, a trusted name in HR technology solutions in UAE",
-      },
-      {
-        name: 'og:url',
-        content: 'https://radixhr.com/product/payroll',
-      },
-      {
-        name: 'og:image',
-        content: 'https://radixhr.com/_nuxt/img/payroll.d892150.png',
-      },
-      {
-        name: 'twitter:title',
-        content:
-          'Efficient Payroll Software for Seamless Payroll Management | RadixHR',
-      },
-      {
-        name: 'twitter:description',
-        content:
-          "Simplify payroll management in UAE with RadixHR's powerful payroll system software. Automate calculations, streamline processes, and ensure accurate and timely payroll processing. Experience seamless integration and compliance with RadixHR's tailored payroll software. Optimize your payroll operations with RadixHR, a trusted name in HR technology solutions in UAE",
-      },
-      {
-        name: 'twitter:url',
-        content: 'https://radixhr.com/product/payroll',
-      },
-      {
-        name: 'twitter:image',
-        content: 'https://radixhr.com/_nuxt/img/payroll.d892150.png',
-      },
-      {
-        name: 'twitter:card',
-        content: 'summary_large_image',
-      },
-    ],
+  head() {
+    return {
+      title:
+        'Efficient Payroll Software for Seamless Payroll Management | RadixHR',
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content:
+            "Simplify payroll management in UAE with RadixHR's powerful payroll system software. Automate calculations, streamline processes, and ensure accurate and timely payroll processing. Experience seamless integration and compliance with RadixHR's tailored payroll software. Optimize your payroll operations with RadixHR, a trusted name in HR technology solutions in UAE",
+        },
+        {
+          hid: 'keywords',
+          name: 'keywords',
+          content:
+            'Payroll system UAE, Payroll software UAE, Payroll management UAE, Payroll processing UAE, UAE payroll solution, Payroll automation UAE, Employee payroll UAE, Payroll calculations UAE, Wage management software UAE, Tax compliance UAE',
+        },
+        {
+          name: 'canonical',
+          content: 'https://radixhr.com/product/payroll',
+        },
+        {
+          hid: 'og:title',
+          name: 'og:title',
+          content:
+            'Efficient Payroll Software for Seamless Payroll Management | RadixHR',
+        },
+        {
+          hid: 'og:description',
+          name: 'og:description',
+          content:
+            "Simplify payroll management in UAE with RadixHR's powerful payroll system software. Automate calculations, streamline processes, and ensure accurate and timely payroll processing. Experience seamless integration and compliance with RadixHR's tailored payroll software. Optimize your payroll operations with RadixHR, a trusted name in HR technology solutions in UAE",
+        },
+        {
+          hid: 'og:url',
+          name: 'og:url',
+          content: 'https://radixhr.com/product/payroll',
+        },
+        {
+          hid: 'og:image',
+          name: 'og:image',
+          content:
+            'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
+        },
+        {
+          hid: 'twitter:title',
+          name: 'twitter:title',
+          content:
+            'Efficient Payroll Software for Seamless Payroll Management | RadixHR',
+        },
+        {
+          hid: 'twitter:description',
+          name: 'twitter:description',
+          content:
+            "Simplify payroll management in UAE with RadixHR's powerful payroll system software. Automate calculations, streamline processes, and ensure accurate and timely payroll processing. Experience seamless integration and compliance with RadixHR's tailored payroll software. Optimize your payroll operations with RadixHR, a trusted name in HR technology solutions in UAE",
+        },
+        {
+          hid: 'twitter:url',
+          name: 'twitter:url',
+          content: 'https://radixhr.com/product/payroll',
+        },
+        {
+          hid: 'twitter:image',
+          name: 'twitter:image',
+          content:
+            'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
+        },
+        {
+          hid: 'twitter:card',
+          name: 'twitter:card',
+          content: 'summary_large_image',
+        },
+      ],
+    }
   },
   components: { ProductBanner, FaqCard, Button },
   props: {

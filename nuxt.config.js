@@ -13,36 +13,44 @@ export default {
       },
       { name: 'format-detection', content: 'telephone=no' },
       {
-        name: 'keyword',
+        hid: 'keywords',
+        name: 'keywords',
         content:
           'Best HR Software in Duabi, HR Payroll Software in Duabi,Free HR Software for Dubai, easy HR Software Dubai, HR Management Software Dubai, HR & Payroll software Dubai, HR Payroll Software Dubai, HR Software Solutions Dubai, Best HR Solution for Small Business,  Cloud Based HR & Payroll Solution, People Management Solution In Dubai',
       },
       {
+        hid: 'og:locale',
         property: 'og:locale',
         content: 'en_US',
       },
       {
+        hid: 'og:type',
         property: 'og:type',
         content: 'website',
       },
       {
+        hid: 'og:title',
         property: 'og:title',
         content: 'RadixHR - The All-in-One HR Solution for Your Business',
       },
       {
+        hid: 'og:description',
         property: 'og:description',
         content:
           'Discover RadixHR, the all-in-one HR solution designed to streamline and optimize your organization’s processes. With our comprehensive platform, you can automate and simplify your daily HR tasks, paving the way for hassle-free management. Say goodbye to time-consuming paperwork and welcome a new era of efficiency.Optimize your HR processes, save time, and boost productivity with RadixHR. Take the first step towards streamlined HR management—try RadixHR today and unlock a world of efficiency.',
       },
       {
+        hid: 'og:url',
         property: 'og:url',
         content: 'https://radixhr.com/',
       },
       {
+        hid: 'og:site_name',
         property: 'og:site_name',
         content: 'RadixHR',
       },
       {
+        hid: 'og:image',
         property: 'og:image',
         content:
           'https://radixhr.com/_nuxt/img/home-banner-screenshot1.178d1c4.png',
@@ -61,19 +69,23 @@ export default {
         content: '630',
       },
       {
+        hid: 'twitter:card',
         name: 'twitter:card',
         content: 'summary_large_image',
       },
       {
+        hid: 'twitter:description',
         name: 'twitter:description',
         content:
           'Discover RadixHR, the all-in-one HR solution designed to streamline and optimize your organization’s processes. With our comprehensive platform, you can automate and simplify your daily HR tasks, paving the way for hassle-free management. Say goodbye to time-consuming paperwork and welcome a new era of efficiency.Optimize your HR processes, save time, and boost productivity with RadixHR. Take the first step towards streamlined HR management—try RadixHR today and unlock a world of efficiency.',
       },
       {
+        hid: 'twitter:title',
         name: 'twitter:title',
         content: 'RadixHR - The All-in-One HR Solution for Your Business',
       },
       {
+        hid: 'twitter:image',
         name: 'twitter:image',
         content:
           'https://radixhr.com/_nuxt/img/home-banner-screenshot1.178d1c4.png',

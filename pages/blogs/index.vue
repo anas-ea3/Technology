@@ -72,64 +72,76 @@ export default Vue.extend({
   components: {
     BlogCard,
   },
-  head: {
-    title: "Discover expertise: RadixHR's informative blog repository",
-    meta: [
-      {
-        hid: 'description',
-        name: 'description',
-        content:
-          "Delve into a wealth of HR insights curated for UAE businesses in RadixHR's diverse blog collection. Explore topics tailored for the UAE workforce, from leave management to HR strategies, empowering your organization with valuable knowledge and industry expertise",
-      },
-      {
-        name: 'keywords',
-        content:
-          'HR insights UAE, UAE business blogs, HR strategies Dubai, Employee management Abu Dhabi, UAE workplace trends, HR articles UAE, Dubai HR resources, Human resources blogs UAE, Abu Dhabi workforce insights, UAE HR knowledge',
-      },
-      {
-        name: 'canonical',
-        content: 'https://radixhr.com/blogs',
-      },
-      {
-        name: 'og:title',
-        content: 'Discover Expertise: RadixHR’s Informative Blog Repository',
-      },
-      {
-        name: 'og:description',
-        content:
-          "Delve into a wealth of HR insights curated for UAE businesses in RadixHR's diverse blog collection. Explore topics tailored for the UAE workforce, from leave management to HR strategies, empowering your organization with valuable knowledge and industry expertise",
-      },
-      {
-        name: 'og:url',
-        content: 'https://radixhr.com/blogs',
-      },
-      {
-        name: 'og:image',
-        content: 'https://radixhr.com/_nuxt/img/blog-banner.d91898c.jpg',
-      },
-      {
-        name: 'twitter:title',
-        content: 'Discover Expertise: RadixHR’s Informative Blog Repository',
-      },
-      {
-        name: 'twitter:description',
-        content:
-          "Delve into a wealth of HR insights curated for UAE businesses in RadixHR's diverse blog collection. Explore topics tailored for the UAE workforce, from leave management to HR strategies, empowering your organization with valuable knowledge and industry expertise",
-      },
-      {
-        name: 'twitter:url',
-        content:
-          'https://radixhr.com/blogs/modern-leave-management-radixhr-solutions',
-      },
-      {
-        name: 'twitter:image',
-        content: 'https://radixhr.com/_nuxt/img/blog-banner.d91898c.jpg',
-      },
-      {
-        name: 'twitter:card',
-        content: 'summary_large_image',
-      },
-    ],
+  head() {
+    return {
+      title: "Discover expertise: RadixHR's informative blog repository",
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content:
+            "Delve into a wealth of HR insights curated for UAE businesses in RadixHR's diverse blog collection. Explore topics tailored for the UAE workforce, from leave management to HR strategies, empowering your organization with valuable knowledge and industry expertise",
+        },
+        {
+          hid: 'keywords',
+          name: 'keywords',
+          content:
+            'HR insights UAE, UAE business blogs, HR strategies Dubai, Employee management Abu Dhabi, UAE workplace trends, HR articles UAE, Dubai HR resources, Human resources blogs UAE, Abu Dhabi workforce insights, UAE HR knowledge',
+        },
+        {
+          rel: 'canonical',
+          href: 'https://radixhr.com/blogs',
+        },
+        {
+          hid: 'og:title',
+          property: 'og:title',
+          content: 'Discover Expertise: RadixHR’s Informative Blog Repository',
+        },
+        {
+          hid: 'og:description',
+          property: 'og:description',
+          content:
+            "Delve into a wealth of HR insights curated for UAE businesses in RadixHR's diverse blog collection. Explore topics tailored for the UAE workforce, from leave management to HR strategies, empowering your organization with valuable knowledge and industry expertise",
+        },
+        {
+          hid: 'og:url',
+          property: 'og:url',
+          content: 'https://radixhr.com/blogs',
+        },
+        {
+          hid: 'og:image',
+          property: 'og:image',
+          content: 'https://radixhr.com/_nuxt/img/blog-banner.d91898c.jpg',
+        },
+        {
+          hid: 'twitter:title',
+          name: 'twitter:title',
+          content: 'Discover Expertise: RadixHR’s Informative Blog Repository',
+        },
+        {
+          hid: 'twitter:description',
+          name: 'twitter:description',
+          content:
+            "Delve into a wealth of HR insights curated for UAE businesses in RadixHR's diverse blog collection. Explore topics tailored for the UAE workforce, from leave management to HR strategies, empowering your organization with valuable knowledge and industry expertise",
+        },
+        {
+          hid: 'twitter:url',
+          name: 'twitter:url',
+          content:
+            'https://radixhr.com/blogs/modern-leave-management-radixhr-solutions',
+        },
+        {
+          hid: 'twitter:image',
+          name: 'twitter:image',
+          content: 'https://radixhr.com/_nuxt/img/blog-banner.d91898c.jpg',
+        },
+        {
+          hid: 'twitter:card',
+          name: 'twitter:card',
+          content: 'summary_large_image',
+        },
+      ],
+    }
   },
 
   data() {

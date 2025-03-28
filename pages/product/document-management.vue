@@ -267,63 +267,77 @@ import ProductBanner from '~/components/product/ProductBanner.vue'
 import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
-  head: {
-    title: 'Document Management System | RadixHR',
-    meta: [
-      {
-        hid: 'description',
-        name: 'description',
-        content:
-          "Maximize productivity and streamline document management in UAE with RadixHR's advanced DMS software. Achieve seamless storage, access, and collaboration while ensuring compliance and data security. Discover the power of RadixHR's tailored document management system software for businesses in UAE. Revolutionize your workflow and boost efficiency with RadixHR.",
-      },
-      {
-        name: 'keywords',
-        content:
-          'Document Management System, Document Management System Software, Document Management System UAE, Document Management System Dubai, Document Management System Abu Dhabi, Document Management System Sharjah, Document Management System Ajman, Document Management System Fujairah, Document Management System Ras Al Khaimah, Document Management System Umm Al Quwain, Document Management System Al Ain',
-      },
-      {
-        name: 'canonical',
-        content: 'https://radixhr.com/product/document-management',
-      },
-      {
-        name: 'og:title',
-        content: 'Document Management System | RadixHR',
-      },
-      {
-        name: 'og:description',
-        content:
-          "Maximize productivity and streamline document management in UAE with RadixHR's advanced DMS software. Achieve seamless storage, access, and collaboration while ensuring compliance and data security. Discover the power of RadixHR's tailored document management system software for businesses in UAE. Revolutionize your workflow and boost efficiency with RadixHR.",
-      },
-      {
-        name: 'og:url',
-        content: 'https://radixhr.com/product/document-management',
-      },
-      {
-        name: 'og:image',
-        content: 'https://radixhr.com/_nuxt/img/document-banner.5a10b75.png',
-      },
-      {
-        name: 'twitter:title',
-        content: 'Document Management System | RadixHR',
-      },
-      {
-        name: 'twitter:description',
-        content:
-          "Maximize productivity and streamline document management in UAE with RadixHR's advanced DMS software. Achieve seamless storage, access, and collaboration while ensuring compliance and data security. Discover the power of RadixHR's tailored document management system software for businesses in UAE. Revolutionize your workflow and boost efficiency with RadixHR.",
-      },
-      {
-        name: 'twitter:url',
-        content: 'https://radixhr.com/product/document-management',
-      },
-      {
-        name: 'twitter:image',
-        content: 'https://radixhr.com/_nuxt/img/document-banner.5a10b75.png',
-      },
-      {
-        name: 'twitter:card',
-        content: 'summary_large_image',
-      },
-    ],
+  head() {
+    return {
+      title: 'Document Management System | RadixHR',
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content:
+            "Maximize productivity and streamline document management in UAE with RadixHR's advanced DMS software. Achieve seamless storage, access, and collaboration while ensuring compliance and data security. Discover the power of RadixHR's tailored document management system software for businesses in UAE. Revolutionize your workflow and boost efficiency with RadixHR.",
+        },
+        {
+          hid: 'keywords',
+          name: 'keywords',
+          content:
+            'Document Management System, Document Management System Software, Document Management System UAE, Document Management System Dubai, Document Management System Abu Dhabi, Document Management System Sharjah, Document Management System Ajman, Document Management System Fujairah, Document Management System Ras Al Khaimah, Document Management System Umm Al Quwain, Document Management System Al Ain',
+        },
+        {
+          name: 'canonical',
+          content: 'https://radixhr.com/product/document-management',
+        },
+        {
+          hid: 'og:title',
+          name: 'og:title',
+          content: 'Document Management System | RadixHR',
+        },
+        {
+          hid: 'og:description',
+          name: 'og:description',
+          content:
+            "Maximize productivity and streamline document management in UAE with RadixHR's advanced DMS software. Achieve seamless storage, access, and collaboration while ensuring compliance and data security. Discover the power of RadixHR's tailored document management system software for businesses in UAE. Revolutionize your workflow and boost efficiency with RadixHR.",
+        },
+        {
+          hid: 'og:url',
+          name: 'og:url',
+          content: 'https://radixhr.com/product/document-management',
+        },
+        {
+          hid: 'og:image',
+          name: 'og:image',
+          content:
+            'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
+        },
+        {
+          hid: 'twitter:title',
+          name: 'twitter:title',
+          content: 'Document Management System | RadixHR',
+        },
+        {
+          hid: 'twitter:description',
+          name: 'twitter:description',
+          content:
+            "Maximize productivity and streamline document management in UAE with RadixHR's advanced DMS software. Achieve seamless storage, access, and collaboration while ensuring compliance and data security. Discover the power of RadixHR's tailored document management system software for businesses in UAE. Revolutionize your workflow and boost efficiency with RadixHR.",
+        },
+        {
+          hid: 'twitter:url',
+          name: 'twitter:url',
+          content: 'https://radixhr.com/product/document-management',
+        },
+        {
+          hid: 'twitter:image',
+          name: 'twitter:image',
+          content:
+            'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
+        },
+        {
+          hid: 'twitter:card',
+          name: 'twitter:card',
+          content: 'summary_large_image',
+        },
+      ],
+    }
   },
   components: { ProductBanner, Button },
   props: {

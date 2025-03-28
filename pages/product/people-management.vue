@@ -167,64 +167,77 @@ import ProductBanner from '~/components/product/ProductBanner.vue'
 import Button from '~/components/ux/Button.vue'
 export default Vue.extend({
   layout: 'IndexLayout',
-  head: {
-    title: 'People Management | Radix HR',
-    meta: [
-      {
-        name: 'description',
-        content:
-          "Optimize people management in UAE with RadixHR's comprehensive software solution. Streamline HR processes, track employee data, and enhance productivity. Discover the power of RadixHR's tailored people management system software designed for businesses in UAE. Revolutionize your workforce management and drive success with RadixHR.",
-      },
-      {
-        name: 'keywords',
-        content:
-          'People management software UAE, HR management software UAE, Employee management software UAE, Human resources software UAE, HRMS UAE, HRIS UAE, Performance management software UAE, Time and attendance software UAE, Payroll software UAE, Talent management software UAE ',
-      },
-      {
-        name: 'canonical',
-        content: 'https://radixhr.com/product/people-management',
-      },
-      {
-        name: 'og:title',
-        content: 'People Management System | RadixHR',
-      },
-      {
-        name: 'og:description',
-        content:
-          "Optimize people management in UAE with RadixHR's comprehensive software solution. Streamline HR processes, track employee data, and enhance productivity. Discover the power of RadixHR's tailored people management system software designed for businesses in UAE. Revolutionize your workforce management and drive success with RadixHR.",
-      },
-      {
-        name: 'og:url',
-        content: 'https://radixhr.com/product/people-management',
-      },
-      {
-        name: 'og:image',
-        content:
-          'https://radixhr.com/_nuxt/img/Profile%20data-amico.60510f2.png',
-      },
-      {
-        name: 'twitter:title',
-        content: 'People Management System | RadixHR',
-      },
-      {
-        name: 'twitter:description',
-        content:
-          "Optimize people management in UAE with RadixHR's comprehensive software solution. Streamline HR processes, track employee data, and enhance productivity. Discover the power of RadixHR's tailored people management system software designed for businesses in UAE. Revolutionize your workforce management and drive success with RadixHR.",
-      },
-      {
-        name: 'twitter:url',
-        content: 'https://radixhr.com/product/people-management',
-      },
-      {
-        name: 'twitter:image',
-        content:
-          'https://radixhr.com/_nuxt/img/Profile%20data-amico.60510f2.png',
-      },
-      {
-        name: 'twitter:card',
-        content: 'summary_large_image',
-      },
-    ],
+  head() {
+    return {
+      title: 'People Management | Radix HR',
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content:
+            "Optimize people management in UAE with RadixHR's comprehensive software solution. Streamline HR processes, track employee data, and enhance productivity. Discover the power of RadixHR's tailored people management system software designed for businesses in UAE. Revolutionize your workforce management and drive success with RadixHR.",
+        },
+        {
+          hid: 'keywords',
+          name: 'keywords',
+          content:
+            'People management software UAE, HR management software UAE, Employee management software UAE, Human resources software UAE, HRMS UAE, HRIS UAE, Performance management software UAE, Time and attendance software UAE, Payroll software UAE, Talent management software UAE ',
+        },
+        {
+          name: 'canonical',
+          content: 'https://radixhr.com/product/people-management',
+        },
+        {
+          hid: 'og:title',
+          name: 'og:title',
+          content: 'People Management System | RadixHR',
+        },
+        {
+          hid: 'og:description',
+          name: 'og:description',
+          content:
+            "Optimize people management in UAE with RadixHR's comprehensive software solution. Streamline HR processes, track employee data, and enhance productivity. Discover the power of RadixHR's tailored people management system software designed for businesses in UAE. Revolutionize your workforce management and drive success with RadixHR.",
+        },
+        {
+          hid: 'og:url',
+          name: 'og:url',
+          content: 'https://radixhr.com/product/people-management',
+        },
+        {
+          hid: 'og:image',
+          name: 'og:image',
+          content:
+            'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
+        },
+        {
+          hid: 'twitter:title',
+          name: 'twitter:title',
+          content: 'People Management System | RadixHR',
+        },
+        {
+          hid: 'twitter:description',
+          name: 'twitter:description',
+          content:
+            "Optimize people management in UAE with RadixHR's comprehensive software solution. Streamline HR processes, track employee data, and enhance productivity. Discover the power of RadixHR's tailored people management system software designed for businesses in UAE. Revolutionize your workforce management and drive success with RadixHR.",
+        },
+        {
+          hid: 'twitter:url',
+          name: 'twitter:url',
+          content: 'https://radixhr.com/product/people-management',
+        },
+        {
+          hid: 'twitter:image',
+          name: 'twitter:image',
+          content:
+            'https://rxhr-dev-space.fra1.digitaloceanspaces.com/website-assets/radix-logo-icon.png',
+        },
+        {
+          hid: 'twitter:card',
+          name: 'twitter:card',
+          content: 'summary_large_image',
+        },
+      ],
+    }
   },
   components: { ProductBanner, Button },
   props: {

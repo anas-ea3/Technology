@@ -118,71 +118,83 @@ import Vue from 'vue'
 
 export default Vue.extend({
   layout: 'IndexLayout',
-  head: {
-    title:
-      'Streamlining leave processes: A deep dive into advanced leave management solutions',
-    meta: [
-      {
-        hid: 'description',
-        name: 'description',
-        content:
-          "Transform your organization's leave management with RadixHR's tailored solutions. Streamline leave requests, automate approvals, and gain real-time visibility into employee time off. Customize workflows, access insightful analytics, and optimize efficiency effortlessly. Explore how RadixHR revolutionizes leave management for UAE businesses.",
-      },
-      {
-        name: 'keywords',
-        content:
-          'Leave management UAE, HR software UAE, Employee leave tracking, UAE HR solutions, Automated leave approval, Time off management UAE, Customizable leave policies, Real-time leave visibility, UAE workforce management, Data-driven HR solutions',
-      },
-      {
-        name: 'canonical',
-        content:
-          'https://radixhr.com/blogs/modern-leave-management-radixhr-solutions',
-      },
-      {
-        name: 'og:title',
-        content:
-          'Streamlining leave Processes: A deep dive into advanced leave management solutions',
-      },
-      {
-        name: 'og:description',
-        content:
-          "Transform your organization's leave management with RadixHR's tailored solutions. Streamline leave requests, automate approvals, and gain real-time visibility into employee time off. Customize workflows, access insightful analytics, and optimize efficiency effortlessly. Explore how RadixHR revolutionizes leave management for UAE businesses.",
-      },
-      {
-        name: 'og:url',
-        content:
-          'https://radixhr.com/blogs/modern-leave-management-radixhr-solutions',
-      },
-      {
-        name: 'og:image',
-        content:
-          'https://radixhr.com/_nuxt/img/modern-leave-management-radixhr-solutions.f8562cb.png',
-      },
-      {
-        name: 'twitter:title',
-        content:
-          'Streamlining leave processes: A deep dive into advanced leave management solutions',
-      },
-      {
-        name: 'twitter:description',
-        content:
-          "Transform your organization's leave management with RadixHR's tailored solutions. Streamline leave requests, automate approvals, and gain real-time visibility into employee time off. Customize workflows, access insightful analytics, and optimize efficiency effortlessly. Explore how RadixHR revolutionizes leave management for UAE businesses.",
-      },
-      {
-        name: 'twitter:url',
-        content:
-          'https://radixhr.com/blogs/modern-leave-management-radixhr-solutions',
-      },
-      {
-        name: 'twitter:image',
-        content:
-          'https://radixhr.com/_nuxt/img/modern-leave-management-radixhr-solutions.f8562cb.png',
-      },
-      {
-        name: 'twitter:card',
-        content: 'summary_large_image',
-      },
-    ],
+  head() {
+    return {
+      title:
+        'Streamlining leave processes: A deep dive into advanced leave management solutions',
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content:
+            "Transform your organization's leave management with RadixHR's tailored solutions. Streamline leave requests, automate approvals, and gain real-time visibility into employee time off. Customize workflows, access insightful analytics, and optimize efficiency effortlessly. Explore how RadixHR revolutionizes leave management for UAE businesses.",
+        },
+        {
+          hid: 'keywords',
+          name: 'keywords',
+          content:
+            'Leave management UAE, HR software UAE, Employee leave tracking, UAE HR solutions, Automated leave approval, Time off management UAE, Customizable leave policies, Real-time leave visibility, UAE workforce management, Data-driven HR solutions',
+        },
+        {
+          name: 'canonical',
+          content:
+            'https://radixhr.com/blogs/modern-leave-management-radixhr-solutions',
+        },
+        {
+          hid: 'og:title',
+          name: 'og:title',
+          content:
+            'Streamlining leave Processes: A deep dive into advanced leave management solutions',
+        },
+        {
+          hid: 'og:description',
+          name: 'og:description',
+          content:
+            "Transform your organization's leave management with RadixHR's tailored solutions. Streamline leave requests, automate approvals, and gain real-time visibility into employee time off. Customize workflows, access insightful analytics, and optimize efficiency effortlessly. Explore how RadixHR revolutionizes leave management for UAE businesses.",
+        },
+        {
+          hid: 'og:url',
+          name: 'og:url',
+          content:
+            'https://radixhr.com/blogs/modern-leave-management-radixhr-solutions',
+        },
+        {
+          hid: 'og:image',
+          name: 'og:image',
+          content:
+            'https://radixhr.com/_nuxt/img/modern-leave-management-radixhr-solutions.f8562cb.png',
+        },
+        {
+          hid: 'twitter:title',
+          name: 'twitter:title',
+          content:
+            'Streamlining leave processes: A deep dive into advanced leave management solutions',
+        },
+        {
+          hid: 'twitter:description',
+          name: 'twitter:description',
+          content:
+            "Transform your organization's leave management with RadixHR's tailored solutions. Streamline leave requests, automate approvals, and gain real-time visibility into employee time off. Customize workflows, access insightful analytics, and optimize efficiency effortlessly. Explore how RadixHR revolutionizes leave management for UAE businesses.",
+        },
+        {
+          hid: 'twitter:url',
+          name: 'twitter:url',
+          content:
+            'https://radixhr.com/blogs/modern-leave-management-radixhr-solutions',
+        },
+        {
+          hid: 'twitter:image',
+          name: 'twitter:image',
+          content:
+            'https://radixhr.com/_nuxt/img/modern-leave-management-radixhr-solutions.f8562cb.png',
+        },
+        {
+          hid: 'twitter:card',
+          name: 'twitter:card',
+          content: 'summary_large_image',
+        },
+      ],
+    }
   },
 })
 </script>

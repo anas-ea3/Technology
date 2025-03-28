@@ -179,71 +179,83 @@ import Vue from 'vue'
 
 export default Vue.extend({
   layout: 'IndexLayout',
-  head: {
-    title:
-      "Revolutionizing HR management: RadixHR's automation reshaping workplaces",
-    meta: [
-      {
-        hid: 'description',
-        name: 'description',
-        content:
-          'Discover how RadixHR is revolutionizing HR management with its innovative automation features. Streamline processes, boost efficiency, and create an empowered workforce. Explore the game-changing solutions transforming workplaces today.',
-      },
-      {
-        name: 'keywords',
-        content:
-          'HR software UAE, Human Resources management UAE, Workplace automation UAE, HR solutions UAE, Employee management software UAE, HR technology UAE, UAE HR trends, HR system UAE, People management UAE, UAE workforce efficiency',
-      },
-      {
-        name: 'canonical',
-        content:
-          'https://radixhr.com/blogs/revolutionizing-workplace-radixhr-hr-automation',
-      },
-      {
-        name: 'og:title',
-        content:
-          "Revolutionizing HR management: RadixHR's automation reshaping workplaces",
-      },
-      {
-        name: 'og:description',
-        content:
-          'Discover how RadixHR is revolutionizing HR management with its innovative automation features. Streamline processes, boost efficiency, and create an empowered workforce. Explore the game-changing solutions transforming workplaces today.',
-      },
-      {
-        name: 'og:url',
-        content:
-          'https://radixhr.com/blogs/revolutionizing-workplace-radixhr-hr-automation',
-      },
-      {
-        name: 'og:image',
-        content:
-          'https://radixhr.com/_nuxt/img/radixhr-revolutionizing-hr-management.e7d73fd.jpg',
-      },
-      {
-        name: 'twitter:title',
-        content:
-          "Revolutionizing HR management: RadixHR's automation reshaping workplaces",
-      },
-      {
-        name: 'twitter:description',
-        content:
-          'Discover how RadixHR is revolutionizing HR management with its innovative automation features. Streamline processes, boost efficiency, and create an empowered workforce. Explore the game-changing solutions transforming workplaces today.',
-      },
-      {
-        name: 'twitter:url',
-        content:
-          'https://radixhr.com/blogs/revolutionizing-workplace-radixhr-hr-automation"',
-      },
-      {
-        name: 'twitter:image',
-        content:
-          'https://radixhr.com/_nuxt/img/radixhr-revolutionizing-hr-management.e7d73fd.jpg',
-      },
-      {
-        name: 'twitter:card',
-        content: 'summary',
-      },
-    ],
+  head() {
+    return {
+      title:
+        "Revolutionizing HR management: RadixHR's automation reshaping workplaces",
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content:
+            'Discover how RadixHR is revolutionizing HR management with its innovative automation features. Streamline processes, boost efficiency, and create an empowered workforce. Explore the game-changing solutions transforming workplaces today.',
+        },
+        {
+          hid: 'keywords',
+          name: 'keywords',
+          content:
+            'HR software UAE, Human Resources management UAE, Workplace automation UAE, HR solutions UAE, Employee management software UAE, HR technology UAE, UAE HR trends, HR system UAE, People management UAE, UAE workforce efficiency',
+        },
+        {
+          name: 'canonical',
+          content:
+            'https://radixhr.com/blogs/revolutionizing-workplace-radixhr-hr-automation',
+        },
+        {
+          hid: 'og:title',
+          name: 'og:title',
+          content:
+            "Revolutionizing HR management: RadixHR's automation reshaping workplaces",
+        },
+        {
+          hid: 'og:description',
+          name: 'og:description',
+          content:
+            'Discover how RadixHR is revolutionizing HR management with its innovative automation features. Streamline processes, boost efficiency, and create an empowered workforce. Explore the game-changing solutions transforming workplaces today.',
+        },
+        {
+          hid: 'og:url',
+          name: 'og:url',
+          content:
+            'https://radixhr.com/blogs/revolutionizing-workplace-radixhr-hr-automation',
+        },
+        {
+          hid: 'og:image',
+          name: 'og:image',
+          content:
+            'https://radixhr.com/_nuxt/img/radixhr-revolutionizing-hr-management.e7d73fd.jpg',
+        },
+        {
+          hid: 'twitter:title',
+          name: 'twitter:title',
+          content:
+            "Revolutionizing HR management: RadixHR's automation reshaping workplaces",
+        },
+        {
+          hid: 'twitter:description',
+          name: 'twitter:description',
+          content:
+            'Discover how RadixHR is revolutionizing HR management with its innovative automation features. Streamline processes, boost efficiency, and create an empowered workforce. Explore the game-changing solutions transforming workplaces today.',
+        },
+        {
+          hid: 'twitter:url',
+          name: 'twitter:url',
+          content:
+            'https://radixhr.com/blogs/revolutionizing-workplace-radixhr-hr-automation"',
+        },
+        {
+          hid: 'twitter:image',
+          name: 'twitter:image',
+          content:
+            'https://radixhr.com/_nuxt/img/radixhr-revolutionizing-hr-management.e7d73fd.jpg',
+        },
+        {
+          hid: 'twitter:card',
+          name: 'twitter:card',
+          content: 'summary',
+        },
+      ],
+    }
   },
 })
 </script>
