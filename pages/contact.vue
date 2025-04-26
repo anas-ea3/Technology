@@ -180,9 +180,9 @@
             <h3>Development Center</h3>
             <ul class="mb-2">
               <li>
-                Infopark TBC, JNI Stadium,
+                Thuthiyoor Road, CSEZ P.O,
                 <br />
-                Kaloor Kochi
+                Kakkanad, Ernakulam - 682037,
                 <br />
                 Kerala, India
               </li>
@@ -198,7 +198,7 @@
 
             <div class="mt-4 border rounded-xl shadow-md h-[400px]">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d125735.53384197998!2d76.21949019545583!3d9.997401469388194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x3b080d09f812a5cb%3A0x1bda5081812d4068!2sJawaharlal%20Nehru%20International%20Stadium%2C%20Kochi%2C%20Ernakulam%2C%20Kerala%20682017%2C%20India!3m2!1d9.9974116!2d76.3018921!5e0!3m2!1sen!2sae!4v1699707339511!5m2!1sen!2sae"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.5950169366215!2d76.3349669!3d10.0091915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080c92d22092fb%3A0x61a8c5ae366bc124!2sThuthiyoor%20Rd%2C%20Kochi%2C%20Kerala!5e0!3m2!1sen!2sin!4v1714145837912!5m2!1sen!2sin"
                 width="100%"
                 height="100%"
                 class="rounded-xl"
