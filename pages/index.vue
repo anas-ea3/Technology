@@ -2,9 +2,10 @@
   <div class="home">
     <HomeBanner />
     <ClientLogos />
-    <ModulesList />
-    <Features />
-    <ProductDetaills />
+    <AIEmployeeSection />
+    <HRPayrollSuite />
+    <SecurityPrivacySection />
+    <AIInsightsAnalytics />
     <IntegrationHome />
     <HomeBlogs />
   </div>
@@ -14,13 +15,10 @@
 import Vue from 'vue'
 import HomeBanner from '~/components/home/HomeBanner.vue'
 import ClientLogos from '~/components/home/ClientLogos.vue'
-import Features from '../components/home/Features.vue'
-import Product from '~/components/home/Product.vue'
-import Technology from '~/components/home/Technology.vue'
-import Testmonials from '../components/home/Testmonials.vue'
-import Button from '~/components/ux/Button.vue'
-import ProductDetaills from '~/components/home/ProductDetaills.vue'
-import ModulesList from '~/components/whyRadixHr/ModulesList.vue'
+import AIEmployeeSection from '~/components/home/AIEmployeeSection.vue'
+import HRPayrollSuite from '~/components/home/HRPayrollSuite.vue'
+import SecurityPrivacySection from '~/components/home/SecurityPrivacySection.vue'
+import AIInsightsAnalytics from '~/components/home/AIInsightsAnalytics.vue'
 import IntegrationHome from '~/components/home/IntegrationHome.vue'
 import HomeBlogs from '~/components/home/HomeBlogs.vue'
 
@@ -30,13 +28,10 @@ export default Vue.extend({
   components: {
     HomeBanner,
     ClientLogos,
-    Features,
-    Product,
-    Technology,
-    Testmonials,
-    Button,
-    ProductDetaills,
-    ModulesList,
+    AIEmployeeSection,
+    HRPayrollSuite,
+    SecurityPrivacySection,
+    AIInsightsAnalytics,
     IntegrationHome,
     HomeBlogs,
   },
