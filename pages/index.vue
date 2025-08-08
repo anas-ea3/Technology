@@ -7,27 +7,6 @@
     <ProductDetaills />
     <IntegrationHome />
     <HomeBlogs />
-
-    <div class="page-section bg-primary">
-      <div class="container mx-auto">
-        <div
-          class="max-w-[800px] m-auto justify-center flex flex-col items-center"
-        >
-          <h1
-            class="text-center text-white text-3xl font-semibold max-w-[500px] m-auto"
-          >
-            Ready to embark on the RadixHR journey for free? Initiate your
-            no-cost trial now
-          </h1>
-
-          <NuxtLink to="/contact">
-            <button class="btn bg-white text-primary mt-8">
-              Start Free Trial
-            </button>
-          </NuxtLink>
-        </div>
-      </div>
-    </div>
   </div>
 </template>
 
