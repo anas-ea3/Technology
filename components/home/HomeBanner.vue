@@ -384,39 +384,135 @@
               <!-- AI Floating Cards -->
               <div class="rotating-cards-container">
                 <div class="rotating-cards">
-                  <!-- AI Card 1: Smart Monitoring -->
-                  <div class="rotating-card ai-card-1 active">
-                    <div class="card-icon ai-monitoring-icon">
-                      <font-awesome-icon :icon="['fas', 'brain']" />
+                  <!-- AI Card 1: Multi-Platform Integration -->
+                  <div class="rotating-card ai-card-1" :class="{ active: activeCard === 0 }">
+                    <div class="card-icon ai-integration-icon">
+                      <font-awesome-icon :icon="['fas', 'plug']" />
                     </div>
-                    <div class="card-title">Smart Monitoring</div>
-                    <div class="card-metric">24/7 Active</div>
+                    <div class="card-title">Multi-Platform</div>
+                    <div class="card-metric">4 Platforms</div>
                     <div class="card-desc">
-                      AI continuously monitors all employee activities
+                      Available on Slack, Teams, WhatsApp & Email
+                    </div>
+                    <div class="platform-icons">
+                      <span class="platform-dot slack">S</span>
+                      <span class="platform-dot teams">T</span>
+                      <span class="platform-dot whatsapp">W</span>
+                      <span class="platform-dot email">@</span>
                     </div>
                   </div>
 
-                  <!-- AI Card 2: Auto Reports -->
-                  <div class="rotating-card ai-card-2">
-                    <div class="card-icon ai-report-icon">
-                      <font-awesome-icon :icon="['fas', 'chart-line']" />
+                  <!-- AI Card 2: Meeting Assistant -->
+                  <div class="rotating-card ai-card-2" :class="{ active: activeCard === 1 }">
+                    <div class="card-icon ai-meeting-icon">
+                      <font-awesome-icon :icon="['fas', 'video']" />
                     </div>
-                    <div class="card-title">Auto Reports</div>
-                    <div class="card-metric">15 Generated</div>
+                    <div class="card-title">Meeting Assistant</div>
+                    <div class="card-metric">Auto Join</div>
                     <div class="card-desc">
-                      Intelligent report generation and insights
+                      Joins meetings, takes notes, creates summaries
+                    </div>
+                    <div class="meeting-status">
+                      <span class="status-dot active-meeting"></span>
+                      <span class="meeting-text">In meeting</span>
                     </div>
                   </div>
 
-                  <!-- AI Card 3: Predictive Analytics -->
-                  <div class="rotating-card ai-card-3">
-                    <div class="card-icon ai-predict-icon">
-                      <font-awesome-icon :icon="['fas', 'magic-wand-sparkles']" />
+                  <!-- AI Card 3: Voice Commands -->
+                  <div class="rotating-card ai-card-3" :class="{ active: activeCard === 2 }">
+                    <div class="card-icon ai-voice-icon">
+                      <font-awesome-icon :icon="['fas', 'microphone']" />
                     </div>
-                    <div class="card-title">Predictive AI</div>
-                    <div class="card-metric">95% Accuracy</div>
+                    <div class="card-title">Voice Assistant</div>
+                    <div class="card-metric">Always Listening</div>
                     <div class="card-desc">
-                      Predicts trends and potential issues
+                      Voice-activated commands and responses
+                    </div>
+                    <div class="voice-indicator">
+                      <div class="voice-wave"></div>
+                      <div class="voice-wave"></div>
+                      <div class="voice-wave"></div>
+                    </div>
+                  </div>
+                  
+                  <!-- AI Card 4: Smart Notifications -->
+                  <div class="rotating-card ai-card-4" :class="{ active: activeCard === 3 }">
+                    <div class="card-icon ai-notification-icon">
+                      <font-awesome-icon :icon="['fas', 'bell']" />
+                    </div>
+                    <div class="card-title">Smart Alerts</div>
+                    <div class="card-metric">Real-time</div>
+                    <div class="card-desc">
+                      Intelligent notifications across all platforms
+                    </div>
+                    <div class="notification-badges">
+                      <span class="badge urgent">2 Urgent</span>
+                      <span class="badge normal">5 Normal</span>
+                    </div>
+                  </div>
+                  
+                  <!-- AI Card 5: Document Processing -->
+                  <div class="rotating-card ai-card-5" :class="{ active: activeCard === 4 }">
+                    <div class="card-icon ai-document-icon">
+                      <font-awesome-icon :icon="['fas', 'file-alt']" />
+                    </div>
+                    <div class="card-title">Document AI</div>
+                    <div class="card-metric">Auto Process</div>
+                    <div class="card-desc">
+                      Reads, understands, and processes documents
+                    </div>
+                    <div class="doc-counter">
+                      <span class="counter-number">47</span>
+                      <span class="counter-label">processed today</span>
+                    </div>
+                  </div>
+                  
+                  <!-- AI Card 6: Employee Onboarding -->
+                  <div class="rotating-card ai-card-6" :class="{ active: activeCard === 5 }">
+                    <div class="card-icon ai-onboarding-icon">
+                      <font-awesome-icon :icon="['fas', 'user-plus']" />
+                    </div>
+                    <div class="card-title">Smart Onboarding</div>
+                    <div class="card-metric">Automated</div>
+                    <div class="card-desc">
+                      Guides new employees through process
+                    </div>
+                    <div class="onboarding-progress">
+                      <div class="progress-ring">
+                        <span class="progress-text">73%</span>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <!-- AI Card 7: Policy Assistant -->
+                  <div class="rotating-card ai-card-7" :class="{ active: activeCard === 6 }">
+                    <div class="card-icon ai-policy-icon">
+                      <font-awesome-icon :icon="['fas', 'gavel']" />
+                    </div>
+                    <div class="card-title">Policy Expert</div>
+                    <div class="card-metric">Instant Answers</div>
+                    <div class="card-desc">
+                      Answers policy questions and compliance
+                    </div>
+                    <div class="policy-status">
+                      <span class="policy-badge uae">UAE Law</span>
+                      <span class="policy-badge company">Company</span>
+                    </div>
+                  </div>
+                  
+                  <!-- AI Card 8: Task Automation -->
+                  <div class="rotating-card ai-card-8" :class="{ active: activeCard === 7 }">
+                    <div class="card-icon ai-automation-full-icon">
+                      <font-awesome-icon :icon="['fas', 'cogs']" />
+                    </div>
+                    <div class="card-title">Task Automation</div>
+                    <div class="card-metric">247 Tasks</div>
+                    <div class="card-desc">
+                      Automated workflows and processes
+                    </div>
+                    <div class="automation-stats">
+                      <span class="auto-stat">+15 today</span>
+                      <span class="efficiency">95% efficient</span>
                     </div>
                   </div>
                 </div>
@@ -648,6 +744,9 @@ export default Vue.extend({
     window.addEventListener('scroll', this.handleScroll)
     this.startCardRotation()
     this.startViewSwitching()
+    setTimeout(() => {
+      this.startCounterAnimation()
+    }, 1000) // Start counters after initial animations
   },
   beforeDestroy() {
     window.removeEventListener('scroll', this.handleScroll)
@@ -662,8 +761,10 @@ export default Vue.extend({
       this.mobileMenuOpen = !this.mobileMenuOpen
     },
     startCardRotation() {
+      // Check current view and rotate cards accordingly
+      const maxCards = this.currentView === 0 ? 8 : 6 // 8 for AI, 6 for HR
       this.cardRotationInterval = setInterval(() => {
-        this.activeCard = (this.activeCard + 1) % 6
+        this.activeCard = (this.activeCard + 1) % maxCards
       }, 3000) // Rotate every 3 seconds
     },
     stopCardRotation() {
@@ -675,6 +776,23 @@ export default Vue.extend({
       this.viewSwitchInterval = setInterval(() => {
         this.currentView = (this.currentView + 1) % 2
       }, 8000) // Switch every 8 seconds
+    },
+    startCounterAnimation() {
+      const counters = document.querySelectorAll('.counter-animation')
+      counters.forEach(counter => {
+        const target = parseInt(counter.getAttribute('data-target'))
+        let current = 0
+        const increment = target / 60 // 60 frames for 1 second
+        const timer = setInterval(() => {
+          current += increment
+          if (current >= target) {
+            counter.textContent = target + (target === 500 ? '+' : '')
+            clearInterval(timer)
+          } else {
+            counter.textContent = Math.floor(current) + (target === 500 ? '+' : '')
+          }
+        }, 16) // 60fps
+      })
     },
     stopViewSwitching() {
       if (this.viewSwitchInterval) {
@@ -1153,6 +1271,540 @@ export default Vue.extend({
   @apply text-gray-300 text-xs leading-relaxed;
 }
 
+/* Enhanced Stats */
+.enhanced-stat {
+  @apply flex items-center space-x-3 p-3 rounded-lg transition-all duration-300;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.enhanced-stat:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.stat-icon-mini {
+  @apply w-10 h-10 rounded-full flex items-center justify-center;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.stat-content {
+  @apply flex flex-col;
+}
+
+/* AI Capabilities Grid */
+.ai-capabilities-grid {
+  @apply grid grid-cols-1 gap-4;
+}
+
+.capability-item {
+  @apply flex items-center space-x-4 p-4 rounded-xl transition-all duration-300;
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  backdrop-filter: blur(10px);
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: slideInFromLeft 0.6s ease-out forwards;
+}
+
+.capability-item:nth-child(1) { animation-delay: 0.2s; }
+.capability-item:nth-child(2) { animation-delay: 0.4s; }
+.capability-item:nth-child(3) { animation-delay: 0.6s; }
+
+.capability-item:hover {
+  background: rgba(59, 130, 246, 0.15);
+  transform: translateX(5px);
+}
+
+@keyframes slideInFromLeft {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.capability-icon {
+  @apply w-12 h-12 rounded-full flex items-center justify-center text-white;
+  min-width: 48px;
+}
+
+.ai-brain-icon {
+  background: linear-gradient(135deg, #06b6d4, #0891b2);
+}
+
+.ai-automation-icon {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+
+.ai-insights-icon {
+  background: linear-gradient(135deg, #ec4899, #be185d);
+}
+
+.capability-content {
+  @apply flex flex-col;
+}
+
+.capability-title {
+  @apply text-white font-semibold text-sm mb-1;
+}
+
+.capability-desc {
+  @apply text-gray-300 text-xs;
+}
+
+/* Key Features List */
+.key-features-list {
+  @apply space-y-3;
+}
+
+.feature-point {
+  @apply flex items-center space-x-3 text-gray-200 text-sm;
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: slideInFromLeft 0.6s ease-out forwards;
+}
+
+.feature-point:nth-child(1) { animation-delay: 0.2s; }
+.feature-point:nth-child(2) { animation-delay: 0.4s; }
+.feature-point:nth-child(3) { animation-delay: 0.6s; }
+
+.feature-check {
+  @apply w-6 h-6 rounded-full flex items-center justify-center text-green-400;
+  background: rgba(34, 197, 94, 0.2);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  min-width: 24px;
+}
+
+/* Enhanced AI Actions */
+.status-dot {
+  @apply w-2 h-2 rounded-full mr-2;
+  background: #22c55e;
+  animation: pulse 2s infinite;
+}
+
+.ai-action-item {
+  @apply flex items-center justify-between p-3 rounded-lg transition-all duration-300;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid transparent;
+  opacity: 0;
+  transform: translateX(-20px);
+}
+
+.ai-action-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateX(5px);
+}
+
+.animated-item {
+  animation: slideInFromLeft 0.5s ease-out forwards;
+}
+
+.action-content {
+  @apply flex flex-col flex-1 ml-3;
+}
+
+.action-time {
+  @apply text-xs text-gray-400 mt-1;
+}
+
+.action-indicator {
+  @apply w-2 h-2 rounded-full;
+  background: rgba(156, 163, 175, 0.5);
+}
+
+.action-indicator.active {
+  background: #ef4444;
+  animation: pulse 1s infinite;
+}
+
+.success-icon { border-left-color: #22c55e; }
+.warning-icon { border-left-color: #eab308; }
+.alert-icon { border-left-color: #ef4444; }
+.info-icon { border-left-color: #3b82f6; }
+
+/* Enhanced AI Cards */
+.enhanced-ai-card {
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.card-header-mini {
+  @apply flex items-center justify-between mb-3;
+}
+
+.card-status {
+  @apply text-xs font-medium;
+}
+
+.card-status.online { color: #22c55e; }
+.card-status.processing { color: #eab308; }
+.card-status.success { color: #06b6d4; }
+
+.card-progress {
+  @apply mt-3;
+}
+
+.progress-bar-mini {
+  @apply w-full h-1 rounded-full;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.progress-fill {
+  @apply h-full rounded-full bg-gradient-to-r from-blue-400 to-cyan-400;
+  animation: progressFill 2s ease-out;
+}
+
+@keyframes progressFill {
+  from { width: 0; }
+}
+
+.progress-text {
+  @apply text-xs text-gray-300 mt-1 block;
+}
+
+.card-mini-stats {
+  @apply mt-3;
+}
+
+.mini-stat {
+  @apply text-xs text-green-400 font-medium;
+}
+
+.card-mini-chart {
+  @apply mt-3;
+}
+
+.mini-bars {
+  @apply flex items-end space-x-1 h-8;
+}
+
+.bar {
+  @apply w-2 bg-gradient-to-t from-blue-400 to-cyan-400 rounded-sm;
+  animation: barGrow 1.5s ease-out;
+}
+
+@keyframes barGrow {
+  from { height: 0; }
+}
+
+.card-counter {
+  @apply mt-3 flex items-center justify-between;
+}
+
+.counter-label {
+  @apply text-xs text-gray-400;
+}
+
+.counter-value {
+  @apply text-xs text-green-400 font-medium;
+}
+
+.sentiment-indicator {
+  @apply mt-3;
+}
+
+.sentiment-bar {
+  @apply h-1 rounded-full;
+}
+
+.sentiment-bar.positive {
+  @apply bg-gradient-to-r from-green-400 to-emerald-400;
+  width: 78%;
+  animation: sentimentGrow 2s ease-out;
+}
+
+@keyframes sentimentGrow {
+  from { width: 0; }
+}
+
+/* Additional AI Card Icons */
+.ai-automation-card-icon {
+  @apply text-white;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.ai-sentiment-icon {
+  @apply text-white;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.ai-integration-icon {
+  @apply text-white;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+}
+
+.ai-meeting-icon {
+  @apply text-white;
+  background: linear-gradient(135deg, #059669, #047857);
+}
+
+.ai-voice-icon {
+  @apply text-white;
+  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+}
+
+.ai-notification-icon {
+  @apply text-white;
+  background: linear-gradient(135deg, #ea580c, #dc2626);
+}
+
+.ai-document-icon {
+  @apply text-white;
+  background: linear-gradient(135deg, #0891b2, #0e7490);
+}
+
+.ai-onboarding-icon {
+  @apply text-white;
+  background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+.ai-policy-icon {
+  @apply text-white;
+  background: linear-gradient(135deg, #9333ea, #7c3aed);
+}
+
+.ai-automation-full-icon {
+  @apply text-white;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+/* Platform Icons */
+.platform-icons {
+  @apply flex items-center justify-between mt-3;
+}
+
+.platform-dot {
+  @apply w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold text-white;
+}
+
+.platform-dot.slack {
+  background: #4a154b;
+}
+
+.platform-dot.teams {
+  background: #6264a7;
+}
+
+.platform-dot.whatsapp {
+  background: #25d366;
+}
+
+.platform-dot.email {
+  background: #ea4335;
+}
+
+/* Meeting Status */
+.meeting-status {
+  @apply flex items-center mt-3;
+}
+
+.active-meeting {
+  @apply w-2 h-2 rounded-full mr-2;
+  background: #22c55e;
+  animation: pulse 1.5s infinite;
+}
+
+.meeting-text {
+  @apply text-xs text-green-300;
+}
+
+/* Voice Indicator */
+.voice-indicator {
+  @apply flex items-center justify-center space-x-1 mt-3 h-6;
+}
+
+.voice-wave {
+  @apply w-1 bg-purple-400 rounded-full;
+  animation: voiceWave 1.5s ease-in-out infinite;
+}
+
+.voice-wave:nth-child(1) {
+  height: 12px;
+  animation-delay: 0s;
+}
+
+.voice-wave:nth-child(2) {
+  height: 20px;
+  animation-delay: 0.3s;
+}
+
+.voice-wave:nth-child(3) {
+  height: 16px;
+  animation-delay: 0.6s;
+}
+
+@keyframes voiceWave {
+  0%, 100% {
+    transform: scaleY(0.5);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+/* Notification Badges */
+.notification-badges {
+  @apply flex items-center space-x-2 mt-3;
+}
+
+.badge {
+  @apply px-2 py-1 rounded-full text-xs font-medium;
+}
+
+.badge.urgent {
+  @apply bg-red-500/20 text-red-300 border border-red-400/30;
+}
+
+.badge.normal {
+  @apply bg-blue-500/20 text-blue-300 border border-blue-400/30;
+}
+
+/* Document Counter */
+.doc-counter {
+  @apply flex items-baseline mt-3;
+}
+
+.counter-number {
+  @apply text-lg font-bold text-cyan-400 mr-1;
+}
+
+.counter-label {
+  @apply text-xs text-gray-300;
+}
+
+/* Onboarding Progress */
+.onboarding-progress {
+  @apply flex justify-center mt-3;
+}
+
+.progress-ring {
+  @apply w-10 h-10 rounded-full flex items-center justify-center relative;
+  background: conic-gradient(from 0deg, #22c55e 0deg 262.8deg, rgba(255,255,255,0.1) 262.8deg 360deg);
+}
+
+.progress-ring::before {
+  content: '';
+  @apply absolute inset-1 rounded-full;
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.progress-text {
+  @apply text-xs font-bold text-green-400 relative z-10;
+}
+
+/* Policy Status */
+.policy-status {
+  @apply flex items-center space-x-2 mt-3;
+}
+
+.policy-badge {
+  @apply px-2 py-1 rounded text-xs font-medium;
+}
+
+.policy-badge.uae {
+  @apply bg-green-500/20 text-green-300;
+}
+
+.policy-badge.company {
+  @apply bg-purple-500/20 text-purple-300;
+}
+
+/* Automation Stats */
+.automation-stats {
+  @apply flex flex-col mt-3;
+}
+
+.auto-stat {
+  @apply text-xs text-green-400 font-medium;
+}
+
+.efficiency {
+  @apply text-xs text-blue-300;
+}
+
+/* AI Card Positioning Updates for 8 cards */
+.ai-card-4 {
+  bottom: 60px;
+  right: -90px;
+  transform-origin: center;
+}
+
+.ai-card-5 {
+  top: 100px;
+  left: -90px;
+  transform-origin: center;
+}
+
+.ai-card-6 {
+  bottom: 120px;
+  left: -70px;
+  transform-origin: center;
+}
+
+.ai-card-7 {
+  top: 250px;
+  right: -100px;
+  transform-origin: center;
+}
+
+.ai-card-8 {
+  top: 50px;
+  left: -120px;
+  transform-origin: center;
+}
+
+/* View Indicators */
+.view-indicators {
+  @apply flex flex-col items-center space-y-4 py-4;
+}
+
+.indicator {
+  @apply w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 cursor-pointer;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.indicator:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.indicator.active {
+  background: rgba(139, 92, 246, 0.3);
+  border-color: rgba(139, 92, 246, 0.5);
+  color: #a855f7;
+}
+
+.indicator-line {
+  @apply w-0.5 h-16 bg-gradient-to-b from-transparent via-white/30 to-transparent;
+}
+
+/* Enhanced Scroll Indicator */
+.enhanced-scroll {
+  @apply p-4 rounded-full;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.bounce-arrow {
+  animation: bounceArrow 2s infinite;
+}
+
+@keyframes bounceArrow {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-4px);
+  }
+  60% {
+    transform: translateY(-2px);
+  }
+}
+
 /* Floating Shapes */
 .floating-shapes {
   position: absolute;
@@ -1218,6 +1870,85 @@ export default Vue.extend({
   66% {
     transform: translateY(10px) rotate(-10deg);
   }
+}
+
+/* Particles Animation */
+.particles-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(139, 92, 246, 0.6);
+  border-radius: 50%;
+  animation: particleFloat 8s linear infinite;
+}
+
+.particle-1 { left: 10%; animation-delay: 0s; }
+.particle-2 { left: 25%; animation-delay: 2s; }
+.particle-3 { left: 50%; animation-delay: 4s; }
+.particle-4 { left: 75%; animation-delay: 1s; }
+.particle-5 { left: 85%; animation-delay: 3s; }
+.particle-6 { left: 40%; animation-delay: 5s; }
+
+@keyframes particleFloat {
+  0% {
+    transform: translateY(100vh) scale(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh) scale(1);
+    opacity: 0;
+  }
+}
+
+/* Grid Lines */
+.grid-lines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.1;
+}
+
+.grid-line {
+  position: absolute;
+  background: linear-gradient(90deg, transparent, rgba(139, 92, 246, 0.3), transparent);
+}
+
+.grid-line.horizontal {
+  width: 100%;
+  height: 1px;
+}
+
+.grid-line.vertical {
+  width: 1px;
+  height: 100%;
+}
+
+.line-1 { top: 25%; animation: gridPulse 4s ease-in-out infinite; }
+.line-2 { top: 75%; animation: gridPulse 4s ease-in-out infinite; animation-delay: 2s; }
+.line-3 { left: 25%; animation: gridPulse 4s ease-in-out infinite; animation-delay: 1s; }
+.line-4 { right: 25%; animation: gridPulse 4s ease-in-out infinite; animation-delay: 3s; }
+
+@keyframes gridPulse {
+  0%, 100% { opacity: 0.1; }
+  50% { opacity: 0.3; }
 }
 
 /* Dashboard Glows */
@@ -1416,6 +2147,18 @@ export default Vue.extend({
     position: relative;
     top: 0;
   }
+  
+  .ai-capabilities-grid {
+    @apply grid-cols-1 gap-3;
+  }
+  
+  .capability-item {
+    @apply p-3;
+  }
+  
+  .particles-container {
+    display: none;
+  }
 }
 
 @media screen and (max-width: 768px) {
@@ -1438,5 +2181,41 @@ export default Vue.extend({
     gap: 1rem;
     margin-bottom: 2rem;
   }
+  
+  .enhanced-stat {
+    @apply flex-col items-start space-x-0 space-y-2 p-2;
+  }
+  
+  .capability-item {
+    @apply flex-col items-start space-x-0 space-y-3 p-3;
+  }
+  
+  .grid-lines {
+    display: none;
+  }
+  
+  .view-indicators {
+    display: none;
+  }
+  
+  .platform-icons {
+    @apply flex-wrap gap-1;
+  }
+  
+  .platform-dot {
+    @apply w-5 h-5 text-xs;
+  }
+  
+  .voice-indicator {
+    @apply h-4;
+  }
+  
+  .voice-wave {
+    @apply w-0.5;
+  }
+  
+  .voice-wave:nth-child(1) { height: 8px; }
+  .voice-wave:nth-child(2) { height: 12px; }
+  .voice-wave:nth-child(3) { height: 10px; }
 }
 </style>
