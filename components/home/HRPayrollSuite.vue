@@ -5,8 +5,18 @@
       <div class="absolute top-0 left-0 w-full h-full opacity-5">
         <svg class="w-full h-full" viewBox="0 0 100 100">
           <defs>
-            <pattern id="hr-grid" width="10" height="10" patternUnits="userSpaceOnUse">
-              <path d="M 10,0 L 0,0 0,10" fill="none" stroke="#8B5CF6" stroke-width="0.5"/>
+            <pattern
+              id="hr-grid"
+              width="10"
+              height="10"
+              patternUnits="userSpaceOnUse"
+            >
+              <path
+                d="M 10,0 L 0,0 0,10"
+                fill="none"
+                stroke="#8B5CF6"
+                stroke-width="0.5"
+              />
             </pattern>
           </defs>
           <rect width="100%" height="100%" fill="url(#hr-grid)" />
@@ -17,32 +27,43 @@
     <div class="container mx-auto px-4 xl:px-6 relative z-10">
       <!-- Section Header -->
       <div class="text-center mb-16">
-        <div class="badge bg-gradient-to-r from-purple-100 to-blue-100 text-purple-600 px-6 py-3 rounded-full inline-block mb-6 border border-purple-200">
+        <div
+          class="badge bg-gradient-to-r from-purple-100 to-blue-100 text-purple-600 px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
+        >
           <div class="flex items-center justify-center">
-            <font-awesome-icon :icon="['fas', 'building']" class="mr-2 text-purple-600" />
+            <font-awesome-icon
+              :icon="['fas', 'building']"
+              class="mr-2 text-purple-600"
+            />
             <span class="font-semibold">Complete HR Suite</span>
           </div>
         </div>
-        
+
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           All-in-One
-          <span class="text-gradient bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
+          <span
+            class="text-gradient bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
+          >
             HR & Payroll
           </span>
           Platform
         </h2>
-        
+
         <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-          Every HR function you need, enhanced with AI intelligence. From employee onboarding to payroll processing, 
-          manage your entire workforce with unprecedented efficiency and accuracy.
+          Every HR function you need, enhanced with AI intelligence. From
+          employee onboarding to payroll processing, manage your entire
+          workforce with unprecedented efficiency and accuracy.
         </p>
       </div>
 
       <!-- Main Features Grid -->
       <div class="features-grid mb-20">
-        
         <!-- Payroll Management -->
-        <div class="feature-card payroll-card" @mouseenter="setActiveFeature('payroll')" :class="{ active: activeFeature === 'payroll' }">
+        <div
+          class="feature-card payroll-card"
+          @mouseenter="setActiveFeature('payroll')"
+          :class="{ active: activeFeature === 'payroll' }"
+        >
           <div class="feature-header">
             <div class="feature-icon payroll-icon">
               <font-awesome-icon :icon="['fas', 'money-check-dollar']" />
@@ -52,12 +73,13 @@
               <span>AI Enhanced</span>
             </div>
           </div>
-          
+
           <h3 class="feature-title">Smart Payroll</h3>
           <p class="feature-description">
-            AI-powered payroll processing with automatic tax calculations, compliance checks, and UAE labor law adherence.
+            AI-powered payroll processing with automatic tax calculations,
+            compliance checks, and UAE labor law adherence.
           </p>
-          
+
           <div class="feature-stats">
             <div class="stat-item">
               <span class="stat-number">99.9%</span>
@@ -68,7 +90,7 @@
               <span class="stat-label">Processing Time</span>
             </div>
           </div>
-          
+
           <div class="feature-details">
             <div class="detail-item">
               <font-awesome-icon :icon="['fas', 'check']" class="check-icon" />
@@ -86,7 +108,11 @@
         </div>
 
         <!-- Employee Management -->
-        <div class="feature-card employee-card" @mouseenter="setActiveFeature('employee')" :class="{ active: activeFeature === 'employee' }">
+        <div
+          class="feature-card employee-card"
+          @mouseenter="setActiveFeature('employee')"
+          :class="{ active: activeFeature === 'employee' }"
+        >
           <div class="feature-header">
             <div class="feature-icon employee-icon">
               <font-awesome-icon :icon="['fas', 'users-gear']" />
@@ -96,12 +122,13 @@
               <span>AI Enhanced</span>
             </div>
           </div>
-          
+
           <h3 class="feature-title">Employee Lifecycle</h3>
           <p class="feature-description">
-            Complete employee management from onboarding to offboarding, with AI-driven insights and automated workflows.
+            Complete employee management from onboarding to offboarding, with
+            AI-driven insights and automated workflows.
           </p>
-          
+
           <div class="feature-stats">
             <div class="stat-item">
               <span class="stat-number">80%</span>
@@ -112,7 +139,7 @@
               <span class="stat-label">AI Support</span>
             </div>
           </div>
-          
+
           <div class="feature-details">
             <div class="detail-item">
               <font-awesome-icon :icon="['fas', 'check']" class="check-icon" />
@@ -130,7 +157,11 @@
         </div>
 
         <!-- Attendance & Leave -->
-        <div class="feature-card attendance-card" @mouseenter="setActiveFeature('attendance')" :class="{ active: activeFeature === 'attendance' }">
+        <div
+          class="feature-card attendance-card"
+          @mouseenter="setActiveFeature('attendance')"
+          :class="{ active: activeFeature === 'attendance' }"
+        >
           <div class="feature-header">
             <div class="feature-icon attendance-icon">
               <font-awesome-icon :icon="['fas', 'calendar-check']" />
@@ -140,12 +171,13 @@
               <span>AI Enhanced</span>
             </div>
           </div>
-          
+
           <h3 class="feature-title">Smart Attendance</h3>
           <p class="feature-description">
-            AI-powered attendance tracking with automatic leave management, overtime calculations, and pattern recognition.
+            AI-powered attendance tracking with automatic leave management,
+            overtime calculations, and pattern recognition.
           </p>
-          
+
           <div class="feature-stats">
             <div class="stat-item">
               <span class="stat-number">95%</span>
@@ -156,7 +188,7 @@
               <span class="stat-label">Updates</span>
             </div>
           </div>
-          
+
           <div class="feature-details">
             <div class="detail-item">
               <font-awesome-icon :icon="['fas', 'check']" class="check-icon" />
@@ -174,7 +206,11 @@
         </div>
 
         <!-- Performance Management -->
-        <div class="feature-card performance-card" @mouseenter="setActiveFeature('performance')" :class="{ active: activeFeature === 'performance' }">
+        <div
+          class="feature-card performance-card"
+          @mouseenter="setActiveFeature('performance')"
+          :class="{ active: activeFeature === 'performance' }"
+        >
           <div class="feature-header">
             <div class="feature-icon performance-icon">
               <font-awesome-icon :icon="['fas', 'chart-line']" />
@@ -184,12 +220,13 @@
               <span>AI Enhanced</span>
             </div>
           </div>
-          
+
           <h3 class="feature-title">Performance Analytics</h3>
           <p class="feature-description">
-            AI-driven performance insights with predictive analytics, goal tracking, and personalized development plans.
+            AI-driven performance insights with predictive analytics, goal
+            tracking, and personalized development plans.
           </p>
-          
+
           <div class="feature-stats">
             <div class="stat-item">
               <span class="stat-number">360°</span>
@@ -200,7 +237,7 @@
               <span class="stat-label">Insights</span>
             </div>
           </div>
-          
+
           <div class="feature-details">
             <div class="detail-item">
               <font-awesome-icon :icon="['fas', 'check']" class="check-icon" />
@@ -218,7 +255,11 @@
         </div>
 
         <!-- Document Management -->
-        <div class="feature-card documents-card" @mouseenter="setActiveFeature('documents')" :class="{ active: activeFeature === 'documents' }">
+        <div
+          class="feature-card documents-card"
+          @mouseenter="setActiveFeature('documents')"
+          :class="{ active: activeFeature === 'documents' }"
+        >
           <div class="feature-header">
             <div class="feature-icon documents-icon">
               <font-awesome-icon :icon="['fas', 'folder-open']" />
@@ -228,12 +269,13 @@
               <span>AI Enhanced</span>
             </div>
           </div>
-          
+
           <h3 class="feature-title">Smart Documents</h3>
           <p class="feature-description">
-            AI-powered document management with automatic processing, digital signatures, and intelligent organization.
+            AI-powered document management with automatic processing, digital
+            signatures, and intelligent organization.
           </p>
-          
+
           <div class="feature-stats">
             <div class="stat-item">
               <span class="stat-number">100%</span>
@@ -244,7 +286,7 @@
               <span class="stat-label">Processing</span>
             </div>
           </div>
-          
+
           <div class="feature-details">
             <div class="detail-item">
               <font-awesome-icon :icon="['fas', 'check']" class="check-icon" />
@@ -262,7 +304,11 @@
         </div>
 
         <!-- Recruitment -->
-        <div class="feature-card recruitment-card" @mouseenter="setActiveFeature('recruitment')" :class="{ active: activeFeature === 'recruitment' }">
+        <div
+          class="feature-card recruitment-card"
+          @mouseenter="setActiveFeature('recruitment')"
+          :class="{ active: activeFeature === 'recruitment' }"
+        >
           <div class="feature-header">
             <div class="feature-icon recruitment-icon">
               <font-awesome-icon :icon="['fas', 'handshake']" />
@@ -272,12 +318,13 @@
               <span>AI Enhanced</span>
             </div>
           </div>
-          
+
           <h3 class="feature-title">AI Recruitment</h3>
           <p class="feature-description">
-            Intelligent candidate screening, AI-powered interviews, and automated recruitment workflows for faster hiring.
+            Intelligent candidate screening, AI-powered interviews, and
+            automated recruitment workflows for faster hiring.
           </p>
-          
+
           <div class="feature-stats">
             <div class="stat-item">
               <span class="stat-number">70%</span>
@@ -288,7 +335,7 @@
               <span class="stat-label">Matching</span>
             </div>
           </div>
-          
+
           <div class="feature-details">
             <div class="detail-item">
               <font-awesome-icon :icon="['fas', 'check']" class="check-icon" />
@@ -306,148 +353,258 @@
         </div>
       </div>
 
-      <!-- Interactive Dashboard Preview -->
-      <div class="dashboard-preview-section">
-        <div class="section-header text-center mb-12">
-          <h3 class="text-3xl font-bold text-gray-800 mb-4">
+      <!-- Redesigned Transparent Dashboard Section -->
+      <div class="transparent-dashboard-section">
+        <div class="floating-background">
+          <div class="bg-orb orb-1"></div>
+          <div class="bg-orb orb-2"></div>
+          <div class="bg-orb orb-3"></div>
+        </div>
+
+        <div class="section-header text-center mb-16">
+          <div class="dashboard-badge">
+            <font-awesome-icon :icon="['fas', 'desktop']" />
+            <span>Unified Dashboard</span>
+          </div>
+          
+          <h3 class="dashboard-title">
             See Everything in
-            <span class="text-gradient bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
-              One Dashboard
-            </span>
+            <span class="title-gradient">One Dashboard</span>
           </h3>
-          <p class="text-lg text-gray-600">
-            Get a complete view of your HR operations with real-time insights and AI-powered recommendations.
+          
+          <p class="dashboard-subtitle">
+            Real-time insights, AI-powered analytics, and complete workforce visibility in one beautiful interface
           </p>
         </div>
 
-        <div class="dashboard-container">
-          <div class="dashboard-mockup">
-            <div class="dashboard-header">
-              <div class="dashboard-title">
-                <h4>HR Dashboard</h4>
-                <div class="live-indicator">
-                  <span class="live-dot"></span>
-                  <span class="live-text">Live Data</span>
+        <div class="glass-dashboard-container">
+          <div class="dashboard-glass-card">
+            <!-- Dashboard Header -->
+            <div class="glass-header">
+              <div class="header-left">
+                <div class="dashboard-logo">
+                  <font-awesome-icon :icon="['fas', 'chart-line']" />
+                </div>
+                <div class="header-info">
+                  <h4 class="dashboard-name">RadixHR Analytics</h4>
+                  <div class="real-time-badge">
+                    <span class="pulse-dot"></span>
+                    <span>Live Data</span>
+                  </div>
                 </div>
               </div>
-              <div class="dashboard-actions">
-                <button class="action-btn">Export</button>
-                <button class="action-btn primary">AI Insights</button>
+              <div class="header-right">
+                <button class="glass-btn secondary">
+                  <font-awesome-icon :icon="['fas', 'download']" />
+                  Export
+                </button>
+                <button class="glass-btn primary">
+                  <font-awesome-icon :icon="['fas', 'magic-wand-sparkles']" />
+                  AI Insights
+                </button>
               </div>
             </div>
 
-            <div class="dashboard-content">
-              <div class="dashboard-metrics">
-                <div class="metric-card">
-                  <div class="metric-icon">
+            <!-- Stats Grid -->
+            <div class="glass-stats-grid">
+              <div class="glass-stat-card employees">
+                <div class="stat-header">
+                  <div class="stat-icon-container">
                     <font-awesome-icon :icon="['fas', 'users']" />
                   </div>
-                  <div class="metric-info">
-                    <div class="metric-value">1,247</div>
-                    <div class="metric-label">Total Employees</div>
-                    <div class="metric-trend positive">+5.2%</div>
+                  <div class="stat-trend up">
+                    <font-awesome-icon :icon="['fas', 'trending-up']" />
+                    <span>+5.2%</span>
                   </div>
                 </div>
-
-                <div class="metric-card">
-                  <div class="metric-icon">
-                    <font-awesome-icon :icon="['fas', 'clock']" />
-                  </div>
-                  <div class="metric-info">
-                    <div class="metric-value">96.8%</div>
-                    <div class="metric-label">Attendance Rate</div>
-                    <div class="metric-trend positive">+2.1%</div>
-                  </div>
+                <div class="stat-content">
+                  <div class="stat-number" :class="{ counting: isAnimating }">1,247</div>
+                  <div class="stat-label">Active Employees</div>
+                  <div class="stat-sublabel">Across 12 departments</div>
                 </div>
-
-                <div class="metric-card">
-                  <div class="metric-icon">
-                    <font-awesome-icon :icon="['fas', 'money-bill-wave']" />
-                  </div>
-                  <div class="metric-info">
-                    <div class="metric-value">AED 2.4M</div>
-                    <div class="metric-label">Monthly Payroll</div>
-                    <div class="metric-trend positive">+8.5%</div>
-                  </div>
-                </div>
-
-                <div class="metric-card">
-                  <div class="metric-icon">
-                    <font-awesome-icon :icon="['fas', 'chart-bar']" />
-                  </div>
-                  <div class="metric-info">
-                    <div class="metric-value">87.5%</div>
-                    <div class="metric-label">Satisfaction</div>
-                    <div class="metric-trend positive">+3.2%</div>
+                <div class="stat-visual">
+                  <div class="mini-chart">
+                    <div class="chart-bar" style="height: 40%"></div>
+                    <div class="chart-bar" style="height: 65%"></div>
+                    <div class="chart-bar" style="height: 80%"></div>
+                    <div class="chart-bar" style="height: 95%"></div>
                   </div>
                 </div>
               </div>
 
-              <div class="dashboard-charts">
-                <div class="chart-container">
-                  <div class="chart-header">
-                    <h5>Department Performance</h5>
-                    <div class="chart-legend">
-                      <span class="legend-item">
-                        <span class="legend-color sales"></span>
-                        Sales
-                      </span>
-                      <span class="legend-item">
-                        <span class="legend-color engineering"></span>
-                        Engineering
-                      </span>
-                      <span class="legend-item">
-                        <span class="legend-color marketing"></span>
-                        Marketing
-                      </span>
+              <div class="glass-stat-card attendance">
+                <div class="stat-header">
+                  <div class="stat-icon-container">
+                    <font-awesome-icon :icon="['fas', 'calendar-check']" />
+                  </div>
+                  <div class="stat-trend up">
+                    <font-awesome-icon :icon="['fas', 'trending-up']" />
+                    <span>+2.1%</span>
+                  </div>
+                </div>
+                <div class="stat-content">
+                  <div class="stat-number">96.8%</div>
+                  <div class="stat-label">Attendance Rate</div>
+                  <div class="stat-sublabel">This month</div>
+                </div>
+                <div class="stat-visual">
+                  <div class="circular-progress">
+                    <svg class="progress-ring" width="50" height="50">
+                      <circle class="progress-ring-circle" stroke="#10b981" stroke-width="3" fill="transparent" r="22" cx="25" cy="25" style="stroke-dasharray: 138; stroke-dashoffset: 18;"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <div class="glass-stat-card payroll">
+                <div class="stat-header">
+                  <div class="stat-icon-container">
+                    <font-awesome-icon :icon="['fas', 'money-bill-wave']" />
+                  </div>
+                  <div class="stat-trend up">
+                    <font-awesome-icon :icon="['fas', 'trending-up']" />
+                    <span>+8.5%</span>
+                  </div>
+                </div>
+                <div class="stat-content">
+                  <div class="stat-number">AED 2.4M</div>
+                  <div class="stat-label">Monthly Payroll</div>
+                  <div class="stat-sublabel">Processing complete</div>
+                </div>
+                <div class="stat-visual">
+                  <div class="amount-flow">
+                    <div class="flow-dot"></div>
+                    <div class="flow-dot"></div>
+                    <div class="flow-dot"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="glass-stat-card satisfaction">
+                <div class="stat-header">
+                  <div class="stat-icon-container">
+                    <font-awesome-icon :icon="['fas', 'face-smile']" />
+                  </div>
+                  <div class="stat-trend up">
+                    <font-awesome-icon :icon="['fas', 'trending-up']" />
+                    <span>+3.2%</span>
+                  </div>
+                </div>
+                <div class="stat-content">
+                  <div class="stat-number">87.5%</div>
+                  <div class="stat-label">Employee Satisfaction</div>
+                  <div class="stat-sublabel">Latest survey</div>
+                </div>
+                <div class="stat-visual">
+                  <div class="satisfaction-meter">
+                    <div class="meter-fill" style="width: 87.5%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Analytics Section -->
+            <div class="glass-analytics-section">
+              <div class="analytics-left">
+                <div class="chart-glass-card">
+                  <div class="chart-glass-header">
+                    <h5>Department Performance Overview</h5>
+                    <div class="chart-period">
+                      <span class="period-btn active">Week</span>
+                      <span class="period-btn">Month</span>
+                      <span class="period-btn">Quarter</span>
                     </div>
                   </div>
-                  <div class="chart-bars">
-                    <div class="bar-group">
-                      <div class="bar sales" style="height: 85%"></div>
-                      <div class="bar engineering" style="height: 92%"></div>
-                      <div class="bar marketing" style="height: 78%"></div>
+                  <div class="performance-chart">
+                    <div class="chart-grid">
+                      <div class="grid-line"></div>
+                      <div class="grid-line"></div>
+                      <div class="grid-line"></div>
+                      <div class="grid-line"></div>
                     </div>
-                    <div class="bar-labels">
-                      <span>Q1</span>
-                      <span>Q2</span>
-                      <span>Q3</span>
+                    <div class="dept-bars">
+                      <div class="dept-bar-group">
+                        <div class="dept-bar sales" style="height: 85%">
+                          <div class="bar-tooltip">Sales: 85%</div>
+                        </div>
+                        <span class="bar-label">Sales</span>
+                      </div>
+                      <div class="dept-bar-group">
+                        <div class="dept-bar engineering" style="height: 92%">
+                          <div class="bar-tooltip">Engineering: 92%</div>
+                        </div>
+                        <span class="bar-label">Engineering</span>
+                      </div>
+                      <div class="dept-bar-group">
+                        <div class="dept-bar marketing" style="height: 78%">
+                          <div class="bar-tooltip">Marketing: 78%</div>
+                        </div>
+                        <span class="bar-label">Marketing</span>
+                      </div>
+                      <div class="dept-bar-group">
+                        <div class="dept-bar finance" style="height: 88%">
+                          <div class="bar-tooltip">Finance: 88%</div>
+                        </div>
+                        <span class="bar-label">Finance</span>
+                      </div>
                     </div>
                   </div>
                 </div>
+              </div>
 
-                <div class="ai-insights-panel">
-                  <div class="ai-header">
-                    <font-awesome-icon :icon="['fas', 'robot']" />
-                    <h5>AI Insights</h5>
+              <div class="analytics-right">
+                <div class="ai-glass-card">
+                  <div class="ai-glass-header">
+                    <div class="ai-title-section">
+                      <div class="ai-icon-badge">
+                        <font-awesome-icon :icon="['fas', 'brain']" />
+                      </div>
+                      <h5>AI Recommendations</h5>
+                    </div>
+                    <div class="ai-status">
+                      <span class="status-dot active"></span>
+                      <span>Learning</span>
+                    </div>
                   </div>
-                  <div class="insights-list">
-                    <div class="insight-item">
-                      <div class="insight-icon success">
-                        <font-awesome-icon :icon="['fas', 'arrow-up']" />
+                  
+                  <div class="ai-insights-list">
+                    <div class="ai-insight-item priority-high">
+                      <div class="insight-indicator high">
+                        <font-awesome-icon :icon="['fas', 'exclamation-circle']" />
                       </div>
-                      <div class="insight-content">
-                        <p class="insight-text">Attendance improved by 5% this month</p>
-                        <span class="insight-time">2 hours ago</span>
+                      <div class="insight-details">
+                        <p class="insight-message">3 employees approaching overtime limit</p>
+                        <span class="insight-meta">Action needed • 2h ago</span>
                       </div>
+                      <button class="insight-action">
+                        <font-awesome-icon :icon="['fas', 'arrow-right']" />
+                      </button>
                     </div>
-                    <div class="insight-item">
-                      <div class="insight-icon warning">
-                        <font-awesome-icon :icon="['fas', 'exclamation']" />
-                      </div>
-                      <div class="insight-content">
-                        <p class="insight-text">3 employees may exceed overtime limit</p>
-                        <span class="insight-time">4 hours ago</span>
-                      </div>
-                    </div>
-                    <div class="insight-item">
-                      <div class="insight-icon info">
+
+                    <div class="ai-insight-item priority-medium">
+                      <div class="insight-indicator medium">
                         <font-awesome-icon :icon="['fas', 'lightbulb']" />
                       </div>
-                      <div class="insight-content">
-                        <p class="insight-text">Recommend team building for Marketing dept</p>
-                        <span class="insight-time">1 day ago</span>
+                      <div class="insight-details">
+                        <p class="insight-message">Suggest team building for Marketing</p>
+                        <span class="insight-meta">Recommendation • 4h ago</span>
                       </div>
+                      <button class="insight-action">
+                        <font-awesome-icon :icon="['fas', 'arrow-right']" />
+                      </button>
+                    </div>
+
+                    <div class="ai-insight-item priority-low">
+                      <div class="insight-indicator low">
+                        <font-awesome-icon :icon="['fas', 'chart-line']" />
+                      </div>
+                      <div class="insight-details">
+                        <p class="insight-message">Attendance improved 5% this month</p>
+                        <span class="insight-meta">Good news • 1d ago</span>
+                      </div>
+                      <button class="insight-action">
+                        <font-awesome-icon :icon="['fas', 'check']" />
+                      </button>
                     </div>
                   </div>
                 </div>
@@ -467,24 +624,37 @@ export default Vue.extend({
   name: 'HRPayrollSuite',
   data() {
     return {
-      activeFeature: 'payroll'
+      activeFeature: 'payroll',
+      isAnimating: false,
     }
   },
   mounted() {
     // Auto-cycle through features
-    const features = ['payroll', 'employee', 'attendance', 'performance', 'documents', 'recruitment']
+    const features = [
+      'payroll',
+      'employee',
+      'attendance',
+      'performance',
+      'documents',
+      'recruitment',
+    ]
     let currentIndex = 0
-    
+
     setInterval(() => {
       currentIndex = (currentIndex + 1) % features.length
       this.activeFeature = features[currentIndex]
     }, 5000)
+
+    // Trigger dashboard animation
+    setTimeout(() => {
+      this.isAnimating = true
+    }, 1000)
   },
   methods: {
     setActiveFeature(feature: string) {
       this.activeFeature = feature
-    }
-  }
+    },
+  },
 })
 </script>
 
@@ -515,7 +685,11 @@ export default Vue.extend({
 .feature-card::before {
   content: '';
   @apply absolute inset-0 opacity-0 transition-opacity duration-500;
-  background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(59, 130, 246, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(139, 92, 246, 0.05),
+    rgba(59, 130, 246, 0.05)
+  );
 }
 
 .feature-card:hover,
@@ -539,12 +713,24 @@ export default Vue.extend({
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 
-.payroll-icon { background: linear-gradient(135deg, #10b981, #059669); }
-.employee-icon { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
-.attendance-icon { background: linear-gradient(135deg, #f59e0b, #d97706); }
-.performance-icon { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
-.documents-icon { background: linear-gradient(135deg, #06b6d4, #0891b2); }
-.recruitment-icon { background: linear-gradient(135deg, #ef4444, #dc2626); }
+.payroll-icon {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+.employee-icon {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+.attendance-icon {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+.performance-icon {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+.documents-icon {
+  background: linear-gradient(135deg, #06b6d4, #0891b2);
+}
+.recruitment-icon {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
 
 .ai-badge {
   @apply flex items-center space-x-2 px-3 py-1 rounded-full text-xs font-medium;
@@ -590,183 +776,489 @@ export default Vue.extend({
   @apply text-green-500;
 }
 
-/* Dashboard Preview */
-.dashboard-preview-section {
-  @apply mt-20;
+/* Transparent Dashboard Section */
+.transparent-dashboard-section {
+  @apply mt-20 relative;
+  background: transparent;
+  overflow: hidden;
 }
 
-.dashboard-container {
-  @apply max-w-6xl mx-auto;
+.floating-background {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
 }
 
-.dashboard-mockup {
-  @apply bg-white rounded-3xl border border-gray-200 overflow-hidden;
-  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+.bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(40px);
+  animation: floatOrb 8s ease-in-out infinite;
 }
 
-.dashboard-header {
-  @apply flex items-center justify-between p-6 border-b border-gray-200;
-  background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+.orb-1 {
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.15), rgba(59, 130, 246, 0.05));
+  top: 10%;
+  left: 5%;
+  animation-delay: 0s;
 }
 
-.dashboard-title h4 {
-  @apply text-xl font-bold text-gray-800;
+.orb-2 {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.03));
+  top: 60%;
+  right: 10%;
+  animation-delay: 3s;
 }
 
-.live-indicator {
-  @apply flex items-center space-x-2 mt-1;
+.orb-3 {
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.12), rgba(139, 92, 246, 0.04));
+  bottom: 15%;
+  left: 60%;
+  animation-delay: 6s;
 }
 
-.live-dot {
+@keyframes floatOrb {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(20px, -15px) scale(1.1); }
+  66% { transform: translate(-15px, 10px) scale(0.95); }
+}
+
+.dashboard-badge {
+  @apply inline-flex items-center space-x-3 px-6 py-3 rounded-full mb-8;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #8b5cf6;
+  box-shadow: 0 8px 32px rgba(139, 92, 246, 0.1);
+}
+
+.dashboard-title {
+  @apply text-4xl lg:text-5xl font-bold text-gray-800 mb-6;
+}
+
+.title-gradient {
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6, #10b981);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dashboard-subtitle {
+  @apply text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed;
+}
+
+/* Glass Dashboard Container */
+.glass-dashboard-container {
+  @apply max-w-7xl mx-auto;
+}
+
+.dashboard-glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(30px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 32px;
+  box-shadow: 
+    0 40px 120px rgba(0, 0, 0, 0.15),
+    0 20px 60px rgba(0, 0, 0, 0.1),
+    0 10px 30px rgba(139, 92, 246, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Glass Header */
+.glass-header {
+  @apply flex items-center justify-between p-8;
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header-left {
+  @apply flex items-center space-x-4;
+}
+
+.dashboard-logo {
+  @apply w-12 h-12 rounded-xl flex items-center justify-center;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  color: white;
+  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+}
+
+.dashboard-name {
+  @apply text-xl font-bold text-gray-800 mb-1;
+}
+
+.real-time-badge {
+  @apply flex items-center space-x-2;
+}
+
+.pulse-dot {
   @apply w-2 h-2 rounded-full bg-green-400;
   animation: pulse 2s infinite;
 }
 
-.live-text {
-  @apply text-sm text-gray-500;
-}
-
-.dashboard-actions {
-  @apply flex items-center space-x-3;
-}
-
-.action-btn {
-  @apply px-4 py-2 rounded-lg border border-gray-300 text-gray-700 hover:bg-gray-50 transition-colors;
-}
-
-.action-btn.primary {
-  @apply border-purple-600 bg-purple-600 text-white hover:bg-purple-700;
-}
-
-.dashboard-content {
-  @apply p-6;
-}
-
-.dashboard-metrics {
-  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8;
-}
-
-.metric-card {
-  @apply flex items-center space-x-4 p-4 rounded-xl;
-  background: linear-gradient(135deg, #fafbfc, #f3f4f6);
-}
-
-.metric-icon {
-  @apply w-12 h-12 rounded-full flex items-center justify-center text-white;
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
-}
-
-.metric-value {
-  @apply text-2xl font-bold text-gray-800;
-}
-
-.metric-label {
+.real-time-badge span:last-child {
   @apply text-sm text-gray-600;
 }
 
-.metric-trend {
-  @apply text-xs font-medium;
+.header-right {
+  @apply flex items-center space-x-3;
 }
 
-.metric-trend.positive {
-  @apply text-green-600;
+.glass-btn {
+  @apply inline-flex items-center space-x-2 px-6 py-3 rounded-xl font-medium transition-all duration-300;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-.dashboard-charts {
-  @apply grid grid-cols-1 lg:grid-cols-2 gap-8;
+.glass-btn.secondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: #6b7280;
 }
 
-.chart-container {
-  @apply p-6 rounded-2xl;
-  background: linear-gradient(135deg, #ffffff, #fafbfc);
-  border: 1px solid rgba(139, 92, 246, 0.1);
+.glass-btn.primary {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.8), rgba(59, 130, 246, 0.8));
+  color: white;
+  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.25);
 }
 
-.chart-header {
-  @apply flex items-center justify-between mb-6;
+.glass-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 35px rgba(139, 92, 246, 0.3);
 }
 
-.chart-header h5 {
-  @apply text-lg font-semibold text-gray-800;
+/* Glass Stats Grid */
+.glass-stats-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 p-8;
 }
 
-.chart-legend {
-  @apply flex items-center space-x-4;
+.glass-stat-card {
+  @apply relative p-6 rounded-2xl transition-all duration-500;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
 }
 
-.legend-item {
-  @apply flex items-center space-x-2 text-sm text-gray-600;
+.glass-stat-card:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.1);
 }
 
-.legend-color {
-  @apply w-3 h-3 rounded-full;
+.stat-header {
+  @apply flex items-center justify-between mb-4;
 }
 
-.legend-color.sales { background: #10b981; }
-.legend-color.engineering { background: #3b82f6; }
-.legend-color.marketing { background: #f59e0b; }
-
-.chart-bars {
-  @apply relative h-40;
+.stat-icon-container {
+  @apply w-12 h-12 rounded-xl flex items-center justify-center text-white;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  box-shadow: 0 6px 20px rgba(139, 92, 246, 0.3);
 }
 
-.bar-group {
-  @apply flex items-end justify-center space-x-8 h-full;
+.stat-trend {
+  @apply flex items-center space-x-1 px-3 py-1 rounded-full text-xs font-medium;
 }
 
-.bar {
-  @apply w-8 rounded-t-lg;
-  animation: barGrow 2s ease-out;
+.stat-trend.up {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10b981;
 }
 
-.bar.sales { background: linear-gradient(to top, #10b981, #34d399); }
-.bar.engineering { background: linear-gradient(to top, #3b82f6, #60a5fa); }
-.bar.marketing { background: linear-gradient(to top, #f59e0b, #fbbf24); }
+.stat-number {
+  @apply text-3xl font-bold text-gray-800 mb-2;
+}
 
-@keyframes barGrow {
+.stat-number.counting {
+  animation: countUp 1.5s ease-out;
+}
+
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.stat-label {
+  @apply text-sm font-semibold text-gray-700 mb-1;
+}
+
+.stat-sublabel {
+  @apply text-xs text-gray-500;
+}
+
+.stat-visual {
+  @apply flex justify-end mt-4;
+}
+
+/* Mini Chart */
+.mini-chart {
+  @apply flex items-end space-x-1 h-8;
+}
+
+.chart-bar {
+  @apply w-1 rounded-full;
+  background: linear-gradient(to top, #8b5cf6, #3b82f6);
+  animation: chartBarGrow 1.5s ease-out;
+}
+
+@keyframes chartBarGrow {
   from { height: 0; }
 }
 
-.bar-labels {
-  @apply flex justify-center space-x-8 mt-4 text-sm text-gray-600;
+/* Circular Progress */
+.circular-progress {
+  @apply relative;
 }
 
-.ai-insights-panel {
-  @apply p-6 rounded-2xl;
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+.progress-ring {
+  transform: rotate(-90deg);
+}
+
+.progress-ring-circle {
+  transition: stroke-dashoffset 2s ease-in-out;
+}
+
+/* Amount Flow */
+.amount-flow {
+  @apply flex space-x-1;
+}
+
+.flow-dot {
+  @apply w-2 h-2 rounded-full;
+  background: linear-gradient(135deg, #10b981, #059669);
+  animation: flowPulse 1.5s ease-in-out infinite;
+}
+
+.flow-dot:nth-child(2) { animation-delay: 0.5s; }
+.flow-dot:nth-child(3) { animation-delay: 1s; }
+
+@keyframes flowPulse {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Satisfaction Meter */
+.satisfaction-meter {
+  @apply w-16 h-2 rounded-full bg-gray-200 overflow-hidden;
+}
+
+.meter-fill {
+  @apply h-full rounded-full;
+  background: linear-gradient(to right, #f59e0b, #10b981);
+  animation: meterFill 2s ease-out;
+}
+
+@keyframes meterFill {
+  from { width: 0; }
+}
+
+/* Glass Analytics Section */
+.glass-analytics-section {
+  @apply grid grid-cols-1 lg:grid-cols-3 gap-8 p-8 pt-0;
+}
+
+.analytics-left {
+  @apply lg:col-span-2;
+}
+
+.chart-glass-card {
+  @apply p-6 rounded-2xl h-full;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.chart-glass-header {
+  @apply flex items-center justify-between mb-6;
+}
+
+.chart-glass-header h5 {
+  @apply text-lg font-semibold text-gray-800;
+}
+
+.chart-period {
+  @apply flex space-x-1 p-1 rounded-lg;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.period-btn {
+  @apply px-3 py-1 rounded-md text-sm cursor-pointer transition-all;
+  color: #6b7280;
+}
+
+.period-btn.active {
+  background: rgba(139, 92, 246, 0.2);
+  color: #8b5cf6;
+}
+
+/* Performance Chart */
+.performance-chart {
+  @apply relative h-64;
+}
+
+.chart-grid {
+  @apply absolute inset-0 flex flex-col justify-between;
+}
+
+.grid-line {
+  @apply w-full h-px;
+  background: rgba(139, 92, 246, 0.1);
+}
+
+.dept-bars {
+  @apply flex items-end justify-around h-full pt-4;
+}
+
+.dept-bar-group {
+  @apply flex flex-col items-center;
+}
+
+.dept-bar {
+  @apply w-12 rounded-t-lg relative cursor-pointer transition-all duration-300;
+  min-height: 20px;
+  animation: barSlideUp 1.5s ease-out;
+}
+
+.dept-bar:hover {
+  transform: scale(1.1);
+}
+
+.dept-bar.sales {
+  background: linear-gradient(to top, #10b981, #34d399);
+}
+.dept-bar.engineering {
+  background: linear-gradient(to top, #3b82f6, #60a5fa);
+}
+.dept-bar.marketing {
+  background: linear-gradient(to top, #f59e0b, #fbbf24);
+}
+.dept-bar.finance {
+  background: linear-gradient(to top, #8b5cf6, #a78bfa);
+}
+
+@keyframes barSlideUp {
+  from { height: 0; opacity: 0; }
+  to { opacity: 1; }
+}
+
+.bar-tooltip {
+  @apply absolute -top-8 left-1/2 transform -translate-x-1/2 px-2 py-1 rounded text-xs whitespace-nowrap opacity-0 transition-opacity;
+  background: rgba(0, 0, 0, 0.8);
   color: white;
 }
 
-.ai-header {
-  @apply flex items-center space-x-3 mb-6;
+.dept-bar:hover .bar-tooltip {
+  opacity: 1;
 }
 
-.ai-header h5 {
-  @apply text-lg font-semibold;
+.bar-label {
+  @apply text-xs text-gray-600 mt-2;
 }
 
-.insights-list {
+/* AI Glass Card */
+.ai-glass-card {
+  @apply p-6 rounded-2xl h-fit;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.ai-glass-header {
+  @apply flex items-center justify-between mb-6;
+}
+
+.ai-title-section {
+  @apply flex items-center space-x-3;
+}
+
+.ai-icon-badge {
+  @apply w-10 h-10 rounded-xl flex items-center justify-center text-white;
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+
+.ai-glass-header h5 {
+  @apply text-lg font-semibold text-gray-800;
+}
+
+.ai-status {
+  @apply flex items-center space-x-2;
+}
+
+.status-dot {
+  @apply w-2 h-2 rounded-full;
+}
+
+.status-dot.active {
+  background: #10b981;
+  animation: pulse 2s infinite;
+}
+
+.ai-status span:last-child {
+  @apply text-xs text-gray-600;
+}
+
+/* AI Insights List */
+.ai-insights-list {
   @apply space-y-4;
 }
 
-.insight-item {
-  @apply flex items-start space-x-3;
+.ai-insight-item {
+  @apply flex items-center space-x-4 p-4 rounded-xl transition-all duration-300 cursor-pointer;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.insight-icon {
-  @apply w-8 h-8 rounded-full flex items-center justify-center text-xs;
+.ai-insight-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateX(4px);
 }
 
-.insight-icon.success { background: rgba(16, 185, 129, 0.2); color: #10b981; }
-.insight-icon.warning { background: rgba(245, 158, 11, 0.2); color: #f59e0b; }
-.insight-icon.info { background: rgba(59, 130, 246, 0.2); color: #3b82f6; }
-
-.insight-text {
-  @apply text-sm leading-relaxed;
+.insight-indicator {
+  @apply w-10 h-10 rounded-full flex items-center justify-center text-sm;
 }
 
-.insight-time {
-  @apply text-xs opacity-75;
+.insight-indicator.high {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+}
+
+.insight-indicator.medium {
+  background: rgba(245, 158, 11, 0.15);
+  color: #f59e0b;
+}
+
+.insight-indicator.low {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+}
+
+.insight-details {
+  @apply flex-1;
+}
+
+.insight-message {
+  @apply text-sm font-medium text-gray-800 mb-1;
+}
+
+.insight-meta {
+  @apply text-xs text-gray-500;
+}
+
+.insight-action {
+  @apply w-8 h-8 rounded-full flex items-center justify-center transition-colors;
+  background: rgba(139, 92, 246, 0.1);
+  color: #8b5cf6;
+}
+
+.insight-action:hover {
+  background: rgba(139, 92, 246, 0.2);
 }
 
 /* Mobile Responsiveness */
@@ -774,13 +1266,21 @@ export default Vue.extend({
   .features-grid {
     @apply grid-cols-1 md:grid-cols-2;
   }
-  
-  .dashboard-metrics {
+
+  .glass-stats-grid {
     @apply grid-cols-2;
   }
-  
-  .dashboard-charts {
+
+  .glass-analytics-section {
     @apply grid-cols-1;
+  }
+
+  .dashboard-glass-card {
+    box-shadow: 
+      0 30px 80px rgba(0, 0, 0, 0.12),
+      0 15px 40px rgba(0, 0, 0, 0.08),
+      0 8px 20px rgba(139, 92, 246, 0.08),
+      inset 0 1px 0 rgba(255, 255, 255, 0.2);
   }
 }
 
@@ -788,21 +1288,76 @@ export default Vue.extend({
   .features-grid {
     @apply grid-cols-1;
   }
-  
+
   .feature-card {
     @apply p-6;
   }
-  
-  .dashboard-metrics {
-    @apply grid-cols-1;
+
+  .glass-stats-grid {
+    @apply grid-cols-1 gap-4;
   }
-  
-  .dashboard-header {
+
+  .glass-header {
+    @apply flex-col items-start space-y-4 p-6;
+  }
+
+  .header-right {
+    @apply w-full justify-between;
+  }
+
+  .glass-btn {
+    @apply flex-1 justify-center;
+  }
+
+  .dashboard-title {
+    @apply text-3xl;
+  }
+
+  .dashboard-subtitle {
+    @apply text-lg;
+  }
+
+  .chart-glass-header {
     @apply flex-col items-start space-y-4;
   }
-  
-  .dashboard-actions {
-    @apply w-full justify-between;
+
+  .chart-period {
+    @apply w-full justify-center;
+  }
+
+  .dashboard-glass-card {
+    box-shadow: 
+      0 25px 60px rgba(0, 0, 0, 0.1),
+      0 12px 30px rgba(0, 0, 0, 0.06),
+      0 6px 15px rgba(139, 92, 246, 0.06),
+      inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-glass-card {
+    border-radius: 24px;
+    box-shadow: 
+      0 20px 40px rgba(0, 0, 0, 0.08),
+      0 8px 20px rgba(0, 0, 0, 0.04),
+      0 4px 10px rgba(139, 92, 246, 0.04),
+      inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  }
+
+  .glass-header {
+    @apply p-4;
+  }
+
+  .glass-stats-grid {
+    @apply p-4;
+  }
+
+  .glass-analytics-section {
+    @apply p-4 pt-0;
+  }
+
+  .dashboard-badge {
+    @apply text-sm px-4 py-2;
   }
 }
 </style>

@@ -4,6 +4,7 @@
     <ClientLogos />
     <AIEmployeeSection />
     <HRPayrollSuite />
+    <IndustryUsageSection />
     <SecurityPrivacySection />
     <AIInsightsAnalytics />
     <IntegrationHome />
@@ -17,6 +18,7 @@ import HomeBanner from '~/components/home/HomeBanner.vue'
 import ClientLogos from '~/components/home/ClientLogos.vue'
 import AIEmployeeSection from '~/components/home/AIEmployeeSection.vue'
 import HRPayrollSuite from '~/components/home/HRPayrollSuite.vue'
+import IndustryUsageSection from '~/components/home/IndustryUsageSection.vue'
 import SecurityPrivacySection from '~/components/home/SecurityPrivacySection.vue'
 import AIInsightsAnalytics from '~/components/home/AIInsightsAnalytics.vue'
 import IntegrationHome from '~/components/home/IntegrationHome.vue'
@@ -30,6 +32,7 @@ export default Vue.extend({
     ClientLogos,
     AIEmployeeSection,
     HRPayrollSuite,
+    IndustryUsageSection,
     SecurityPrivacySection,
     AIInsightsAnalytics,
     IntegrationHome,

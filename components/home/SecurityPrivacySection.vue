@@ -1,265 +1,153 @@
 <template>
-  <div class="security-section py-20 bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white relative overflow-hidden">
-    <!-- Background Effects -->
-    <div class="absolute inset-0">
-      <div class="absolute top-0 left-0 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse"></div>
-      <div class="absolute bottom-0 right-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse animation-delay-3000"></div>
-      
-      <!-- Matrix-like background effect -->
-      <div class="security-grid absolute inset-0 opacity-10">
-        <div class="grid-lines"></div>
-      </div>
-    </div>
-
-    <div class="container mx-auto px-4 xl:px-6 relative z-10">
-      <!-- Section Header -->
-      <div class="text-center mb-16">
-        <div class="badge bg-white/10 backdrop-blur-md text-white px-6 py-3 rounded-full inline-block mb-6 border border-white/20">
-          <div class="flex items-center justify-center">
-            <font-awesome-icon :icon="['fas', 'shield']" class="mr-2" />
-            <span class="font-semibold">Enterprise Security</span>
-          </div>
-        </div>
-        
-        <h2 class="text-4xl lg:text-5xl font-bold mb-6">
-          Your Data is
-          <span class="text-gradient bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent">
-            100% Secure
-          </span>
-        </h2>
-        
-        <p class="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-          Enterprise-grade security and privacy protection. We understand that your HR data is sensitive, 
-          and we've built RadixHR with the highest security standards and UAE compliance requirements.
-        </p>
+  <div class="security-hero-section relative overflow-hidden">
+    <!-- Hero Background Image -->
+    <div class="security-hero-container">
+      <div class="hero-image-side">
+        <img 
+          src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+          alt="Enterprise Security Infrastructure"
+          class="hero-bg-image"
+        />
+        <div class="hero-image-overlay"></div>
       </div>
 
-      <!-- Security Features Grid -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
-        
-        <!-- Left Column - Security Visual -->
-        <div class="security-visual">
-          <div class="security-center">
-            <div class="shield-container">
-              <div class="shield-outer">
-                <div class="shield-inner">
-                  <font-awesome-icon :icon="['fas', 'shield']" class="shield-icon" />
-                  <div class="shield-pulse"></div>
+      <!-- Content Overlay -->
+      <div class="hero-content-overlay">
+        <div class="container mx-auto px-4 xl:px-6 h-full">
+          <div class="content-wrapper">
+            <!-- Left Content -->
+            <div class="hero-text-content">
+              <div class="security-badge">
+                <font-awesome-icon :icon="['fas', 'shield-check']" />
+                <span>Enterprise Security</span>
+              </div>
+              
+              <h2 class="hero-title">
+                Your Data is 
+                <span class="title-highlight">100% Secure</span>
+              </h2>
+              
+              <p class="hero-description">
+                Enterprise-grade security with military-level encryption, UAE compliance, and zero-trust architecture. Your sensitive HR data is protected by the same security standards used by Fortune 500 companies.
+              </p>
+
+              <!-- Key Security Features -->
+              <div class="security-highlights">
+                <div class="highlight-item">
+                  <div class="highlight-icon">
+                    <font-awesome-icon :icon="['fas', 'lock']" />
+                  </div>
+                  <div class="highlight-content">
+                    <h4>256-bit AES Encryption</h4>
+                    <p>Military-grade encryption for all data at rest and in transit</p>
+                  </div>
                 </div>
-              </div>
-            </div>
-            
-            <!-- Orbiting Security Elements -->
-            <div class="security-orbit orbit-1">
-              <div class="orbit-item encryption">
-                <font-awesome-icon :icon="['fas', 'lock']" />
-                <span class="orbit-label">256-bit AES</span>
-              </div>
-            </div>
-            
-            <div class="security-orbit orbit-2">
-              <div class="orbit-item authentication">
-                <font-awesome-icon :icon="['fas', 'key']" />
-                <span class="orbit-label">Multi-Factor Auth</span>
-              </div>
-            </div>
-            
-            <div class="security-orbit orbit-3">
-              <div class="orbit-item compliance">
-                <font-awesome-icon :icon="['fas', 'certificate']" />
-                <span class="orbit-label">UAE Compliant</span>
-              </div>
-            </div>
-            
-            <div class="security-orbit orbit-4">
-              <div class="orbit-item backup">
-                <font-awesome-icon :icon="['fas', 'cloud']" />
-                <span class="orbit-label">Auto Backup</span>
-              </div>
-            </div>
-          </div>
-        </div>
 
-        <!-- Right Column - Security Features List -->
-        <div class="security-features">
-          <div class="feature-category" v-for="category in securityCategories" :key="category.id">
-            <div class="category-header" @click="toggleCategory(category.id)" :class="{ active: activeCategoryId === category.id }">
-              <div class="category-icon">
-                <font-awesome-icon :icon="category.icon" />
-              </div>
-              <div class="category-info">
-                <h3 class="category-title">{{ category.title }}</h3>
-                <p class="category-description">{{ category.description }}</p>
-              </div>
-              <div class="category-toggle">
-                <font-awesome-icon :icon="['fas', 'chevron-down']" :class="{ rotated: activeCategoryId === category.id }" />
-              </div>
-            </div>
-            
-            <div class="category-details" :class="{ expanded: activeCategoryId === category.id }">
-              <div class="details-content">
-                <div class="feature-list">
-                  <div class="feature-item" v-for="feature in category.features" :key="feature">
-                    <font-awesome-icon :icon="['fas', 'check']" class="check-icon" />
-                    <span>{{ feature }}</span>
+                <div class="highlight-item">
+                  <div class="highlight-icon">
+                    <font-awesome-icon :icon="['fas', 'user-shield']" />
+                  </div>
+                  <div class="highlight-content">
+                    <h4>Multi-Factor Authentication</h4>
+                    <p>Advanced identity verification with biometric support</p>
+                  </div>
+                </div>
+
+                <div class="highlight-item">
+                  <div class="highlight-icon">
+                    <font-awesome-icon :icon="['fas', 'certificate']" />
+                  </div>
+                  <div class="highlight-content">
+                    <h4>UAE Compliance</h4>
+                    <p>Full compliance with UAE Labor Law and data residency requirements</p>
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </div>
 
-      <!-- Compliance & Certifications -->
-      <div class="compliance-section mb-20">
-        <div class="section-header text-center mb-12">
-          <h3 class="text-3xl font-bold mb-4">
-            Compliance & 
-            <span class="text-gradient bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent">
-              Certifications
-            </span>
-          </h3>
-          <p class="text-lg text-gray-300">
-            We meet and exceed international security standards and local UAE regulations.
-          </p>
-        </div>
-
-        <div class="compliance-grid">
-          <div class="compliance-card">
-            <div class="compliance-icon gdpr-icon">
-              <font-awesome-icon :icon="['fas', 'user-shield']" />
-            </div>
-            <h4 class="compliance-title">GDPR Compliant</h4>
-            <p class="compliance-desc">Full compliance with European data protection regulations</p>
-            <div class="compliance-status verified">
-              <font-awesome-icon :icon="['fas', 'circle-check']" />
-              <span>Verified</span>
-            </div>
-          </div>
-
-          <div class="compliance-card">
-            <div class="compliance-icon iso-icon">
-              <font-awesome-icon :icon="['fas', 'certificate']" />
-            </div>
-            <h4 class="compliance-title">ISO 27001</h4>
-            <p class="compliance-desc">International standard for information security management</p>
-            <div class="compliance-status verified">
-              <font-awesome-icon :icon="['fas', 'circle-check']" />
-              <span>Certified</span>
-            </div>
-          </div>
-
-          <div class="compliance-card">
-            <div class="compliance-icon uae-icon">
-              <font-awesome-icon :icon="['fas', 'gavel']" />
-            </div>
-            <h4 class="compliance-title">UAE Labor Law</h4>
-            <p class="compliance-desc">Fully compliant with UAE Federal Labor Law requirements</p>
-            <div class="compliance-status verified">
-              <font-awesome-icon :icon="['fas', 'circle-check']" />
-              <span>Compliant</span>
-            </div>
-          </div>
-
-          <div class="compliance-card">
-            <div class="compliance-icon soc-icon">
-              <font-awesome-icon :icon="['fas', 'shield']" />
-            </div>
-            <h4 class="compliance-title">SOC 2 Type II</h4>
-            <p class="compliance-desc">Rigorous security controls and data protection measures</p>
-            <div class="compliance-status verified">
-              <font-awesome-icon :icon="['fas', 'circle-check']" />
-              <span>Audited</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Security Statistics -->
-      <div class="security-stats">
-        <div class="stats-container">
-          <div class="stat-card">
-            <div class="stat-icon">
-              <font-awesome-icon :icon="['fas', 'lock']" />
-            </div>
-            <div class="stat-content">
-              <div class="stat-number">256-bit</div>
-              <div class="stat-label">AES Encryption</div>
-              <div class="stat-sublabel">Military-grade security</div>
-            </div>
-          </div>
-
-          <div class="stat-card">
-            <div class="stat-icon">
-              <font-awesome-icon :icon="['fas', 'eye-slash']" />
-            </div>
-            <div class="stat-content">
-              <div class="stat-number">Zero</div>
-              <div class="stat-label">Data Breaches</div>
-              <div class="stat-sublabel">Perfect security record</div>
-            </div>
-          </div>
-
-          <div class="stat-card">
-            <div class="stat-icon">
-              <font-awesome-icon :icon="['fas', 'clock']" />
-            </div>
-            <div class="stat-content">
-              <div class="stat-number">99.99%</div>
-              <div class="stat-label">Uptime SLA</div>
-              <div class="stat-sublabel">Enterprise reliability</div>
-            </div>
-          </div>
-
-          <div class="stat-card">
-            <div class="stat-icon">
-              <font-awesome-icon :icon="['fas', 'users-gear']" />
-            </div>
-            <div class="stat-content">
-              <div class="stat-number">24/7</div>
-              <div class="stat-label">Security Monitoring</div>
-              <div class="stat-sublabel">Continuous protection</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Trust Indicators -->
-      <div class="trust-section mt-20">
-        <div class="trust-container">
-          <div class="trust-header">
-            <h3 class="trust-title">Your Privacy Matters</h3>
-            <p class="trust-subtitle">We're committed to protecting your sensitive HR data</p>
-          </div>
-          
-          <div class="trust-points">
-            <div class="trust-point">
-              <div class="trust-icon">
-                <font-awesome-icon :icon="['fas', 'user-secret']" />
-              </div>
-              <div class="trust-content">
-                <h4>Data Ownership</h4>
-                <p>Your data belongs to you. We never sell or share your information.</p>
+              <!-- Security Stats -->
+              <div class="security-stats-inline">
+                <div class="stat-item">
+                  <div class="stat-value">99.99%</div>
+                  <div class="stat-label">Uptime SLA</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                  <div class="stat-value">Zero</div>
+                  <div class="stat-label">Data Breaches</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                  <div class="stat-value">24/7</div>
+                  <div class="stat-label">Monitoring</div>
+                </div>
               </div>
             </div>
 
-            <div class="trust-point">
-              <div class="trust-icon">
-                <font-awesome-icon :icon="['fas', 'location-dot']" />
+            <!-- Right Content - Certifications -->
+            <div class="certifications-panel">
+              <div class="panel-header">
+                <h3>Security Certifications</h3>
+                <p>Trusted by enterprises worldwide</p>
               </div>
-              <div class="trust-content">
-                <h4>UAE Data Residency</h4>
-                <p>All data is stored within UAE borders for compliance and performance.</p>
-              </div>
-            </div>
 
-            <div class="trust-point">
-              <div class="trust-icon">
-                <font-awesome-icon :icon="['fas', 'trash']" />
+              <div class="certifications-grid">
+                <div class="cert-card">
+                  <div class="cert-icon gdpr">
+                    <font-awesome-icon :icon="['fas', 'user-shield']" />
+                  </div>
+                  <div class="cert-info">
+                    <h4>GDPR Compliant</h4>
+                    <p>European data protection standards</p>
+                    <div class="cert-status verified">
+                      <font-awesome-icon :icon="['fas', 'check-circle']" />
+                      <span>Verified</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cert-card">
+                  <div class="cert-icon iso">
+                    <font-awesome-icon :icon="['fas', 'certificate']" />
+                  </div>
+                  <div class="cert-info">
+                    <h4>ISO 27001</h4>
+                    <p>Information security management</p>
+                    <div class="cert-status certified">
+                      <font-awesome-icon :icon="['fas', 'award']" />
+                      <span>Certified</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cert-card">
+                  <div class="cert-icon soc">
+                    <font-awesome-icon :icon="['fas', 'shield']" />
+                  </div>
+                  <div class="cert-info">
+                    <h4>SOC 2 Type II</h4>
+                    <p>Rigorous security controls</p>
+                    <div class="cert-status audited">
+                      <font-awesome-icon :icon="['fas', 'eye']" />
+                      <span>Audited</span>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div class="trust-content">
-                <h4>Right to Delete</h4>
-                <p>Complete data deletion upon request with full audit trail.</p>
+
+              <!-- Trust Indicators -->
+              <div class="trust-indicators">
+                <div class="trust-item">
+                  <font-awesome-icon :icon="['fas', 'database']" />
+                  <span>UAE Data Residency</span>
+                </div>
+                <div class="trust-item">
+                  <font-awesome-icon :icon="['fas', 'user-secret']" />
+                  <span>Zero Data Sharing</span>
+                </div>
+                <div class="trust-item">
+                  <font-awesome-icon :icon="['fas', 'cloud-upload']" />
+                  <span>Automated Backups</span>
+                </div>
               </div>
             </div>
           </div>
@@ -274,457 +162,348 @@ import Vue from 'vue'
 
 export default Vue.extend({
   name: 'SecurityPrivacySection',
-  data() {
-    return {
-      activeCategoryId: 1,
-      securityCategories: [
-        {
-          id: 1,
-          icon: ['fas', 'lock'],
-          title: 'Data Encryption & Protection',
-          description: 'Military-grade encryption for all your sensitive HR data',
-          features: [
-            'AES-256 encryption for data at rest',
-            'TLS 1.3 for data in transit',
-            'End-to-end encryption for sensitive documents',
-            'Encrypted database storage',
-            'Secure key management'
-          ]
-        },
-        {
-          id: 2,
-          icon: ['fas', 'user-shield'],
-          title: 'Access Control & Authentication',
-          description: 'Multi-layered security to ensure only authorized access',
-          features: [
-            'Multi-factor authentication (MFA)',
-            'Role-based access control (RBAC)',
-            'Single sign-on (SSO) integration',
-            'Session timeout controls',
-            'IP whitelisting and geolocation restrictions'
-          ]
-        },
-        {
-          id: 3,
-          icon: ['fas', 'eye'],
-          title: 'Monitoring & Audit Trail',
-          description: 'Complete visibility into all system activities',
-          features: [
-            '24/7 security monitoring',
-            'Complete audit logs',
-            'Real-time threat detection',
-            'Automated incident response',
-            'Detailed access reporting'
-          ]
-        },
-        {
-          id: 4,
-          icon: ['fas', 'cloud-upload'],
-          title: 'Backup & Recovery',
-          description: 'Automated backups with guaranteed data recovery',
-          features: [
-            'Automated daily backups',
-            'Point-in-time recovery',
-            'Cross-region backup replication',
-            'Disaster recovery planning',
-            '99.99% data recovery guarantee'
-          ]
-        }
-      ]
-    }
-  },
-  methods: {
-    toggleCategory(categoryId: number) {
-      this.activeCategoryId = this.activeCategoryId === categoryId ? 0 : categoryId
-    }
-  }
 })
 </script>
 
 <style lang="postcss" scoped>
-.text-gradient {
+/* Hero Section */
+.security-hero-section {
+  @apply relative min-h-screen;
+}
+
+.security-hero-container {
+  @apply relative w-full h-full min-h-screen;
+}
+
+/* Hero Background Image */
+.hero-image-side {
+  @apply absolute inset-0 w-full h-full;
+}
+
+.hero-bg-image {
+  @apply w-full h-full object-cover;
+}
+
+.hero-image-overlay {
+  @apply absolute inset-0;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.85) 0%,
+    rgba(0, 0, 0, 0.6) 40%,
+    rgba(59, 130, 246, 0.4) 70%,
+    rgba(139, 92, 246, 0.5) 100%
+  );
+}
+
+/* Content Overlay */
+.hero-content-overlay {
+  @apply absolute inset-0 z-10 py-20;
+  display: flex;
+  align-items: center;
+}
+
+.content-wrapper {
+  @apply grid grid-cols-1 lg:grid-cols-3 gap-12 items-start w-full;
+}
+
+/* Left Content - Main Text */
+.hero-text-content {
+  @apply lg:col-span-2 text-white;
+}
+
+.security-badge {
+  @apply inline-flex items-center space-x-3 px-6 py-3 rounded-full mb-8;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #10b981;
+  font-weight: 600;
+}
+
+.hero-title {
+  @apply text-4xl lg:text-6xl font-bold mb-8 leading-tight;
+  color: white;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.title-highlight {
+  background: linear-gradient(135deg, #10b981, #3b82f6, #8b5cf6);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-.badge {
-  backdrop-filter: blur(10px);
+.hero-description {
+  @apply text-xl lg:text-2xl mb-12 leading-relaxed;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
 }
 
-.animation-delay-3000 {
-  animation-delay: 3s;
+/* Security Highlights */
+.security-highlights {
+  @apply space-y-6 mb-12;
 }
 
-/* Security Visual */
-.security-visual {
-  @apply flex justify-center items-center;
-  animation: fadeInLeft 1s ease-out;
+.highlight-item {
+  @apply flex items-start space-x-4;
 }
 
-.security-center {
-  @apply relative w-80 h-80;
-}
-
-.shield-container {
-  @apply absolute inset-0 flex items-center justify-center;
-}
-
-.shield-outer {
-  @apply w-32 h-32 rounded-full flex items-center justify-center relative;
-  background: linear-gradient(135deg, rgba(34, 197, 94, 0.2), rgba(59, 130, 246, 0.2));
-  backdrop-filter: blur(20px);
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-}
-
-.shield-inner {
-  @apply w-20 h-20 rounded-full flex items-center justify-center relative;
-  background: linear-gradient(135deg, #22c55e, #3b82f6);
-}
-
-.shield-icon {
-  @apply text-3xl text-white;
-}
-
-.shield-pulse {
-  @apply absolute inset-0 rounded-full;
-  background: linear-gradient(135deg, rgba(34, 197, 94, 0.3), rgba(59, 130, 246, 0.3));
-  animation: shieldPulse 3s ease-in-out infinite;
-}
-
-@keyframes shieldPulse {
-  0%, 100% { transform: scale(1); opacity: 0.7; }
-  50% { transform: scale(1.2); opacity: 0.3; }
-}
-
-/* Security Orbits */
-.security-orbit {
-  @apply absolute rounded-full border border-white/20;
-  animation: orbit 15s linear infinite;
-}
-
-.orbit-1 {
-  @apply w-52 h-52 top-14 left-14;
-  animation-duration: 20s;
-}
-
-.orbit-2 {
-  @apply w-64 h-64 top-8 left-8;
-  animation-duration: 25s;
-  animation-direction: reverse;
-}
-
-.orbit-3 {
-  @apply w-72 h-72 top-2 left-2;
-  animation-duration: 30s;
-}
-
-.orbit-4 {
-  @apply w-80 h-80 inset-0;
-  animation-duration: 35s;
-  animation-direction: reverse;
-}
-
-@keyframes orbit {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-.orbit-item {
-  @apply absolute w-12 h-12 rounded-full flex items-center justify-center text-white text-sm;
+.highlight-icon {
+  @apply w-14 h-14 rounded-xl flex items-center justify-center flex-shrink-0;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
-  backdrop-filter: blur(10px);
+  backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.3);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  color: #10b981;
+  font-size: 20px;
 }
 
-.orbit-item.encryption { top: -6px; left: 50%; transform: translateX(-50%); }
-.orbit-item.authentication { top: 50%; right: -6px; transform: translateY(-50%); }
-.orbit-item.compliance { bottom: -6px; left: 50%; transform: translateX(-50%); }
-.orbit-item.backup { top: 50%; left: -6px; transform: translateY(-50%); }
-
-.orbit-label {
-  @apply absolute top-14 left-1/2 transform -translate-x-1/2 text-xs text-center whitespace-nowrap font-medium;
+.highlight-content h4 {
+  @apply text-xl font-bold mb-2;
+  color: white;
 }
 
-/* Security Features */
-.security-features {
-  animation: fadeInRight 1s ease-out;
+.highlight-content p {
+  @apply text-lg leading-relaxed;
+  color: rgba(255, 255, 255, 0.8);
 }
 
-.feature-category {
-  @apply mb-6 rounded-2xl overflow-hidden;
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+/* Security Stats Inline */
+.security-stats-inline {
+  @apply flex items-center space-x-8;
 }
 
-.category-header {
-  @apply p-6 cursor-pointer transition-all duration-300 flex items-center space-x-4;
+.stat-item {
+  @apply text-center;
 }
 
-.category-header:hover {
-  background: rgba(255, 255, 255, 0.1);
-}
-
-.category-header.active {
-  background: rgba(255, 255, 255, 0.15);
-}
-
-.category-icon {
-  @apply w-12 h-12 rounded-full flex items-center justify-center;
-  background: linear-gradient(135deg, #22c55e, #3b82f6);
-}
-
-.category-info {
-  @apply flex-1;
-}
-
-.category-title {
-  @apply text-lg font-semibold mb-1;
-}
-
-.category-description {
-  @apply text-sm text-gray-300;
-}
-
-.category-toggle {
-  @apply transition-transform duration-300;
-}
-
-.category-toggle .rotated {
-  transform: rotate(180deg);
-}
-
-.category-details {
-  @apply overflow-hidden transition-all duration-500;
-  max-height: 0;
-}
-
-.category-details.expanded {
-  max-height: 500px;
-}
-
-.details-content {
-  @apply p-6 pt-0;
-}
-
-.feature-list {
-  @apply space-y-3;
-}
-
-.feature-item {
-  @apply flex items-center space-x-3 text-gray-200;
-}
-
-.check-icon {
-  @apply text-green-400;
-}
-
-/* Compliance Grid */
-.compliance-grid {
-  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6;
-}
-
-.compliance-card {
-  @apply p-6 rounded-2xl text-center transition-all duration-300;
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.compliance-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
-}
-
-.compliance-icon {
-  @apply w-16 h-16 rounded-full flex items-center justify-center text-white text-2xl mx-auto mb-4;
-}
-
-.gdpr-icon { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
-.iso-icon { background: linear-gradient(135deg, #f59e0b, #d97706); }
-.uae-icon { background: linear-gradient(135deg, #10b981, #059669); }
-.soc-icon { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
-
-.compliance-title {
-  @apply text-lg font-semibold mb-2;
-}
-
-.compliance-desc {
-  @apply text-sm text-gray-300 mb-4;
-}
-
-.compliance-status {
-  @apply flex items-center justify-center space-x-2 text-green-400;
-}
-
-.compliance-status.verified {
-  @apply text-green-400;
-}
-
-/* Security Statistics */
-.security-stats {
-  animation: fadeInUp 1s ease-out;
-  animation-delay: 0.3s;
-}
-
-.stats-container {
-  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6;
-}
-
-.stat-card {
-  @apply flex items-center space-x-4 p-6 rounded-2xl transition-all duration-300;
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.stat-card:hover {
-  background: rgba(255, 255, 255, 0.15);
-  transform: scale(1.05);
-}
-
-.stat-icon {
-  @apply w-12 h-12 rounded-full flex items-center justify-center text-white;
-  background: linear-gradient(135deg, #22c55e, #3b82f6);
-}
-
-.stat-number {
-  @apply text-2xl font-bold;
+.stat-value {
+  @apply text-3xl lg:text-4xl font-bold;
+  background: linear-gradient(135deg, #10b981, #3b82f6);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .stat-label {
-  @apply text-sm font-medium;
+  @apply text-sm font-semibold mt-1;
+  color: rgba(255, 255, 255, 0.8);
 }
 
-.stat-sublabel {
-  @apply text-xs text-gray-300;
+.stat-divider {
+  @apply w-px h-12 bg-white/20;
 }
 
-/* Trust Section */
-.trust-section {
-  @apply text-center;
+/* Right Content - Certifications Panel */
+.certifications-panel {
+  @apply lg:col-span-1;
 }
 
-.trust-container {
-  @apply max-w-4xl mx-auto;
+.panel-header {
+  @apply mb-8 text-center pt-4;
 }
 
-.trust-title {
-  @apply text-3xl font-bold mb-4;
+.panel-header h3 {
+  @apply text-2xl font-bold mb-2;
+  color: white;
 }
 
-.trust-subtitle {
-  @apply text-lg text-gray-300 mb-12;
+.panel-header p {
+  @apply text-lg;
+  color: rgba(255, 255, 255, 0.8);
 }
 
-.trust-points {
-  @apply grid grid-cols-1 md:grid-cols-3 gap-8;
+/* Certifications Grid */
+.certifications-grid {
+  @apply space-y-4 mb-8;
 }
 
-.trust-point {
-  @apply text-center;
+.cert-card {
+  @apply p-6 rounded-2xl transition-all duration-300;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
 }
 
-.trust-icon {
-  @apply w-16 h-16 rounded-full flex items-center justify-center text-white text-2xl mx-auto mb-4;
-  background: linear-gradient(135deg, #22c55e, #3b82f6);
+.cert-card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
 }
 
-.trust-point h4 {
-  @apply text-lg font-semibold mb-2;
+.cert-card {
+  @apply flex items-start space-x-4;
 }
 
-.trust-point p {
-  @apply text-gray-300;
+.cert-icon {
+  @apply w-12 h-12 rounded-xl flex items-center justify-center text-white text-xl flex-shrink-0;
 }
 
-/* Background Grid */
-.security-grid {
-  background-image: 
-    linear-gradient(rgba(139, 92, 246, 0.1) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(139, 92, 246, 0.1) 1px, transparent 1px);
-  background-size: 50px 50px;
+.cert-icon.gdpr {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
 }
 
-/* Animations */
-@keyframes fadeInLeft {
-  from {
-    opacity: 0;
-    transform: translateX(-30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
+.cert-icon.iso {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
 }
 
-@keyframes fadeInRight {
-  from {
-    opacity: 0;
-    transform: translateX(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
+.cert-icon.soc {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
 }
 
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.cert-info h4 {
+  @apply text-lg font-bold mb-1;
+  color: white;
+}
+
+.cert-info p {
+  @apply text-sm mb-3;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.cert-status {
+  @apply flex items-center space-x-2 text-xs font-semibold;
+}
+
+.cert-status.verified {
+  color: #10b981;
+}
+
+.cert-status.certified {
+  color: #f59e0b;
+}
+
+.cert-status.audited {
+  color: #8b5cf6;
+}
+
+/* Trust Indicators */
+.trust-indicators {
+  @apply space-y-4;
+}
+
+.trust-item {
+  @apply flex items-center space-x-3 p-3 rounded-lg;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+}
+
+.trust-item svg {
+  @apply text-green-400;
 }
 
 /* Mobile Responsiveness */
 @media (max-width: 1024px) {
-  .security-center {
-    @apply w-64 h-64;
+  .content-wrapper {
+    @apply grid-cols-1 gap-8;
   }
-  
-  .compliance-grid {
-    @apply grid-cols-1 md:grid-cols-2;
+
+  .hero-title {
+    @apply text-3xl lg:text-5xl;
   }
-  
-  .stats-container {
-    @apply grid-cols-1 md:grid-cols-2;
+
+  .hero-description {
+    @apply text-lg lg:text-xl mb-8;
+  }
+
+  .security-highlights {
+    @apply mb-8;
+  }
+
+  .security-stats-inline {
+    @apply space-x-6;
+  }
+
+  .stat-value {
+    @apply text-2xl lg:text-3xl;
   }
 }
 
 @media (max-width: 768px) {
-  .security-center {
-    @apply w-48 h-48;
+  .security-hero-section {
+    @apply py-16;
+    min-height: auto;
   }
-  
-  .orbit-item {
-    @apply w-8 h-8 text-xs;
+
+  .hero-content-overlay {
+    @apply relative;
+    min-height: auto;
   }
-  
-  .orbit-label {
-    @apply text-xs;
+
+  .hero-title {
+    @apply text-3xl mb-6;
   }
-  
-  .compliance-grid {
-    @apply grid-cols-1;
+
+  .hero-description {
+    @apply text-lg mb-8;
   }
-  
-  .stats-container {
-    @apply grid-cols-1;
+
+  .highlight-item {
+    @apply space-x-3;
   }
-  
-  .stat-card {
-    @apply flex-col text-center space-x-0 space-y-3;
+
+  .highlight-icon {
+    @apply w-12 h-12 text-lg;
   }
-  
-  .trust-points {
-    @apply grid-cols-1;
+
+  .highlight-content h4 {
+    @apply text-lg;
+  }
+
+  .highlight-content p {
+    @apply text-base;
+  }
+
+  .security-stats-inline {
+    @apply flex-wrap justify-center space-x-0 space-y-4;
+  }
+
+  .stat-divider {
+    @apply hidden;
+  }
+
+  .certifications-grid {
+    @apply space-y-3;
+  }
+
+  .cert-card {
+    @apply p-4;
+  }
+
+  .trust-indicators {
+    @apply space-y-3;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    @apply text-2xl;
+  }
+
+  .hero-description {
+    @apply text-base;
+  }
+
+  .security-badge {
+    @apply px-4 py-2 text-sm;
+  }
+
+  .highlight-content h4 {
+    @apply text-base;
+  }
+
+  .highlight-content p {
+    @apply text-sm;
+  }
+
+  .stat-value {
+    @apply text-xl;
+  }
+
+  .panel-header h3 {
+    @apply text-xl;
   }
 }
 </style>

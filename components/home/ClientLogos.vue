@@ -3,7 +3,9 @@
     <div class="container mx-auto px-4 xl:px-6">
       <!-- Section Header -->
       <div class="section-header text-center mb-8">
-        <h2 class="section-title text-2xl lg:text-3xl font-bold text-gray-800 mb-3">
+        <h2
+          class="section-title text-2xl lg:text-3xl font-bold text-gray-800 mb-3"
+        >
           Trusted by Leading Companies
         </h2>
         <p class="section-description text-gray-600 max-w-xl mx-auto">
@@ -13,9 +15,9 @@
 
       <!-- Client Logos -->
       <div class="logos-container">
-        <div 
-          class="client-logo-item" 
-          v-for="(item, index) in clients" 
+        <div
+          class="client-logo-item"
+          v-for="(item, index) in clients"
           :key="item"
           :style="{ animationDelay: index * 0.1 + 's' }"
         >
@@ -111,16 +113,16 @@ export default Vue.extend({
   .trusted-companies-section {
     @apply py-10;
   }
-  
+
   .logos-container {
     @apply gap-6;
   }
-  
+
   .client-logo {
     height: 40px;
     max-width: 100px;
   }
-  
+
   .section-title {
     @apply text-xl;
   }

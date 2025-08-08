@@ -1,5 +1,8 @@
 <template>
-  <div class="hero-banner-wrapper" :class="currentView === 0 ? 'ai-view' : 'hr-view'">
+  <div
+    class="hero-banner-wrapper"
+    :class="currentView === 0 ? 'ai-view' : 'hr-view'"
+  >
     <!-- Sticky Navbar integrated in hero -->
     <nav
       :class="
@@ -120,7 +123,9 @@
     </nav>
 
     <!-- Hero Section -->
-    <div class="hero-section relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div
+      class="hero-section relative min-h-screen flex items-center justify-center overflow-hidden"
+    >
       <!-- Background Overlay -->
       <div
         class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40 z-10"
@@ -139,12 +144,10 @@
       <!-- Hero Content -->
       <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          
           <!-- Left Column - Text Content -->
           <div class="text-white hero-content">
-            
             <!-- AI Employee View -->
-            <div 
+            <div
               v-show="currentView === 0"
               class="content-view ai-content"
               :class="{ 'view-active': currentView === 0 }"
@@ -175,8 +178,8 @@
                 class="hero-description text-xl text-gray-200 mb-8 max-w-lg leading-relaxed"
               >
                 RadixHR's AI employee works 24/7, monitors your organization,
-                automates complex tasks, and provides intelligent insights to help
-                you make better decisions.
+                automates complex tasks, and provides intelligent insights to
+                help you make better decisions.
               </p>
 
               <div class="hero-stats flex items-center space-x-8 mb-8">
@@ -197,10 +200,7 @@
               <div class="flex flex-col sm:flex-row gap-4">
                 <NuxtLink to="/contact">
                   <button class="btn btn-ai group">
-                    <font-awesome-icon
-                      :icon="['fas', 'robot']"
-                      class="mr-2"
-                    />
+                    <font-awesome-icon :icon="['fas', 'robot']" class="mr-2" />
                     Meet AI Employee
                     <font-awesome-icon
                       :icon="['fas', 'arrow-right']"
@@ -221,7 +221,7 @@
             </div>
 
             <!-- HR Management View -->
-            <div 
+            <div
               v-show="currentView === 1"
               class="content-view hr-content"
               :class="{ 'view-active': currentView === 1 }"
@@ -251,9 +251,9 @@
               <p
                 class="hero-description text-xl text-gray-200 mb-8 max-w-lg leading-relaxed"
               >
-                RadixHR is a modern, all-in-one HR and people management solution
-                for SMEs. It reduces the daily hassle of managing your processes
-                and automates them.
+                RadixHR is a modern, all-in-one HR and people management
+                solution for SMEs. It reduces the daily hassle of managing your
+                processes and automates them.
               </p>
 
               <div class="hero-stats flex items-center space-x-8 mb-8">
@@ -296,9 +296,8 @@
 
           <!-- Right Column - Interactive Dashboard with Rotating Cards -->
           <div class="hidden lg:block hero-visual">
-            
             <!-- AI Employee Dashboard -->
-            <div 
+            <div
               v-show="currentView === 0"
               class="dashboard-preview ai-dashboard"
               :class="{ 'view-active': currentView === 0 }"
@@ -307,8 +306,13 @@
               <div class="dashboard-card main-card ai-card">
                 <div class="card-header">
                   <div class="flex items-center justify-between">
-                    <h3 class="text-white font-semibold text-lg flex items-center">
-                      <font-awesome-icon :icon="['fas', 'robot']" class="mr-2 text-blue-400" />
+                    <h3
+                      class="text-white font-semibold text-lg flex items-center"
+                    >
+                      <font-awesome-icon
+                        :icon="['fas', 'robot']"
+                        class="mr-2 text-blue-400"
+                      />
                       AI Control Center
                     </h3>
                     <div class="status-indicator">
@@ -333,7 +337,9 @@
                       <div>
                         <div class="stat-number">1,247</div>
                         <div class="stat-label">Employees Monitored</div>
-                        <div class="stat-trend ai-trend">AI Learning Active</div>
+                        <div class="stat-trend ai-trend">
+                          AI Learning Active
+                        </div>
                       </div>
                     </div>
 
@@ -360,19 +366,28 @@
                     <div class="ai-actions">
                       <div class="ai-action-item">
                         <span class="action-icon">
-                          <font-awesome-icon :icon="['fas', 'file-alt']" class="text-green-400" />
+                          <font-awesome-icon
+                            :icon="['fas', 'file-alt']"
+                            class="text-green-400"
+                          />
                         </span>
                         <span class="action-text">Generated 15 reports</span>
                       </div>
                       <div class="ai-action-item">
                         <span class="action-icon">
-                          <font-awesome-icon :icon="['fas', 'bell']" class="text-yellow-400" />
+                          <font-awesome-icon
+                            :icon="['fas', 'bell']"
+                            class="text-yellow-400"
+                          />
                         </span>
                         <span class="action-text">Sent 28 notifications</span>
                       </div>
                       <div class="ai-action-item">
                         <span class="action-icon">
-                          <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-red-400" />
+                          <font-awesome-icon
+                            :icon="['fas', 'shield-alt']"
+                            class="text-red-400"
+                          />
                         </span>
                         <span class="action-text">Detected 3 anomalies</span>
                       </div>
@@ -385,7 +400,10 @@
               <div class="rotating-cards-container">
                 <div class="rotating-cards">
                   <!-- AI Card 1: Multi-Platform Integration -->
-                  <div class="rotating-card ai-card-1" :class="{ active: activeCard === 0 }">
+                  <div
+                    class="rotating-card ai-card-1"
+                    :class="{ active: activeCard === 0 }"
+                  >
                     <div class="card-icon ai-integration-icon">
                       <font-awesome-icon :icon="['fas', 'plug']" />
                     </div>
@@ -403,7 +421,10 @@
                   </div>
 
                   <!-- AI Card 2: Meeting Assistant -->
-                  <div class="rotating-card ai-card-2" :class="{ active: activeCard === 1 }">
+                  <div
+                    class="rotating-card ai-card-2"
+                    :class="{ active: activeCard === 1 }"
+                  >
                     <div class="card-icon ai-meeting-icon">
                       <font-awesome-icon :icon="['fas', 'video']" />
                     </div>
@@ -419,7 +440,10 @@
                   </div>
 
                   <!-- AI Card 3: Voice Commands -->
-                  <div class="rotating-card ai-card-3" :class="{ active: activeCard === 2 }">
+                  <div
+                    class="rotating-card ai-card-3"
+                    :class="{ active: activeCard === 2 }"
+                  >
                     <div class="card-icon ai-voice-icon">
                       <font-awesome-icon :icon="['fas', 'microphone']" />
                     </div>
@@ -434,9 +458,12 @@
                       <div class="voice-wave"></div>
                     </div>
                   </div>
-                  
+
                   <!-- AI Card 4: Smart Notifications -->
-                  <div class="rotating-card ai-card-4" :class="{ active: activeCard === 3 }">
+                  <div
+                    class="rotating-card ai-card-4"
+                    :class="{ active: activeCard === 3 }"
+                  >
                     <div class="card-icon ai-notification-icon">
                       <font-awesome-icon :icon="['fas', 'bell']" />
                     </div>
@@ -450,9 +477,12 @@
                       <span class="badge normal">5 Normal</span>
                     </div>
                   </div>
-                  
+
                   <!-- AI Card 5: Document Processing -->
-                  <div class="rotating-card ai-card-5" :class="{ active: activeCard === 4 }">
+                  <div
+                    class="rotating-card ai-card-5"
+                    :class="{ active: activeCard === 4 }"
+                  >
                     <div class="card-icon ai-document-icon">
                       <font-awesome-icon :icon="['fas', 'file-alt']" />
                     </div>
@@ -466,9 +496,12 @@
                       <span class="counter-label">processed today</span>
                     </div>
                   </div>
-                  
+
                   <!-- AI Card 6: Employee Onboarding -->
-                  <div class="rotating-card ai-card-6" :class="{ active: activeCard === 5 }">
+                  <div
+                    class="rotating-card ai-card-6"
+                    :class="{ active: activeCard === 5 }"
+                  >
                     <div class="card-icon ai-onboarding-icon">
                       <font-awesome-icon :icon="['fas', 'user-plus']" />
                     </div>
@@ -483,9 +516,12 @@
                       </div>
                     </div>
                   </div>
-                  
+
                   <!-- AI Card 7: Policy Assistant -->
-                  <div class="rotating-card ai-card-7" :class="{ active: activeCard === 6 }">
+                  <div
+                    class="rotating-card ai-card-7"
+                    :class="{ active: activeCard === 6 }"
+                  >
                     <div class="card-icon ai-policy-icon">
                       <font-awesome-icon :icon="['fas', 'gavel']" />
                     </div>
@@ -499,9 +535,12 @@
                       <span class="policy-badge company">Company</span>
                     </div>
                   </div>
-                  
+
                   <!-- AI Card 8: Task Automation -->
-                  <div class="rotating-card ai-card-8" :class="{ active: activeCard === 7 }">
+                  <div
+                    class="rotating-card ai-card-8"
+                    :class="{ active: activeCard === 7 }"
+                  >
                     <div class="card-icon ai-automation-full-icon">
                       <font-awesome-icon :icon="['fas', 'gear']" />
                     </div>
@@ -524,7 +563,7 @@
             </div>
 
             <!-- HR Management Dashboard -->
-            <div 
+            <div
               v-show="currentView === 1"
               class="dashboard-preview hr-dashboard"
               :class="{ 'view-active': currentView === 1 }"
@@ -735,9 +774,9 @@ export default Vue.extend({
       scrolled: false,
       mobileMenuOpen: false,
       activeCard: 0,
-      cardRotationInterval: null,
+      cardRotationInterval: null as NodeJS.Timeout | null,
       currentView: 0, // 0 = AI Employee, 1 = HR Management
-      viewSwitchInterval: null,
+      viewSwitchInterval: null as NodeJS.Timeout | null,
     }
   },
   mounted() {
@@ -770,6 +809,7 @@ export default Vue.extend({
     stopCardRotation() {
       if (this.cardRotationInterval) {
         clearInterval(this.cardRotationInterval)
+        this.cardRotationInterval = null
       }
     },
     startViewSwitching() {
@@ -779,8 +819,8 @@ export default Vue.extend({
     },
     startCounterAnimation() {
       const counters = document.querySelectorAll('.counter-animation')
-      counters.forEach(counter => {
-        const target = parseInt(counter.getAttribute('data-target'))
+      counters.forEach((counter) => {
+        const target = parseInt(counter.getAttribute('data-target') || '0')
         let current = 0
         const increment = target / 60 // 60 frames for 1 second
         const timer = setInterval(() => {
@@ -789,7 +829,8 @@ export default Vue.extend({
             counter.textContent = target + (target === 500 ? '+' : '')
             clearInterval(timer)
           } else {
-            counter.textContent = Math.floor(current) + (target === 500 ? '+' : '')
+            counter.textContent =
+              Math.floor(current) + (target === 500 ? '+' : '')
           }
         }, 16) // 60fps
       })
@@ -797,6 +838,7 @@ export default Vue.extend({
     stopViewSwitching() {
       if (this.viewSwitchInterval) {
         clearInterval(this.viewSwitchInterval)
+        this.viewSwitchInterval = null
       }
     },
   },
@@ -1308,9 +1350,15 @@ export default Vue.extend({
   animation: slideInFromLeft 0.6s ease-out forwards;
 }
 
-.capability-item:nth-child(1) { animation-delay: 0.2s; }
-.capability-item:nth-child(2) { animation-delay: 0.4s; }
-.capability-item:nth-child(3) { animation-delay: 0.6s; }
+.capability-item:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.capability-item:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.capability-item:nth-child(3) {
+  animation-delay: 0.6s;
+}
 
 .capability-item:hover {
   background: rgba(59, 130, 246, 0.15);
@@ -1365,9 +1413,15 @@ export default Vue.extend({
   animation: slideInFromLeft 0.6s ease-out forwards;
 }
 
-.feature-point:nth-child(1) { animation-delay: 0.2s; }
-.feature-point:nth-child(2) { animation-delay: 0.4s; }
-.feature-point:nth-child(3) { animation-delay: 0.6s; }
+.feature-point:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.feature-point:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.feature-point:nth-child(3) {
+  animation-delay: 0.6s;
+}
 
 .feature-check {
   @apply w-6 h-6 rounded-full flex items-center justify-center text-green-400;
@@ -1418,10 +1472,18 @@ export default Vue.extend({
   animation: pulse 1s infinite;
 }
 
-.success-icon { border-left-color: #22c55e; }
-.warning-icon { border-left-color: #eab308; }
-.alert-icon { border-left-color: #ef4444; }
-.info-icon { border-left-color: #3b82f6; }
+.success-icon {
+  border-left-color: #22c55e;
+}
+.warning-icon {
+  border-left-color: #eab308;
+}
+.alert-icon {
+  border-left-color: #ef4444;
+}
+.info-icon {
+  border-left-color: #3b82f6;
+}
 
 /* Enhanced AI Cards */
 .enhanced-ai-card {
@@ -1437,9 +1499,15 @@ export default Vue.extend({
   @apply text-xs font-medium;
 }
 
-.card-status.online { color: #22c55e; }
-.card-status.processing { color: #eab308; }
-.card-status.success { color: #06b6d4; }
+.card-status.online {
+  color: #22c55e;
+}
+.card-status.processing {
+  color: #eab308;
+}
+.card-status.success {
+  color: #06b6d4;
+}
 
 .card-progress {
   @apply mt-3;
@@ -1456,7 +1524,9 @@ export default Vue.extend({
 }
 
 @keyframes progressFill {
-  from { width: 0; }
+  from {
+    width: 0;
+  }
 }
 
 .progress-text {
@@ -1485,7 +1555,9 @@ export default Vue.extend({
 }
 
 @keyframes barGrow {
-  from { height: 0; }
+  from {
+    height: 0;
+  }
 }
 
 .card-counter {
@@ -1515,7 +1587,9 @@ export default Vue.extend({
 }
 
 @keyframes sentimentGrow {
-  from { width: 0; }
+  from {
+    width: 0;
+  }
 }
 
 /* Additional AI Card Icons */
@@ -1635,7 +1709,8 @@ export default Vue.extend({
 }
 
 @keyframes voiceWave {
-  0%, 100% {
+  0%,
+  100% {
     transform: scaleY(0.5);
   }
   50% {
@@ -1680,7 +1755,11 @@ export default Vue.extend({
 
 .progress-ring {
   @apply w-10 h-10 rounded-full flex items-center justify-center relative;
-  background: conic-gradient(from 0deg, #22c55e 0deg 262.8deg, rgba(255,255,255,0.1) 262.8deg 360deg);
+  background: conic-gradient(
+    from 0deg,
+    #22c55e 0deg 262.8deg,
+    rgba(255, 255, 255, 0.1) 262.8deg 360deg
+  );
 }
 
 .progress-ring::before {
@@ -1794,7 +1873,11 @@ export default Vue.extend({
 }
 
 @keyframes bounceArrow {
-  0%, 20%, 50%, 80%, 100% {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
     transform: translateY(0);
   }
   40% {
@@ -1892,12 +1975,30 @@ export default Vue.extend({
   animation: particleFloat 8s linear infinite;
 }
 
-.particle-1 { left: 10%; animation-delay: 0s; }
-.particle-2 { left: 25%; animation-delay: 2s; }
-.particle-3 { left: 50%; animation-delay: 4s; }
-.particle-4 { left: 75%; animation-delay: 1s; }
-.particle-5 { left: 85%; animation-delay: 3s; }
-.particle-6 { left: 40%; animation-delay: 5s; }
+.particle-1 {
+  left: 10%;
+  animation-delay: 0s;
+}
+.particle-2 {
+  left: 25%;
+  animation-delay: 2s;
+}
+.particle-3 {
+  left: 50%;
+  animation-delay: 4s;
+}
+.particle-4 {
+  left: 75%;
+  animation-delay: 1s;
+}
+.particle-5 {
+  left: 85%;
+  animation-delay: 3s;
+}
+.particle-6 {
+  left: 40%;
+  animation-delay: 5s;
+}
 
 @keyframes particleFloat {
   0% {
@@ -1928,7 +2029,12 @@ export default Vue.extend({
 
 .grid-line {
   position: absolute;
-  background: linear-gradient(90deg, transparent, rgba(139, 92, 246, 0.3), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(139, 92, 246, 0.3),
+    transparent
+  );
 }
 
 .grid-line.horizontal {
@@ -1941,14 +2047,34 @@ export default Vue.extend({
   height: 100%;
 }
 
-.line-1 { top: 25%; animation: gridPulse 4s ease-in-out infinite; }
-.line-2 { top: 75%; animation: gridPulse 4s ease-in-out infinite; animation-delay: 2s; }
-.line-3 { left: 25%; animation: gridPulse 4s ease-in-out infinite; animation-delay: 1s; }
-.line-4 { right: 25%; animation: gridPulse 4s ease-in-out infinite; animation-delay: 3s; }
+.line-1 {
+  top: 25%;
+  animation: gridPulse 4s ease-in-out infinite;
+}
+.line-2 {
+  top: 75%;
+  animation: gridPulse 4s ease-in-out infinite;
+  animation-delay: 2s;
+}
+.line-3 {
+  left: 25%;
+  animation: gridPulse 4s ease-in-out infinite;
+  animation-delay: 1s;
+}
+.line-4 {
+  right: 25%;
+  animation: gridPulse 4s ease-in-out infinite;
+  animation-delay: 3s;
+}
 
 @keyframes gridPulse {
-  0%, 100% { opacity: 0.1; }
-  50% { opacity: 0.3; }
+  0%,
+  100% {
+    opacity: 0.1;
+  }
+  50% {
+    opacity: 0.3;
+  }
 }
 
 /* Dashboard Glows */
@@ -2147,15 +2273,15 @@ export default Vue.extend({
     position: relative;
     top: 0;
   }
-  
+
   .ai-capabilities-grid {
     @apply grid-cols-1 gap-3;
   }
-  
+
   .capability-item {
     @apply p-3;
   }
-  
+
   .particles-container {
     display: none;
   }
@@ -2181,41 +2307,47 @@ export default Vue.extend({
     gap: 1rem;
     margin-bottom: 2rem;
   }
-  
+
   .enhanced-stat {
     @apply flex-col items-start space-x-0 space-y-2 p-2;
   }
-  
+
   .capability-item {
     @apply flex-col items-start space-x-0 space-y-3 p-3;
   }
-  
+
   .grid-lines {
     display: none;
   }
-  
+
   .view-indicators {
     display: none;
   }
-  
+
   .platform-icons {
     @apply flex-wrap gap-1;
   }
-  
+
   .platform-dot {
     @apply w-5 h-5 text-xs;
   }
-  
+
   .voice-indicator {
     @apply h-4;
   }
-  
+
   .voice-wave {
     @apply w-0.5;
   }
-  
-  .voice-wave:nth-child(1) { height: 8px; }
-  .voice-wave:nth-child(2) { height: 12px; }
-  .voice-wave:nth-child(3) { height: 10px; }
+
+  .voice-wave:nth-child(1) {
+    height: 8px;
+  }
+  .voice-wave:nth-child(2) {
+    height: 12px;
+  }
+  .voice-wave:nth-child(3) {
+    height: 10px;
+  }
 }
 </style>
