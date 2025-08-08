@@ -29,7 +29,7 @@
             </div>
             <ProductMenus v-if="isOpen" @onClick="toggleDropdown" />
           </li>
-        <!-- <li @click="isOpen = false">
+          <!-- <li @click="isOpen = false">
             <NuxtLink to="/pricing">Pricing</NuxtLink>
           </li> -->
           <li @click="isOpen = false">
