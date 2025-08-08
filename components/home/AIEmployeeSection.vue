@@ -1,254 +1,318 @@
 <template>
-  <div class="ai-employee-section relative py-20 bg-gradient-to-br from-slate-50 to-purple-50 overflow-hidden">
-    <!-- Background Elements -->
-    <div class="absolute inset-0 opacity-5">
-      <div class="absolute top-10 left-10 w-32 h-32 bg-purple-400 rounded-full mix-blend-multiply filter blur-xl animate-pulse"></div>
-      <div class="absolute bottom-10 right-10 w-40 h-40 bg-blue-400 rounded-full mix-blend-multiply filter blur-xl animate-pulse animation-delay-2000"></div>
+  <div class="ai-employee-section relative py-20 bg-gradient-to-br from-slate-50 via-purple-50 to-blue-50 overflow-hidden">
+    <!-- Animated Background -->
+    <div class="absolute inset-0">
+      <!-- Floating Elements -->
+      <div class="floating-elements">
+        <div class="floating-circle circle-1"></div>
+        <div class="floating-circle circle-2"></div>
+        <div class="floating-circle circle-3"></div>
+      </div>
+      
+      <!-- Neural Network Background -->
+      <div class="neural-network">
+        <svg class="w-full h-full absolute inset-0 opacity-5" viewBox="0 0 1000 1000">
+          <defs>
+            <linearGradient id="neural-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+          <!-- Animated neural connections -->
+          <g class="neural-connections">
+            <line x1="100" y1="100" x2="300" y2="200" stroke="url(#neural-gradient)" stroke-width="2" opacity="0.3">
+              <animate attributeName="opacity" values="0.1;0.5;0.1" dur="3s" repeatCount="indefinite" />
+            </line>
+            <line x1="300" y1="200" x2="500" y2="150" stroke="url(#neural-gradient)" stroke-width="2" opacity="0.3">
+              <animate attributeName="opacity" values="0.1;0.5;0.1" dur="4s" repeatCount="indefinite" />
+            </line>
+          </g>
+        </svg>
+      </div>
     </div>
 
     <div class="container mx-auto px-4 xl:px-6 relative z-10">
-      <!-- Section Header -->
+      <!-- Main Hero Section -->
       <div class="text-center mb-16">
-        <div class="badge bg-purple-100 text-purple-600 px-6 py-3 rounded-full inline-block mb-6 border border-purple-200">
-          <div class="flex items-center justify-center">
-            <font-awesome-icon :icon="['fas', 'robot']" class="mr-2 text-purple-600" />
-            <span class="font-semibold">AI Employee</span>
-          </div>
+        <div class="ai-badge-hero">
+          <div class="badge-glow"></div>
+          <font-awesome-icon :icon="['fas', 'robot']" class="text-lg mr-3" />
+          <span class="font-bold">Meet Your AI Employee</span>
+          <div class="badge-pulse"></div>
         </div>
         
-        <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
-          Your AI Employee is
-          <span class="text-gradient bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
-            Always Available
-          </span>
-        </h2>
+        <h1 class="text-4xl lg:text-6xl font-bold text-gray-800 mb-6 leading-tight">
+          Your
+          <span class="ai-text-gradient">AI Employee</span>
+          <br />
+          <span class="typing-text">{{ currentCapability }}</span>
+        </h1>
         
-        <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-          Meet your virtual HR assistant that works 24/7 across all your favorite platforms. 
-          From Slack conversations to joining team meetings, your AI employee is always ready to help.
+        <p class="text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-8">
+          Meet the most advanced AI workforce member that integrates seamlessly into your organization. 
+          With computer access, internet browsing, and human-like interactions.
         </p>
+
+        <!-- AI Avatar -->
+        <div class="ai-avatar-container mb-12">
+          <div class="ai-avatar">
+            <div class="avatar-face">
+              <div class="avatar-eyes">
+                <div class="eye left-eye">
+                  <div class="pupil"></div>
+                </div>
+                <div class="eye right-eye">
+                  <div class="pupil"></div>
+                </div>
+              </div>
+              <div class="avatar-mouth"></div>
+            </div>
+            <div class="avatar-pulse"></div>
+            <div class="avatar-rings">
+              <div class="ring ring-1"></div>
+              <div class="ring ring-2"></div>
+            </div>
+          </div>
+          <div class="status-indicator">
+            <div class="status-dot"></div>
+            <span>Always Active</span>
+          </div>
+        </div>
       </div>
 
-      <!-- Main Content Grid -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-        
-        <!-- Left Column - Platform Showcase -->
-        <div class="platform-showcase">
-          <h3 class="text-2xl font-bold text-gray-800 mb-8">Available Everywhere You Work</h3>
-          
-          <!-- Platform Cards Grid -->
-          <div class="grid grid-cols-2 gap-6">
-            
-            <!-- Slack Platform -->
-            <div class="platform-card slack-card" @mouseenter="setActivePlatform('slack')" :class="{ active: activePlatform === 'slack' }">
-              <div class="platform-header">
+      <!-- Core Capabilities -->
+      <div class="capabilities-section mb-16">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl lg:text-4xl font-bold text-gray-800 mb-4">
+            Core
+            <span class="text-gradient bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
+              Capabilities
+            </span>
+          </h2>
+          <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+            Advanced AI capabilities that make it your perfect digital workforce member
+          </p>
+        </div>
+
+        <div class="capabilities-grid">
+          <div class="capability-card" :class="{ active: activeCapability === 'data' }" @mouseenter="setActiveCapability('data')">
+            <div class="capability-icon">
+              <font-awesome-icon :icon="['fas', 'database']" />
+              <div class="icon-glow"></div>
+            </div>
+            <h3>Organization Data</h3>
+            <p>Complete access to HR systems and employee records</p>
+            <div class="capability-stat">100% Coverage</div>
+          </div>
+
+          <div class="capability-card" :class="{ active: activeCapability === 'meeting' }" @mouseenter="setActiveCapability('meeting')">
+            <div class="capability-icon">
+              <font-awesome-icon :icon="['fas', 'video']" />
+              <div class="icon-glow"></div>
+            </div>
+            <h3>Meeting Integration</h3>
+            <p>Joins meetings with avatar and provides insights</p>
+            <div class="capability-stat">24/7 Available</div>
+          </div>
+
+          <div class="capability-card" :class="{ active: activeCapability === 'knowledge' }" @mouseenter="setActiveCapability('knowledge')">
+            <div class="capability-icon">
+              <font-awesome-icon :icon="['fas', 'users']" />
+              <div class="icon-glow"></div>
+            </div>
+            <h3>Employee Knowledge</h3>
+            <p>Knows every employee personally with full context</p>
+            <div class="capability-stat">1,247 Profiles</div>
+          </div>
+
+          <div class="capability-card" :class="{ active: activeCapability === 'personality' }" @mouseenter="setActiveCapability('personality')">
+            <div class="capability-icon">
+              <font-awesome-icon :icon="['fas', 'sliders']" />
+              <div class="icon-glow"></div>
+            </div>
+            <h3>Custom Personality</h3>
+            <p>Fine-tune behavior to match company culture</p>
+            <div class="capability-stat">50+ Traits</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Platform Integration -->
+      <div class="platforms-section mb-16">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl lg:text-4xl font-bold text-gray-800 mb-4">
+            Available
+            <span class="text-gradient bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
+              Everywhere
+            </span>
+          </h2>
+          <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+            Seamlessly integrates with all the tools your team already uses
+          </p>
+        </div>
+
+        <!-- Platform Icons Grid -->
+        <div class="platforms-grid">
+          <!-- Communication Platforms -->
+          <div class="platform-category">
+            <h3 class="category-title">Communication</h3>
+            <div class="platform-icons">
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('slack')" :class="{ active: activePlatform === 'slack' }">
                 <div class="platform-icon slack-icon">
                   <font-awesome-icon :icon="['fab', 'slack']" />
                 </div>
-                <div class="platform-status online">
-                  <span class="status-dot"></span>
-                  <span class="status-text">Online</span>
-                </div>
+                <span class="platform-name">Slack</span>
+                <div class="status-dot"></div>
               </div>
-              <h4 class="platform-name">Slack Integration</h4>
-              <p class="platform-desc">Instant responses in your Slack channels and DMs</p>
-              <div class="platform-stats">
-                <span class="stat">24/7 Available</span>
-                <span class="stat">Instant Response</span>
-              </div>
-            </div>
 
-            <!-- Microsoft Teams Platform -->
-            <div class="platform-card teams-card" @mouseenter="setActivePlatform('teams')" :class="{ active: activePlatform === 'teams' }">
-              <div class="platform-header">
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('teams')" :class="{ active: activePlatform === 'teams' }">
                 <div class="platform-icon teams-icon">
                   <font-awesome-icon :icon="['fab', 'microsoft']" />
                 </div>
-                <div class="platform-status online">
-                  <span class="status-dot"></span>
-                  <span class="status-text">Online</span>
-                </div>
+                <span class="platform-name">Teams</span>
+                <div class="status-dot"></div>
               </div>
-              <h4 class="platform-name">Microsoft Teams</h4>
-              <p class="platform-desc">Joins meetings, takes notes, and provides summaries</p>
-              <div class="platform-stats">
-                <span class="stat">Auto-join meetings</span>
-                <span class="stat">Meeting notes</span>
-              </div>
-            </div>
 
-            <!-- WhatsApp Platform -->
-            <div class="platform-card whatsapp-card" @mouseenter="setActivePlatform('whatsapp')" :class="{ active: activePlatform === 'whatsapp' }">
-              <div class="platform-header">
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('discord')" :class="{ active: activePlatform === 'discord' }">
+                <div class="platform-icon discord-icon">
+                  <font-awesome-icon :icon="['fab', 'discord']" />
+                </div>
+                <span class="platform-name">Discord</span>
+                <div class="status-dot"></div>
+              </div>
+
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('whatsapp')" :class="{ active: activePlatform === 'whatsapp' }">
                 <div class="platform-icon whatsapp-icon">
                   <font-awesome-icon :icon="['fab', 'whatsapp']" />
                 </div>
-                <div class="platform-status online">
-                  <span class="status-dot"></span>
-                  <span class="status-text">Online</span>
-                </div>
-              </div>
-              <h4 class="platform-name">WhatsApp Business</h4>
-              <p class="platform-desc">HR queries and quick employee assistance</p>
-              <div class="platform-stats">
-                <span class="stat">Quick queries</span>
-                <span class="stat">Instant help</span>
+                <span class="platform-name">WhatsApp</span>
+                <div class="status-dot"></div>
               </div>
             </div>
+          </div>
 
-            <!-- Email Platform -->
-            <div class="platform-card email-card" @mouseenter="setActivePlatform('email')" :class="{ active: activePlatform === 'email' }">
-              <div class="platform-header">
+          <!-- Productivity Platforms -->
+          <div class="platform-category">
+            <h3 class="category-title">Productivity</h3>
+            <div class="platform-icons">
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('notion')" :class="{ active: activePlatform === 'notion' }">
+                <div class="platform-icon notion-icon">
+                  <font-awesome-icon :icon="['fas', 'book']" />
+                </div>
+                <span class="platform-name">Notion</span>
+                <div class="status-dot"></div>
+              </div>
+
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('google')" :class="{ active: activePlatform === 'google' }">
+                <div class="platform-icon google-icon">
+                  <font-awesome-icon :icon="['fab', 'google']" />
+                </div>
+                <span class="platform-name">Google</span>
+                <div class="status-dot"></div>
+              </div>
+
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('trello')" :class="{ active: activePlatform === 'trello' }">
+                <div class="platform-icon trello-icon">
+                  <font-awesome-icon :icon="['fab', 'trello']" />
+                </div>
+                <span class="platform-name">Trello</span>
+                <div class="status-dot"></div>
+              </div>
+
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('asana')" :class="{ active: activePlatform === 'asana' }">
+                <div class="platform-icon asana-icon">
+                  <font-awesome-icon :icon="['fas', 'tasks']" />
+                </div>
+                <span class="platform-name">Asana</span>
+                <div class="status-dot"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- System Access -->
+          <div class="platform-category">
+            <h3 class="category-title">System Access</h3>
+            <div class="platform-icons">
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('email')" :class="{ active: activePlatform === 'email' }">
                 <div class="platform-icon email-icon">
                   <font-awesome-icon :icon="['fas', 'envelope']" />
                 </div>
-                <div class="platform-status online">
-                  <span class="status-dot"></span>
-                  <span class="status-text">Online</span>
-                </div>
-              </div>
-              <h4 class="platform-name">Email Assistant</h4>
-              <p class="platform-desc">Automated email responses and smart routing</p>
-              <div class="platform-stats">
-                <span class="stat">Smart routing</span>
-                <span class="stat">Auto-response</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Column - Chat Interface Demo -->
-        <div class="chat-demo-container">
-          <div class="chat-interface">
-            <div class="chat-header">
-              <div class="chat-avatar">
-                <font-awesome-icon :icon="['fas', 'robot']" />
-              </div>
-              <div class="chat-info">
-                <h4 class="chat-name">RadixHR AI Employee</h4>
-                <p class="chat-status">
-                  <span class="online-indicator"></span>
-                  Always Online
-                </p>
-              </div>
-            </div>
-
-            <div class="chat-messages">
-              <!-- User Message -->
-              <div class="message user-message">
-                <div class="message-bubble user-bubble">
-                  How many employees are on leave today?
-                </div>
-                <div class="message-time">10:30 AM</div>
+                <span class="platform-name">Email</span>
+                <div class="status-dot"></div>
               </div>
 
-              <!-- AI Response -->
-              <div class="message ai-message" :class="{ visible: showAIResponse }">
-                <div class="message-avatar">
-                  <font-awesome-icon :icon="['fas', 'robot']" />
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('browser')" :class="{ active: activePlatform === 'browser' }">
+                <div class="platform-icon browser-icon">
+                  <font-awesome-icon :icon="['fas', 'globe']" />
                 </div>
-                <div class="message-content">
-                  <div class="message-bubble ai-bubble">
-                    Currently, 12 employees are on leave today:
-                    <div class="leave-breakdown">
-                      <div class="leave-item">
-                        <span class="leave-type">Sick Leave:</span>
-                        <span class="leave-count">7 employees</span>
-                      </div>
-                      <div class="leave-item">
-                        <span class="leave-type">Annual Leave:</span>
-                        <span class="leave-count">5 employees</span>
-                      </div>
-                    </div>
-                    <div class="quick-actions">
-                      <button class="action-btn">View Details</button>
-                      <button class="action-btn">Export Report</button>
-                    </div>
-                  </div>
-                  <div class="message-time">10:30 AM</div>
-                </div>
+                <span class="platform-name">Browser</span>
+                <div class="status-dot"></div>
               </div>
 
-              <!-- Typing Indicator -->
-              <div class="message ai-message typing" :class="{ visible: showTyping }">
-                <div class="message-avatar">
-                  <font-awesome-icon :icon="['fas', 'robot']" />
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('computer')" :class="{ active: activePlatform === 'computer' }">
+                <div class="platform-icon computer-icon">
+                  <font-awesome-icon :icon="['fas', 'desktop']" />
                 </div>
-                <div class="typing-indicator">
-                  <div class="typing-dots">
-                    <div class="dot"></div>
-                    <div class="dot"></div>
-                    <div class="dot"></div>
-                  </div>
-                </div>
+                <span class="platform-name">Computer</span>
+                <div class="status-dot"></div>
               </div>
-            </div>
 
-            <!-- Chat Input -->
-            <div class="chat-input">
-              <input 
-                type="text" 
-                placeholder="Ask your AI Employee anything..."
-                class="input-field"
-                @focus="startTypingDemo"
-              />
-              <button class="send-button">
-                <font-awesome-icon :icon="['fas', 'paper-plane']" />
-              </button>
-            </div>
-          </div>
-
-          <!-- AI Capabilities Sidebar -->
-          <div class="ai-capabilities">
-            <h4 class="capabilities-title">AI Capabilities</h4>
-            <div class="capability-list">
-              <div class="capability-item" v-for="capability in aiCapabilities" :key="capability.id">
-                <div class="capability-icon">
-                  <font-awesome-icon :icon="capability.icon" />
+              <div class="platform-icon-wrapper" @mouseenter="setActivePlatform('api')" :class="{ active: activePlatform === 'api' }">
+                <div class="platform-icon api-icon">
+                  <font-awesome-icon :icon="['fas', 'code']" />
                 </div>
-                <div class="capability-content">
-                  <h5 class="capability-name">{{ capability.name }}</h5>
-                  <p class="capability-desc">{{ capability.description }}</p>
-                </div>
+                <span class="platform-name">API</span>
+                <div class="status-dot"></div>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Bottom Statistics -->
-      <div class="ai-stats-section mt-20">
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-          <div class="stat-card">
-            <div class="stat-icon">
-              <font-awesome-icon :icon="['fas', 'clock']" />
-            </div>
-            <div class="stat-number">24/7</div>
-            <div class="stat-label">Always Available</div>
+      <!-- Statistics & CTA -->
+      <div class="bottom-section">
+        <!-- Quick Stats -->
+        <div class="quick-stats mb-12">
+          <div class="stat-item">
+            <div class="stat-number">99.9%</div>
+            <div class="stat-label">Uptime</div>
           </div>
-          
-          <div class="stat-card">
-            <div class="stat-icon">
-              <font-awesome-icon :icon="['fas', 'bolt']" />
-            </div>
-            <div class="stat-number">&lt; 2s</div>
-            <div class="stat-label">Response Time</div>
+          <div class="stat-item">
+            <div class="stat-number">&lt; 0.5s</div>
+            <div class="stat-label">Response</div>
           </div>
-          
-          <div class="stat-card">
-            <div class="stat-icon">
-              <font-awesome-icon :icon="['fas', 'language']" />
-            </div>
-            <div class="stat-number">10+</div>
+          <div class="stat-item">
+            <div class="stat-number">15+</div>
             <div class="stat-label">Languages</div>
           </div>
-          
-          <div class="stat-card">
-            <div class="stat-icon">
-              <font-awesome-icon :icon="['fas', 'tasks']" />
-            </div>
-            <div class="stat-number">500+</div>
-            <div class="stat-label">HR Tasks Automated</div>
+          <div class="stat-item">
+            <div class="stat-number">1000+</div>
+            <div class="stat-label">Daily Tasks</div>
+          </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="cta-section text-center">
+          <h3 class="text-2xl font-bold text-gray-800 mb-4">
+            Ready to Meet Your AI Employee?
+          </h3>
+          <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
+            Discover how our AI Employee can transform your organization with advanced capabilities, 
+            seamless integrations, and human-like interactions.
+          </p>
+          <div class="cta-buttons">
+            <NuxtLink 
+              to="/ai-employee" 
+              class="btn-primary"
+            >
+              <font-awesome-icon :icon="['fas', 'robot']" class="mr-2" />
+              Learn More About AI Employee
+              <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2" />
+            </NuxtLink>
+            <button class="btn-secondary">
+              <font-awesome-icon :icon="['fas', 'calendar']" class="mr-2" />
+              Schedule Demo
+            </button>
           </div>
         </div>
       </div>
@@ -264,73 +328,283 @@ export default Vue.extend({
   data() {
     return {
       activePlatform: 'slack',
-      showTyping: false,
-      showAIResponse: false,
-      aiCapabilities: [
-        {
-          id: 1,
-          icon: ['fas', 'comments'],
-          name: 'Natural Conversations',
-          description: 'Understands context and provides human-like responses'
-        },
-        {
-          id: 2,
-          icon: ['fas', 'video'],
-          name: 'Meeting Integration',
-          description: 'Joins meetings, records, and creates summaries'
-        },
-        {
-          id: 3,
-          icon: ['fas', 'file-alt'],
-          name: 'Document Processing',
-          description: 'Reads and processes any document instantly'
-        },
-        {
-          id: 4,
-          icon: ['fas', 'chart-bar'],
-          name: 'Smart Analytics',
-          description: 'Provides insights and data-driven recommendations'
-        }
-      ]
+      activeCapability: 'data',
+      currentCapability: 'Works Everywhere',
+      capabilities: [
+        'Works Everywhere',
+        'Knows Everyone',
+        'Learns Continuously',
+        'Adapts Instantly'
+      ],
+      capabilityIndex: 0
     }
   },
   mounted() {
     // Auto-cycle through platforms
     setInterval(() => {
-      const platforms = ['slack', 'teams', 'whatsapp', 'email']
+      const platforms = ['slack', 'teams', 'discord', 'whatsapp', 'notion', 'google', 'trello', 'asana', 'email', 'browser', 'computer', 'api']
       const currentIndex = platforms.indexOf(this.activePlatform)
       this.activePlatform = platforms[(currentIndex + 1) % platforms.length]
-    }, 4000)
+    }, 3000)
 
-    // Show AI response after delay
-    setTimeout(() => {
-      this.showAIResponse = true
-    }, 2000)
+    // Auto-cycle through capabilities text
+    setInterval(() => {
+      this.capabilityIndex = (this.capabilityIndex + 1) % this.capabilities.length
+      this.currentCapability = this.capabilities[this.capabilityIndex]
+    }, 3000)
+
+    // Auto-cycle through capability cards
+    setInterval(() => {
+      const capabilities = ['data', 'meeting', 'knowledge', 'personality']
+      const currentIndex = capabilities.indexOf(this.activeCapability)
+      this.activeCapability = capabilities[(currentIndex + 1) % capabilities.length]
+    }, 4000)
   },
   methods: {
     setActivePlatform(platform: string) {
       this.activePlatform = platform
     },
-    startTypingDemo() {
-      this.showTyping = true
-      setTimeout(() => {
-        this.showTyping = false
-        this.showAIResponse = true
-      }, 2000)
+    setActiveCapability(capability: string) {
+      this.activeCapability = capability
     }
   }
 })
 </script>
 
 <style lang="postcss" scoped>
-/* Section Base */
+/* Base Styles */
 .ai-employee-section {
   position: relative;
 }
 
-.badge {
-  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.15);
-  backdrop-filter: blur(10px);
+/* Animated Background */
+.floating-elements {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.floating-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(59, 130, 246, 0.1));
+  animation: float 6s ease-in-out infinite;
+}
+
+.circle-1 { width: 60px; height: 60px; top: 10%; left: 10%; animation-delay: 0s; }
+.circle-2 { width: 80px; height: 80px; top: 20%; right: 15%; animation-delay: 2s; }
+.circle-3 { width: 100px; height: 100px; bottom: 25%; left: 20%; animation-delay: 4s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.3; }
+  50% { transform: translateY(-20px) rotate(180deg); opacity: 0.6; }
+}
+
+/* Hero Section */
+.ai-badge-hero {
+  @apply relative inline-flex items-center px-6 py-3 rounded-full mb-6;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(59, 130, 246, 0.1));
+  border: 2px solid rgba(139, 92, 246, 0.2);
+  backdrop-filter: blur(20px);
+  color: #8b5cf6;
+  animation: badgeGlow 3s ease-in-out infinite;
+}
+
+.badge-glow {
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  border-radius: inherit;
+  opacity: 0.3;
+  animation: badgeGlowPulse 2s ease-in-out infinite;
+}
+
+.badge-pulse {
+  position: absolute;
+  inset: -8px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(59, 130, 246, 0.2));
+  animation: badgePulse 4s ease-in-out infinite;
+}
+
+@keyframes badgeGlow {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes badgeGlowPulse {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes badgePulse {
+  0%, 100% { opacity: 0; transform: scale(1); }
+  50% { opacity: 0.1; transform: scale(1.2); }
+}
+
+.ai-text-gradient {
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6, #ec4899);
+  background-size: 300% 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientShift 4s ease-in-out infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.typing-text {
+  display: inline-block;
+  position: relative;
+  color: #3b82f6;
+}
+
+.typing-text::after {
+  content: '';
+  position: absolute;
+  right: -5px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: currentColor;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* AI Avatar */
+.ai-avatar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ai-avatar {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin-bottom: 12px;
+}
+
+.avatar-face {
+  position: absolute;
+  inset: 20px;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3);
+}
+
+.avatar-eyes {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.eye {
+  width: 12px;
+  height: 12px;
+  background: white;
+  border-radius: 50%;
+  position: relative;
+  animation: blink 4s infinite;
+}
+
+.pupil {
+  width: 8px;
+  height: 8px;
+  background: #1f2937;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  animation: lookAround 6s infinite;
+}
+
+.avatar-mouth {
+  width: 20px;
+  height: 10px;
+  border: 2px solid white;
+  border-top: none;
+  border-radius: 0 0 20px 20px;
+  animation: smile 3s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%, 90%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.1); }
+}
+
+@keyframes lookAround {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-2px); }
+  75% { transform: translateX(2px); }
+}
+
+@keyframes smile {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(1.2); }
+}
+
+.avatar-pulse {
+  position: absolute;
+  inset: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(59, 130, 246, 0.2));
+  animation: avatarPulse 2s ease-in-out infinite;
+}
+
+.avatar-rings {
+  position: absolute;
+  inset: 0;
+}
+
+.ring {
+  position: absolute;
+  border: 2px solid;
+  border-color: rgba(139, 92, 246, 0.3);
+  border-radius: 50%;
+  animation: ringRotate 8s linear infinite;
+}
+
+.ring-1 { inset: 5px; animation-delay: 0s; }
+.ring-2 { inset: 15px; animation-delay: 2s; animation-direction: reverse; }
+
+@keyframes avatarPulse {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.1); }
+}
+
+@keyframes ringRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #10b981;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #10b981;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
 }
 
 .text-gradient {
@@ -339,335 +613,281 @@ export default Vue.extend({
   -webkit-text-fill-color: transparent;
 }
 
-/* Platform Showcase */
-.platform-showcase {
-  animation: fadeInLeft 0.8s ease-out;
+/* Capabilities Section */
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
 }
 
-.platform-card {
-  @apply p-6 rounded-2xl border transition-all duration-300 cursor-pointer;
-  background: white;
-  border-color: rgba(139, 92, 246, 0.1);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+.capability-card {
+  @apply p-6 rounded-2xl border transition-all duration-500 cursor-pointer relative overflow-hidden text-center;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(139, 92, 246, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
 }
 
-.platform-card:hover,
-.platform-card.active {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 40px rgba(139, 92, 246, 0.15);
+.capability-card:hover,
+.capability-card.active {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(139, 92, 246, 0.2);
   border-color: rgba(139, 92, 246, 0.3);
 }
 
-.platform-header {
-  @apply flex items-center justify-between mb-4;
+.capability-icon {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 16px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: white;
+}
+
+.icon-glow {
+  position: absolute;
+  inset: -4px;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.3), rgba(59, 130, 246, 0.3));
+  border-radius: inherit;
+  animation: iconGlow 3s ease-in-out infinite;
+}
+
+@keyframes iconGlow {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.1); }
+}
+
+.capability-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.capability-card p {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.capability-stat {
+  font-size: 14px;
+  font-weight: 600;
+  color: #8b5cf6;
+  background: rgba(139, 92, 246, 0.1);
+  padding: 4px 12px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+/* Platforms Section */
+.platforms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+}
+
+.platform-category {
+  text-align: center;
+}
+
+.category-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.platform-icons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.platform-icon-wrapper {
+  @apply p-4 rounded-xl border transition-all duration-300 cursor-pointer relative;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(139, 92, 246, 0.1);
+  text-align: center;
+}
+
+.platform-icon-wrapper:hover,
+.platform-icon-wrapper.active {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(139, 92, 246, 0.15);
+  border-color: rgba(139, 92, 246, 0.3);
 }
 
 .platform-icon {
-  @apply w-12 h-12 rounded-full flex items-center justify-center text-white text-xl;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: white;
+  margin: 0 auto 8px;
 }
 
 .slack-icon { background: linear-gradient(135deg, #4a154b, #611f69); }
 .teams-icon { background: linear-gradient(135deg, #6264a7, #464775); }
+.discord-icon { background: linear-gradient(135deg, #5865f2, #3c45a5); }
 .whatsapp-icon { background: linear-gradient(135deg, #25d366, #1da851); }
+.notion-icon { background: linear-gradient(135deg, #000000, #37352f); }
+.google-icon { background: linear-gradient(135deg, #4285f4, #1a73e8); }
+.trello-icon { background: linear-gradient(135deg, #0079bf, #005a8b); }
+.asana-icon { background: linear-gradient(135deg, #f06a6a, #e24444); }
 .email-icon { background: linear-gradient(135deg, #ea4335, #d33b2c); }
-
-.platform-status {
-  @apply flex items-center space-x-2;
-}
-
-.status-dot {
-  @apply w-2 h-2 rounded-full bg-green-400;
-  animation: pulse 2s infinite;
-}
-
-.status-text {
-  @apply text-xs text-green-600 font-medium;
-}
+.browser-icon { background: linear-gradient(135deg, #4285f4, #1a73e8); }
+.computer-icon { background: linear-gradient(135deg, #6b7280, #374151); }
+.api-icon { background: linear-gradient(135deg, #10b981, #059669); }
 
 .platform-name {
-  @apply text-lg font-semibold text-gray-800 mb-2;
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 4px;
 }
 
-.platform-desc {
-  @apply text-sm text-gray-600 mb-4;
-}
-
-.platform-stats {
-  @apply flex flex-wrap gap-2;
-}
-
-.stat {
-  @apply px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full;
-}
-
-/* Chat Interface */
-.chat-demo-container {
-  @apply grid grid-cols-1 lg:grid-cols-3 gap-6;
-  animation: fadeInRight 0.8s ease-out;
-}
-
-.chat-interface {
-  @apply lg:col-span-2 bg-white rounded-2xl border border-gray-200 overflow-hidden;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-}
-
-.chat-header {
-  @apply p-4 border-b border-gray-200 flex items-center space-x-3;
-  background: linear-gradient(135deg, #f8fafc, #f1f5f9);
-}
-
-.chat-avatar {
-  @apply w-10 h-10 rounded-full flex items-center justify-center text-white;
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
-}
-
-.chat-info h4 {
-  @apply font-semibold text-gray-800;
-}
-
-.chat-status {
-  @apply text-sm text-gray-500 flex items-center;
-}
-
-.online-indicator {
-  @apply w-2 h-2 rounded-full bg-green-400 mr-2;
+.platform-icon-wrapper .status-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 6px;
+  height: 6px;
+  background: #10b981;
+  border-radius: 50%;
   animation: pulse 2s infinite;
 }
 
-.chat-messages {
-  @apply p-4 h-80 overflow-y-auto space-y-4;
+/* Bottom Section */
+.quick-stats {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
 }
 
-.message {
-  @apply flex items-end space-x-2;
-}
-
-.user-message {
-  @apply justify-end;
-}
-
-.message-bubble {
-  @apply px-4 py-3 rounded-2xl max-w-xs;
-}
-
-.user-bubble {
-  @apply bg-purple-600 text-white;
-}
-
-.ai-bubble {
-  @apply bg-gray-100 text-gray-800;
-}
-
-.message-time {
-  @apply text-xs text-gray-500 mt-1;
-}
-
-.ai-message {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: all 0.5s ease-out;
-}
-
-.ai-message.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.message-avatar {
-  @apply w-8 h-8 rounded-full flex items-center justify-center text-white text-sm;
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
-}
-
-.leave-breakdown {
-  @apply mt-3 space-y-2;
-}
-
-.leave-item {
-  @apply flex justify-between text-sm;
-}
-
-.leave-type {
-  @apply text-gray-600;
-}
-
-.leave-count {
-  @apply font-semibold text-gray-800;
-}
-
-.quick-actions {
-  @apply mt-3 space-x-2;
-}
-
-.action-btn {
-  @apply px-3 py-1 bg-purple-600 text-white text-xs rounded-lg hover:bg-purple-700 transition-colors;
-}
-
-/* Typing Indicator */
-.typing {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: all 0.3s ease-out;
-}
-
-.typing.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.typing-indicator {
-  @apply bg-gray-100 px-4 py-3 rounded-2xl;
-}
-
-.typing-dots {
-  @apply flex space-x-1;
-}
-
-.dot {
-  @apply w-2 h-2 bg-gray-400 rounded-full;
-  animation: typingDot 1.5s infinite;
-}
-
-.dot:nth-child(2) { animation-delay: 0.2s; }
-.dot:nth-child(3) { animation-delay: 0.4s; }
-
-@keyframes typingDot {
-  0%, 60%, 100% { opacity: 0.3; }
-  30% { opacity: 1; }
-}
-
-/* Chat Input */
-.chat-input {
-  @apply p-4 border-t border-gray-200 flex items-center space-x-3;
-  background: #fafafa;
-}
-
-.input-field {
-  @apply flex-1 px-4 py-3 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent;
-}
-
-.send-button {
-  @apply w-12 h-12 rounded-full flex items-center justify-center text-white transition-all;
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
-}
-
-.send-button:hover {
-  transform: scale(1.1);
-}
-
-/* AI Capabilities Sidebar */
-.ai-capabilities {
-  @apply bg-white rounded-2xl border border-gray-200 p-6;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
-}
-
-.capabilities-title {
-  @apply text-lg font-semibold text-gray-800 mb-6;
-}
-
-.capability-list {
-  @apply space-y-4;
-}
-
-.capability-item {
-  @apply flex items-start space-x-3;
-}
-
-.capability-icon {
-  @apply w-10 h-10 rounded-full flex items-center justify-center text-purple-600;
-  background: rgba(139, 92, 246, 0.1);
-}
-
-.capability-name {
-  @apply font-semibold text-gray-800 text-sm mb-1;
-}
-
-.capability-desc {
-  @apply text-xs text-gray-600;
-}
-
-/* Statistics Section */
-.ai-stats-section {
-  animation: fadeInUp 0.8s ease-out;
-  animation-delay: 0.3s;
-}
-
-.stat-card {
-  @apply text-center p-6 bg-white rounded-2xl border border-gray-200 transition-all duration-300 hover:shadow-lg;
-}
-
-.stat-icon {
-  @apply w-16 h-16 rounded-full flex items-center justify-center text-white text-2xl mx-auto mb-4;
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+.stat-item {
+  text-align: center;
 }
 
 .stat-number {
-  @apply text-3xl font-bold text-gray-800 mb-2;
+  font-size: 28px;
+  font-weight: 700;
+  color: #8b5cf6;
+  display: block;
+  margin-bottom: 4px;
 }
 
 .stat-label {
-  @apply text-sm text-gray-600;
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 600;
 }
 
-/* Animations */
-@keyframes fadeInLeft {
-  from {
-    opacity: 0;
-    transform: translateX(-30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
+/* CTA Section */
+.cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
-@keyframes fadeInRight {
-  from {
-    opacity: 0;
-    transform: translateX(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
+.btn-primary {
+  @apply inline-flex items-center px-8 py-4 rounded-xl font-semibold text-white transition-all duration-300;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
 }
 
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 35px rgba(139, 92, 246, 0.4);
 }
 
-.animation-delay-2000 {
-  animation-delay: 2s;
+.btn-secondary {
+  @apply inline-flex items-center px-8 py-4 rounded-xl font-semibold text-gray-700 border-2 transition-all duration-300;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(20px);
+  border-color: rgba(139, 92, 246, 0.2);
 }
 
-/* Mobile Responsiveness */
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  border-color: rgba(139, 92, 246, 0.4);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
 @media (max-width: 1024px) {
-  .chat-demo-container {
-    @apply grid-cols-1 gap-8;
+  .capabilities-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   }
   
-  .chat-interface {
-    @apply col-span-1;
+  .platforms-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .quick-stats {
+    gap: 32px;
   }
 }
 
 @media (max-width: 768px) {
-  .platform-showcase .grid {
-    @apply grid-cols-1 gap-4;
+  .ai-employee-section {
+    padding: 60px 0;
   }
   
-  .ai-stats-section .grid {
-    @apply grid-cols-2 gap-4;
+  h1 {
+    font-size: 2.5rem;
   }
   
-  .chat-messages {
-    @apply h-60;
+  .capabilities-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .platform-icons {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  
+  .platform-icon-wrapper {
+    padding: 12px;
+  }
+  
+  .platform-icon {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .quick-stats {
+    gap: 24px;
+  }
+  
+  .stat-number {
+    font-size: 24px;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    max-width: 300px;
+    justify-content: center;
   }
 }
 </style>

@@ -16,7 +16,7 @@
       <div class="text-center mb-16">
         <div class="badge bg-white/10 backdrop-blur-md text-white px-6 py-3 rounded-full inline-block mb-6 border border-white/20">
           <div class="flex items-center justify-center">
-            <font-awesome-icon :icon="['fas', 'shield-alt']" class="mr-2" />
+            <font-awesome-icon :icon="['fas', 'shield']" class="mr-2" />
             <span class="font-semibold">Enterprise Security</span>
           </div>
         </div>
@@ -43,7 +43,7 @@
             <div class="shield-container">
               <div class="shield-outer">
                 <div class="shield-inner">
-                  <font-awesome-icon :icon="['fas', 'shield-alt']" class="shield-icon" />
+                  <font-awesome-icon :icon="['fas', 'shield']" class="shield-icon" />
                   <div class="shield-pulse"></div>
                 </div>
               </div>
@@ -132,7 +132,7 @@
             <h4 class="compliance-title">GDPR Compliant</h4>
             <p class="compliance-desc">Full compliance with European data protection regulations</p>
             <div class="compliance-status verified">
-              <font-awesome-icon :icon="['fas', 'check-circle']" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" />
               <span>Verified</span>
             </div>
           </div>
@@ -144,7 +144,7 @@
             <h4 class="compliance-title">ISO 27001</h4>
             <p class="compliance-desc">International standard for information security management</p>
             <div class="compliance-status verified">
-              <font-awesome-icon :icon="['fas', 'check-circle']" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" />
               <span>Certified</span>
             </div>
           </div>
@@ -156,19 +156,19 @@
             <h4 class="compliance-title">UAE Labor Law</h4>
             <p class="compliance-desc">Fully compliant with UAE Federal Labor Law requirements</p>
             <div class="compliance-status verified">
-              <font-awesome-icon :icon="['fas', 'check-circle']" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" />
               <span>Compliant</span>
             </div>
           </div>
 
           <div class="compliance-card">
             <div class="compliance-icon soc-icon">
-              <font-awesome-icon :icon="['fas', 'shield-check']" />
+              <font-awesome-icon :icon="['fas', 'shield']" />
             </div>
             <h4 class="compliance-title">SOC 2 Type II</h4>
             <p class="compliance-desc">Rigorous security controls and data protection measures</p>
             <div class="compliance-status verified">
-              <font-awesome-icon :icon="['fas', 'check-circle']" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" />
               <span>Audited</span>
             </div>
           </div>
@@ -213,7 +213,7 @@
 
           <div class="stat-card">
             <div class="stat-icon">
-              <font-awesome-icon :icon="['fas', 'users-cog']" />
+              <font-awesome-icon :icon="['fas', 'users-gear']" />
             </div>
             <div class="stat-content">
               <div class="stat-number">24/7</div>
@@ -245,7 +245,7 @@
 
             <div class="trust-point">
               <div class="trust-icon">
-                <font-awesome-icon :icon="['fas', 'map-marker-alt']" />
+                <font-awesome-icon :icon="['fas', 'location-dot']" />
               </div>
               <div class="trust-content">
                 <h4>UAE Data Residency</h4>
@@ -255,7 +255,7 @@
 
             <div class="trust-point">
               <div class="trust-icon">
-                <font-awesome-icon :icon="['fas', 'trash-alt']" />
+                <font-awesome-icon :icon="['fas', 'trash']" />
               </div>
               <div class="trust-content">
                 <h4>Right to Delete</h4>
@@ -319,7 +319,7 @@ export default Vue.extend({
         },
         {
           id: 4,
-          icon: ['fas', 'cloud-upload-alt'],
+          icon: ['fas', 'cloud-upload'],
           title: 'Backup & Recovery',
           description: 'Automated backups with guaranteed data recovery',
           features: [

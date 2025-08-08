@@ -102,7 +102,7 @@
               +971 52 86 21714
             </a>
             <NuxtLink to="/contact" class="cta-demo">
-              <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-2" />
+              <font-awesome-icon :icon="['fas', 'circle-play']" class="mr-2" />
               Book Demo
             </NuxtLink>
           </div>
@@ -284,7 +284,7 @@
                 <NuxtLink to="/contact">
                   <button class="btn btn-secondary">
                     <font-awesome-icon
-                      :icon="['fas', 'play-circle']"
+                      :icon="['fas', 'circle-play']"
                       class="mr-2"
                     />
                     Start Free Trial
@@ -340,7 +340,7 @@
                     <div class="stat-box-large">
                       <div class="stat-icon ai-automation">
                         <font-awesome-icon
-                          :icon="['fas', 'cogs']"
+                          :icon="['fas', 'gear']"
                           class="text-purple-400"
                         />
                       </div>
@@ -503,7 +503,7 @@
                   <!-- AI Card 8: Task Automation -->
                   <div class="rotating-card ai-card-8" :class="{ active: activeCard === 7 }">
                     <div class="card-icon ai-automation-full-icon">
-                      <font-awesome-icon :icon="['fas', 'cogs']" />
+                      <font-awesome-icon :icon="['fas', 'gear']" />
                     </div>
                     <div class="card-title">Task Automation</div>
                     <div class="card-metric">247 Tasks</div>

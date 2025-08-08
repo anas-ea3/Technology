@@ -71,11 +71,11 @@
                   Insights
                 </button>
                 <button class="control-btn" :class="{ active: activeTab === 'predictions' }" @click="setActiveTab('predictions')">
-                  <font-awesome-icon :icon="['fas', 'crystal-ball']" />
+                  <font-awesome-icon :icon="['fas', 'magic']" />
                   Predictions
                 </button>
                 <button class="control-btn" :class="{ active: activeTab === 'recommendations' }" @click="setActiveTab('recommendations')">
-                  <font-awesome-icon :icon="['fas', 'magic-wand-sparkles']" />
+                  <font-awesome-icon :icon="['fas', 'magic']" />
                   Actions
                 </button>
               </div>
@@ -88,7 +88,7 @@
                   <div class="insight-card trending">
                     <div class="insight-header">
                       <div class="insight-icon">
-                        <font-awesome-icon :icon="['fas', 'trending-up']" />
+                        <font-awesome-icon :icon="['fas', 'arrow-trend-up']" />
                       </div>
                       <div class="insight-trend positive">↗ +15%</div>
                     </div>
@@ -104,7 +104,7 @@
                   <div class="insight-card warning">
                     <div class="insight-header">
                       <div class="insight-icon">
-                        <font-awesome-icon :icon="['fas', 'exclamation-triangle']" />
+                        <font-awesome-icon :icon="['fas', 'triangle-exclamation']" />
                       </div>
                       <div class="insight-trend negative">⚠ Alert</div>
                     </div>
@@ -319,7 +319,7 @@ export default Vue.extend({
         },
         {
           id: 3,
-          icon: ['fas', 'exclamation-triangle'],
+          icon: ['fas', 'triangle-exclamation'],
           type: 'warning',
           title: 'Overtime Spike Predicted',
           description: 'Engineering department likely to exceed overtime budget by 15% next quarter',
@@ -364,7 +364,7 @@ export default Vue.extend({
         },
         {
           id: 2,
-          icon: ['fas', 'magic-wand-sparkles'],
+          icon: ['fas', 'magic'],
           iconClass: 'automated-icon',
           title: 'Automated Insights',
           description: 'Generate comprehensive reports and identify patterns without manual intervention',
