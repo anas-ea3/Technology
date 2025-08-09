@@ -19,6 +19,9 @@ FROM nginx:alpine
 # Copy built files from dist directory to nginx html directory
 COPY --from=builder /app/dist /usr/share/nginx/html
 
+# Create index.html from 200.html for proper routing
+RUN ln -sf /usr/share/nginx/html/200.html /usr/share/nginx/html/index.html
+
 # Copy nginx config if you have custom config (optional)
 # COPY nginx.conf /etc/nginx/nginx.conf
 
