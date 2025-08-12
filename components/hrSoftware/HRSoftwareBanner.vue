@@ -198,7 +198,7 @@
 
               <div class="flex flex-col sm:flex-row gap-4">
                 <NuxtLink to="/contact">
-                  <button class="btn btn-primary group">
+                  <button class="btn btn-primary group mb-5">
                     <font-awesome-icon :icon="['fas', 'rocket']" class="mr-2" />
                     Start Free Trial
                     <font-awesome-icon
@@ -208,7 +208,7 @@
                   </button>
                 </NuxtLink>
                 <NuxtLink to="/why-radixhr">
-                  <button class="btn btn-secondary">
+                  <button class="btn btn-secondary mb-5">
                     <font-awesome-icon
                       :icon="['fas', 'circle-play']"
                       class="mr-2"
