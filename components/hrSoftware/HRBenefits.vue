@@ -23,7 +23,8 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-green-100 to-blue-100 text-green-600 px-6 py-3 rounded-full inline-block mb-6 border border-green-200"
+          class="badge text-green-600 px-6 py-3 rounded-full inline-block mb-6 border border-green-200"
+          style="background: linear-gradient(90deg, #f0fdf4 0%, #ecfdf5 100%) !important;"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
@@ -36,11 +37,7 @@
 
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Transform Your
-          <span
-            class="text-gradient bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent"
-          >
-            HR Operations
-          </span>
+          <span class="text-gradient-safe bg-gradient-to-r from-green-600 to-blue-600">HR Operations</span>
         </h2>
 
         <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
@@ -497,6 +494,22 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #059669, #2563eb);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #059669; /* Fallback color for browsers that don't support gradient text */
+}
+
+/* Support check for gradient text */
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #059669 !important;
+    background: none !important;
+  }
+}
 /* Base Styles */
 .text-gradient {
   background-clip: text;

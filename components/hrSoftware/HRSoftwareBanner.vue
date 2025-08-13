@@ -125,7 +125,8 @@
     >
       <!-- Background Overlay -->
       <div
-        class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40 z-10"
+        class="absolute inset-0 z-10"
+        style="background: linear-gradient(90deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%) !important;"
       ></div>
 
       <!-- Animated Background Elements -->
@@ -138,17 +139,17 @@
         </div>
       </div>
 
-      <!-- Hero Content -->
-      <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20">
-        <div class="flex flex-col items-center text-center lg:text-left lg:items-start">
-          <!-- Main Content - Text Content -->
-          <div class="text-white hero-content max-w-4xl mx-auto lg:mx-0">
+      <!-- Hero Content - Centered -->
+      <div class="relative z-20 container mx-auto px-4 xl:px-6 pt-20">
+        <div class="flex items-center justify-center min-h-[70vh]">
+          <!-- Centered Text Content -->
+          <div class="text-white hero-content text-center max-w-4xl mx-auto">
             <!-- HR Software View -->
             <div class="content-view hr-software-content view-active">
               <div
                 class="badge bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full inline-block mb-6 border border-white/20"
               >
-                <h5 class="text-white text-sm font-medium flex items-center">
+                <h5 class="text-white text-sm font-medium flex items-center justify-center">
                   <div
                     class="w-2 h-2 bg-purple-400 rounded-full mr-2 pulse-animation"
                   ></div>

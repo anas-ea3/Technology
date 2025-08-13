@@ -1,7 +1,7 @@
 <template>
   <footer class="w-full bg-white">
     <!-- Newsletter Section -->
-    <div class="bg-gradient-to-r from-purple-600 to-purple-700">
+    <div class="newsletter-bg" style="background: linear-gradient(90deg, #9333ea 0%, #7c3aed 100%) !important;">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div class="text-center">
           <h2 class="text-3xl font-bold text-white mb-2">
@@ -18,7 +18,10 @@
               class="flex-1 px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-300"
             />
             <button
-              class="bg-white text-purple-600 px-6 py-3 rounded-lg font-semibold hover:bg-purple-50 transition-colors"
+              class="px-6 py-3 rounded-lg font-semibold transition-colors"
+              style="background: white !important; color: #9333ea !important;"
+              onmouseover="this.style.background='#faf5ff'"
+              onmouseout="this.style.background='white'"
             >
               Subscribe
             </button>
@@ -552,7 +555,8 @@
 
         <!-- Contact CTA -->
         <div
-          class="bg-gradient-to-r from-purple-600 to-purple-700 rounded-2xl p-8 text-center relative overflow-hidden"
+          class="rounded-2xl p-8 text-center relative overflow-hidden"
+          style="background: linear-gradient(90deg, #9333ea 0%, #7c3aed 100%) !important;"
         >
           <div class="absolute inset-0 opacity-10">
             <svg class="w-full h-full" viewBox="0 0 100 100" fill="none">
