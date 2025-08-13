@@ -406,7 +406,7 @@ export default Vue.extend({
     }
   },
   computed: {
-    roiCircleStyle() {
+    roiCircleStyle(): { strokeDasharray: string; strokeDashoffset: number; transition: string } {
       const circumference = 2 * Math.PI * 85
       const offset = circumference - (this.animatedROI.percentage / 100) * circumference
       return {
