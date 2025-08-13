@@ -35,7 +35,7 @@
               :icon="['fas', 'cogs']"
               class="mr-2 text-purple-600"
             />
-            <span class="font-semibold text-white">HR Software Features</span>
+            <span class="font-semibold" style="color:#fff">HR Software Features</span>
           </div>
         </div>
 
