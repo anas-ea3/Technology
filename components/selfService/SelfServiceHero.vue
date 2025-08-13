@@ -195,18 +195,18 @@
               >
                 <h5 class="text-white text-sm font-medium flex items-center justify-center">
                   <div
-                    class="w-2 h-2 bg-blue-400 rounded-full mr-2 pulse-animation"
+                    class="w-2 h-2 bg-purple-400 rounded-full mr-2 pulse-animation"
                   ></div>
                   Employee Self-Service Portal
                 </h5>
               </div>
 
               <h1
-                class="hero-title text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight mb-6"
+                class="hero-title text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6"
               >
                 Empower Your
                 <span
-                  class="text-gradient bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent"
+                  class="text-gradient bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent"
                   >Employees</span
                 ><br />
                 with Self-Service
@@ -219,6 +219,21 @@
                 leave management, and more. Our intuitive self-service portal reduces 
                 HR workload while improving employee satisfaction.
               </p>
+
+              <div class="hero-stats flex items-center justify-center space-x-8 mb-8">
+                <div class="stat-item">
+                  <div class="text-2xl font-bold text-white">24/7</div>
+                  <div class="text-sm text-gray-300">Access</div>
+                </div>
+                <div class="stat-item">
+                  <div class="text-2xl font-bold text-white">90%</div>
+                  <div class="text-sm text-gray-300">Faster Requests</div>
+                </div>
+                <div class="stat-item">
+                  <div class="text-2xl font-bold text-white">Real-time</div>
+                  <div class="text-sm text-gray-300">Updates</div>
+                </div>
+              </div>
 
               <div class="flex flex-col sm:flex-row gap-4 justify-center">
                 <NuxtLink to="/contact">
@@ -290,7 +305,11 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 /* Hero Banner Wrapper */
 .hero-banner-wrapper.self-service-view {
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 25%, #0ea5e9 50%, #06b6d4 75%, #67e8f9 100%);
+  background-image: url('~/assets/images/SelfService-Banner.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   min-height: 100vh;
   position: relative;
 }
@@ -306,7 +325,7 @@ export default Vue.extend({
 }
 
 .nav-link:hover {
-  color: #3b82f6 !important;
+  color: #a855f7 !important;
 }
 
 .nav-link:after {
@@ -316,7 +335,7 @@ export default Vue.extend({
   left: 0;
   width: 0;
   height: 2px;
-  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  background: linear-gradient(90deg, #a855f7, #ec4899);
   transition: width 0.3s ease;
 }
 
@@ -326,11 +345,11 @@ export default Vue.extend({
 }
 
 .dropdown-link {
-  @apply block px-4 py-2 text-gray-700 hover:bg-gray-50 hover:text-blue-600 transition-colors duration-200;
+  @apply block px-4 py-2 text-gray-700 hover:bg-gray-50 hover:text-purple-600 transition-colors duration-200;
 }
 
 .dropdown-link.active {
-  @apply bg-blue-50 text-blue-600 font-medium;
+  @apply bg-purple-50 text-purple-600 font-medium;
 }
 
 .cta-phone {
@@ -344,7 +363,7 @@ export default Vue.extend({
 }
 
 .cta-demo {
-  @apply px-4 py-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-r-lg hover:from-blue-700 hover:to-purple-700 transition-all duration-300 transform hover:scale-105;
+  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
 }
 
 /* Hero Content Animations */
@@ -601,13 +620,13 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  @apply bg-gradient-to-r from-blue-500 to-purple-500 text-white border-none;
-  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white border-none;
+  box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
 }
 
 .btn-primary:hover {
-  @apply from-blue-600 to-purple-600;
-  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.6);
+  @apply from-purple-700 to-pink-700;
+  box-shadow: 0 8px 25px rgba(168, 85, 247, 0.6);
 }
 
 .btn-secondary {
@@ -671,28 +690,55 @@ export default Vue.extend({
   }
 }
 
+/* Hero Stats */
+.stat-item {
+  @apply text-center;
+}
+
 /* Mobile Responsiveness */
 @media screen and (max-width: 1024px) {
+  .hero-banner-wrapper {
+    background-attachment: scroll;
+  }
+
   .hero-section {
     padding-top: 6rem;
   }
 
   .hero-title {
-    @apply text-3xl lg:text-4xl;
+    font-size: 3rem;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    space-x: 0;
+    gap: 1rem;
   }
 }
 
 @media screen and (max-width: 768px) {
   .hero-title {
-    @apply text-3xl;
+    font-size: 2.5rem;
   }
 
   .hero-description {
-    @apply text-lg;
+    font-size: 1.1rem;
   }
 
   .btn {
-    @apply w-full justify-center;
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .tech-background {
+    display: none;
+  }
+  
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
   }
 }
 </style>

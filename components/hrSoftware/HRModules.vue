@@ -434,7 +434,7 @@
         >
           <div class="benefit-item">
             <div class="benefit-icon">
-              <font-awesome-icon :icon="['fas', 'sync']" />
+              <font-awesome-icon :icon="['fas', 'rotate']" />
             </div>
             <h4 class="benefit-title">Real-time Sync</h4>
             <p class="benefit-desc">Data flows automatically between modules</p>

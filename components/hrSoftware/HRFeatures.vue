@@ -28,7 +28,7 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-orange-100 to-red-100 text-orange-600 px-6 py-3 rounded-full inline-block mb-6 border border-orange-200"
+          class="badge bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
@@ -42,7 +42,7 @@
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Comprehensive
           <span
-            class="text-gradient bg-gradient-to-r from-orange-600 to-red-600 bg-clip-text text-transparent"
+            class="text-gradient bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
           >
             HR Features
           </span>

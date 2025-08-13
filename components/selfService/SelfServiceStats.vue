@@ -269,6 +269,7 @@ export default Vue.extend({
   computed: {
     workloadProgressStyle() {
       const circumference = 2 * Math.PI * 45
+      // @ts-ignore
       const offset = circumference - (this.animatedStats.workloadReduction / 100) * circumference
       return {
         strokeDasharray: `${circumference} ${circumference}`,
@@ -277,6 +278,7 @@ export default Vue.extend({
     },
     satisfactionProgressStyle() {
       const circumference = 2 * Math.PI * 45
+      // @ts-ignore
       const offset = circumference - (this.animatedStats.satisfaction / 100) * circumference
       return {
         strokeDasharray: `${circumference} ${circumference}`,

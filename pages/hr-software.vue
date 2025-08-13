@@ -86,4 +86,3 @@ export default Vue.extend({
   @apply flex flex-col;
 }
 </style>
-</template>

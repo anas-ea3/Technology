@@ -157,7 +157,7 @@
           <div class="benefit-card automation-card">
             <div class="benefit-visual">
               <div class="visual-icon">
-                <font-awesome-icon :icon="['fas', 'cog']" />
+                <font-awesome-icon :icon="['fas', 'arrow-right']" />
               </div>
               <div class="automation-flow">
                 <div class="flow-nodes">

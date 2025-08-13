@@ -156,21 +156,11 @@
                 </h5>
               </div>
 
-              <div class="hero-title-section flex items-center gap-6 mb-6">
-                <!-- <div class="hr-user-image">
-                  <img 
-                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" 
-                    alt="HR Professional" 
-                    class="w-20 h-20 rounded-full border-4 border-white/20 shadow-xl"
-                  />
-                  <div class="pulse-ring"></div>
-                </div> -->
-                <h1 class="hero-title text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight">
-                  Comprehensive
-                  <span class="text-gradient bg-gradient-to-r from-orange-400 to-red-400 bg-clip-text text-transparent">HR Software</span><br />
-                  for Modern Businesses
-                </h1>
-              </div>
+              <h1 class="hero-title text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6">
+                Comprehensive
+                <span class="text-gradient bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">HR Software</span><br />
+                for Modern Businesses
+              </h1>
 
               <p
                 class="hero-description text-xl text-gray-200 mb-8 max-w-lg leading-relaxed"
@@ -181,7 +171,7 @@
                 automation.
               </p>
 
-              <div class="hero-stats flex items-center space-x-8 mb-12">
+              <div class="hero-stats flex items-center space-x-8 mb-8">
                 <div class="stat-item">
                   <div class="text-2xl font-bold text-white">6</div>
                   <div class="text-sm text-gray-300">Core Modules</div>
@@ -220,189 +210,56 @@
             </div>
           </div>
 
-          <!-- Right Column - Interactive Dashboard -->
+          <!-- Right Column - Hero Image -->
           <div class="hidden lg:block hero-visual">
-            <!-- HR Software Dashboard -->
-            <div class="dashboard-preview hr-software-dashboard view-active">
-              <!-- Background Dashboard Card -->
-              <div class="dashboard-card main-card">
-                <div class="card-header">
-                  <div class="flex items-center justify-between">
-                    <h3 class="text-white font-semibold text-lg">
-                      HR Software Dashboard
-                    </h3>
-                    <div class="status-indicator">
-                      <div
-                        class="w-2 h-2 bg-green-400 rounded-full pulse-animation"
-                      ></div>
-                      <span class="text-xs text-gray-300 ml-2"
-                        >Live System</span
-                      >
-                    </div>
+            <div class="hero-image-container">
+              <div class="hero-image-wrapper">
+                <img
+                  src="~/assets/images/Hr-Hero.png"
+                  alt="HR Software Dashboard"
+                  class="hero-image"
+                />
+                <div class="image-glow"></div>
+              </div>
+              
+              <!-- Floating Feature Cards -->
+              <div class="floating-features">
+                <!-- Card 1: Employee Management -->
+                <div
+                  class="feature-card feature-card-1"
+                  :class="{ active: activeCard === 0 }"
+                >
+                  <div class="card-icon employee-icon">
+                    <font-awesome-icon :icon="['fas', 'user-tie']" />
                   </div>
+                  <div class="card-title">Employee Management</div>
+                  <div class="card-metric">Digital Records</div>
                 </div>
 
-                <div class="card-content">
-                  <!-- Enhanced Stats Grid -->
-                  <div class="stats-grid-enhanced">
-                    <div class="stat-box-large">
-                      <div class="stat-icon">
-                        <font-awesome-icon
-                          :icon="['fas', 'users']"
-                          class="text-blue-400"
-                        />
-                      </div>
-                      <div>
-                        <div class="stat-number">HR Suite</div>
-                        <div class="stat-label">All-in-One Platform</div>
-                        <div class="stat-trend positive">Complete Solution</div>
-                      </div>
-                    </div>
-
-                    <div class="stat-box-large">
-                      <div class="stat-icon">
-                        <font-awesome-icon
-                          :icon="['fas', 'money-check-dollar']"
-                          class="text-green-400"
-                        />
-                      </div>
-                      <div>
-                        <div class="stat-number">Automated</div>
-                        <div class="stat-label">Payroll Processing</div>
-                        <div class="stat-trend positive">
-                          UAE Labor Law Compliant
-                        </div>
-                      </div>
-                    </div>
+                <!-- Card 2: Payroll Processing -->
+                <div
+                  class="feature-card feature-card-2"
+                  :class="{ active: activeCard === 1 }"
+                >
+                  <div class="card-icon payroll-icon">
+                    <font-awesome-icon :icon="['fas', 'money-bill-wave']" />
                   </div>
+                  <div class="card-title">Payroll Processing</div>
+                  <div class="card-metric">Automated</div>
+                </div>
 
-                  <!-- Department Overview -->
-                  <div class="departments-overview">
-                    <h4 class="text-white text-sm font-medium mb-3">
-                      Module Performance
-                    </h4>
-                    <div class="dept-bars">
-                      <div class="dept-bar">
-                        <span class="dept-name">Employee Mgmt</span>
-                        <div class="progress-bar">
-                          <div class="progress progress-95"></div>
-                        </div>
-                        <span class="dept-score">95%</span>
-                      </div>
-                      <div class="dept-bar">
-                        <span class="dept-name">Payroll</span>
-                        <div class="progress-bar">
-                          <div class="progress progress-98"></div>
-                        </div>
-                        <span class="dept-score">98%</span>
-                      </div>
-                      <div class="dept-bar">
-                        <span class="dept-name">Attendance</span>
-                        <div class="progress-bar">
-                          <div class="progress progress-92"></div>
-                        </div>
-                        <span class="dept-score">92%</span>
-                      </div>
-                    </div>
+                <!-- Card 3: Time & Attendance -->
+                <div
+                  class="feature-card feature-card-3"
+                  :class="{ active: activeCard === 2 }"
+                >
+                  <div class="card-icon leave-icon">
+                    <font-awesome-icon :icon="['fas', 'clock']" />
                   </div>
+                  <div class="card-title">Time & Attendance</div>
+                  <div class="card-metric">Smart Tracking</div>
                 </div>
               </div>
-
-              <!-- Rotating Feature Cards -->
-              <div class="rotating-cards-container">
-                <div class="rotating-cards">
-                  <!-- Card 1: Employee Management -->
-                  <div
-                    class="rotating-card card-1"
-                    :class="{ active: activeCard === 0 }"
-                  >
-                    <div class="card-icon employee-icon">
-                      <font-awesome-icon :icon="['fas', 'user-tie']" />
-                    </div>
-                    <div class="card-title">Employee Management</div>
-                    <div class="card-metric">Digital Records</div>
-                    <div class="card-desc">
-                      Complete employee lifecycle management
-                    </div>
-                  </div>
-
-                  <!-- Card 2: Payroll Processing -->
-                  <div
-                    class="rotating-card card-2"
-                    :class="{ active: activeCard === 1 }"
-                  >
-                    <div class="card-icon payroll-icon">
-                      <font-awesome-icon :icon="['fas', 'money-bill-wave']" />
-                    </div>
-                    <div class="card-title">Payroll Processing</div>
-                    <div class="card-metric">Automated</div>
-                    <div class="card-desc">
-                      UAE compliant payroll automation
-                    </div>
-                  </div>
-
-                  <!-- Card 3: Time & Attendance -->
-                  <div
-                    class="rotating-card card-3"
-                    :class="{ active: activeCard === 2 }"
-                  >
-                    <div class="card-icon leave-icon">
-                      <font-awesome-icon :icon="['fas', 'clock']" />
-                    </div>
-                    <div class="card-title">Time & Attendance</div>
-                    <div class="card-metric">Smart Tracking</div>
-                    <div class="card-desc">Biometric and mobile attendance</div>
-                  </div>
-
-                  <!-- Card 4: Performance Management -->
-                  <div
-                    class="rotating-card card-4"
-                    :class="{ active: activeCard === 3 }"
-                  >
-                    <div class="card-icon analytics-icon-new">
-                      <font-awesome-icon :icon="['fas', 'chart-bar']" />
-                    </div>
-                    <div class="card-title">Performance Management</div>
-                    <div class="card-metric">Goal Tracking</div>
-                    <div class="card-desc">
-                      360° feedback and appraisals
-                    </div>
-                  </div>
-
-                  <!-- Card 5: Recruitment -->
-                  <div
-                    class="rotating-card card-5"
-                    :class="{ active: activeCard === 4 }"
-                  >
-                    <div class="card-icon recruitment-icon">
-                      <font-awesome-icon :icon="['fas', 'handshake']" />
-                    </div>
-                    <div class="card-title">Recruitment</div>
-                    <div class="card-metric">ATS System</div>
-                    <div class="card-desc">Applicant tracking and hiring</div>
-                  </div>
-
-                  <!-- Card 6: Analytics & Reports -->
-                  <div
-                    class="rotating-card card-6"
-                    :class="{ active: activeCard === 5 }"
-                  >
-                    <div class="card-icon compliance-icon">
-                      <font-awesome-icon :icon="['fas', 'chart-line']" />
-                    </div>
-                    <div class="card-title">Analytics & Reports</div>
-                    <div class="card-metric">Data Insights</div>
-                    <div class="card-desc">
-                      HR metrics and compliance reports
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Enhanced Decorative Elements -->
-              <div class="dashboard-glow dashboard-glow-1"></div>
-              <div class="dashboard-glow dashboard-glow-2"></div>
-              <div class="dashboard-glow dashboard-glow-3"></div>
             </div>
           </div>
         </div>
@@ -454,7 +311,7 @@ export default Vue.extend({
     },
     startCardRotation() {
       this.cardRotationInterval = setInterval(() => {
-        this.activeCard = (this.activeCard + 1) % 6
+        this.activeCard = (this.activeCard + 1) % 3
       }, 3000) // Rotate every 3 seconds
     },
     stopCardRotation() {
@@ -497,7 +354,11 @@ export default Vue.extend({
 }
 
 .hero-banner-wrapper.hr-software-view {
-  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 25%, #8b5cf6 75%, #a855f7 100%);
+  background-image: url('~/assets/images/Hr-Hero.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   position: relative;
 }
 
@@ -560,7 +421,7 @@ export default Vue.extend({
   transform: translateY(0);
 }
 
-/* Hero Content Animations */
+/* Hero Content Animations for active view only */
 .content-view.view-active > * {
   opacity: 0;
   transform: translateY(30px);
@@ -609,11 +470,112 @@ export default Vue.extend({
   }
 }
 
-/* Dashboard Views */
+/* Hero Visual */
 .hero-visual {
   position: relative;
   margin-top: 2rem;
+  height: 500px;
+}
+
+/* Hero Image Container */
+.hero-image-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.hero-image-wrapper {
+  position: relative;
+  width: 100%;
   height: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+  transform: perspective(1000px) rotateY(-5deg) rotateX(2deg);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  animation: slideInRight 1s ease-out forwards;
+  animation-delay: 0.8s;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+}
+
+.hero-image:hover {
+  transform: scale(1.02);
+}
+
+.image-glow {
+  position: absolute;
+  inset: -20px;
+  background: linear-gradient(45deg, rgba(168, 85, 247, 0.2), rgba(236, 72, 153, 0.2));
+  border-radius: 30px;
+  filter: blur(20px);
+  z-index: -1;
+  opacity: 0;
+  animation: glowPulse 3s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes slideInRight {
+  to {
+    opacity: 1;
+    transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+  }
+}
+
+/* Floating Features */
+.floating-features {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.feature-card {
+  @apply absolute backdrop-blur-md rounded-xl border p-4 w-48;
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.25);
+  opacity: 0;
+  transform: scale(0.8) translateY(20px);
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.feature-card.active {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+.feature-card-1 {
+  top: -10px;
+  right: -60px;
+}
+
+.feature-card-2 {
+  top: 50%;
+  left: -70px;
+  transform-origin: center;
+}
+
+.feature-card-3 {
+  bottom: -10px;
+  right: -50px;
 }
 
 .dashboard-preview {
@@ -727,7 +689,7 @@ export default Vue.extend({
 }
 
 .progress {
-  @apply h-full rounded-full bg-gradient-to-r from-orange-400 to-red-500;
+  @apply h-full rounded-full bg-gradient-to-r from-purple-500 to-pink-500;
   animation: progressGrow 2s ease-out forwards;
   animation-delay: 1.8s;
   width: 0;
@@ -1024,13 +986,13 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  @apply bg-gradient-to-r from-orange-500 to-red-500 text-white border-none;
-  box-shadow: 0 4px 15px rgba(249, 115, 22, 0.4);
+  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white border-none;
+  box-shadow: 0 4px 15px rgba(147, 51, 234, 0.4);
 }
 
 .btn-primary:hover {
-  @apply from-orange-600 to-red-600;
-  box-shadow: 0 8px 25px rgba(249, 115, 22, 0.6);
+  @apply from-purple-700 to-pink-700;
+  box-shadow: 0 8px 25px rgba(147, 51, 234, 0.6);
 }
 
 .btn-secondary {
@@ -1102,7 +1064,7 @@ export default Vue.extend({
 }
 
 .pulse-ring {
-  @apply absolute inset-0 rounded-full border-2 border-orange-400;
+  @apply absolute inset-0 rounded-full border-2 border-purple-400;
   animation: pulse-ring 2s infinite;
 }
 
@@ -1139,7 +1101,7 @@ export default Vue.extend({
   }
 
   .hero-section {
-    padding-top: 8rem;
+    padding-top: 6rem;
   }
 
   .hero-title {
@@ -1152,21 +1114,19 @@ export default Vue.extend({
     gap: 1rem;
   }
 
-  .dashboard-preview {
-    position: relative;
-    top: 0;
+  .hero-image-wrapper {
+    transform: none;
+    height: 300px;
+  }
+  
+  .floating-features {
+    display: none;
   }
 }
 
 @media screen and (max-width: 768px) {
   .hero-title {
     font-size: 2.5rem;
-  }
-
-  .hero-title-section {
-    flex-direction: column;
-    text-align: center;
-    gap: 1rem;
   }
 
   .hero-description {
@@ -1183,6 +1143,18 @@ export default Vue.extend({
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
     margin-bottom: 2rem;
+  }
+  
+  .hero-visual {
+    display: block;
+    height: auto;
+    margin-top: 3rem;
+  }
+  
+  .hero-image-wrapper {
+    height: 250px;
+    margin: 0 auto;
+    max-width: 400px;
   }
 }
 </style>

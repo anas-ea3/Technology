@@ -160,7 +160,7 @@
               >
                 Transform
                 <span
-                  class="text-gradient bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent"
+                  class="text-gradient bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent"
                   >Performance</span
                 ><br />
                 Management
@@ -392,7 +392,7 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 /* Hero Banner Wrapper */
 .hero-banner-wrapper {
-  background: linear-gradient(135deg, #059669 0%, #10b981 25%, #3b82f6 75%, #1d4ed8 100%);
+  background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #ec4899 75%, #f472b6 100%);
   min-height: 100vh;
   position: relative;
 }
@@ -408,7 +408,7 @@ export default Vue.extend({
 }
 
 .nav-link:hover {
-  color: #10b981 !important;
+  color: #a855f7 !important;
 }
 
 .nav-link:after {
@@ -418,7 +418,7 @@ export default Vue.extend({
   left: 0;
   width: 0;
   height: 2px;
-  background: linear-gradient(90deg, #10b981, #3b82f6);
+  background: linear-gradient(90deg, #a855f7, #ec4899);
   transition: width 0.3s ease;
 }
 
@@ -428,11 +428,11 @@ export default Vue.extend({
 }
 
 .dropdown-link {
-  @apply block px-4 py-2 text-gray-700 hover:bg-gray-50 hover:text-green-600 transition-colors duration-200;
+  @apply block px-4 py-2 text-gray-700 hover:bg-gray-50 hover:text-purple-600 transition-colors duration-200;
 }
 
 .dropdown-link.active {
-  @apply bg-green-50 text-green-600 font-medium;
+  @apply bg-purple-50 text-purple-600 font-medium;
 }
 
 .cta-phone {
@@ -446,7 +446,7 @@ export default Vue.extend({
 }
 
 .cta-demo {
-  @apply px-4 py-2 bg-gradient-to-r from-green-600 to-blue-600 text-white rounded-r-lg hover:from-green-700 hover:to-blue-700 transition-all duration-300 transform hover:scale-105;
+  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
 }
 
 /* Hero Content Animations */
@@ -559,11 +559,11 @@ export default Vue.extend({
 }
 
 .performance-icon {
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, #a855f7, #9333ea);
 }
 
 .feedback-icon {
-  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  background: linear-gradient(135deg, #ec4899, #be185d);
 }
 
 .stat-number {
@@ -603,7 +603,7 @@ export default Vue.extend({
   inset: 0;
   border-radius: 50%;
   border: 3px solid transparent;
-  border-top-color: #10b981;
+  border-top-color: #a855f7;
   transform: rotate(-90deg);
   transition: stroke-dashoffset 2s ease-out;
 }
@@ -674,7 +674,7 @@ export default Vue.extend({
 }
 
 .card-metric {
-  @apply text-green-300 font-bold text-xs;
+  @apply text-purple-300 font-bold text-xs;
 }
 
 /* Floating Shapes */
@@ -687,7 +687,7 @@ export default Vue.extend({
 
 .shape {
   position: absolute;
-  background: linear-gradient(45deg, rgba(16, 185, 129, 0.1), rgba(59, 130, 246, 0.1));
+  background: linear-gradient(45deg, rgba(168, 85, 247, 0.1), rgba(236, 72, 153, 0.1));
   border-radius: 50%;
   animation: float 8s ease-in-out infinite;
 }
@@ -731,13 +731,13 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  @apply bg-gradient-to-r from-green-500 to-blue-500 text-white border-none;
-  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white border-none;
+  box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
 }
 
 .btn-primary:hover {
-  @apply from-green-600 to-blue-600;
-  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
+  @apply from-purple-700 to-pink-700;
+  box-shadow: 0 8px 25px rgba(168, 85, 247, 0.6);
 }
 
 .btn-secondary {

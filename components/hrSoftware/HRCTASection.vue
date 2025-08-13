@@ -93,7 +93,7 @@
           <div class="cta-buttons mb-16">
             <NuxtLink to="/contact" class="cta-primary">
               <div class="button-glow"></div>
-              <div class="button-content">
+              <div class="button-content mt-12">
                 <font-awesome-icon :icon="['fas', 'rocket']" class="mr-3" />
                 <span class="button-text">Start Free Trial</span>
                 <font-awesome-icon
@@ -103,7 +103,7 @@
               </div>
             </NuxtLink>
 
-            <button class="cta-secondary" @click="openDemo">
+            <button class="cta-secondary mt-12" @click="openDemo">
               <div class="button-content">
                 <font-awesome-icon
                   :icon="['fas', 'circle-play']"
