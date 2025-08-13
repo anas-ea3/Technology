@@ -28,14 +28,14 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
+          class="badge bg-gradient-to-r from-blue-600 to-purple-600 px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
               :icon="['fas', 'cogs']"
               class="mr-2 text-purple-600"
             />
-            <span class="font-semibold">HR Software Features</span>
+            <span class="font-semibold text-white">HR Software Features</span>
           </div>
         </div>
 
