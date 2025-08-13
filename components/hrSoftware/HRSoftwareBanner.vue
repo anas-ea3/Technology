@@ -163,50 +163,59 @@
                 for Modern Businesses
               </h1>
 
-              <p
-                class="hero-description text-xl text-gray-200 mb-8 max-w-lg leading-relaxed"
-              >
-                Transform your HR operations with RadixHR's all-in-one software
-                solution. Streamline employee management, payroll, attendance,
-                performance tracking, and recruitment processes with intelligent
-                automation.
-              </p>
+              <!-- Centered Description -->
+              <div class="flex justify-center mb-8">
+                <p
+                  class="hero-description text-xl text-gray-200 max-w-2xl leading-relaxed text-center"
+                >
+                  Transform your HR operations with RadixHR's all-in-one software
+                  solution. Streamline employee management, payroll, attendance,
+                  performance tracking, and recruitment processes with intelligent
+                  automation.
+                </p>
+              </div>
 
-              <div class="hero-stats flex items-center space-x-8 mb-8">
-                <div class="stat-item">
-                  <div class="text-2xl font-bold text-white">6</div>
-                  <div class="text-sm text-gray-300">Core Modules</div>
-                </div>
-                <div class="stat-item">
-                  <div class="text-2xl font-bold text-white">Cloud</div>
-                  <div class="text-sm text-gray-300">Based</div>
-                </div>
-                <div class="stat-item">
-                  <div class="text-2xl font-bold text-white">UAE</div>
-                  <div class="text-sm text-gray-300">Compliant</div>
+              <!-- Centered Stats -->
+              <div class="flex justify-center mb-8">
+                <div class="hero-stats flex items-center justify-center space-x-8">
+                  <div class="stat-item">
+                    <div class="text-2xl font-bold text-white">6</div>
+                    <div class="text-sm text-gray-300">Core Modules</div>
+                  </div>
+                  <div class="stat-item">
+                    <div class="text-2xl font-bold text-white">Cloud</div>
+                    <div class="text-sm text-gray-300">Based</div>
+                  </div>
+                  <div class="stat-item">
+                    <div class="text-2xl font-bold text-white">UAE</div>
+                    <div class="text-sm text-gray-300">Compliant</div>
+                  </div>
                 </div>
               </div>
 
-              <div class="flex flex-col sm:flex-row gap-4">
-                <NuxtLink to="/contact">
-                  <button class="btn btn-primary group mb-5">
-                    <font-awesome-icon :icon="['fas', 'rocket']" class="mr-2" />
-                    Start Free Trial
-                    <font-awesome-icon
-                      :icon="['fas', 'arrow-right']"
-                      class="ml-2 group-hover:translate-x-1 transition-transform"
-                    />
-                  </button>
-                </NuxtLink>
-                <NuxtLink to="/why-radixhr">
-                  <button class="btn btn-secondary mb-5">
-                    <font-awesome-icon
-                      :icon="['fas', 'circle-play']"
-                      class="mr-2"
-                    />
-                    Watch Demo
-                  </button>
-                </NuxtLink>
+              <!-- Centered Buttons -->
+              <div class="flex justify-center">
+                <div class="flex flex-col sm:flex-row gap-4">
+                  <NuxtLink to="/contact">
+                    <button class="btn btn-primary group mb-5 mr-16">
+                      <font-awesome-icon :icon="['fas', 'rocket']" class="mr-2" />
+                      Start Free Trial
+                      <font-awesome-icon
+                        :icon="['fas', 'arrow-right']"
+                        class="ml-2 group-hover:translate-x-1 transition-transform"
+                      />
+                    </button>
+                  </NuxtLink>
+                  <NuxtLink to="/why-radixhr">
+                    <button class="btn btn-secondary mb-5 mr-10">
+                      <font-awesome-icon
+                        :icon="['fas', 'circle-play']"
+                        class="mr-2"
+                      />
+                      Watch Demo
+                    </button>
+                  </NuxtLink>
+                </div>
               </div>
             </div>
           </div>
