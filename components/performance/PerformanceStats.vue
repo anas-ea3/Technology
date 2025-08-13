@@ -161,7 +161,7 @@
       <!-- Call to Action -->
       <div class="cta-section mt-16 text-center">
         <h3 class="text-2xl font-bold text-white mb-4">
-          Ready to Transform Your Performance Management?
+          Ready to Transform Your <span class="text-yellow-300">Performance Management</span>?
         </h3>
         <p class="text-gray-200 mb-8 max-w-2xl mx-auto">
           Join thousands of organizations already seeing these results with RadixHR's 
@@ -265,10 +265,27 @@ export default Vue.extend({
     background: none !important;
   }
 }
+
+/* Additional fallback for specific browsers that may have issues */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .text-gradient-safe {
+    color: #fbbf24 !important;
+  }
+}
+
+/* Force color for production environments */
+.text-gradient-safe {
+  color: #fbbf24 !important;
+  background: linear-gradient(135deg, #fbbf24, #f97316) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
 /* Stats Section */
 .performance-stats-section {
   position: relative;
   min-height: 600px;
+  background: linear-gradient(135deg, #059669 0%, #2563eb 50%, #7c3aed 100%) !important;
 }
 
 /* Floating Elements */

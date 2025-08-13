@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Real-time Performance
           <span
-            class="text-gradient bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
+            class="text-gradient-safe bg-gradient-to-r from-blue-600 to-purple-600"
           >
             Insights
           </span>
@@ -137,7 +137,7 @@
                     <polyline
                       :points="trendPoints"
                       fill="none"
-                      stroke="url(#gradient)"
+                      stroke="url(#performanceGradient)"
                       stroke-width="3"
                       class="trend-line"
                       :style="{ strokeDasharray: trendLineLength, strokeDashoffset: isVisible ? 0 : trendLineLength }"
@@ -145,9 +145,9 @@
                     
                     <!-- Gradient definition -->
                     <defs>
-                      <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-                        <stop offset="0%" style="stop-color:#3b82f6" />
-                        <stop offset="100%" style="stop-color:#8b5cf6" />
+                      <linearGradient id="performanceGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
                       </linearGradient>
                     </defs>
                     
@@ -203,7 +203,7 @@
         </div>
 
         <!-- Floating Action Cards -->
-        <div class="floating-actions absolute -right-4 top-1/2 transform -translate-y-1/2 space-y-4 hidden lg:block">
+        <!-- <div class="floating-actions absolute -right-4 top-1/2 transform -translate-y-1/2 space-y-4 hidden lg:block">
           <div class="action-card bg-white p-4 rounded-xl shadow-lg border border-gray-200 w-48">
             <div class="flex items-center space-x-3">
               <div class="w-10 h-10 bg-green-500 rounded-lg flex items-center justify-center">
@@ -227,7 +227,7 @@
               </div>
             </div>
           </div>
-        </div>
+        </div> -->
       </div>
 
       <!-- Feature Highlights -->
@@ -303,11 +303,11 @@ export default Vue.extend({
         recognition: 0,
       } as AnimatedStats,
       goalData: [
-        { name: 'Q2 Revenue Target', progress: 87, color: 'bg-green-500' },
-        { name: 'Customer Satisfaction', progress: 94, color: 'bg-blue-500' },
-        { name: 'Team Development', progress: 76, color: 'bg-purple-500' },
-        { name: 'Process Improvement', progress: 91, color: 'bg-orange-500' },
-        { name: 'Innovation Projects', progress: 68, color: 'bg-indigo-500' },
+        { name: 'Q2 Revenue Target', progress: 87, color: 'bg-green-500 goal-progress-green' },
+        { name: 'Customer Satisfaction', progress: 94, color: 'bg-blue-500 goal-progress-blue' },
+        { name: 'Team Development', progress: 76, color: 'bg-purple-500 goal-progress-purple' },
+        { name: 'Process Improvement', progress: 91, color: 'bg-orange-500 goal-progress-orange' },
+        { name: 'Innovation Projects', progress: 68, color: 'bg-indigo-500 goal-progress-indigo' },
       ] as GoalData[],
       trendLineLength: 400,
       heatmapData: [] as Array<{ value: number; intensity: string }>,
@@ -401,6 +401,51 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #2563eb, #8b5cf6);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #2563eb; /* Fallback color for browsers that don't support gradient text */
+}
+
+/* Support check for gradient text */
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #2563eb !important;
+    background: none !important;
+  }
+}
+
+/* Additional fallback for specific browsers that may have issues */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .text-gradient-safe {
+    color: #2563eb;
+  }
+}
+
+/* Goal Progress Colors with Fallbacks */
+.goal-progress-green {
+  background-color: #10b981 !important;
+}
+
+.goal-progress-blue {
+  background-color: #3b82f6 !important;
+}
+
+.goal-progress-purple {
+  background-color: #8b5cf6 !important;
+}
+
+.goal-progress-orange {
+  background-color: #f59e0b !important;
+}
+
+.goal-progress-indigo {
+  background-color: #6366f1 !important;
+}
+
 /* Dashboard Container */
 .dashboard-container {
   max-width: 1000px;

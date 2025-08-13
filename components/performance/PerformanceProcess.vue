@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Streamlined Performance
           <span
-            class="text-gradient bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent"
+            class="text-gradient-safe bg-gradient-to-r from-purple-600 to-indigo-600"
           >
             Management Flow
           </span>
@@ -303,6 +303,39 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #8b5cf6, #6366f1);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #8b5cf6; /* Fallback color for browsers that don't support gradient text */
+}
+
+/* Support check for gradient text */
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #8b5cf6 !important;
+    background: none !important;
+  }
+}
+
+/* Additional fallback for specific browsers that may have issues */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .text-gradient-safe {
+    color: #8b5cf6 !important;
+  }
+}
+
+/* Force color for production environments */
+.text-gradient-safe {
+  color: #8b5cf6 !important;
+  background: linear-gradient(135deg, #8b5cf6, #6366f1) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
 /* Process Timeline */
 .process-timeline {
   position: relative;
@@ -339,6 +372,16 @@ export default Vue.extend({
 
 .step-card:hover .step-glow {
   opacity: 1;
+}
+
+/* Ensure step number backgrounds are visible */
+.step-number {
+  background: linear-gradient(135deg, #8b5cf6, #6366f1) !important;
+}
+
+/* Ensure step icon backgrounds are visible */
+.step-icon {
+  background: linear-gradient(135deg, #8b5cf6, #6366f1) !important;
 }
 
 .step-card:hover .step-icon {

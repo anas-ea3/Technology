@@ -5,7 +5,7 @@
       <div class="text-center mb-16">
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Seamless
-          <span class="text-gradient bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+          <span class="text-gradient-safe bg-gradient-to-r from-blue-600 to-purple-600">
             Integrations
           </span>
         </h2>
@@ -47,6 +47,39 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #2563eb, #8b5cf6);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #2563eb; /* Fallback color for browsers that don't support gradient text */
+}
+
+/* Support check for gradient text */
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #2563eb !important;
+    background: none !important;
+  }
+}
+
+/* Additional fallback for specific browsers that may have issues */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .text-gradient-safe {
+    color: #2563eb !important;
+  }
+}
+
+/* Force color for production environments */
+.text-gradient-safe {
+  color: #2563eb !important;
+  background: linear-gradient(135deg, #2563eb, #8b5cf6) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
 .integration-logo {
   opacity: 0;
   transform: translateY(20px);

@@ -389,7 +389,7 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 /* Hero Banner Wrapper */
 .hero-banner-wrapper {
-  background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #ec4899 75%, #f472b6 100%);
+  background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #ec4899 75%, #f472b6 100%) !important;
   min-height: 100vh;
   position: relative;
 }

@@ -338,6 +338,22 @@ export default Vue.extend({
   }
 }
 
+/* Additional fallback for specific browsers that may have issues */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .text-gradient-safe {
+    color: #059669 !important;
+  }
+}
+
+/* Force color for production environments */
+.text-gradient-safe {
+  color: #059669 !important;
+  background: linear-gradient(135deg, #059669, #2563eb) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
 /* Feature Cards */
 .feature-card {
   @apply bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 relative overflow-hidden cursor-pointer;
@@ -460,16 +476,24 @@ export default Vue.extend({
 
 /* Feature Overlays */
 .feature-overlay {
-  @apply absolute inset-0 bg-gradient-to-br from-white/95 to-green-50/95 backdrop-blur-sm;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(16, 185, 129, 0.1));
+  backdrop-filter: blur(4px);
   opacity: 0;
   transform: translateY(20px);
-  transition: all 0.3s ease;
+  transition: opacity 0.3s ease, transform 0.3s ease;
   pointer-events: none;
+  z-index: 10;
 }
 
 .feature-overlay.active {
   opacity: 1;
   transform: translateY(0);
+  pointer-events: auto;
 }
 
 .overlay-content {

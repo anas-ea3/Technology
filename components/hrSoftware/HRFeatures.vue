@@ -433,9 +433,27 @@ export default Vue.extend({
   }
 }
 
+/* Additional fallback for specific browsers that may have issues */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .text-gradient-safe {
+    color: #2563eb !important;
+  }
+}
+
+/* Force color for production environments */
+.text-gradient-safe {
+  color: #2563eb !important;
+  background: linear-gradient(135deg, #2563eb, #8b5cf6) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
 .badge {
   backdrop-filter: blur(10px);
   box-shadow: 0 4px 15px rgba(139, 92, 246, 0.15);
+  background: linear-gradient(135deg, #2563eb, #8b5cf6) !important;
+  color: white !important;
 }
 
 /* Features Grid */

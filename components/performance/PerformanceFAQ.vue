@@ -5,7 +5,7 @@
       <div class="text-center mb-16">
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Frequently Asked
-          <span class="text-gradient bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">
+          <span class="text-gradient-safe bg-gradient-to-r from-purple-600 to-indigo-600">
             Questions
           </span>
         </h2>
@@ -94,6 +94,39 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #8b5cf6, #6366f1);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #8b5cf6; /* Fallback color for browsers that don't support gradient text */
+}
+
+/* Support check for gradient text */
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #8b5cf6 !important;
+    background: none !important;
+  }
+}
+
+/* Additional fallback for specific browsers that may have issues */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .text-gradient-safe {
+    color: #8b5cf6 !important;
+  }
+}
+
+/* Force color for production environments */
+.text-gradient-safe {
+  color: #8b5cf6 !important;
+  background: linear-gradient(135deg, #8b5cf6, #6366f1) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
 .faq-item {
   opacity: 0;
   transform: translateY(20px);
