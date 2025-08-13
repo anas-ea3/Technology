@@ -17,9 +17,7 @@
         <div class="cta-header mb-12">
           <h2 class="text-4xl lg:text-6xl font-bold text-white mb-6 leading-tight">
             Ready to Transform
-            <span class="text-gradient bg-gradient-to-r from-yellow-300 to-orange-300 bg-clip-text text-transparent">
-              Performance Management?
-            </span>
+            <span class="text-gradient-safe bg-gradient-to-r from-yellow-300 to-orange-300">Performance Management?</span>
           </h2>
           <p class="text-xl text-gray-200 max-w-3xl mx-auto leading-relaxed">
             Join thousands of organizations already seeing measurable improvements 
@@ -178,6 +176,23 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #fbbf24, #f97316);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #fbbf24; /* Fallback color for browsers that don't support gradient text */
+}
+
+/* Support check for gradient text */
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #fbbf24 !important;
+    background: none !important;
+  }
+}
+
 /* CTA Section */
 .performance-cta-section {
   position: relative;

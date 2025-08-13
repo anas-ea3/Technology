@@ -28,11 +28,7 @@
 
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Integrated
-          <span
-            class="text-gradient bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
-          >
-            Software Modules
-          </span>
+          <span class="text-gradient-safe bg-gradient-to-r from-blue-600 to-purple-600">Software Modules</span>
         </h2>
 
         <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
@@ -455,7 +451,7 @@
           </div>
         </div>
 
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <div class="flex flex-col sm:flex-row gap-4 justify-center mt-8">
           <NuxtLink to="/contact" class="btn-primary">
             <font-awesome-icon :icon="['fas', 'play']" class="mr-2" />
             See Modules in Action
@@ -554,10 +550,20 @@ export default Vue.extend({
 }
 
 /* Base Styles */
-.text-gradient {
+.text-gradient-safe {
+  background: linear-gradient(135deg, #2563eb, #8b5cf6);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  color: #2563eb; /* Fallback color for browsers that don't support gradient text */
+}
+
+/* Support check for gradient text */
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #2563eb !important;
+    background: none !important;
+  }
 }
 
 .badge {

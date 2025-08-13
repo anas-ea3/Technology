@@ -1,6 +1,7 @@
 <template>
   <div
-    class="hr-cta-section relative py-20 bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900 overflow-hidden"
+    class="hr-cta-section relative py-20 overflow-hidden"
+    style="background: linear-gradient(135deg, #581c87 0%, #1e3a8a 50%, #312e81 100%) !important;"
   >
     <!-- Animated Background -->
     <div class="absolute inset-0">
@@ -53,7 +54,7 @@
             class="text-4xl lg:text-6xl font-bold text-white mb-6 leading-tight"
           >
             Start Your
-            <span class="cta-gradient-text">HR Revolution</span>
+            <span class="cta-gradient-text-safe">HR Revolution</span>
             <br />Today
           </h2>
 
@@ -90,10 +91,10 @@
           </div>
 
           <!-- Primary CTA Buttons -->
-          <div class="cta-buttons mb-16">
+          <div class="cta-buttons mt-12">
             <NuxtLink to="/contact" class="cta-primary">
               <div class="button-glow"></div>
-              <div class="button-content mt-12">
+              <div class="button-content">
                 <font-awesome-icon :icon="['fas', 'rocket']" class="mr-3" />
                 <span class="button-text">Start Free Trial</span>
                 <font-awesome-icon
@@ -103,7 +104,7 @@
               </div>
             </NuxtLink>
 
-            <button class="cta-secondary mt-12" @click="openDemo">
+            <button class="cta-secondary" @click="openDemo">
               <div class="button-content">
                 <font-awesome-icon
                   :icon="['fas', 'circle-play']"
@@ -208,7 +209,7 @@
         </div>
 
         <!-- Final CTA -->
-        <div class="final-cta">
+        <!-- <div class="final-cta">
           <div class="urgency-message">
             <font-awesome-icon :icon="['fas', 'clock']" class="urgency-icon" />
             <span class="urgency-text">
@@ -253,7 +254,7 @@
               </button>
             </div>
           </div>
-        </div>
+        </div> -->
       </div>
     </div>
   </div>
@@ -409,14 +410,24 @@ export default Vue.extend({
   }
 }
 
-/* Gradient Text */
-.cta-gradient-text {
+/* Gradient Text Safe */
+.cta-gradient-text-safe {
   background: linear-gradient(135deg, #a855f7, #3b82f6, #06b6d4);
   background-size: 300% 300%;
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   animation: gradientShift 4s ease-in-out infinite;
+  color: #a855f7; /* Fallback color for browsers that don't support gradient text */
+}
+
+/* Support check for gradient text */
+@supports not (background-clip: text) {
+  .cta-gradient-text-safe {
+    color: #a855f7 !important;
+    background: none !important;
+    animation: none !important;
+  }
 }
 
 @keyframes gradientShift {
@@ -466,12 +477,15 @@ export default Vue.extend({
 /* CTA Buttons */
 .cta-buttons {
   @apply flex flex-col sm:flex-row gap-6 justify-center items-center;
+  align-items: stretch;
 }
 
 .cta-primary {
   position: relative;
   cursor: pointer;
   display: inline-block;
+  margin: 0;
+  padding: 0;
 }
 
 .cta-primary:hover {
@@ -495,6 +509,10 @@ export default Vue.extend({
   @apply relative px-10 py-5 rounded-xl font-bold text-lg text-white transition-all duration-300;
   background: linear-gradient(135deg, #a855f7, #3b82f6);
   box-shadow: 0 8px 25px rgba(168, 85, 247, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
 }
 
 .cta-primary:hover .button-content {
@@ -508,6 +526,10 @@ export default Vue.extend({
   backdrop-filter: blur(20px);
   border-color: rgba(255, 255, 255, 0.2);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
 }
 
 .cta-secondary:hover {
@@ -515,6 +537,13 @@ export default Vue.extend({
   border-color: rgba(255, 255, 255, 0.4);
   transform: translateY(-2px);
   box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+.cta-secondary .button-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
 }
 
 /* Features Highlight Grid */
@@ -657,22 +686,29 @@ export default Vue.extend({
 
 .contact-link {
   @apply flex items-center gap-4 p-6 rounded-2xl transition-all duration-300 cursor-pointer w-full;
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.05) !important;
   backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  text-decoration: none;
-  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  text-decoration: none !important;
+  color: white !important;
+  min-height: 80px;
+  height: auto;
+  box-sizing: border-box;
 }
 
 .contact-link:hover {
-  background: rgba(255, 255, 255, 0.1);
-  border-color: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
   transform: translateY(-2px);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
 }
 
+
 .contact-icon {
   @apply w-12 h-12 rounded-xl flex items-center justify-center text-white;
+  min-width: 48px;
+  min-height: 48px;
+  flex-shrink: 0;
 }
 
 .phone-link .contact-icon {
@@ -683,21 +719,30 @@ export default Vue.extend({
   background: linear-gradient(135deg, #3b82f6, #1d4ed8);
 }
 
+
 .demo-link .contact-icon {
   background: linear-gradient(135deg, #8b5cf6, #7c3aed);
 }
 
 .contact-details {
   @apply text-left;
+  flex: 1;
 }
 
 .contact-label {
   @apply text-sm text-gray-300;
+  color: #d1d5db !important;
+  font-size: 14px;
+  margin-bottom: 4px;
 }
 
 .contact-value {
   @apply font-semibold text-white;
+  color: #ffffff !important;
+  font-size: 16px;
+  font-weight: 600;
 }
+
 
 /* Mobile Responsiveness */
 @media (max-width: 768px) {

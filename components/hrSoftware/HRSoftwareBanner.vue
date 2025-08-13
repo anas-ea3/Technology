@@ -140,9 +140,9 @@
 
       <!-- Hero Content -->
       <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <!-- Left Column - Text Content -->
-          <div class="text-white hero-content">
+        <div class="flex flex-col items-center text-center lg:text-left lg:items-start">
+          <!-- Main Content - Text Content -->
+          <div class="text-white hero-content max-w-4xl mx-auto lg:mx-0">
             <!-- HR Software View -->
             <div class="content-view hr-software-content view-active">
               <div
@@ -158,7 +158,7 @@
 
               <h1 class="hero-title text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6">
                 Comprehensive
-                <span class="text-gradient bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">HR Software</span><br />
+                <span class="text-gradient-safe bg-gradient-to-r from-purple-400 to-pink-400">HR Software</span><br />
                 for Modern Businesses
               </h1>
 
@@ -210,55 +210,15 @@
             </div>
           </div>
 
-          <!-- Right Column - Hero Image -->
-          <div class="hidden lg:block hero-visual">
-            <div class="hero-image-container">
-              <div class="hero-image-wrapper">
+          <!-- Mobile Hero Visual -->
+          <div class="hero-visual-mobile block lg:hidden mt-12 w-full">
+            <div class="hero-image-container-mobile">
+              <div class="hero-image-wrapper-mobile">
                 <img
                   src="~/assets/images/Hr-Hero.png"
                   alt="HR Software Dashboard"
-                  class="hero-image"
+                  class="hero-image-mobile"
                 />
-                <div class="image-glow"></div>
-              </div>
-              
-              <!-- Floating Feature Cards -->
-              <div class="floating-features">
-                <!-- Card 1: Employee Management -->
-                <div
-                  class="feature-card feature-card-1"
-                  :class="{ active: activeCard === 0 }"
-                >
-                  <div class="card-icon employee-icon">
-                    <font-awesome-icon :icon="['fas', 'user-tie']" />
-                  </div>
-                  <div class="card-title">Employee Management</div>
-                  <div class="card-metric">Digital Records</div>
-                </div>
-
-                <!-- Card 2: Payroll Processing -->
-                <div
-                  class="feature-card feature-card-2"
-                  :class="{ active: activeCard === 1 }"
-                >
-                  <div class="card-icon payroll-icon">
-                    <font-awesome-icon :icon="['fas', 'money-bill-wave']" />
-                  </div>
-                  <div class="card-title">Payroll Processing</div>
-                  <div class="card-metric">Automated</div>
-                </div>
-
-                <!-- Card 3: Time & Attendance -->
-                <div
-                  class="feature-card feature-card-3"
-                  :class="{ active: activeCard === 2 }"
-                >
-                  <div class="card-icon leave-icon">
-                    <font-awesome-icon :icon="['fas', 'clock']" />
-                  </div>
-                  <div class="card-title">Time & Attendance</div>
-                  <div class="card-metric">Smart Tracking</div>
-                </div>
               </div>
             </div>
           </div>
@@ -986,12 +946,14 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white border-none;
+  background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
+  color: white !important;
+  border: none !important;
   box-shadow: 0 4px 15px rgba(147, 51, 234, 0.4);
 }
 
 .btn-primary:hover {
-  @apply from-purple-700 to-pink-700;
+  background: linear-gradient(90deg, #7c3aed 0%, #db2777 100%) !important;
   box-shadow: 0 8px 25px rgba(147, 51, 234, 0.6);
 }
 
@@ -1092,6 +1054,41 @@ export default Vue.extend({
     opacity: 1;
     transform: translateX(0);
   }
+}
+
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #a855f7; /* Fallback color for browsers that don't support gradient text */
+}
+
+/* Support check for gradient text */
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #a855f7 !important;
+    background: none !important;
+  }
+}
+
+/* Mobile Hero Image */
+.hero-visual-mobile {
+  @apply relative text-center;
+}
+
+.hero-image-container-mobile {
+  @apply relative inline-block;
+}
+
+.hero-image-wrapper-mobile {
+  @apply relative w-full max-w-md mx-auto rounded-2xl overflow-hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.hero-image-mobile {
+  @apply w-full h-auto object-cover;
 }
 
 /* Mobile Responsiveness */

@@ -363,7 +363,7 @@
       </div>
 
       <!-- ROI Section -->
-      <div class="roi-section text-center">
+      <div class="roi-section text-center mt-8">
         <div class="roi-visual mb-12">
           <div class="roi-calculator">
             <h3 class="text-2xl font-bold text-gray-800 mb-6">

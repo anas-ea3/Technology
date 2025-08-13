@@ -17,11 +17,7 @@
 
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Comprehensive
-          <span
-            class="text-gradient bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent"
-          >
-            Performance Tools
-          </span>
+          <span class="text-gradient-safe bg-gradient-to-r from-green-600 to-blue-600">Performance Tools</span>
           Suite
         </h2>
 
@@ -325,6 +321,23 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #059669, #2563eb);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #059669; /* Fallback color for browsers that don't support gradient text */
+}
+
+/* Support check for gradient text */
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #059669 !important;
+    background: none !important;
+  }
+}
+
 /* Feature Cards */
 .feature-card {
   @apply bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 relative overflow-hidden cursor-pointer;

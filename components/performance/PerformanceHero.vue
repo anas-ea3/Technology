@@ -159,10 +159,7 @@
                 class="hero-title text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6"
               >
                 Transform
-                <span
-                  class="text-gradient bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent"
-                  >Performance</span
-                ><br />
+                <span class="text-gradient-safe bg-gradient-to-r from-purple-400 to-pink-400">Performance</span><br />
                 Management
               </h1>
 
@@ -730,13 +727,32 @@ export default Vue.extend({
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #a855f7; /* Fallback color for browsers that don't support gradient text */
+}
+
+/* Support check for gradient text */
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #a855f7 !important;
+    background: none !important;
+  }
+}
+
 .btn-primary {
-  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white border-none;
+  background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
+  color: white !important;
+  border: none !important;
   box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
 }
 
 .btn-primary:hover {
-  @apply from-purple-700 to-pink-700;
+  background: linear-gradient(90deg, #7c3aed 0%, #db2777 100%) !important;
   box-shadow: 0 8px 25px rgba(168, 85, 247, 0.6);
 }
 
