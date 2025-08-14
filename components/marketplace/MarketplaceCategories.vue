@@ -501,7 +501,7 @@ export default Vue.extend({
         {
           id: 9,
           name: 'Compliance',
-          icon: ['fas', 'shield-alt'],
+          icon: ['fas', 'shield-halved'],
           gradient: 'linear-gradient(135deg, #4facfe, #00f2fe)',
           count: 29,
           new: true,
@@ -517,7 +517,7 @@ export default Vue.extend({
         {
           id: 11,
           name: 'Offboarding',
-          icon: ['fas', 'user-times'],
+          icon: ['fas', 'user-minus'],
           gradient: 'linear-gradient(135deg, #a8edea, #fed6e3)',
           count: 18,
           new: true,
@@ -536,7 +536,7 @@ export default Vue.extend({
         {
           id: 13,
           name: 'Healthcare',
-          icon: ['fas', 'heartbeat'],
+          icon: ['fas', 'notes-medical'],
           gradient: 'linear-gradient(135deg, #667eea, #764ba2)',
           solutions: 89,
           avgRating: 4.7,

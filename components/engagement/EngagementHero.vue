@@ -2,10 +2,10 @@
   <div class="hero-banner-wrapper engagement-view">
     <!-- Sticky Navbar integrated in hero -->
     <nav
-      :class="
+:class="
         'hero-navbar fixed top-0 w-full z-50 transition-all duration-300' +
         (scrolled
-          ? ' bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200/30'
+          ? ' bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200/30 scrolled'
           : ' bg-transparent')
       "
     >
@@ -461,13 +461,27 @@ export default Vue.extend({
 }
 
 .cta-phone {
-  @apply px-4 py-2 backdrop-blur-sm text-white border rounded-l-lg transition-all duration-300;
+  @apply px-4 py-2 backdrop-blur-sm border rounded-l-lg transition-all duration-300;
   background: rgba(255, 255, 255, 0.1);
   border-color: rgba(255, 255, 255, 0.2);
+  color: white !important;
 }
 
 .cta-phone:hover {
   background: rgba(255, 255, 255, 0.2);
+  color: white !important;
+}
+
+/* Ensure phone number stays visible when scrolled */
+.hero-navbar.scrolled .cta-phone {
+  background: rgba(20, 184, 166, 0.1);
+  border-color: rgba(20, 184, 166, 0.3);
+  color: #14b8a6 !important;
+}
+
+.hero-navbar.scrolled .cta-phone:hover {
+  background: rgba(20, 184, 166, 0.2);
+  color: #0d9488 !important;
 }
 
 .cta-demo {

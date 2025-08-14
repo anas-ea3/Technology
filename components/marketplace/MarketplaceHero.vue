@@ -1,7 +1,127 @@
 <template>
-  <section
-    class="marketplace-hero relative min-h-screen flex items-center justify-center overflow-hidden"
-  >
+  <div class="marketplace-hero-wrapper">
+    <!-- Sticky Navbar integrated in hero -->
+    <nav
+      :class="
+        'hero-navbar fixed top-0 w-full z-50 transition-all duration-300' +
+        (scrolled
+          ? ' bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200/30 scrolled'
+          : ' bg-transparent')
+      "
+    >
+      <div class="container mx-auto px-4 xl:px-6">
+        <div class="flex justify-between items-center py-4">
+          <!-- Logo -->
+          <div class="navbar-brand">
+            <NuxtLink to="/" class="block">
+              <img
+                class="h-10 w-auto transition-all duration-300"
+                :class="scrolled ? 'h-8' : 'h-10'"
+                src="~/assets/logo.svg"
+                alt="RadixHR Logo"
+              />
+            </NuxtLink>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <div class="hidden lg:flex items-center space-x-8">
+            <NuxtLink
+              to="/"
+              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
+            >
+              Home
+            </NuxtLink>
+            <NuxtLink
+              to="/why-radixhr"
+              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
+            >
+              Why RadixHR
+            </NuxtLink>
+            <div class="relative group">
+              <button
+                :class="
+                  'nav-link flex items-center ' +
+                  (scrolled ? 'text-gray-800' : 'text-white')
+                "
+              >
+                Product
+                <font-awesome-icon
+                  :icon="['fas', 'chevron-down']"
+                  class="ml-1 text-xs"
+                />
+              </button>
+              <div
+                class="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300"
+              >
+                <div class="py-2">
+                  <NuxtLink
+                    to="/product/people-management"
+                    class="dropdown-link"
+                  >
+                    <font-awesome-icon
+                      :icon="['fas', 'users-gear']"
+                      class="mr-3"
+                    />
+                    People Management
+                  </NuxtLink>
+                  <NuxtLink to="/product/payroll" class="dropdown-link">
+                    <font-awesome-icon
+                      :icon="['fas', 'money-check-dollar']"
+                      class="mr-3"
+                    />
+                    Payroll
+                  </NuxtLink>
+                  <NuxtLink to="/product/attendance" class="dropdown-link">
+                    <font-awesome-icon
+                      :icon="['fas', 'calendar']"
+                      class="mr-3"
+                    />
+                    Attendance
+                  </NuxtLink>
+                </div>
+              </div>
+            </div>
+            <NuxtLink
+              to="/blogs"
+              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
+            >
+              Blogs
+            </NuxtLink>
+            <NuxtLink
+              to="/contact"
+              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
+            >
+              Contact
+            </NuxtLink>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="hidden lg:flex items-center space-x-4">
+            <a href="tel:+971528621714" class="cta-phone">
+              <font-awesome-icon :icon="['fas', 'phone']" class="mr-2" />
+              +971 52 86 21714
+            </a>
+            <NuxtLink to="/contact" class="cta-demo">
+              <font-awesome-icon :icon="['fas', 'circle-play']" class="mr-2" />
+              Schedule Demo
+            </NuxtLink>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button
+            class="lg:hidden mobile-menu-btn"
+            :class="scrolled ? 'text-gray-800' : 'text-white'"
+            @click="toggleMobileMenu"
+          >
+            <font-awesome-icon :icon="['fas', 'bars']" class="text-xl" />
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <section
+      class="marketplace-hero relative min-h-screen flex items-center justify-center overflow-hidden"
+    >
     <!-- AI-Generated Background -->
     <div class="absolute inset-0 z-0">
       <div class="hero-background">
@@ -117,9 +237,6 @@
                 </div>
               </div>
             </div>
-            <NuxtLink to="/marketplace" class="nav-link active"
-              >Marketplace</NuxtLink
-            >
             <NuxtLink to="/blogs" class="nav-link">Blogs</NuxtLink>
             <NuxtLink to="/contact" class="nav-link">Contact</NuxtLink>
           </div>
@@ -361,7 +478,8 @@
         </div>
       </div>
     </div>
-  </section>
+    </section>
+  </div>
 </template>
 
 <script lang="ts">
@@ -436,7 +554,10 @@ export default Vue.extend({
   },
   methods: {
     handleScroll() {
-      this.scrolled = window.scrollY > 50
+      const scrollY = window.scrollY || document.documentElement.scrollTop
+      this.scrolled = scrollY > 50
+      // Debug: You can uncomment this to test if scroll is working
+      // console.log('Scroll Y:', scrollY, 'Scrolled state:', this.scrolled)
     },
 
     toggleMobileMenu() {
@@ -552,6 +673,102 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
+/* Navigation Styles */
+.hero-navbar {
+  backdrop-filter: blur(10px);
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 9999 !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.nav-link {
+  @apply font-medium transition-all duration-300;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: #a855f7 !important;
+}
+
+.nav-link:after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover:after,
+.nav-link.nuxt-link-exact-active:after {
+  width: 100%;
+}
+
+.nav-link.nuxt-link-exact-active {
+  color: #a855f7 !important;
+  font-weight: 600;
+}
+
+.dropdown-link {
+  @apply block px-4 py-2 text-gray-700 hover:bg-gray-50 hover:text-purple-600 transition-colors duration-200;
+}
+
+.cta-phone {
+  @apply px-4 py-2 backdrop-blur-sm border rounded-l-lg transition-all duration-300;
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: white !important;
+}
+
+.cta-phone:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: white !important;
+}
+
+/* Ensure phone number stays visible when scrolled */
+.hero-navbar.scrolled .cta-phone {
+  background: rgba(168, 85, 247, 0.1);
+  border-color: rgba(168, 85, 247, 0.3);
+  color: #8b5cf6 !important;
+}
+
+.hero-navbar.scrolled .cta-phone:hover {
+  background: rgba(168, 85, 247, 0.2);
+  color: #7c3aed !important;
+}
+
+.cta-demo {
+  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 1024px) {
+  .marketplace-hero-wrapper {
+    background-attachment: scroll;
+  }
+
+  .hero-content {
+    padding-top: 5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    padding-top: 4rem;
+  }
+
+  .hero-navbar {
+    padding: 0.5rem 0;
+  }
+}
+
 /* Text gradient fallback styles for marketplace hero colors */
 .text-gradient-safe {
   background: linear-gradient(135deg, #22d3ee, #3b82f6);
@@ -585,6 +802,12 @@ export default Vue.extend({
   -webkit-text-fill-color: transparent !important;
 }
 
+/* Marketplace Hero Wrapper */
+.marketplace-hero-wrapper {
+  position: relative;
+  min-height: 100vh;
+}
+
 /* Hero Section Base */
 .marketplace-hero {
   background: linear-gradient(
@@ -596,6 +819,7 @@ export default Vue.extend({
     #a855f7 100%
   );
   position: relative;
+  z-index: 1;
 }
 
 /* AI-Generated Background Simulation */
@@ -603,6 +827,7 @@ export default Vue.extend({
   position: absolute;
   inset: 0;
   overflow: hidden;
+  z-index: 1;
 }
 
 .ai-office-scene {
@@ -970,6 +1195,9 @@ export default Vue.extend({
 /* Hero Content */
 .hero-content {
   animation: fadeInUp 1s ease-out;
+  position: relative;
+  z-index: 10;
+  padding-top: 6rem; /* Account for fixed navbar */
 }
 
 .content-view {

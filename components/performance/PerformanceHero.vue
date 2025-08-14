@@ -5,7 +5,7 @@
       :class="
         'hero-navbar fixed top-0 w-full z-50 transition-all duration-300' +
         (scrolled
-          ? ' bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200/30'
+          ? ' bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200/30 scrolled'
           : ' bg-transparent')
       "
     >
@@ -436,6 +436,18 @@ export default Vue.extend({
   @apply px-4 py-2 backdrop-blur-sm text-white border rounded-l-lg transition-all duration-300;
   background: rgba(255, 255, 255, 0.1);
   border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Ensure phone number stays visible when scrolled */
+.hero-navbar.scrolled .cta-phone {
+  background: rgba(168, 85, 247, 0.1);
+  border-color: rgba(168, 85, 247, 0.3);
+  color: #8b5cf6 !important;
+}
+
+.hero-navbar.scrolled .cta-phone:hover {
+  background: rgba(168, 85, 247, 0.2);
+  color: #7c3aed !important;
 }
 
 .cta-phone:hover {
