@@ -143,7 +143,9 @@ export default Vue.extend({
         })
       }, { threshold: 0.3 })
 
-      observer.observe(this.$el)
+      if (this.$el) {
+        observer.observe(this.$el)
+      }
     },
     animateCounters() {
       const counters = this.$el.querySelectorAll('.counter')
@@ -176,27 +178,42 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
-/* Text Gradient Safe */
+/* Text Gradient Safe - Production Compatible */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #fbbf24, #f97316);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: #fbbf24; /* Fallback color for browsers that don't support gradient text */
+  /* Primary fallback color for all browsers */
+  color: #fbbf24 !important;
+  
+  /* Gradient implementation with multiple fallbacks */
+  background: linear-gradient(135deg, #fbbf24, #f97316) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  -moz-background-clip: text !important;
+  -moz-text-fill-color: transparent !important;
 }
 
-/* Support check for gradient text */
+/* Force fallback for production environments */
 @supports not (background-clip: text) {
   .text-gradient-safe {
     color: #fbbf24 !important;
     background: none !important;
+    -webkit-text-fill-color: initial !important;
+    -moz-text-fill-color: initial !important;
   }
 }
 
-/* CTA Section */
+/* Additional production fallback */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .text-gradient-safe {
+    color: #fbbf24 !important;
+  }
+}
+
+/* CTA Section - Production Safe Background */
 .performance-cta-section {
   position: relative;
   min-height: 600px;
+  background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 50%, #4f46e5 100%) !important;
 }
 
 /* Floating Elements */

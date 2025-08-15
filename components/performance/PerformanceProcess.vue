@@ -303,37 +303,35 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
-/* Text Gradient Safe */
+/* Text Gradient Safe - Production Compatible */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #8b5cf6, #6366f1);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: #8b5cf6; /* Fallback color for browsers that don't support gradient text */
-}
-
-/* Support check for gradient text */
-@supports not (background-clip: text) {
-  .text-gradient-safe {
-    color: #8b5cf6 !important;
-    background: none !important;
-  }
-}
-
-/* Additional fallback for specific browsers that may have issues */
-@media screen and (-webkit-min-device-pixel-ratio: 0) {
-  .text-gradient-safe {
-    color: #8b5cf6 !important;
-  }
-}
-
-/* Force color for production environments */
-.text-gradient-safe {
+  /* Primary fallback color for all browsers */
   color: #8b5cf6 !important;
+  
+  /* Gradient implementation with multiple fallbacks */
   background: linear-gradient(135deg, #8b5cf6, #6366f1) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
+  -moz-background-clip: text !important;
+  -moz-text-fill-color: transparent !important;
+}
+
+/* Force fallback for production environments */
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #8b5cf6 !important;
+    background: none !important;
+    -webkit-text-fill-color: initial !important;
+    -moz-text-fill-color: initial !important;
+  }
+}
+
+/* Additional production fallback */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .text-gradient-safe {
+    color: #8b5cf6 !important;
+  }
 }
 
 /* Process Timeline */
@@ -374,14 +372,40 @@ export default Vue.extend({
   opacity: 1;
 }
 
-/* Ensure step number backgrounds are visible */
+/* Step Number and Icon Backgrounds - Production Safe */
 .step-number {
   background: linear-gradient(135deg, #8b5cf6, #6366f1) !important;
+  background-color: #8b5cf6 !important;
 }
 
-/* Ensure step icon backgrounds are visible */
 .step-icon {
   background: linear-gradient(135deg, #8b5cf6, #6366f1) !important;
+  background-color: #8b5cf6 !important;
+}
+
+/* Force specific step colors for production */
+.process-step:nth-child(1) .step-number,
+.process-step:nth-child(1) .step-icon {
+  background: linear-gradient(135deg, #8b5cf6, #6366f1) !important;
+  background-color: #8b5cf6 !important;
+}
+
+.process-step:nth-child(2) .step-number,
+.process-step:nth-child(2) .step-icon {
+  background: linear-gradient(135deg, #6366f1, #3b82f6) !important;
+  background-color: #6366f1 !important;
+}
+
+.process-step:nth-child(3) .step-number,
+.process-step:nth-child(3) .step-icon {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4) !important;
+  background-color: #3b82f6 !important;
+}
+
+.process-step:nth-child(4) .step-number,
+.process-step:nth-child(4) .step-icon {
+  background: linear-gradient(135deg, #06b6d4, #14b8a6) !important;
+  background-color: #06b6d4 !important;
 }
 
 .step-card:hover .step-icon {
@@ -412,17 +436,40 @@ export default Vue.extend({
   transform: translateX(4px);
 }
 
-/* Benefits Section */
+/* Benefits Section - Production Safe */
 .benefit-card {
   transition: all 0.3s ease;
   opacity: 0;
   transform: translateY(30px);
   animation: benefit-appear 0.8s ease-out forwards;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
 }
 
 .benefit-card:nth-child(1) { animation-delay: 0.2s; }
 .benefit-card:nth-child(2) { animation-delay: 0.4s; }
 .benefit-card:nth-child(3) { animation-delay: 0.6s; }
+
+/* Force benefit card backgrounds */
+.benefit-card.bg-gradient-to-br {
+  background: var(--tw-gradient-stops) !important;
+}
+
+/* Ensure benefit icons are visible */
+.benefit-icon {
+  background-color: var(--icon-color, #10b981) !important;
+}
+
+.benefit-card:nth-child(1) .benefit-icon {
+  background-color: #10b981 !important;
+}
+
+.benefit-card:nth-child(2) .benefit-icon {
+  background-color: #3b82f6 !important;
+}
+
+.benefit-card:nth-child(3) .benefit-icon {
+  background-color: #8b5cf6 !important;
+}
 
 @keyframes benefit-appear {
   to {

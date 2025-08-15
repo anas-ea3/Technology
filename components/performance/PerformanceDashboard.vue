@@ -34,7 +34,7 @@
       <div class="dashboard-container relative">
         <div class="dashboard-wrapper bg-white rounded-3xl shadow-2xl overflow-hidden">
           <!-- Dashboard Header -->
-          <div class="dashboard-header bg-gradient-to-r from-gray-800 to-gray-900 p-6">
+          <div class="dashboard-header p-6" style="background: linear-gradient(to right, #1f2937, #111827) !important;">
             <div class="flex items-center justify-between">
               <div class="flex items-center space-x-4">
                 <div class="logo-placeholder w-8 h-8 bg-blue-500 rounded-lg"></div>
@@ -368,6 +368,12 @@ export default Vue.extend({
 
         if (progress < 1) {
           requestAnimationFrame(animate)
+        } else {
+          // Ensure final values are set correctly for production
+          this.animatedStats.goals = targets.goals
+          this.animatedStats.feedback = targets.feedback
+          this.animatedStats.performance = targets.performance
+          this.animatedStats.recognition = targets.recognition
         }
       }
 
@@ -401,49 +407,75 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
-/* Text Gradient Safe */
+/* Text Gradient Safe - Production Compatible */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #2563eb, #8b5cf6);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: #2563eb; /* Fallback color for browsers that don't support gradient text */
+  /* Primary fallback color for all browsers */
+  color: #2563eb !important;
+  
+  /* Gradient implementation with multiple fallbacks */
+  background: linear-gradient(135deg, #2563eb, #8b5cf6) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  -moz-background-clip: text !important;
+  -moz-text-fill-color: transparent !important;
 }
 
-/* Support check for gradient text */
+/* Force fallback for production environments */
 @supports not (background-clip: text) {
   .text-gradient-safe {
     color: #2563eb !important;
     background: none !important;
+    -webkit-text-fill-color: initial !important;
+    -moz-text-fill-color: initial !important;
   }
 }
 
-/* Additional fallback for specific browsers that may have issues */
+/* Additional production fallback */
 @media screen and (-webkit-min-device-pixel-ratio: 0) {
   .text-gradient-safe {
-    color: #2563eb;
+    color: #2563eb !important;
   }
 }
 
-/* Goal Progress Colors with Fallbacks */
+/* Goal Progress Colors with Fallbacks - Production Safe */
 .goal-progress-green {
   background-color: #10b981 !important;
+  background: #10b981 !important;
 }
 
 .goal-progress-blue {
   background-color: #3b82f6 !important;
+  background: #3b82f6 !important;
 }
 
 .goal-progress-purple {
   background-color: #8b5cf6 !important;
+  background: #8b5cf6 !important;
 }
 
 .goal-progress-orange {
   background-color: #f59e0b !important;
+  background: #f59e0b !important;
 }
 
 .goal-progress-indigo {
   background-color: #6366f1 !important;
+  background: #6366f1 !important;
+}
+
+/* Force stat widget styling for production */
+.stat-widget {
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+.stat-widget.bg-gradient-to-br {
+  background: var(--tw-gradient-stops) !important;
+}
+
+/* Ensure feature highlight icons are visible */
+.highlight-icon.bg-gradient-to-br {
+  background: var(--tw-gradient-stops) !important;
 }
 
 /* Dashboard Container */

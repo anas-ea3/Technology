@@ -739,20 +739,34 @@ export default Vue.extend({
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
-/* Text Gradient Safe */
+/* Text Gradient Safe - Production Compatible */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #a855f7, #ec4899);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: #a855f7; /* Fallback color for browsers that don't support gradient text */
+  /* Primary fallback color for all browsers */
+  color: #a855f7 !important;
+  
+  /* Gradient implementation with multiple fallbacks */
+  background: linear-gradient(135deg, #a855f7, #ec4899) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  -moz-background-clip: text !important;
+  -moz-text-fill-color: transparent !important;
 }
 
-/* Support check for gradient text */
+/* Force fallback for production environments */
 @supports not (background-clip: text) {
   .text-gradient-safe {
     color: #a855f7 !important;
     background: none !important;
+    -webkit-text-fill-color: initial !important;
+    -moz-text-fill-color: initial !important;
+  }
+}
+
+/* Additional production fallback */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+  .text-gradient-safe {
+    color: #a855f7 !important;
   }
 }
 
