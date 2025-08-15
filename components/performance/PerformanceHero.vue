@@ -328,6 +328,8 @@ export default Vue.extend({
       mobileMenuOpen: false,
       activeCard: 0,
       cardRotationInterval: null as NodeJS.Timeout | null,
+      isClient: false,
+      isHydrated: false,
     }
   },
   computed: {
@@ -357,24 +359,52 @@ export default Vue.extend({
     },
   },
   mounted() {
-    window.addEventListener('scroll', this.handleScroll)
-    this.startCardRotation()
+    // Mark as client-side and properly hydrated
+    this.isClient = true
+    this.$nextTick(() => {
+      this.isHydrated = true
+      // Initialize client-side functionality after hydration
+      this.initializeClientFeatures()
+    })
   },
   beforeDestroy() {
-    window.removeEventListener('scroll', this.handleScroll)
-    this.stopCardRotation()
+    this.cleanupClientFeatures()
   },
   methods: {
+    initializeClientFeatures() {
+      // Only initialize after proper hydration
+      if (this.isClient && typeof window !== 'undefined') {
+        window.addEventListener('scroll', this.handleScroll)
+        this.startCardRotation()
+        
+        // Force initial state check
+        this.handleScroll()
+      }
+    },
+    cleanupClientFeatures() {
+      if (typeof window !== 'undefined') {
+        window.removeEventListener('scroll', this.handleScroll)
+      }
+      this.stopCardRotation()
+    },
     handleScroll() {
-      this.scrolled = window.scrollY > 50
+      if (typeof window !== 'undefined') {
+        this.scrolled = window.scrollY > 50
+      }
     },
     toggleMobileMenu() {
       this.mobileMenuOpen = !this.mobileMenuOpen
     },
     startCardRotation() {
-      this.cardRotationInterval = setInterval(() => {
-        this.activeCard = (this.activeCard + 1) % 3
-      }, 3000)
+      // Clear any existing interval first
+      this.stopCardRotation()
+      
+      // Only start if client-side and hydrated
+      if (this.isClient && this.isHydrated) {
+        this.cardRotationInterval = setInterval(() => {
+          this.activeCard = (this.activeCard + 1) % 3
+        }, 3000)
+      }
     },
     stopCardRotation() {
       if (this.cardRotationInterval) {
@@ -387,11 +417,32 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
-/* Hero Banner Wrapper */
+/* Hero Banner Wrapper - SSR Safe */
 .hero-banner-wrapper {
-  background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #ec4899 75%, #f472b6 100%) !important;
+  /* Primary grape color fallback */
+  background-color: #9333ea !important;
+  
+  /* Gradient with enhanced fallbacks for SSR/hydration consistency */
+  background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #7c3aed 50%, #8b5cf6 75%, #a855f7 100%) !important;
   min-height: 100vh;
   position: relative;
+}
+
+/* Force grape color consistency across all states */
+.hero-banner-wrapper.performance-view {
+  background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #7c3aed 50%, #8b5cf6 75%, #a855f7 100%) !important;
+}
+
+/* Ensure background persists after hydration */
+.hero-banner-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #7c3aed 50%, #8b5cf6 75%, #a855f7 100%);
+  z-index: -1;
 }
 
 /* Navigation Styles */

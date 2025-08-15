@@ -281,22 +281,49 @@ export default Vue.extend({
   data() {
     return {
       isVisible: false,
+      isClient: false,
+      isHydrated: false,
+      hasAnimated: false,
     }
   },
   mounted() {
-    this.observeVisibility()
+    this.isClient = true
+    this.$nextTick(() => {
+      this.isHydrated = true
+      this.initializeComponent()
+    })
   },
   methods: {
+    initializeComponent() {
+      if (this.isClient && this.isHydrated) {
+        // Set visibility immediately for refresh scenarios
+        this.isVisible = true
+        this.hasAnimated = true
+        
+        // Setup intersection observer for scroll-based animations
+        this.observeVisibility()
+      }
+    },
     observeVisibility() {
+      if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') {
+        // Fallback for SSR or unsupported browsers
+        this.isVisible = true
+        this.hasAnimated = true
+        return
+      }
+      
       const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
+          if (entry.isIntersecting && !this.hasAnimated) {
             this.isVisible = true
+            this.hasAnimated = true
           }
         })
       }, { threshold: 0.2 })
 
-      observer.observe(this.$el)
+      if (this.$el) {
+        observer.observe(this.$el)
+      }
     },
   },
 })
@@ -345,11 +372,17 @@ export default Vue.extend({
   transition-delay: 0.5s;
 }
 
-/* Process Steps */
+/* Process Steps - SSR Safe */
 .process-step {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Animation states for client-side enhancement */
+.process-step:not(.animate-in) {
   opacity: 0;
   transform: translateY(40px) scale(0.95);
-  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .process-step.animate-in {
@@ -361,15 +394,36 @@ export default Vue.extend({
 .step-card {
   transition: all 0.3s ease;
   cursor: pointer;
+  /* Ensure base styling is always present */
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
 }
 
 .step-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  transform: translateY(-8px) !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+  border-color: #8b5cf6 !important;
 }
 
 .step-card:hover .step-glow {
-  opacity: 1;
+  opacity: 1 !important;
+}
+
+/* Ensure hover effects work in production */
+@media (hover: hover) and (pointer: fine) {
+  .step-card:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+  }
+  
+  .step-card:hover .step-icon {
+    transform: scale(1.1) rotate(5deg) !important;
+  }
+  
+  .step-card:hover .step-number {
+    transform: translateX(-50%) translateY(-50%) scale(1.2) !important;
+  }
 }
 
 /* Step Number and Icon Backgrounds - Production Safe */
@@ -436,39 +490,69 @@ export default Vue.extend({
   transform: translateX(4px);
 }
 
-/* Benefits Section - Production Safe */
+/* Benefits Section - SSR Safe */
 .benefit-card {
   transition: all 0.3s ease;
+  opacity: 1;
+  transform: translateY(0);
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  background: #ffffff !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Animation enhancement for client-side */
+.benefit-card:not(.animate-in) {
   opacity: 0;
   transform: translateY(30px);
   animation: benefit-appear 0.8s ease-out forwards;
-  border: 1px solid rgba(0, 0, 0, 0.1) !important;
 }
 
 .benefit-card:nth-child(1) { animation-delay: 0.2s; }
 .benefit-card:nth-child(2) { animation-delay: 0.4s; }
 .benefit-card:nth-child(3) { animation-delay: 0.6s; }
 
-/* Force benefit card backgrounds */
-.benefit-card.bg-gradient-to-br {
-  background: var(--tw-gradient-stops) !important;
+/* Force specific benefit card backgrounds */
+.benefits-grid .benefit-card:nth-child(1) {
+  background: linear-gradient(135deg, #dcfce7, #bbf7d0) !important;
+  border-color: #16a34a !important;
 }
 
-/* Ensure benefit icons are visible */
+.benefits-grid .benefit-card:nth-child(2) {
+  background: linear-gradient(135deg, #dbeafe, #bfdbfe) !important;
+  border-color: #2563eb !important;
+}
+
+.benefits-grid .benefit-card:nth-child(3) {
+  background: linear-gradient(135deg, #f3e8ff, #e9d5ff) !important;
+  border-color: #8b5cf6 !important;
+}
+
+/* Ensure benefit icons are visible with consistent colors */
 .benefit-icon {
-  background-color: var(--icon-color, #10b981) !important;
-}
-
-.benefit-card:nth-child(1) .benefit-icon {
   background-color: #10b981 !important;
+  background: linear-gradient(135deg, #10b981, #059669) !important;
 }
 
-.benefit-card:nth-child(2) .benefit-icon {
-  background-color: #3b82f6 !important;
+.benefits-grid .benefit-card:nth-child(1) .benefit-icon {
+  background: linear-gradient(135deg, #10b981, #059669) !important;
 }
 
-.benefit-card:nth-child(3) .benefit-icon {
-  background-color: #8b5cf6 !important;
+.benefits-grid .benefit-card:nth-child(2) .benefit-icon {
+  background: linear-gradient(135deg, #3b82f6, #2563eb) !important;
+}
+
+.benefits-grid .benefit-card:nth-child(3) .benefit-icon {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;
+}
+
+/* Ensure hover effects work consistently */
+.benefit-card:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+.benefit-card:hover .benefit-icon {
+  transform: scale(1.1) rotate(10deg) !important;
 }
 
 @keyframes benefit-appear {

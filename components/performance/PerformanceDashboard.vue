@@ -296,6 +296,9 @@ export default Vue.extend({
   data() {
     return {
       isVisible: false,
+      isClient: false,
+      isHydrated: false,
+      hasAnimated: false,
       animatedStats: {
         goals: 0,
         feedback: 0,
@@ -335,24 +338,65 @@ export default Vue.extend({
     },
   },
   mounted() {
-    this.generateHeatmapData()
-    this.observeVisibility()
+    this.isClient = true
+    this.$nextTick(() => {
+      this.isHydrated = true
+      this.initializeComponent()
+    })
   },
   methods: {
+    initializeComponent() {
+      if (this.isClient && this.isHydrated) {
+        this.generateHeatmapData()
+        
+        // Set initial visibility for immediate effect
+        this.isVisible = true
+        
+        // Start animations immediately for refresh scenarios
+        if (!this.hasAnimated) {
+          this.animateStats()
+          this.hasAnimated = true
+        }
+        
+        // Setup intersection observer for scroll-based animations
+        this.observeVisibility()
+      }
+    },
     observeVisibility() {
+      if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') {
+        // Fallback for SSR or unsupported browsers
+        this.isVisible = true
+        if (!this.hasAnimated) {
+          this.animateStats()
+          this.hasAnimated = true
+        }
+        return
+      }
+      
       const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
+          if (entry.isIntersecting && !this.hasAnimated) {
             this.isVisible = true
             this.animateStats()
+            this.hasAnimated = true
           }
         })
       }, { threshold: 0.3 })
 
-      observer.observe(this.$el)
+      if (this.$el) {
+        observer.observe(this.$el)
+      }
     },
     animateStats() {
+      // Set immediate values for refresh scenarios
       const targets = { goals: 87, feedback: 8.9, performance: 92, recognition: 24 }
+      
+      // For SSR/hydration scenarios, set values immediately
+      if (!this.isClient || !this.isHydrated) {
+        this.animatedStats = { ...targets }
+        return
+      }
+      
       const duration = 2000
       const startTime = Date.now()
 
@@ -369,7 +413,7 @@ export default Vue.extend({
         if (progress < 1) {
           requestAnimationFrame(animate)
         } else {
-          // Ensure final values are set correctly for production
+          // Ensure final values are set correctly
           this.animatedStats.goals = targets.goals
           this.animatedStats.feedback = targets.feedback
           this.animatedStats.performance = targets.performance
@@ -464,18 +508,71 @@ export default Vue.extend({
   background: #6366f1 !important;
 }
 
-/* Force stat widget styling for production */
+/* SSR-Safe Stat Widget Styling */
 .stat-widget {
   border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
 }
 
-.stat-widget.bg-gradient-to-br {
-  background: var(--tw-gradient-stops) !important;
+/* Force specific gradient backgrounds for each stat widget */
+.stat-widget:nth-child(1) {
+  background: linear-gradient(135deg, #dcfce7, #bbf7d0) !important;
+  border-color: #16a34a !important;
 }
 
-/* Ensure feature highlight icons are visible */
-.highlight-icon.bg-gradient-to-br {
-  background: var(--tw-gradient-stops) !important;
+.stat-widget:nth-child(2) {
+  background: linear-gradient(135deg, #dbeafe, #bfdbfe) !important;
+  border-color: #2563eb !important;
+}
+
+.stat-widget:nth-child(3) {
+  background: linear-gradient(135deg, #f3e8ff, #e9d5ff) !important;
+  border-color: #8b5cf6 !important;
+}
+
+.stat-widget:nth-child(4) {
+  background: linear-gradient(135deg, #fed7aa, #fdba74) !important;
+  border-color: #ea580c !important;
+}
+
+/* Ensure feature highlight icons are visible with forced colors */
+.highlight-icon {
+  background-color: #10b981 !important;
+}
+
+.feature-highlights .highlight-card:nth-child(1) .highlight-icon {
+  background: linear-gradient(135deg, #10b981, #059669) !important;
+}
+
+.feature-highlights .highlight-card:nth-child(2) .highlight-icon {
+  background: linear-gradient(135deg, #3b82f6, #2563eb) !important;
+}
+
+.feature-highlights .highlight-card:nth-child(3) .highlight-icon {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;
+}
+
+/* Chart Widget SSR Safety */
+.chart-widget {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Trend Chart Colors - Force Visibility */
+.trend-point {
+  fill: #3b82f6 !important;
+  stroke: #1d4ed8 !important;
+}
+
+/* SVG Gradient Definitions - SSR Safe */
+#performanceGradient stop:first-child {
+  stop-color: #3b82f6 !important;
+}
+
+#performanceGradient stop:last-child {
+  stop-color: #8b5cf6 !important;
 }
 
 /* Dashboard Container */

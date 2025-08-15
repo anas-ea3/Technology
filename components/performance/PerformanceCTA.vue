@@ -124,13 +124,44 @@ export default Vue.extend({
     return {
       isVisible: false,
       countersAnimated: false,
+      isClient: false,
+      isHydrated: false,
     }
   },
   mounted() {
-    this.observeVisibility()
+    this.isClient = true
+    this.$nextTick(() => {
+      this.isHydrated = true
+      this.initializeComponent()
+    })
   },
   methods: {
+    initializeComponent() {
+      if (this.isClient && this.isHydrated) {
+        // Set visibility immediately for refresh scenarios
+        this.isVisible = true
+        
+        // Start counter animation immediately if not done
+        if (!this.countersAnimated) {
+          this.countersAnimated = true
+          this.animateCounters()
+        }
+        
+        // Setup intersection observer for scroll-based animations
+        this.observeVisibility()
+      }
+    },
     observeVisibility() {
+      if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') {
+        // Fallback for SSR or unsupported browsers
+        this.isVisible = true
+        if (!this.countersAnimated) {
+          this.countersAnimated = true
+          this.animateCounters()
+        }
+        return
+      }
+      
       const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting && !this.countersAnimated) {
@@ -148,12 +179,24 @@ export default Vue.extend({
       }
     },
     animateCounters() {
+      if (!this.isClient || !this.isHydrated) {
+        // For SSR scenarios, set final values immediately
+        this.setFinalCounterValues()
+        return
+      }
+      
       const counters = this.$el.querySelectorAll('.counter')
       
       counters.forEach((counter: Element) => {
         const target = parseInt(counter.getAttribute('data-target') || '0')
         const duration = 1500
         const startTime = Date.now()
+        
+        // Set immediate value for refresh scenarios
+        if (!this.isVisible) {
+          counter.textContent = target.toString()
+          return
+        }
         
         const animateCounter = () => {
           const now = Date.now()
@@ -171,6 +214,15 @@ export default Vue.extend({
         }
         
         animateCounter()
+      })
+    },
+    setFinalCounterValues() {
+      if (!this.$el) return
+      
+      const counters = this.$el.querySelectorAll('.counter')
+      counters.forEach((counter: Element) => {
+        const target = parseInt(counter.getAttribute('data-target') || '0')
+        counter.textContent = target.toString()
       })
     },
   },
@@ -209,10 +261,30 @@ export default Vue.extend({
   }
 }
 
-/* CTA Section - Production Safe Background */
+/* CTA Section - SSR Safe Background */
 .performance-cta-section {
   position: relative;
   min-height: 600px;
+  /* Primary fallback background */
+  background-color: #8b5cf6 !important;
+  /* Enhanced gradient with consistent colors */
+  background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 50%, #4f46e5 100%) !important;
+}
+
+/* Ensure background persists after hydration */
+.performance-cta-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 50%, #4f46e5 100%);
+  z-index: -1;
+}
+
+/* Force section background consistency */
+section.performance-cta-section {
   background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 50%, #4f46e5 100%) !important;
 }
 
