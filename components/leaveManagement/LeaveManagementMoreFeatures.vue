@@ -28,7 +28,8 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-purple-600 to-pink-600 px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
+          class="badge px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
+          style="background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
@@ -63,7 +64,8 @@
         <div class="feature-card group">
           <div class="feature-icon-wrapper">
             <div
-              class="feature-icon bg-gradient-to-r from-blue-500 to-blue-600"
+              class="feature-icon"
+              style="background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%) !important;"
             >
               <img
                 src="~/assets/icons/leave-type.png"
@@ -101,7 +103,8 @@
         <div class="feature-card group">
           <div class="feature-icon-wrapper">
             <div
-              class="feature-icon bg-gradient-to-r from-green-500 to-green-600"
+              class="feature-icon"
+              style="background: linear-gradient(90deg, #10b981 0%, #059669 100%) !important;"
             >
               <img
                 src="~/assets/icons/manage-leave.png"
@@ -139,7 +142,8 @@
         <div class="feature-card group">
           <div class="feature-icon-wrapper">
             <div
-              class="feature-icon bg-gradient-to-r from-purple-500 to-purple-600"
+              class="feature-icon"
+              style="background: linear-gradient(90deg, #8b5cf6 0%, #7c3aed 100%) !important;"
             >
               <img
                 src="~/assets/icons/leave-accural.png"
@@ -177,7 +181,8 @@
         <div class="feature-card group">
           <div class="feature-icon-wrapper">
             <div
-              class="feature-icon bg-gradient-to-r from-orange-500 to-orange-600"
+              class="feature-icon"
+              style="background: linear-gradient(90deg, #f97316 0%, #ea580c 100%) !important;"
             >
               <img
                 src="~/assets/icons/leave-allocation.png"
@@ -214,7 +219,7 @@
         <!-- Leave Rollover -->
         <div class="feature-card group">
           <div class="feature-icon-wrapper">
-            <div class="feature-icon bg-gradient-to-r from-red-500 to-red-600">
+            <div class="feature-icon" style="background: linear-gradient(90deg, #ef4444 0%, #dc2626 100%) !important;">
               <img
                 src="~/assets/icons/leave-rollover.png"
                 alt="Leave Rollover"
@@ -251,7 +256,8 @@
         <div class="feature-card group">
           <div class="feature-icon-wrapper">
             <div
-              class="feature-icon bg-gradient-to-r from-teal-500 to-teal-600"
+              class="feature-icon"
+              style="background: linear-gradient(90deg, #14b8a6 0%, #0d9488 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'chart-bar']"
@@ -322,20 +328,28 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
-/* Text Gradient Safe */
+/* Text Gradient Safe - Production Compatible */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #9333ea, #ec4899);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: #9333ea; /* Fallback color for browsers that don't support gradient text */
+  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: -webkit-linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: -moz-linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: -o-linear-gradient(135deg, #9333ea, #ec4899) !important;
+  -webkit-background-clip: text !important;
+  -moz-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  -moz-text-fill-color: transparent !important;
+  color: transparent !important;
+  display: inline-block;
+  position: relative;
 }
 
-/* Support check for gradient text */
+/* Fallback for unsupported browsers */
 @supports not (background-clip: text) {
   .text-gradient-safe {
     color: #9333ea !important;
     background: none !important;
+    -webkit-text-fill-color: #9333ea !important;
   }
 }
 
@@ -496,13 +510,20 @@ export default Vue.extend({
 /* Buttons */
 .btn-primary {
   @apply inline-flex items-center px-8 py-4 rounded-xl font-semibold text-white transition-all duration-300;
-  background: linear-gradient(135deg, #9333ea, #ec4899);
+  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: -webkit-linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: -moz-linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: -o-linear-gradient(135deg, #9333ea, #ec4899) !important;
   box-shadow: 0 8px 25px rgba(147, 51, 234, 0.3);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
   box-shadow: 0 12px 35px rgba(147, 51, 234, 0.4);
+  background: linear-gradient(135deg, #7c3aed, #db2777) !important;
+  background: -webkit-linear-gradient(135deg, #7c3aed, #db2777) !important;
+  background: -moz-linear-gradient(135deg, #7c3aed, #db2777) !important;
+  background: -o-linear-gradient(135deg, #7c3aed, #db2777) !important;
 }
 
 .btn-secondary {

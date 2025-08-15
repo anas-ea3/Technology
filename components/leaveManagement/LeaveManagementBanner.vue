@@ -140,7 +140,7 @@
           alt="Leave Management Background"
           class="w-full h-full object-cover"
         />
-        <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40 z-10"></div>
+        <div class="absolute inset-0 z-10" style="background: linear-gradient(90deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 50%, rgba(0,0,0,0.5) 100%) !important;"></div>
       </div>
 
       <!-- Floating Shapes -->
@@ -195,7 +195,7 @@
                 </div>
               </div>
 
-              <div class="flex flex-col sm:flex-row gap-4 justify-center">
+              <div class="flex flex-col sm:flex-row gap-4 justify-center mt-8 mb-8">
               <NuxtLink to="/contact">
                 <button class="btn btn-primary group">
                   <font-awesome-icon :icon="['fas', 'rocket']" class="mr-2" />
@@ -315,23 +315,42 @@ export default Vue.extend({
 }
 
 .cta-demo {
-  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
+  @apply px-4 py-2 text-white rounded-r-lg transition-all duration-300 transform hover:scale-105;
+  background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
+  background: -webkit-linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
+  background: -moz-linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
+  background: -o-linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
 }
 
-/* Text Gradient Safe */
+.cta-demo:hover {
+  background: linear-gradient(90deg, #7c3aed 0%, #db2777 100%) !important;
+  background: -webkit-linear-gradient(90deg, #7c3aed 0%, #db2777 100%) !important;
+  background: -moz-linear-gradient(90deg, #7c3aed 0%, #db2777 100%) !important;
+  background: -o-linear-gradient(90deg, #7c3aed 0%, #db2777 100%) !important;
+}
+
+/* Text Gradient Safe - Production Compatible */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #9333ea, #ec4899);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: #9333ea; /* Fallback color for browsers that don't support gradient text */
+  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: -webkit-linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: -moz-linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: -o-linear-gradient(135deg, #9333ea, #ec4899) !important;
+  -webkit-background-clip: text !important;
+  -moz-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  -moz-text-fill-color: transparent !important;
+  color: transparent !important;
+  display: inline-block;
+  position: relative;
 }
 
-/* Support check for gradient text */
+/* Fallback for unsupported browsers */
 @supports not (background-clip: text) {
   .text-gradient-safe {
     color: #9333ea !important;
     background: none !important;
+    -webkit-text-fill-color: #9333ea !important;
   }
 }
 

@@ -3,7 +3,8 @@
     <!-- Gradient Background -->
     <div class="absolute inset-0">
       <div
-        class="absolute inset-0 bg-gradient-to-r from-purple-600 to-pink-600"
+        class="absolute inset-0"
+        style="background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;"
       ></div>
       <div class="absolute inset-0 bg-black opacity-20"></div>
     </div>
@@ -151,20 +152,28 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
-/* Text Gradient Light */
+/* Text Gradient Light - Production Compatible */
 .text-gradient-light {
-  background: linear-gradient(135deg, #ffffff, #f3e8ff);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: #ffffff; /* Fallback color for browsers that don't support gradient text */
+  background: linear-gradient(135deg, #ffffff, #f3e8ff) !important;
+  background: -webkit-linear-gradient(135deg, #ffffff, #f3e8ff) !important;
+  background: -moz-linear-gradient(135deg, #ffffff, #f3e8ff) !important;
+  background: -o-linear-gradient(135deg, #ffffff, #f3e8ff) !important;
+  -webkit-background-clip: text !important;
+  -moz-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  -moz-text-fill-color: transparent !important;
+  color: transparent !important;
+  display: inline-block;
+  position: relative;
 }
 
-/* Support check for gradient text */
+/* Fallback for unsupported browsers */
 @supports not (background-clip: text) {
   .text-gradient-light {
     color: #ffffff !important;
     background: none !important;
+    -webkit-text-fill-color: #ffffff !important;
   }
 }
 
@@ -337,14 +346,18 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  @apply bg-white text-purple-600;
+  @apply text-purple-600;
+  background: #ffffff !important;
   box-shadow: 0 8px 25px rgba(255, 255, 255, 0.3);
 }
 
 .btn-primary:hover {
   @apply text-purple-700;
   box-shadow: 0 12px 35px rgba(255, 255, 255, 0.4);
-  background: linear-gradient(135deg, #ffffff, #f8fafc);
+  background: linear-gradient(135deg, #ffffff, #f8fafc) !important;
+  background: -webkit-linear-gradient(135deg, #ffffff, #f8fafc) !important;
+  background: -moz-linear-gradient(135deg, #ffffff, #f8fafc) !important;
+  background: -o-linear-gradient(135deg, #ffffff, #f8fafc) !important;
 }
 
 /* Contact Link */

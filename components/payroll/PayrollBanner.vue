@@ -343,40 +343,59 @@ export default Vue.extend({
 }
 
 .cta-demo {
-  @apply px-4 py-2 bg-gradient-to-r from-green-600 to-blue-600 text-white rounded-r-lg hover:from-green-700 hover:to-blue-700 transition-all duration-300 transform hover:scale-105;
+  @apply px-4 py-2 text-white rounded-r-lg transition-all duration-300 transform hover:scale-105;
+  background: linear-gradient(90deg, #059669 0%, #2563eb 100%) !important;
+  background: -webkit-linear-gradient(90deg, #059669 0%, #2563eb 100%) !important;
+  background: -moz-linear-gradient(90deg, #059669 0%, #2563eb 100%) !important;
+  background: -o-linear-gradient(90deg, #059669 0%, #2563eb 100%) !important;
 }
 
-/* Text Gradient Safe */
+.cta-demo:hover {
+  background: linear-gradient(90deg, #047857 0%, #1d4ed8 100%) !important;
+  background: -webkit-linear-gradient(90deg, #047857 0%, #1d4ed8 100%) !important;
+  background: -moz-linear-gradient(90deg, #047857 0%, #1d4ed8 100%) !important;
+  background: -o-linear-gradient(90deg, #047857 0%, #1d4ed8 100%) !important;
+}
+
+/* Text Gradient Safe - Production Compatible */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #10b981, #3b82f6);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: #10b981; /* Fallback color for browsers that don't support gradient text */
+  background: linear-gradient(135deg, #10b981, #3b82f6) !important;
+  background: -webkit-linear-gradient(135deg, #10b981, #3b82f6) !important;
+  background: -moz-linear-gradient(135deg, #10b981, #3b82f6) !important;
+  background: -o-linear-gradient(135deg, #10b981, #3b82f6) !important;
+  -webkit-background-clip: text !important;
+  -moz-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  -moz-text-fill-color: transparent !important;
+  color: transparent !important;
+  /* Fallback for browsers that don't support gradient text */
+  display: inline-block;
+  position: relative;
 }
 
-/* Support check for gradient text */
+/* Fallback for unsupported browsers */
 @supports not (background-clip: text) {
   .text-gradient-safe {
     color: #10b981 !important;
     background: none !important;
+    -webkit-text-fill-color: #10b981 !important;
   }
 }
 
-/* Additional fallback for specific browsers that may have issues */
-@media screen and (-webkit-min-device-pixel-ratio: 0) {
-  .text-gradient-safe {
-    color: #10b981 !important;
-  }
-}
-
-/* Force color for production environments */
-.text-gradient-safe {
-  color: #10b981 !important;
-  background: linear-gradient(135deg, #10b981, #3b82f6) !important;
-  background-clip: text !important;
-  -webkit-background-clip: text !important;
-  -webkit-text-fill-color: transparent !important;
+/* Ensure visibility in production */
+.text-gradient-safe::before {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: linear-gradient(135deg, #10b981, #3b82f6);
+  background: -webkit-linear-gradient(135deg, #10b981, #3b82f6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  z-index: 1;
 }
 
 .badge {
