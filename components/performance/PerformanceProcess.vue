@@ -300,15 +300,92 @@ export default Vue.extend({
         this.isVisible = true
         this.hasAnimated = true
         
+        // Force benefit cards to be visible immediately
+        this.showBenefitCards()
+        
+        // Force animation restart after hydration
+        this.restartAnimations()
+        
+        // Setup hover effects for production
+        this.setupHoverEffects()
+        
         // Setup intersection observer for scroll-based animations
         this.observeVisibility()
       }
+    },
+    showBenefitCards() {
+      // Force benefit cards to be visible by adding animate-in class
+      this.$nextTick(() => {
+        const benefitCards = this.$el.querySelectorAll('.benefit-card')
+        benefitCards.forEach((card: Element, index: number) => {
+          // Make cards visible immediately
+          ;(card as HTMLElement).style.opacity = '1'
+          ;(card as HTMLElement).style.transform = 'translateY(0)'
+          card.classList.add('animate-in')
+        })
+      })
+    },
+    setupHoverEffects() {
+      // Add JavaScript-based hover effects for production reliability
+      this.$nextTick(() => {
+        const stepCards = this.$el.querySelectorAll('.step-card')
+        stepCards.forEach((card: Element) => {
+          card.addEventListener('mouseenter', () => {
+            card.classList.add('force-hover')
+          })
+          card.addEventListener('mouseleave', () => {
+            card.classList.remove('force-hover')
+          })
+          // Also handle touch events for mobile
+          card.addEventListener('touchstart', () => {
+            card.classList.add('force-hover')
+          })
+          card.addEventListener('touchend', () => {
+            setTimeout(() => {
+              card.classList.remove('force-hover')
+            }, 150)
+          })
+        })
+        
+        // Same for benefit cards
+        const benefitCards = this.$el.querySelectorAll('.benefit-card')
+        benefitCards.forEach((card: Element) => {
+          card.addEventListener('mouseenter', () => {
+            card.classList.add('force-hover')
+          })
+          card.addEventListener('mouseleave', () => {
+            card.classList.remove('force-hover')
+          })
+        })
+      })
+    },
+    restartAnimations() {
+      // Force CSS animations to restart by toggling animation property
+      this.$nextTick(() => {
+        const stepCards = this.$el.querySelectorAll('.step-card')
+        stepCards.forEach((card: Element) => {
+          // Force reflow to restart animations
+          ;(card as HTMLElement).style.animation = 'none'
+          ;(card as HTMLElement).offsetHeight // Trigger reflow
+          ;(card as HTMLElement).style.animation = ''
+        })
+        
+        // Also restart benefit card animations
+        const benefitCards = this.$el.querySelectorAll('.benefit-card')
+        benefitCards.forEach((card: Element, index: number) => {
+          ;(card as HTMLElement).style.animation = 'none'
+          ;(card as HTMLElement).offsetHeight // Trigger reflow
+          ;(card as HTMLElement).style.animation = `benefit-appear 0.8s ease-out forwards`
+          ;(card as HTMLElement).style.animationDelay = `${0.2 + (index * 0.2)}s`
+        })
+      })
     },
     observeVisibility() {
       if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') {
         // Fallback for SSR or unsupported browsers
         this.isVisible = true
         this.hasAnimated = true
+        this.showBenefitCards()
         return
       }
       
@@ -398,6 +475,44 @@ export default Vue.extend({
   background: #ffffff !important;
   border: 1px solid #e5e7eb !important;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Add the missing moving background color animation */
+.step-card::before {
+  content: '';
+  position: absolute;
+  top: -100%;
+  left: 0;
+  right: 0;
+  height: 200%;
+  background: linear-gradient(45deg, 
+    transparent 0%, 
+    rgba(139, 92, 246, 0.1) 25%, 
+    rgba(99, 102, 241, 0.15) 50%, 
+    rgba(59, 130, 246, 0.1) 75%, 
+    transparent 100%);
+  animation: moveVertical 4s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Ensure content stays above animated background */
+.step-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes moveVertical {
+  0%, 100% {
+    transform: translateY(0%);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-50%);
+    opacity: 0.8;
+  }
 }
 
 .step-card:hover {
@@ -410,11 +525,12 @@ export default Vue.extend({
   opacity: 1 !important;
 }
 
-/* Ensure hover effects work in production */
+/* Enhanced hover effects for production - Multiple approaches */
 @media (hover: hover) and (pointer: fine) {
   .step-card:hover {
     transform: translateY(-8px) !important;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+    border-color: #8b5cf6 !important;
   }
   
   .step-card:hover .step-icon {
@@ -424,6 +540,29 @@ export default Vue.extend({
   .step-card:hover .step-number {
     transform: translateX(-50%) translateY(-50%) scale(1.2) !important;
   }
+}
+
+/* Force hover effects for touch devices and production */
+.step-card:active,
+.step-card:focus {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+  border-color: #8b5cf6 !important;
+}
+
+/* JavaScript-triggered hover class for production reliability */
+.step-card.force-hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+  border-color: #8b5cf6 !important;
+}
+
+.step-card.force-hover .step-icon {
+  transform: scale(1.1) rotate(5deg) !important;
+}
+
+.step-card.force-hover .step-number {
+  transform: translateX(-50%) translateY(-50%) scale(1.2) !important;
 }
 
 /* Step Number and Icon Backgrounds - Production Safe */
@@ -490,20 +629,22 @@ export default Vue.extend({
   transform: translateX(4px);
 }
 
-/* Benefits Section - SSR Safe */
+/* Benefits Section - SSR Safe and Visible by Default */
 .benefit-card {
   transition: all 0.3s ease;
-  opacity: 1;
-  transform: translateY(0);
+  opacity: 1 !important;
+  transform: translateY(0) !important;
   border: 1px solid rgba(0, 0, 0, 0.1) !important;
   background: #ffffff !important;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+  display: block !important;
+  visibility: visible !important;
 }
 
-/* Animation enhancement for client-side */
+/* Animation enhancement for client-side - but start visible */
 .benefit-card:not(.animate-in) {
-  opacity: 0;
-  transform: translateY(30px);
+  opacity: 1 !important;
+  transform: translateY(0) !important;
   animation: benefit-appear 0.8s ease-out forwards;
 }
 

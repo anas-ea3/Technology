@@ -141,10 +141,16 @@ export default Vue.extend({
         // Set visibility immediately for refresh scenarios
         this.isVisible = true
         
+        // Set final values immediately to prevent 0 display
+        this.setFinalCounterValues()
+        
         // Start counter animation immediately if not done
         if (!this.countersAnimated) {
           this.countersAnimated = true
-          this.animateCounters()
+          // Small delay to show animation effect
+          setTimeout(() => {
+            this.animateCounters()
+          }, 100)
         }
         
         // Setup intersection observer for scroll-based animations

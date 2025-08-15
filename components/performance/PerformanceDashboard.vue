@@ -352,6 +352,12 @@ export default Vue.extend({
         // Set initial visibility for immediate effect
         this.isVisible = true
         
+        // Always set final values immediately for refresh scenarios
+        this.setImmediateValues()
+        
+        // Force chart colors after hydration
+        this.enforceChartColors()
+        
         // Start animations immediately for refresh scenarios
         if (!this.hasAnimated) {
           this.animateStats()
@@ -361,6 +367,52 @@ export default Vue.extend({
         // Setup intersection observer for scroll-based animations
         this.observeVisibility()
       }
+    },
+    enforceChartColors() {
+      // Force chart colors with JavaScript to ensure they persist after refresh
+      this.$nextTick(() => {
+        // Force SVG gradient colors
+        const gradientStops = this.$el.querySelectorAll('#performanceGradient stop')
+        if (gradientStops.length >= 2) {
+          ;(gradientStops[0] as any).style.stopColor = '#3b82f6'
+          ;(gradientStops[1] as any).style.stopColor = '#8b5cf6'
+        }
+        
+        // Force trend points colors
+        const trendPoints = this.$el.querySelectorAll('.trend-point')
+        trendPoints.forEach((point: Element) => {
+          ;(point as any).style.fill = '#3b82f6'
+          ;(point as any).style.stroke = '#1d4ed8'
+        })
+        
+        // Force progress bar colors
+        const progressBars = this.$el.querySelectorAll('.progress-fill')
+        progressBars.forEach((bar: Element, index: number) => {
+          const colors = ['#10b981', '#3b82f6', '#8b5cf6', '#f59e0b', '#6366f1']
+          if (colors[index]) {
+            ;(bar as HTMLElement).style.backgroundColor = colors[index]
+          }
+        })
+        
+        // Force stat widget backgrounds
+        const statWidgets = this.$el.querySelectorAll('.stat-widget')
+        const gradients = [
+          'linear-gradient(135deg, #dcfce7, #bbf7d0)',
+          'linear-gradient(135deg, #dbeafe, #bfdbfe)',
+          'linear-gradient(135deg, #f3e8ff, #e9d5ff)',
+          'linear-gradient(135deg, #fed7aa, #fdba74)'
+        ]
+        statWidgets.forEach((widget: Element, index: number) => {
+          if (gradients[index]) {
+            ;(widget as HTMLElement).style.background = gradients[index]
+          }
+        })
+      })
+    },
+    setImmediateValues() {
+      // Set final values immediately to prevent 0 display
+      const targets = { goals: 87, feedback: 8.9, performance: 92, recognition: 24 }
+      this.animatedStats = { ...targets }
     },
     observeVisibility() {
       if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') {

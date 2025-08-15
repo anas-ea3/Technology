@@ -417,23 +417,27 @@ export default Vue.extend({
 </script>
 
 <style lang="postcss" scoped>
-/* Hero Banner Wrapper - SSR Safe */
+/* Hero Banner Wrapper - Ultra-Safe SSR/Hydration */
 .hero-banner-wrapper {
-  /* Primary grape color fallback */
+  /* Triple-layer background approach for maximum reliability */
+  /* Layer 1: Solid fallback */
   background-color: #9333ea !important;
   
-  /* Gradient with enhanced fallbacks for SSR/hydration consistency */
-  background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #7c3aed 50%, #8b5cf6 75%, #a855f7 100%) !important;
+  /* Layer 2: Primary gradient */
+  background-image: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #7c3aed 50%, #8b5cf6 75%, #a855f7 100%) !important;
   min-height: 100vh;
   position: relative;
 }
 
-/* Force grape color consistency across all states */
-.hero-banner-wrapper.performance-view {
+/* Force grape gradient on all possible selectors */
+.performance-view .hero-banner-wrapper,
+.hero-banner-wrapper.performance-view,
+div.hero-banner-wrapper {
   background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #7c3aed 50%, #8b5cf6 75%, #a855f7 100%) !important;
+  background-color: #9333ea !important;
 }
 
-/* Ensure background persists after hydration */
+/* Layer 3: Pseudo-element backup with higher z-index */
 .hero-banner-wrapper::before {
   content: '';
   position: absolute;
@@ -441,13 +445,36 @@ export default Vue.extend({
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #7c3aed 50%, #8b5cf6 75%, #a855f7 100%);
-  z-index: -1;
+  background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #7c3aed 50%, #8b5cf6 75%, #a855f7 100%) !important;
+  z-index: 1;
+  pointer-events: none;
 }
 
-/* Navigation Styles */
+/* Ensure content stays above background */
+.hero-banner-wrapper > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Additional hydration-safe layer */
+.hero-banner-wrapper::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #9333ea 0%, #a855f7 25%, #7c3aed 50%, #8b5cf6 75%, #a855f7 100%) !important;
+  z-index: -2;
+  pointer-events: none;
+}
+
+/* Navigation Styles - Sticky without color changes */
 .hero-navbar {
   backdrop-filter: blur(10px);
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 50 !important;
 }
 
 .nav-link {
@@ -456,7 +483,7 @@ export default Vue.extend({
 }
 
 .nav-link:hover {
-  color: #a855f7 !important;
+  color: #703a95 !important;
 }
 
 .nav-link:after {
@@ -466,7 +493,7 @@ export default Vue.extend({
   left: 0;
   width: 0;
   height: 2px;
-  background: linear-gradient(90deg, #a855f7, #ec4899);
+  background: #703a95;
   transition: width 0.3s ease;
 }
 
@@ -476,11 +503,18 @@ export default Vue.extend({
 }
 
 .dropdown-link {
-  @apply block px-4 py-2 text-gray-700 hover:bg-gray-50 hover:text-purple-600 transition-colors duration-200;
+  @apply block px-4 py-2 text-gray-700 hover:bg-gray-50 transition-colors duration-200;
+  color: #374151;
+}
+
+.dropdown-link:hover {
+  color: #703a95 !important;
 }
 
 .dropdown-link.active {
-  @apply bg-purple-50 text-purple-600 font-medium;
+  background-color: #f1ebf4 !important;
+  color: #703a95 !important;
+  font-weight: 500;
 }
 
 .cta-phone {
@@ -491,14 +525,14 @@ export default Vue.extend({
 
 /* Ensure phone number stays visible when scrolled */
 .hero-navbar.scrolled .cta-phone {
-  background: rgba(168, 85, 247, 0.1);
-  border-color: rgba(168, 85, 247, 0.3);
-  color: #8b5cf6 !important;
+  background: rgba(112, 58, 149, 0.1);
+  border-color: rgba(112, 58, 149, 0.3);
+  color: #703a95 !important;
 }
 
 .hero-navbar.scrolled .cta-phone:hover {
-  background: rgba(168, 85, 247, 0.2);
-  color: #7c3aed !important;
+  background: rgba(112, 58, 149, 0.2);
+  color: #532b6e !important;
 }
 
 .cta-phone:hover {
@@ -506,7 +540,40 @@ export default Vue.extend({
 }
 
 .cta-demo {
-  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
+  /* Force production-safe styling with explicit values */
+  padding: 0.5rem 1rem !important;
+  background: #703a95 !important;
+  color: #ffffff !important;
+  border-top-right-radius: 0.5rem !important;
+  border-bottom-right-radius: 0.5rem !important;
+  transition: all 0.3s ease !important;
+  transform: scale(1) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  text-decoration: none !important;
+  border: none !important;
+  position: relative !important;
+  z-index: 100 !important;
+  white-space: nowrap !important;
+}
+
+.cta-demo:hover {
+  background: #532b6e !important;
+  transform: scale(1.05) !important;
+  color: #ffffff !important;
+}
+
+/* Force visibility during scroll states */
+.hero-navbar.scrolled .cta-demo {
+  background: #703a95 !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.hero-navbar.scrolled .cta-demo:hover {
+  background: #532b6e !important;
+  color: #ffffff !important;
 }
 
 /* Hero Content Animations */
