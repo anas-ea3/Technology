@@ -4,7 +4,7 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-blue-100 to-purple-100 text-blue-600 px-6 py-3 rounded-full inline-block mb-6 border border-blue-200"
+          class="badge badge-gradient-stats text-blue-600 px-6 py-3 rounded-full inline-block mb-6 border border-blue-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6">
           Proven Results with
           <span
-            class="text-gradient bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
+            class="text-gradient-stats"
           >
             Self-Service Portal
           </span>
@@ -576,6 +576,32 @@ export default Vue.extend({
 
 .metric-item:hover .metric-number {
   transform: scale(1.1);
+}
+
+/* Production-Safe Gradients */
+.badge-gradient-stats {
+  background: linear-gradient(135deg, #dbeafe, #f3e8ff);
+  background: -webkit-linear-gradient(135deg, #dbeafe, #f3e8ff);
+  background: -moz-linear-gradient(135deg, #dbeafe, #f3e8ff);
+}
+
+.text-gradient-stats {
+  background: linear-gradient(135deg, #2563eb, #9333ea);
+  background: -webkit-linear-gradient(135deg, #2563eb, #9333ea);
+  background: -moz-linear-gradient(135deg, #2563eb, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  /* Fallback color */
+  color: #2563eb;
+}
+
+/* Ensure gradient works in all browsers */
+@supports not (-webkit-background-clip: text) {
+  .text-gradient-stats {
+    color: #2563eb;
+  }
 }
 
 /* Mobile Responsiveness */

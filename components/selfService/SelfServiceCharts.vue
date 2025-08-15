@@ -4,7 +4,7 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-green-100 to-blue-100 text-green-600 px-6 py-3 rounded-full inline-block mb-6 border border-green-200"
+          class="badge badge-gradient-charts text-green-600 px-6 py-3 rounded-full inline-block mb-6 border border-green-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6">
           Employee Portal
           <span
-            class="text-gradient bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent"
+            class="text-gradient-charts"
           >
             Usage Insights
           </span>
@@ -488,9 +488,21 @@ export default Vue.extend({
 .stat-number {
   @apply text-2xl font-bold;
   background: linear-gradient(135deg, #10b981, #3b82f6);
+  background: -webkit-linear-gradient(135deg, #10b981, #3b82f6);
+  background: -moz-linear-gradient(135deg, #10b981, #3b82f6);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  color: transparent;
+  /* Fallback color */
+  color: #10b981;
+}
+
+/* Ensure gradient works in all browsers */
+@supports not (-webkit-background-clip: text) {
+  .stat-number {
+    color: #10b981;
+  }
 }
 
 .stat-label {
@@ -643,6 +655,32 @@ export default Vue.extend({
 
 .metric-value {
   @apply block;
+}
+
+/* Production-Safe Gradients */
+.badge-gradient-charts {
+  background: linear-gradient(135deg, #dcfce7, #dbeafe);
+  background: -webkit-linear-gradient(135deg, #dcfce7, #dbeafe);
+  background: -moz-linear-gradient(135deg, #dcfce7, #dbeafe);
+}
+
+.text-gradient-charts {
+  background: linear-gradient(135deg, #059669, #2563eb);
+  background: -webkit-linear-gradient(135deg, #059669, #2563eb);
+  background: -moz-linear-gradient(135deg, #059669, #2563eb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  /* Fallback color */
+  color: #059669;
+}
+
+/* Ensure gradient works in all browsers */
+@supports not (-webkit-background-clip: text) {
+  .text-gradient-charts {
+    color: #059669;
+  }
 }
 
 /* Mobile Responsiveness */

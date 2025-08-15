@@ -4,7 +4,7 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-purple-100 to-indigo-100 text-purple-600 px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
+          class="badge badge-gradient-features text-purple-600 px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6">
           Complete Self-Service
           <span
-            class="text-gradient bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent"
+            class="text-gradient-features"
           >
             HR Portal
           </span>
@@ -496,7 +496,10 @@ export default Vue.extend({
 }
 
 .feature-card {
-  @apply bg-gradient-to-br from-gray-50 to-white p-6 lg:p-8 rounded-3xl border border-gray-200 transition-all duration-700;
+  @apply p-6 lg:p-8 rounded-3xl border border-gray-200 transition-all duration-700;
+  background: linear-gradient(135deg, #f9fafb, #ffffff);
+  background: -webkit-linear-gradient(135deg, #f9fafb, #ffffff);
+  background: -moz-linear-gradient(135deg, #f9fafb, #ffffff);
   position: relative;
   overflow: hidden;
   opacity: 0;
@@ -883,6 +886,69 @@ export default Vue.extend({
 
 .cta-button:hover svg {
   transform: translateX(0.25rem);
+}
+
+/* Production-Safe Gradients */
+.badge-gradient-features {
+  background: linear-gradient(135deg, #f3e8ff, #e0e7ff);
+  background: -webkit-linear-gradient(135deg, #f3e8ff, #e0e7ff);
+  background: -moz-linear-gradient(135deg, #f3e8ff, #e0e7ff);
+}
+
+.text-gradient-features {
+  background: linear-gradient(135deg, #9333ea, #4f46e5);
+  background: -webkit-linear-gradient(135deg, #9333ea, #4f46e5);
+  background: -moz-linear-gradient(135deg, #9333ea, #4f46e5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  /* Fallback color */
+  color: #9333ea;
+}
+
+/* Ensure gradient works in all browsers */
+@supports not (-webkit-background-clip: text) {
+  .text-gradient-features {
+    color: #9333ea;
+  }
+}
+
+/* Enhanced gradient support for all feature icons */
+.personal-icon {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  background: -webkit-linear-gradient(135deg, #3b82f6, #1d4ed8);
+  background: -moz-linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+.payroll-icon {
+  background: linear-gradient(135deg, #10b981, #059669);
+  background: -webkit-linear-gradient(135deg, #10b981, #059669);
+  background: -moz-linear-gradient(135deg, #10b981, #059669);
+}
+
+.leave-icon {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  background: -webkit-linear-gradient(135deg, #f59e0b, #d97706);
+  background: -moz-linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.attendance-icon {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: -webkit-linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: -moz-linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+
+.performance-icon {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  background: -webkit-linear-gradient(135deg, #ef4444, #dc2626);
+  background: -moz-linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.documents-icon {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  background: -webkit-linear-gradient(135deg, #6366f1, #4f46e5);
+  background: -moz-linear-gradient(135deg, #6366f1, #4f46e5);
 }
 
 /* Mobile Responsiveness */

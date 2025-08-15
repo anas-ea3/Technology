@@ -1,12 +1,12 @@
 <template>
   <section
-    class="self-service-cta py-20 bg-gradient-to-br from-gray-900 via-blue-900 to-purple-900 relative overflow-hidden"
+    class="self-service-cta py-20 cta-background-gradient relative overflow-hidden"
   >
     <!-- Background Elements -->
     <div class="absolute inset-0">
       <!-- Animated Gradient Overlay -->
       <div
-        class="absolute inset-0 bg-gradient-to-br from-blue-600/20 via-purple-600/20 to-indigo-600/20 animate-gradient-shift"
+        class="absolute inset-0 cta-overlay-gradient animate-gradient-shift"
       ></div>
 
       <!-- Floating Shapes -->
@@ -68,7 +68,7 @@
         >
           Transform Your HR with
           <span
-            class="text-gradient bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent"
+            class="text-gradient-cta"
           >
             Self-Service Excellence
           </span>
@@ -158,7 +158,7 @@
             :style="{ '--delay': '0.2s' }"
           >
             <div
-              class="card-icon w-16 h-16 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-2xl flex items-center justify-center mb-6 text-white text-2xl"
+              class="card-icon w-16 h-16 card-icon-cyan rounded-2xl flex items-center justify-center mb-6 text-white text-2xl"
             >
               <font-awesome-icon :icon="['fas', 'bolt']" />
             </div>
@@ -181,7 +181,7 @@
             :style="{ '--delay': '0.4s' }"
           >
             <div
-              class="card-icon w-16 h-16 bg-gradient-to-br from-purple-500 to-indigo-600 rounded-2xl flex items-center justify-center mb-6 text-white text-2xl"
+              class="card-icon w-16 h-16 card-icon-purple rounded-2xl flex items-center justify-center mb-6 text-white text-2xl"
             >
               <font-awesome-icon :icon="['fas', 'building-columns']" />
             </div>
@@ -204,7 +204,7 @@
             :style="{ '--delay': '0.6s' }"
           >
             <div
-              class="card-icon w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center mb-6 text-white text-2xl"
+              class="card-icon w-16 h-16 card-icon-green rounded-2xl flex items-center justify-center mb-6 text-white text-2xl"
             >
               <font-awesome-icon :icon="['fas', 'headset']" />
             </div>
@@ -455,7 +455,10 @@ export default Vue.extend({
 
 /* Buttons */
 .btn-primary {
-  @apply inline-flex items-center px-8 py-4 bg-gradient-to-r from-cyan-500 to-blue-600 text-white rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105;
+  @apply inline-flex items-center px-8 py-4 text-white rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105;
+  background: linear-gradient(135deg, #06b6d4, #2563eb);
+  background: -webkit-linear-gradient(135deg, #06b6d4, #2563eb);
+  background: -moz-linear-gradient(135deg, #06b6d4, #2563eb);
   box-shadow: 0 10px 30px rgba(6, 182, 212, 0.4);
 }
 
@@ -615,7 +618,61 @@ export default Vue.extend({
   }
 }
 
-/* Text Gradient */
+/* Production-Safe Background Gradients */
+.cta-background-gradient {
+  background: linear-gradient(135deg, #111827, #1e3a8a, #581c87);
+  background: -webkit-linear-gradient(135deg, #111827, #1e3a8a, #581c87);
+  background: -moz-linear-gradient(135deg, #111827, #1e3a8a, #581c87);
+}
+
+.cta-overlay-gradient {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(147, 51, 234, 0.2), rgba(99, 102, 241, 0.2));
+  background: -webkit-linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(147, 51, 234, 0.2), rgba(99, 102, 241, 0.2));
+  background: -moz-linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(147, 51, 234, 0.2), rgba(99, 102, 241, 0.2));
+}
+
+/* Text Gradient Production-Safe */
+.text-gradient-cta {
+  background: linear-gradient(135deg, #22d3ee, #60a5fa, #a855f7);
+  background: -webkit-linear-gradient(135deg, #22d3ee, #60a5fa, #a855f7);
+  background: -moz-linear-gradient(135deg, #22d3ee, #60a5fa, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  background-size: 200% 200%;
+  animation: gradient-shift 4s ease-in-out infinite;
+  /* Fallback color */
+  color: #22d3ee;
+}
+
+/* Ensure gradient works in all browsers */
+@supports not (-webkit-background-clip: text) {
+  .text-gradient-cta {
+    color: #22d3ee;
+  }
+}
+
+/* Card Icon Gradients */
+.card-icon-cyan {
+  background: linear-gradient(135deg, #06b6d4, #2563eb);
+  background: -webkit-linear-gradient(135deg, #06b6d4, #2563eb);
+  background: -moz-linear-gradient(135deg, #06b6d4, #2563eb);
+}
+
+.card-icon-purple {
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  background: -webkit-linear-gradient(135deg, #a855f7, #6366f1);
+  background: -moz-linear-gradient(135deg, #a855f7, #6366f1);
+}
+
+.card-icon-green {
+  background: linear-gradient(135deg, #10b981, #059669);
+  background: -webkit-linear-gradient(135deg, #10b981, #059669);
+  background: -moz-linear-gradient(135deg, #10b981, #059669);
+}
+
+/* Legacy Text Gradient Support */
 .text-gradient {
   background-clip: text;
   -webkit-background-clip: text;

@@ -4,7 +4,7 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-indigo-100 to-purple-100 text-indigo-600 px-6 py-3 rounded-full inline-block mb-6 border border-indigo-200"
+          class="badge badge-gradient-integrations text-indigo-600 px-6 py-3 rounded-full inline-block mb-6 border border-indigo-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6">
           Connect with Your
           <span
-            class="text-gradient bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent"
+            class="text-gradient-integrations"
           >
             Existing Systems
           </span>
@@ -394,7 +394,7 @@
         >
           <div class="benefit-item text-center">
             <div
-              class="benefit-icon w-16 h-16 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl"
+              class="benefit-icon benefit-icon-sync w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl"
             >
               <font-awesome-icon :icon="['fas', 'rotate']" />
             </div>
@@ -408,7 +408,7 @@
 
           <div class="benefit-item text-center">
             <div
-              class="benefit-icon w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl"
+              class="benefit-icon benefit-icon-security w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl"
             >
               <font-awesome-icon :icon="['fas', 'lock']" />
             </div>
@@ -422,7 +422,7 @@
 
           <div class="benefit-item text-center">
             <div
-              class="benefit-icon w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-600 rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl"
+              class="benefit-icon benefit-icon-setup w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl"
             >
               <font-awesome-icon :icon="['fas', 'gears']" />
             </div>
@@ -434,7 +434,7 @@
 
           <div class="benefit-item text-center">
             <div
-              class="benefit-icon w-16 h-16 bg-gradient-to-br from-orange-500 to-red-600 rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl"
+              class="benefit-icon benefit-icon-analytics w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl"
             >
               <font-awesome-icon :icon="['fas', 'chart-line']" />
             </div>
@@ -1054,6 +1054,57 @@ export default Vue.extend({
 .spec-line::before {
   content: '•';
   @apply text-green-500 mr-2;
+}
+
+/* Production-Safe Gradients */
+.badge-gradient-integrations {
+  background: linear-gradient(135deg, #e0e7ff, #f3e8ff);
+  background: -webkit-linear-gradient(135deg, #e0e7ff, #f3e8ff);
+  background: -moz-linear-gradient(135deg, #e0e7ff, #f3e8ff);
+}
+
+.text-gradient-integrations {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  background: -webkit-linear-gradient(135deg, #4f46e5, #7c3aed);
+  background: -moz-linear-gradient(135deg, #4f46e5, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  /* Fallback color */
+  color: #4f46e5;
+}
+
+/* Benefit Icon Gradients */
+.benefit-icon-sync {
+  background: linear-gradient(135deg, #3b82f6, #4f46e5);
+  background: -webkit-linear-gradient(135deg, #3b82f6, #4f46e5);
+  background: -moz-linear-gradient(135deg, #3b82f6, #4f46e5);
+}
+
+.benefit-icon-security {
+  background: linear-gradient(135deg, #10b981, #059669);
+  background: -webkit-linear-gradient(135deg, #10b981, #059669);
+  background: -moz-linear-gradient(135deg, #10b981, #059669);
+}
+
+.benefit-icon-setup {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: -webkit-linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: -moz-linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+
+.benefit-icon-analytics {
+  background: linear-gradient(135deg, #f97316, #dc2626);
+  background: -webkit-linear-gradient(135deg, #f97316, #dc2626);
+  background: -moz-linear-gradient(135deg, #f97316, #dc2626);
+}
+
+/* Ensure gradient works in all browsers */
+@supports not (-webkit-background-clip: text) {
+  .text-gradient-integrations {
+    color: #4f46e5;
+  }
 }
 
 /* Mobile Responsiveness */

@@ -4,7 +4,7 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-orange-100 to-red-100 text-orange-600 px-6 py-3 rounded-full inline-block mb-6 border border-orange-200"
+          class="badge badge-gradient-workflow text-orange-600 px-6 py-3 rounded-full inline-block mb-6 border border-orange-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6">
           Streamlined Self-Service
           <span
-            class="text-gradient bg-gradient-to-r from-orange-600 to-red-600 bg-clip-text text-transparent"
+            class="text-gradient-workflow"
           >
             Workflow
           </span>
@@ -37,7 +37,7 @@
           class="timeline-line absolute top-1/2 left-0 w-full h-1 bg-gray-200 transform -translate-y-1/2 hidden lg:block"
         >
           <div
-            class="timeline-progress h-full bg-gradient-to-r from-orange-500 to-red-500 transition-all duration-3000 ease-out"
+            class="timeline-progress h-full step-gradient-1 transition-all duration-3000 ease-out"
             :style="{ width: isVisible ? '100%' : '0%' }"
           ></div>
         </div>
@@ -57,7 +57,7 @@
             >
               <!-- Step Number -->
               <div
-                class="step-number absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-gradient-to-r from-orange-500 to-red-500 rounded-full flex items-center justify-center text-white font-bold text-lg"
+                class="step-number absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 step-gradient-1 rounded-full flex items-center justify-center text-white font-bold text-lg"
               >
                 1
               </div>
@@ -141,7 +141,7 @@
 
               <!-- Step Glow -->
               <div
-                class="step-glow absolute inset-0 bg-gradient-to-br from-orange-500/20 to-red-600/20 rounded-3xl opacity-0 transition-opacity duration-300"
+                class="step-glow absolute inset-0 step-glow-1 rounded-3xl opacity-0 transition-opacity duration-300"
               ></div>
             </div>
           </div>
@@ -157,7 +157,7 @@
             >
               <!-- Step Number -->
               <div
-                class="step-number absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-gradient-to-r from-red-500 to-pink-500 rounded-full flex items-center justify-center text-white font-bold text-lg"
+                class="step-number absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 step-gradient-2 rounded-full flex items-center justify-center text-white font-bold text-lg"
               >
                 2
               </div>
@@ -242,7 +242,7 @@
 
               <!-- Step Glow -->
               <div
-                class="step-glow absolute inset-0 bg-gradient-to-br from-red-500/20 to-pink-600/20 rounded-3xl opacity-0 transition-opacity duration-300"
+                class="step-glow absolute inset-0 step-glow-2 rounded-3xl opacity-0 transition-opacity duration-300"
               ></div>
             </div>
           </div>
@@ -258,7 +258,7 @@
             >
               <!-- Step Number -->
               <div
-                class="step-number absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-gradient-to-r from-pink-500 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-lg"
+                class="step-number absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 step-gradient-3 rounded-full flex items-center justify-center text-white font-bold text-lg"
               >
                 3
               </div>
@@ -344,7 +344,7 @@
 
               <!-- Step Glow -->
               <div
-                class="step-glow absolute inset-0 bg-gradient-to-br from-pink-500/20 to-purple-600/20 rounded-3xl opacity-0 transition-opacity duration-300"
+                class="step-glow absolute inset-0 step-glow-3 rounded-3xl opacity-0 transition-opacity duration-300"
               ></div>
             </div>
           </div>
@@ -360,7 +360,7 @@
             >
               <!-- Step Number -->
               <div
-                class="step-number absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-gradient-to-r from-purple-500 to-indigo-500 rounded-full flex items-center justify-center text-white font-bold text-lg"
+                class="step-number absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 step-gradient-4 rounded-full flex items-center justify-center text-white font-bold text-lg"
               >
                 4
               </div>
@@ -456,7 +456,7 @@
 
               <!-- Step Glow -->
               <div
-                class="step-glow absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-600/20 rounded-3xl opacity-0 transition-opacity duration-300"
+                class="step-glow absolute inset-0 step-glow-4 rounded-3xl opacity-0 transition-opacity duration-300"
               ></div>
             </div>
           </div>
@@ -942,6 +942,82 @@ export default Vue.extend({
 
 .benefit-card:hover .benefit-icon {
   transform: scale(1.1) rotate(10deg);
+}
+
+/* Production-Safe Gradients */
+.badge-gradient-workflow {
+  background: linear-gradient(135deg, #fed7d7, #fecaca);
+  background: -webkit-linear-gradient(135deg, #fed7d7, #fecaca);
+  background: -moz-linear-gradient(135deg, #fed7d7, #fecaca);
+}
+
+.text-gradient-workflow {
+  background: linear-gradient(135deg, #ea580c, #dc2626);
+  background: -webkit-linear-gradient(135deg, #ea580c, #dc2626);
+  background: -moz-linear-gradient(135deg, #ea580c, #dc2626);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  /* Fallback color */
+  color: #ea580c;
+}
+
+/* Ensure gradient works in all browsers */
+@supports not (-webkit-background-clip: text) {
+  .text-gradient-workflow {
+    color: #ea580c;
+  }
+}
+
+/* Step gradients */
+.step-gradient-1 {
+  background: linear-gradient(135deg, #f97316, #dc2626);
+  background: -webkit-linear-gradient(135deg, #f97316, #dc2626);
+  background: -moz-linear-gradient(135deg, #f97316, #dc2626);
+}
+
+.step-gradient-2 {
+  background: linear-gradient(135deg, #dc2626, #ec4899);
+  background: -webkit-linear-gradient(135deg, #dc2626, #ec4899);
+  background: -moz-linear-gradient(135deg, #dc2626, #ec4899);
+}
+
+.step-gradient-3 {
+  background: linear-gradient(135deg, #ec4899, #a855f7);
+  background: -webkit-linear-gradient(135deg, #ec4899, #a855f7);
+  background: -moz-linear-gradient(135deg, #ec4899, #a855f7);
+}
+
+.step-gradient-4 {
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  background: -webkit-linear-gradient(135deg, #a855f7, #6366f1);
+  background: -moz-linear-gradient(135deg, #a855f7, #6366f1);
+}
+
+/* Step glow effects */
+.step-glow-1 {
+  background: linear-gradient(135deg, rgba(249, 115, 22, 0.2), rgba(220, 38, 38, 0.2));
+  background: -webkit-linear-gradient(135deg, rgba(249, 115, 22, 0.2), rgba(220, 38, 38, 0.2));
+  background: -moz-linear-gradient(135deg, rgba(249, 115, 22, 0.2), rgba(220, 38, 38, 0.2));
+}
+
+.step-glow-2 {
+  background: linear-gradient(135deg, rgba(220, 38, 38, 0.2), rgba(236, 72, 153, 0.2));
+  background: -webkit-linear-gradient(135deg, rgba(220, 38, 38, 0.2), rgba(236, 72, 153, 0.2));
+  background: -moz-linear-gradient(135deg, rgba(220, 38, 38, 0.2), rgba(236, 72, 153, 0.2));
+}
+
+.step-glow-3 {
+  background: linear-gradient(135deg, rgba(236, 72, 153, 0.2), rgba(168, 85, 247, 0.2));
+  background: -webkit-linear-gradient(135deg, rgba(236, 72, 153, 0.2), rgba(168, 85, 247, 0.2));
+  background: -moz-linear-gradient(135deg, rgba(236, 72, 153, 0.2), rgba(168, 85, 247, 0.2));
+}
+
+.step-glow-4 {
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(99, 102, 241, 0.2));
+  background: -webkit-linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(99, 102, 241, 0.2));
+  background: -moz-linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(99, 102, 241, 0.2));
 }
 
 /* Mobile Responsiveness */

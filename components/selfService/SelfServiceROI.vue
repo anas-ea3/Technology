@@ -4,7 +4,7 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-emerald-100 to-green-100 text-emerald-600 px-6 py-3 rounded-full inline-block mb-6 border border-emerald-200"
+          class="badge badge-gradient-roi text-emerald-600 px-6 py-3 rounded-full inline-block mb-6 border border-emerald-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6">
           Calculate Your
           <span
-            class="text-gradient bg-gradient-to-r from-emerald-600 to-green-600 bg-clip-text text-transparent"
+            class="text-gradient-roi"
           >
             Cost Savings
           </span>
@@ -701,11 +701,17 @@ export default Vue.extend({
 
 /* CTA Button */
 .cta-button {
-  @apply flex items-center justify-center px-8 py-4 bg-gradient-to-r from-emerald-600 to-green-600 text-white rounded-xl font-semibold transition-all duration-300 transform hover:scale-105;
+  @apply flex items-center justify-center px-8 py-4 text-white rounded-xl font-semibold transition-all duration-300 transform hover:scale-105;
+  background: linear-gradient(135deg, #059669, #10b981);
+  background: -webkit-linear-gradient(135deg, #059669, #10b981);
+  background: -moz-linear-gradient(135deg, #059669, #10b981);
   box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
 }
 
 .cta-button:hover {
+  background: linear-gradient(135deg, #047857, #059669);
+  background: -webkit-linear-gradient(135deg, #047857, #059669);
+  background: -moz-linear-gradient(135deg, #047857, #059669);
   box-shadow: 0 8px 25px rgba(16, 185, 129, 0.5);
 }
 
@@ -738,6 +744,32 @@ export default Vue.extend({
 
 .testimonial-card:hover .roi-number {
   transform: scale(1.1);
+}
+
+/* Production-Safe Gradients */
+.badge-gradient-roi {
+  background: linear-gradient(135deg, #d1fae5, #dcfce7);
+  background: -webkit-linear-gradient(135deg, #d1fae5, #dcfce7);
+  background: -moz-linear-gradient(135deg, #d1fae5, #dcfce7);
+}
+
+.text-gradient-roi {
+  background: linear-gradient(135deg, #059669, #10b981);
+  background: -webkit-linear-gradient(135deg, #059669, #10b981);
+  background: -moz-linear-gradient(135deg, #059669, #10b981);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  /* Fallback color */
+  color: #059669;
+}
+
+/* Ensure gradient works in all browsers */
+@supports not (-webkit-background-clip: text) {
+  .text-gradient-roi {
+    color: #059669;
+  }
 }
 
 /* Mobile Responsiveness */

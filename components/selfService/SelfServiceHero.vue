@@ -206,7 +206,7 @@
               >
                 Empower Your
                 <span
-                  class="text-gradient bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent"
+                  class="text-gradient-hero"
                   >Employees</span
                 ><br />
                 with Self-Service
@@ -377,7 +377,16 @@ export default Vue.extend({
 }
 
 .cta-demo {
-  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
+  @apply px-4 py-2 text-white rounded-r-lg transition-all duration-300 transform hover:scale-105;
+  background: linear-gradient(135deg, #9333ea, #ec4899);
+  background: -webkit-linear-gradient(135deg, #9333ea, #ec4899);
+  background: -moz-linear-gradient(135deg, #9333ea, #ec4899);
+}
+
+.cta-demo:hover {
+  background: linear-gradient(135deg, #7c3aed, #db2777);
+  background: -webkit-linear-gradient(135deg, #7c3aed, #db2777);
+  background: -moz-linear-gradient(135deg, #7c3aed, #db2777);
 }
 
 /* Hero Content Animations */
@@ -634,12 +643,17 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white border-none;
+  @apply text-white border-none;
+  background: linear-gradient(135deg, #9333ea, #ec4899);
+  background: -webkit-linear-gradient(135deg, #9333ea, #ec4899);
+  background: -moz-linear-gradient(135deg, #9333ea, #ec4899);
   box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
 }
 
 .btn-primary:hover {
-  @apply from-purple-700 to-pink-700;
+  background: linear-gradient(135deg, #7c3aed, #db2777);
+  background: -webkit-linear-gradient(135deg, #7c3aed, #db2777);
+  background: -moz-linear-gradient(135deg, #7c3aed, #db2777);
   box-shadow: 0 8px 25px rgba(168, 85, 247, 0.6);
 }
 
@@ -707,6 +721,26 @@ export default Vue.extend({
 /* Hero Stats */
 .stat-item {
   @apply text-center;
+}
+
+/* Text Gradient Fix for Production */
+.text-gradient-hero {
+  background: linear-gradient(135deg, #c084fc, #f472b6);
+  background: -webkit-linear-gradient(135deg, #c084fc, #f472b6);
+  background: -moz-linear-gradient(135deg, #c084fc, #f472b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  /* Fallback color */
+  color: #a855f7;
+}
+
+/* Ensure gradient works in all browsers */
+@supports not (-webkit-background-clip: text) {
+  .text-gradient-hero {
+    color: #a855f7;
+  }
 }
 
 /* Mobile Responsiveness */
