@@ -129,7 +129,7 @@
 
       <!-- Success Metrics -->
       <div class="success-metrics">
-        <div class="metrics-container bg-gradient-to-br from-red-50 to-pink-50 p-8 rounded-3xl border border-red-100">
+        <div class="metrics-container p-8 rounded-3xl border border-red-100" style="background: linear-gradient(135deg, #fef2f2 0%, #fdf2f8 100%) !important;">
           <div class="text-center mb-8">
             <h3 class="text-2xl font-bold text-gray-800 mb-2">
               Proven Results Across Industries
@@ -231,7 +231,8 @@ export default Vue.extend({
 }
 
 .benefit-card {
-  @apply bg-gradient-to-br from-gray-50 to-white p-6 lg:p-8 rounded-3xl border border-gray-200 transition-all duration-700;
+  background: linear-gradient(135deg, #f9fafb 0%, #ffffff 100%) !important;
+  @apply p-6 lg:p-8 rounded-3xl border border-gray-200 transition-all duration-700;
   position: relative;
   overflow: hidden;
   opacity: 0;
@@ -256,7 +257,7 @@ export default Vue.extend({
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(239, 68, 68, 0.05), rgba(244, 63, 94, 0.05));
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.05), rgba(244, 63, 94, 0.05)) !important;
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -276,7 +277,7 @@ export default Vue.extend({
 
 .benefit-icon {
   @apply absolute w-16 h-16 rounded-2xl flex items-center justify-center text-white text-2xl z-10;
-  background: linear-gradient(135deg, #ef4444, #dc2626);
+  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
   box-shadow: 0 8px 25px rgba(239, 68, 68, 0.3);
 }
 
@@ -298,7 +299,7 @@ export default Vue.extend({
 
 .data-bar {
   width: 8px;
-  background: linear-gradient(to top, rgba(239, 68, 68, 0.3), rgba(239, 68, 68, 0.6));
+  background: linear-gradient(to top, rgba(239, 68, 68, 0.3), rgba(239, 68, 68, 0.6)) !important;
   border-radius: 4px 4px 0 0;
   animation: barGrow 2s ease-out infinite;
 }

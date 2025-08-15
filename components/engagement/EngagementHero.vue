@@ -132,7 +132,8 @@
     >
       <!-- Background Overlay -->
       <div
-        class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40 z-10"
+        class="absolute inset-0 z-10"
+        style="background: linear-gradient(90deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%) !important;"
       ></div>
 
       <!-- Engagement Background Elements -->
@@ -417,7 +418,7 @@ export default Vue.extend({
 }
 /* Hero Banner Wrapper */
 .hero-banner-wrapper.engagement-view {
-  background: linear-gradient(135deg, #059669 0%, #10b981 25%, #14b8a6 50%, #06b6d4 75%, #0ea5e9 100%);
+  background: linear-gradient(135deg, #059669 0%, #10b981 25%, #14b8a6 50%, #06b6d4 75%, #0ea5e9 100%) !important;
   min-height: 100vh;
   position: relative;
 }
@@ -485,7 +486,14 @@ export default Vue.extend({
 }
 
 .cta-demo {
-  @apply px-4 py-2 bg-gradient-to-r from-teal-600 to-cyan-600 text-white rounded-r-lg hover:from-teal-700 hover:to-cyan-700 transition-all duration-300 transform hover:scale-105;
+  background: linear-gradient(90deg, #0d9488 0%, #0891b2 100%) !important;
+  color: white !important;
+  border: none !important;
+  @apply px-4 py-2 rounded-r-lg transition-all duration-300 transform hover:scale-105;
+}
+
+.cta-demo:hover {
+  background: linear-gradient(90deg, #0f766e 0%, #075985 100%) !important;
 }
 
 /* Hero Content Animations */
@@ -886,12 +894,14 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  @apply bg-gradient-to-r from-teal-600 to-cyan-600 text-white border-none;
+  background: linear-gradient(90deg, #0d9488 0%, #0891b2 100%) !important;
+  color: white !important;
+  border: none !important;
   box-shadow: 0 4px 15px rgba(20, 184, 166, 0.4);
 }
 
 .btn-primary:hover {
-  @apply from-teal-700 to-cyan-700;
+  background: linear-gradient(90deg, #0f766e 0%, #075985 100%) !important;
   box-shadow: 0 8px 25px rgba(20, 184, 166, 0.6);
 }
 

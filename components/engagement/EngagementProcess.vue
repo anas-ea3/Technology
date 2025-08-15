@@ -1,5 +1,5 @@
 <template>
-  <section class="engagement-process py-20 bg-gradient-to-br from-slate-50 via-gray-50 to-white relative overflow-hidden">
+  <section class="engagement-process py-20 relative overflow-hidden" style="background: linear-gradient(135deg, #f8fafc 0%, #f9fafb 50%, #ffffff 100%) !important;">
     <!-- Background Pattern -->
     <div class="absolute inset-0 opacity-30">
       <div class="geometric-pattern"></div>
@@ -295,7 +295,7 @@
 
       <!-- Process Summary -->
       <div class="process-summary mt-16">
-        <div class="summary-card glassmorphism bg-gradient-to-r from-red-50/80 to-pink-50/80 p-8 rounded-3xl border border-red-100">
+        <div class="summary-card glassmorphism p-8 rounded-3xl border border-red-100" style="background: linear-gradient(90deg, rgba(254, 242, 242, 0.8) 0%, rgba(253, 242, 248, 0.8) 100%) !important;">
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
               <h3 class="text-2xl font-bold text-gray-800 mb-4">
@@ -447,14 +447,14 @@ export default Vue.extend({
   background: linear-gradient(to bottom, 
     rgba(239, 68, 68, 0.2) 0%, 
     rgba(239, 68, 68, 0.4) 50%, 
-    rgba(239, 68, 68, 0.2) 100%);
+    rgba(239, 68, 68, 0.2) 100%) !important;
   border-radius: 2px;
 }
 
 .timeline-progress {
   width: 100%;
   height: 0%;
-  background: linear-gradient(to bottom, #ef4444, #f87171);
+  background: linear-gradient(to bottom, #ef4444, #f87171) !important;
   border-radius: 2px;
   animation: timelineProgress 3s ease-out forwards;
   animation-delay: 1s;
@@ -549,7 +549,7 @@ export default Vue.extend({
   right: 2rem;
   width: 60px;
   height: 60px;
-  background: linear-gradient(135deg, #ef4444, #dc2626);
+  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
   border-radius: 50%;
   display: flex;
   align-items: center;

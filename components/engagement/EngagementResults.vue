@@ -1,5 +1,5 @@
 <template>
-  <section class="engagement-results py-20 bg-gradient-to-br from-gray-900 via-slate-800 to-gray-900 relative overflow-hidden">
+  <section class="engagement-results py-20 relative overflow-hidden" style="background: linear-gradient(135deg, #111827 0%, #1e293b 50%, #111827 100%) !important;">
     <!-- Background Effects -->
     <div class="absolute inset-0">
       <div class="success-background">
@@ -575,7 +575,7 @@ export default Vue.extend({
   background: 
     radial-gradient(circle at 20% 20%, rgba(16, 185, 129, 0.15) 0%, transparent 50%),
     radial-gradient(circle at 80% 80%, rgba(5, 150, 105, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 40% 60%, rgba(34, 197, 94, 0.08) 0%, transparent 50%);
+    radial-gradient(circle at 40% 60%, rgba(34, 197, 94, 0.08) 0%, transparent 50%) !important;
   background-size: 600px 600px, 400px 400px, 800px 800px;
   animation: meshFloat 20s ease-in-out infinite;
 }
@@ -687,7 +687,7 @@ export default Vue.extend({
   width: 60px;
   height: 60px;
   margin: 0 auto 1rem;
-  background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(5, 150, 105, 0.2));
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(5, 150, 105, 0.2)) !important;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -738,7 +738,7 @@ export default Vue.extend({
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(16, 185, 129, 0.05), rgba(5, 150, 105, 0.03));
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.05), rgba(5, 150, 105, 0.03)) !important;
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -764,7 +764,7 @@ export default Vue.extend({
 .logo-placeholder {
   width: 50px;
   height: 50px;
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, #10b981, #059669) !important;
   border-radius: 12px;
   display: flex;
   align-items: center;

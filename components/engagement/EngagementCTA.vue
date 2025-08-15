@@ -1,5 +1,5 @@
 <template>
-  <section class="engagement-cta py-20 bg-gradient-to-br from-red-600 via-pink-600 to-red-700 relative overflow-hidden">
+  <section class="engagement-cta py-20 relative overflow-hidden" style="background: linear-gradient(135deg, #dc2626 0%, #ec4899 50%, #b91c1c 100%) !important;">
     <!-- Background Effects -->
     <div class="absolute inset-0">
       <div class="cta-background">
@@ -433,7 +433,7 @@ export default Vue.extend({
   background: 
     radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
     radial-gradient(circle at 80% 80%, rgba(255, 193, 7, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 40% 60%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+    radial-gradient(circle at 40% 60%, rgba(255, 255, 255, 0.05) 0%, transparent 50%) !important;
   background-size: 600px 600px, 400px 400px, 800px 800px;
   animation: meshFlow 20s ease-in-out infinite;
 }
@@ -602,7 +602,7 @@ export default Vue.extend({
   width: 80px;
   height: 80px;
   margin: 0 auto 1.5rem;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1)) !important;
   border: 2px solid rgba(255, 255, 255, 0.3);
   border-radius: 50%;
   display: flex;
@@ -692,13 +692,13 @@ export default Vue.extend({
 }
 
 .primary-button {
-  background: linear-gradient(135deg, #ffffff, #f3f4f6);
+  background: linear-gradient(135deg, #ffffff, #f3f4f6) !important;
   color: #dc2626;
   box-shadow: 0 8px 25px rgba(255, 255, 255, 0.3);
 }
 
 .primary-button:hover {
-  background: linear-gradient(135deg, #f9fafb, #e5e7eb);
+  background: linear-gradient(135deg, #f9fafb, #e5e7eb) !important;
   transform: translateY(-3px);
   box-shadow: 0 15px 35px rgba(255, 255, 255, 0.4);
 }
@@ -912,7 +912,7 @@ export default Vue.extend({
 
 .urgency-button {
   padding: 0.75rem 2rem;
-  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  background: linear-gradient(135deg, #fbbf24, #f59e0b) !important;
   color: #92400e;
   border: none;
   border-radius: 2rem;
@@ -925,7 +925,7 @@ export default Vue.extend({
 }
 
 .urgency-button:hover {
-  background: linear-gradient(135deg, #f59e0b, #d97706);
+  background: linear-gradient(135deg, #f59e0b, #d97706) !important;
   transform: translateY(-2px);
   box-shadow: 0 8px 20px rgba(251, 191, 36, 0.4);
 }

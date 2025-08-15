@@ -241,7 +241,7 @@ export default Vue.extend({
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(239, 68, 68, 0.05), rgba(244, 63, 94, 0.05));
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.05), rgba(244, 63, 94, 0.05)) !important;
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -263,7 +263,7 @@ export default Vue.extend({
 
 .service-icon {
   @apply w-16 h-16 mx-auto mb-4 rounded-2xl flex items-center justify-center text-white text-2xl;
-  background: linear-gradient(135deg, #ef4444, #dc2626);
+  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
   box-shadow: 0 8px 25px rgba(239, 68, 68, 0.3);
 }
 
@@ -301,12 +301,15 @@ export default Vue.extend({
 }
 
 .cta-button {
-  @apply px-6 py-3 bg-gradient-to-r from-red-500 to-pink-500 text-white rounded-full font-semibold text-sm transition-all duration-300 transform hover:scale-105;
+  background: linear-gradient(90deg, #ef4444 0%, #ec4899 100%) !important;
+  color: white !important;
+  border: none !important;
+  @apply px-6 py-3 rounded-full font-semibold text-sm transition-all duration-300 transform hover:scale-105;
   box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
 }
 
 .cta-button:hover {
-  @apply from-red-600 to-pink-600;
+  background: linear-gradient(90deg, #dc2626 0%, #db2777 100%) !important;
   box-shadow: 0 8px 25px rgba(239, 68, 68, 0.4);
 }
 

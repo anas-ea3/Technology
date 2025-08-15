@@ -1,5 +1,5 @@
 <template>
-  <section class="engagement-features py-20 bg-gradient-to-br from-indigo-50 via-white to-cyan-50 relative overflow-hidden">
+  <section class="engagement-features py-20 relative overflow-hidden" style="background: linear-gradient(135deg, #eef2ff 0%, #ffffff 50%, #ecfeff 100%) !important;">
     <!-- Background Pattern -->
     <div class="absolute inset-0 opacity-40">
       <div class="features-background">
@@ -708,7 +708,7 @@ export default Vue.extend({
 }
 
 .dashboard-header {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
   padding: 1rem 2rem;
 }
 
@@ -768,7 +768,7 @@ export default Vue.extend({
 
 /* Metrics Row */
 .metric-widget {
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.05), rgba(67, 56, 202, 0.05));
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.05), rgba(67, 56, 202, 0.05)) !important;
   border: 1px solid rgba(99, 102, 241, 0.1);
   border-radius: 1rem;
   padding: 1.5rem;
@@ -785,7 +785,7 @@ export default Vue.extend({
   width: 40px;
   height: 40px;
   margin: 0 auto 0.75rem;
-  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;
   border-radius: 10px;
   display: flex;
   align-items: center;
@@ -1111,7 +1111,7 @@ export default Vue.extend({
 .feature-icon {
   width: 60px;
   height: 60px;
-  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;
   border-radius: 1rem;
   display: flex;
   align-items: center;

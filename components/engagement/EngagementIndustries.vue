@@ -1,5 +1,5 @@
 <template>
-  <section class="engagement-industries py-20 bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 relative overflow-hidden">
+  <section class="engagement-industries py-20 relative overflow-hidden" style="background: linear-gradient(135deg, #0f172a 0%, #581c87 50%, #0f172a 100%) !important;">
     <!-- Background Effects -->
     <div class="absolute inset-0">
       <div class="industries-background">
@@ -496,7 +496,7 @@ export default Vue.extend({
   background-image: 
     radial-gradient(circle at 50% 50%, rgba(147, 51, 234, 0.1) 0%, transparent 70%),
     radial-gradient(circle at 20% 20%, rgba(99, 102, 241, 0.08) 0%, transparent 70%),
-    radial-gradient(circle at 80% 80%, rgba(139, 92, 246, 0.06) 0%, transparent 70%);
+    radial-gradient(circle at 80% 80%, rgba(139, 92, 246, 0.06) 0%, transparent 70%) !important;
   background-size: 400px 400px, 300px 300px, 500px 500px;
   background-position: 0 0, 100% 100%, 50% 50%;
   animation: hexagonMove 25s ease-in-out infinite;
@@ -515,7 +515,7 @@ export default Vue.extend({
 
 .shape {
   position: absolute;
-  background: linear-gradient(45deg, rgba(147, 51, 234, 0.1), rgba(99, 102, 241, 0.1));
+  background: linear-gradient(45deg, rgba(147, 51, 234, 0.1), rgba(99, 102, 241, 0.1)) !important;
   animation: shapeFloat 8s ease-in-out infinite;
 }
 
@@ -607,7 +607,7 @@ export default Vue.extend({
 .hexagon-content {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(147, 51, 234, 0.1), rgba(99, 102, 241, 0.1));
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.1), rgba(99, 102, 241, 0.1)) !important;
   clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
   border: 2px solid rgba(147, 51, 234, 0.3);
   display: flex;
@@ -623,7 +623,7 @@ export default Vue.extend({
 .hexagon-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(147, 51, 234, 0.95), rgba(99, 102, 241, 0.95));
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.95), rgba(99, 102, 241, 0.95)) !important;
   clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
   display: flex;
   align-items: center;
@@ -650,7 +650,7 @@ export default Vue.extend({
 .industry-icon {
   width: 80px;
   height: 80px;
-  background: linear-gradient(135deg, #9333ea, #6366f1);
+  background: linear-gradient(135deg, #9333ea, #6366f1) !important;
   border-radius: 50%;
   display: flex;
   align-items: center;
