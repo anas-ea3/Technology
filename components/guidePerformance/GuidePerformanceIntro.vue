@@ -10,7 +10,7 @@
             <h5 class="text-sm font-semibold">Introduction to Performance Management</h5>
           </div>
           <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-            What is <span class="text-gradient-safe bg-gradient-to-r from-purple-400 to-pink-400">Performance Management</span>?
+            What is <span class="text-gradient-safe">Performance Management</span>?
           </h2>
           <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Performance management is a strategic approach to creating a work environment 
@@ -101,7 +101,7 @@
         </div>
 
         <!-- Key Statistics -->
-        <div class="stats-section bg-gradient-to-r from-purple-50 to-pink-50 rounded-2xl p-8 mb-16">
+        <div class="stats-section rounded-2xl p-8 mb-16" style="background: linear-gradient(90deg, #faf5ff 0%, #fdf2f8 100%) !important;">
           <div class="text-center mb-8">
             <h3 class="text-3xl font-bold text-gray-900 mb-4">
               Performance Management Impact
@@ -287,14 +287,25 @@ export default Vue.extend({
 }
 
 .approach-icon {
-  @apply w-10 h-10 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 flex items-center justify-center text-white flex-shrink-0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+  background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
 }
 
 .performance-cycle {
-  @apply relative bg-gradient-to-r from-purple-50 to-pink-50 rounded-2xl p-8;
+  position: relative;
+  border-radius: 1rem;
+  padding: 2rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 2rem;
+  background: linear-gradient(90deg, #faf5ff 0%, #fdf2f8 100%) !important;
 }
 
 .cycle-step {
@@ -303,7 +314,16 @@ export default Vue.extend({
 }
 
 .step-number {
-  @apply w-12 h-12 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 text-white font-bold flex items-center justify-center flex-shrink-0;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
 }
 
 .step-content {

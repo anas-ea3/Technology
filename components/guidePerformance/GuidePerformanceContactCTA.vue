@@ -3,7 +3,7 @@
     <div class="container mx-auto px-4 xl:px-6 py-20">
       <div class="max-w-6xl mx-auto">
         <!-- Main CTA Section -->
-        <div class="main-cta bg-gradient-to-r from-purple-600 via-purple-700 to-pink-600 rounded-2xl p-12 mb-16 text-center text-white relative overflow-hidden">
+        <div class="main-cta rounded-2xl p-12 mb-16 text-center text-white relative overflow-hidden" style="background: linear-gradient(90deg, #9333ea 0%, #7c3aed 50%, #ec4899 100%) !important;">
           <!-- Background Pattern -->
           <div class="absolute inset-0 opacity-10">
             <div class="floating-shapes">
@@ -15,7 +15,7 @@
           
           <div class="relative z-10">
             <h2 class="text-4xl lg:text-5xl font-bold mb-6">
-              Ready to Transform Your <span class="text-gradient-safe bg-gradient-to-r from-yellow-400 to-orange-400">Performance Management</span>?
+              Ready to Transform Your <span class="text-gradient-safe">Performance Management</span>?
             </h2>
             <p class="text-xl mb-8 max-w-3xl mx-auto opacity-90">
               Implement world-class performance management with RadixHR's comprehensive platform. 

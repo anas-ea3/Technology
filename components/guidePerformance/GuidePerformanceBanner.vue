@@ -163,7 +163,7 @@
               >
                 Complete Guide to
                 <span
-                  class="text-gradient-safe bg-gradient-to-r from-purple-400 to-pink-400"
+                  class="text-gradient-safe"
                   >Performance Management</span
                 ><br />
                 for Modern HR Teams
@@ -372,7 +372,17 @@ export default Vue.extend({
 }
 
 .cta-demo {
-  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
+  padding: 0.5rem 1rem;
+  color: white;
+  border-radius: 0 0.5rem 0.5rem 0;
+  transition: all 0.3s ease;
+  transform: scale(1);
+  background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
+}
+
+.cta-demo:hover {
+  background: linear-gradient(90deg, #7c3aed 0%, #db2777 100%) !important;
+  transform: scale(1.05);
 }
 
 
@@ -511,12 +521,14 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white border-none;
+  color: white;
+  border: none;
+  background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
   box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
 }
 
 .btn-primary:hover {
-  @apply from-purple-700 to-pink-700;
+  background: linear-gradient(90deg, #7c3aed 0%, #db2777 100%) !important;
   box-shadow: 0 8px 25px rgba(168, 85, 247, 0.6);
 }
 

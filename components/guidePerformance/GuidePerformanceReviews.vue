@@ -177,7 +177,7 @@
         </div>
 
         <!-- Best Practices -->
-        <div class="best-practices-section bg-gradient-to-r from-green-50 to-blue-50 rounded-2xl p-8">
+        <div class="best-practices-section rounded-2xl p-8" style="background: linear-gradient(90deg, #f0fdf4 0%, #eff6ff 100%) !important;">
           <h3 class="text-3xl font-bold text-gray-900 text-center mb-8">
             Performance Review Best Practices
           </h3>

@@ -102,7 +102,7 @@
         </div>
 
         <!-- Performance Management Cycle -->
-        <div class="cycle-section bg-gradient-to-r from-purple-50 to-blue-50 rounded-2xl p-8 mb-16">
+        <div class="cycle-section rounded-2xl p-8 mb-16" style="background: linear-gradient(90deg, #faf5ff 0%, #eff6ff 100%) !important;">
           <div class="text-center mb-8">
             <h3 class="text-3xl font-bold text-gray-900 mb-4">
               Performance Management Cycle

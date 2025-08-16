@@ -83,7 +83,7 @@
         </div>
 
         <!-- OKRs Section -->
-        <div class="okrs-section bg-gradient-to-r from-orange-50 to-red-50 rounded-2xl p-8 mb-16">
+        <div class="okrs-section rounded-2xl p-8 mb-16" style="background: linear-gradient(90deg, #fff7ed 0%, #fef2f2 100%) !important;">
           <h3 class="text-3xl font-bold text-gray-900 text-center mb-8">
             Objectives and Key Results (OKRs)
           </h3>

@@ -12,7 +12,7 @@
           </div>
           <h2 class="text-4xl lg:text-5xl font-bold mb-6">
             Why Leave Management
-            <span class="text-gradient-safe bg-gradient-to-r from-purple-400 to-pink-400">Matters</span>
+            <span class="text-gradient-safe">Matters</span>
           </h2>
           <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Effective leave management is crucial for maintaining employee

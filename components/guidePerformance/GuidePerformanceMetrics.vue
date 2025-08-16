@@ -80,7 +80,7 @@
         </div>
 
         <!-- Role-Specific KPIs -->
-        <div class="role-specific-section bg-gradient-to-r from-red-50 to-pink-50 rounded-2xl p-8 mb-16">
+        <div class="role-specific-section rounded-2xl p-8 mb-16" style="background: linear-gradient(90deg, #fef2f2 0%, #fdf2f8 100%) !important;">
           <h3 class="text-3xl font-bold text-gray-900 text-center mb-8">
             Role-Specific Performance Metrics
           </h3>
