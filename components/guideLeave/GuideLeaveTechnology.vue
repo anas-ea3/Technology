@@ -27,7 +27,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #9333ea 0%, #7c3aed 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'robot']"
@@ -74,7 +75,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'mobile-alt']"
@@ -121,7 +123,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'plug']"
@@ -301,7 +304,8 @@
         <div class="grid md:grid-cols-3 gap-8 mb-16">
           <div class="text-center">
             <div
-              class="w-16 h-16 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-full flex items-center justify-center mx-auto mb-4"
+              class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+              style="background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'tachometer-alt']"
@@ -319,7 +323,8 @@
 
           <div class="text-center">
             <div
-              class="w-16 h-16 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-full flex items-center justify-center mx-auto mb-4"
+              class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+              style="background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'bullseye']"
@@ -336,7 +341,8 @@
 
           <div class="text-center">
             <div
-              class="w-16 h-16 bg-gradient-to-br from-violet-500 to-violet-600 rounded-full flex items-center justify-center mx-auto mb-4"
+              class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+              style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'smile']"
@@ -354,7 +360,8 @@
 
         <!-- Technology CTA -->
         <div
-          class="bg-gradient-to-r from-cyan-600 to-blue-600 rounded-2xl p-8 text-white text-center"
+          class="rounded-2xl p-8 text-white text-center"
+          style="background: linear-gradient(90deg, #0891b2 0%, #2563eb 100%) !important;"
         >
           <div
             class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6"

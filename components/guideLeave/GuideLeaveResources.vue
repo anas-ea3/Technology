@@ -27,7 +27,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'file-alt']"
@@ -86,7 +87,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'calculator']"
@@ -148,7 +150,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #9333ea 0%, #7c3aed 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'graduation-cap']"
@@ -289,7 +292,8 @@
 
         <!-- Newsletter Signup -->
         <div
-          class="bg-gradient-to-r from-rose-600 to-pink-600 rounded-2xl p-8 text-white text-center"
+          class="rounded-2xl p-8 text-white text-center"
+          style="background: linear-gradient(90deg, #e11d48 0%, #ec4899 100%) !important;"
         >
           <div
             class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6"

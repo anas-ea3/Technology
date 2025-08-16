@@ -356,7 +356,8 @@
 
         <!-- Implementation CTA -->
         <div
-          class="bg-gradient-to-r from-amber-600 to-orange-600 rounded-2xl p-8 text-white text-center"
+          class="rounded-2xl p-8 text-white text-center"
+          style="background: linear-gradient(90deg, #d97706 0%, #ea580c 100%) !important;"
         >
           <div
             class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6"
