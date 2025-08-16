@@ -28,7 +28,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'calendar-day']"
@@ -84,7 +85,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'gift']"
@@ -138,7 +140,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'clock']"
@@ -200,7 +203,8 @@
             <!-- Example 1: New Employee -->
             <div>
               <div
-                class="bg-gradient-to-r from-green-100 to-green-200 p-6 rounded-xl mb-6"
+                class="p-6 rounded-xl mb-6"
+                style="background: linear-gradient(90deg, #dcfce7 0%, #bbf7d0 100%) !important;"
               >
                 <h4
                   class="text-lg font-bold text-green-800 mb-4 flex items-center"
@@ -249,7 +253,8 @@
             <!-- Example 2: Mid-Year Resignation -->
             <div>
               <div
-                class="bg-gradient-to-r from-blue-100 to-blue-200 p-6 rounded-xl mb-6"
+                class="p-6 rounded-xl mb-6"
+                style="background: linear-gradient(90deg, #dbeafe 0%, #bfdbfe 100%) !important;"
               >
                 <h4
                   class="text-lg font-bold text-blue-800 mb-4 flex items-center"
@@ -414,7 +419,8 @@
 
         <!-- RadixHR Solution Highlight -->
         <div
-          class="bg-gradient-to-r from-purple-600 to-indigo-600 rounded-2xl p-8 text-white text-center"
+          class="rounded-2xl p-8 text-white text-center"
+          style="background: linear-gradient(90deg, #9333ea 0%, #4f46e5 100%) !important;"
         >
           <div
             class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6"

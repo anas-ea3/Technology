@@ -166,7 +166,8 @@
 
         <!-- Call-to-Action -->
         <div
-          class="bg-gradient-to-r from-green-600 to-blue-600 rounded-2xl p-8 text-center text-white"
+          class="rounded-2xl p-8 text-center text-white"
+          style="background: linear-gradient(90deg, #059669 0%, #2563eb 100%) !important;"
         >
           <h3 class="text-2xl font-bold mb-4">
             Ready to Transform Your Leave Management?

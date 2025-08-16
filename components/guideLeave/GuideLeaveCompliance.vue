@@ -139,7 +139,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'file-contract']"
@@ -191,7 +192,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-pink-500 to-pink-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #ec4899 0%, #db2777 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'calculator']"
@@ -243,7 +245,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'handshake']"
@@ -460,7 +463,8 @@
 
         <!-- Compliance Assurance CTA -->
         <div
-          class="bg-gradient-to-r from-purple-600 to-pink-600 rounded-2xl p-8 text-white text-center"
+          class="rounded-2xl p-8 text-white text-center"
+          style="background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;"
         >
           <div
             class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6"

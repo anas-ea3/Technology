@@ -373,7 +373,8 @@ export default Vue.extend({
 }
 
 .cta-demo {
-  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
+  @apply px-4 py-2 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
+  background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
 }
 
 /* Content Views */
@@ -511,7 +512,8 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white border-none;
+  @apply text-white border-none;
+  background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
   box-shadow: 0 4px 15px rgba(147, 51, 234, 0.4);
 }
 

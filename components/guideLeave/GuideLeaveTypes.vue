@@ -368,7 +368,8 @@
 
         <!-- Compliance Alert -->
         <div
-          class="bg-gradient-to-r from-purple-600 to-pink-600 rounded-2xl p-8 text-white text-center"
+          class="rounded-2xl p-8 text-white text-center"
+          style="background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;"
         >
           <div
             class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6"

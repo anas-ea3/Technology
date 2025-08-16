@@ -1,6 +1,7 @@
 <template>
   <section
-    class="payroll-cta-section bg-gradient-to-br from-purple-600 to-pink-600 text-white"
+    class="payroll-cta-section text-white"
+    style="background: linear-gradient(135deg, #9333ea 0%, #ec4899 100%) !important;"
   >
     <div class="container mx-auto px-4 py-20">
       <div class="text-center mb-12">

@@ -34,7 +34,8 @@
               <!-- Step 1 -->
               <div class="flex-1 text-center">
                 <div
-                  class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4"
+                  class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+                  style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;"
                 >
                   <span class="text-white text-xl font-bold">1</span>
                 </div>
@@ -65,7 +66,8 @@
               <!-- Step 2 -->
               <div class="flex-1 text-center">
                 <div
-                  class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4"
+                  class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+                  style="background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;"
                 >
                   <span class="text-white text-xl font-bold">2</span>
                 </div>
@@ -96,7 +98,8 @@
               <!-- Step 3 -->
               <div class="flex-1 text-center">
                 <div
-                  class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4"
+                  class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+                  style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%) !important;"
                 >
                   <span class="text-white text-xl font-bold">3</span>
                 </div>
@@ -129,7 +132,8 @@
               <!-- Step 4 -->
               <div class="flex-1 text-center">
                 <div
-                  class="w-16 h-16 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full flex items-center justify-center mx-auto mb-4"
+                  class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+                  style="background: linear-gradient(135deg, #f97316 0%, #ea580c 100%) !important;"
                 >
                   <span class="text-white text-xl font-bold">4</span>
                 </div>
@@ -325,7 +329,8 @@
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div class="text-center">
               <div
-                class="w-16 h-16 bg-gradient-to-br from-teal-500 to-teal-600 rounded-xl flex items-center justify-center mx-auto mb-4"
+                class="w-16 h-16 rounded-xl flex items-center justify-center mx-auto mb-4"
+                style="background: linear-gradient(135deg, #14b8a6 0%, #0d9488 100%) !important;"
               >
                 <font-awesome-icon
                   :icon="['fas', 'rocket']"
@@ -341,7 +346,8 @@
 
             <div class="text-center">
               <div
-                class="w-16 h-16 bg-gradient-to-br from-pink-500 to-pink-600 rounded-xl flex items-center justify-center mx-auto mb-4"
+                class="w-16 h-16 rounded-xl flex items-center justify-center mx-auto mb-4"
+                style="background: linear-gradient(135deg, #ec4899 0%, #db2777 100%) !important;"
               >
                 <font-awesome-icon
                   :icon="['fas', 'mobile-alt']"
@@ -358,7 +364,8 @@
 
             <div class="text-center">
               <div
-                class="w-16 h-16 bg-gradient-to-br from-indigo-500 to-indigo-600 rounded-xl flex items-center justify-center mx-auto mb-4"
+                class="w-16 h-16 rounded-xl flex items-center justify-center mx-auto mb-4"
+                style="background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%) !important;"
               >
                 <font-awesome-icon
                   :icon="['fas', 'bell']"
@@ -377,7 +384,8 @@
 
         <!-- Integration Benefits -->
         <div
-          class="bg-gradient-to-r from-indigo-600 to-purple-600 rounded-2xl p-8 text-white text-center"
+          class="rounded-2xl p-8 text-white text-center"
+          style="background: linear-gradient(90deg, #4f46e5 0%, #9333ea 100%) !important;"
         >
           <div
             class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6"
