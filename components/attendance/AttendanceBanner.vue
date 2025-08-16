@@ -112,7 +112,7 @@
               <font-awesome-icon :icon="['fas', 'phone']" class="mr-2" />
               +971 52 86 21714
             </a>
-            <NuxtLink to="/contact" class="cta-demo">
+            <NuxtLink to="/contact" class="cta-demo" style="background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important; color: white !important;">
               <font-awesome-icon :icon="['fas', 'circle-play']" class="mr-2" />
               Book Demo
             </NuxtLink>
@@ -335,8 +335,8 @@ export default Vue.extend({
 
 .cta-phone {
   @apply px-4 py-2 backdrop-blur-sm border rounded-l-lg transition-all duration-300;
-  background: rgba(168, 85, 247, 0.1);
-  border-color: rgba(168, 85, 247, 0.3);
+  background: rgba(168, 85, 247, 0.1) !important;
+  border-color: rgba(168, 85, 247, 0.3) !important;
   color: #a855f7 !important;
 }
 

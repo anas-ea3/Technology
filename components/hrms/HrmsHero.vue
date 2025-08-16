@@ -1,8 +1,8 @@
 <template>
   <section class="hrms-hero-section relative overflow-hidden">
     <!-- Background with gradient overlay -->
-    <div class="absolute inset-0 bg-gradient-to-br from-primary via-primaryDark to-purple-900"></div>
-    <div class="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"></div>
+    <div class="absolute inset-0" style="background: linear-gradient(135deg, #703a95 0%, #5a2c7a 50%, #581c87 100%) !important;"></div>
+    <div class="absolute inset-0" style="background: linear-gradient(90deg, rgba(0,0,0,0.2) 0%, transparent 100%) !important;"></div>
     
     <!-- Animated background elements -->
     <div class="absolute inset-0 opacity-10">

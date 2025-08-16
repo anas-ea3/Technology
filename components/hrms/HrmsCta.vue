@@ -1,5 +1,5 @@
 <template>
-  <section class="hrms-cta-section bg-gradient-to-br from-primary to-primaryDark text-white">
+  <section class="hrms-cta-section text-white" style="background: linear-gradient(135deg, #703a95 0%, #5a2c7a 100%) !important;">
     <div class="container mx-auto px-4 py-20">
       <div class="text-center mb-12">
         <h2 class="text-4xl font-bold mb-4">Ready to Transform Your HR Management?</h2>

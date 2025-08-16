@@ -1,6 +1,7 @@
 <template>
   <section
-    class="marketplace-cta py-20 relative overflow-hidden bg-gradient-to-br from-gray-900 via-blue-900 to-gray-900"
+    class="marketplace-cta py-20 relative overflow-hidden"
+    style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 50%, #111827 100%) !important;"
   >
     <div class="max-w-7xl mx-auto px-4">
       <!-- Main Content -->
