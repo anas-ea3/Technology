@@ -564,7 +564,6 @@ export default Vue.extend({
   position: relative;
   width: 100%;
   height: 100%;
-  animation: float 6s ease-in-out infinite;
 }
 
 .hero-image-wrapper {
@@ -573,11 +572,8 @@ export default Vue.extend({
   height: 400px;
   border-radius: 20px;
   overflow: hidden;
-  transform: perspective(1000px) rotateY(-5deg) rotateX(2deg);
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
-  opacity: 0;
-  animation: slideInRight 1s ease-out forwards;
-  animation-delay: 0.8s;
+  opacity: 1;
 }
 
 .calendar-interface-preview {
