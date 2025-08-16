@@ -93,7 +93,8 @@
                 class="w-full rounded-2xl shadow-xl"
               />
               <div
-                class="absolute inset-0 bg-gradient-to-t from-green-600/20 to-transparent rounded-2xl"
+                class="absolute inset-0 rounded-2xl"
+                style="background: linear-gradient(to top, rgba(22, 163, 74, 0.2) 0%, transparent 100%) !important;"
               ></div>
             </div>
           </div>
@@ -105,7 +106,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'shield-check']"
@@ -126,7 +128,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'clock']"
@@ -146,7 +149,8 @@
             class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300"
           >
             <div
-              class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mb-6"
+              class="w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+              style="background: linear-gradient(135deg, #9333ea 0%, #7c3aed 100%) !important;"
             >
               <font-awesome-icon
                 :icon="['fas', 'heart']"
