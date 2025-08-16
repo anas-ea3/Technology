@@ -192,13 +192,13 @@
                     </div>
                     <div class="feature-icon-item">
                       <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #dbeafe !important;">
-                        <font-awesome-icon :icon="['fas', 'chart-bar']" style="color: #2563eb !important;" />
+                        <font-awesome-icon :icon="['fas', 'chart-line']" style="color: #2563eb !important;" />
                       </div>
                       <div class="text-xs text-gray-600">Analytics</div>
                     </div>
                     <div class="feature-icon-item">
                       <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #dbeafe !important;">
-                        <font-awesome-icon :icon="['fas', 'sync']" style="color: #2563eb !important;" />
+                        <font-awesome-icon :icon="['fas', 'sync-alt']" style="color: #2563eb !important;" />
                       </div>
                       <div class="text-xs text-gray-600">Integration</div>
                     </div>

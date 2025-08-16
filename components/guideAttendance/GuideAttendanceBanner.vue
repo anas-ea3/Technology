@@ -6,7 +6,7 @@
         'hero-navbar fixed top-0 w-full z-50 transition-all duration-300' +
         (scrolled
           ? ' bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200/30 scrolled'
-          : ' bg-transparent')
+          : ' bg-white/90 backdrop-blur-sm')
       "
     >
       <div class="container mx-auto px-4 xl:px-6">
@@ -27,22 +27,19 @@
           <div class="hidden lg:flex items-center space-x-8">
             <NuxtLink
               to="/"
-              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
+              class="nav-link text-gray-800"
             >
               Home
             </NuxtLink>
             <NuxtLink
               to="/why-radixhr"
-              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
+              class="nav-link text-gray-800"
             >
               Why RadixHR
             </NuxtLink>
             <div class="relative group">
               <button
-                :class="
-                  'nav-link flex items-center ' +
-                  (scrolled ? 'text-gray-800' : 'text-white')
-                "
+                class="nav-link flex items-center text-gray-800"
               >
                 Product
                 <font-awesome-icon
@@ -83,13 +80,13 @@
             </div>
             <NuxtLink
               to="/blogs"
-              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
+              class="nav-link text-gray-800"
             >
               Blogs
             </NuxtLink>
             <NuxtLink
               to="/contact"
-              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
+              class="nav-link text-gray-800"
             >
               Contact
             </NuxtLink>
@@ -109,8 +106,7 @@
 
           <!-- Mobile Menu Button -->
           <button
-            class="lg:hidden mobile-menu-btn"
-            :class="scrolled ? 'text-gray-800' : 'text-white'"
+            class="lg:hidden mobile-menu-btn text-gray-800"
             @click="toggleMobileMenu"
           >
             <font-awesome-icon :icon="['fas', 'bars']" class="text-xl" />
@@ -508,6 +504,66 @@ export default Vue.extend({
   .hero-title {
     font-size: 2.5rem;
   }
+}
+
+/* Navigation Styles */
+.hero-navbar {
+  backdrop-filter: blur(10px);
+}
+
+.nav-link {
+  @apply font-medium transition-all duration-300;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: #a855f7 !important;
+}
+
+.nav-link:after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover:after,
+.nav-link.nuxt-link-exact-active:after {
+  width: 100%;
+}
+
+.nav-link.nuxt-link-exact-active {
+  color: #a855f7 !important;
+  font-weight: 600;
+}
+
+.dropdown-link {
+  @apply block px-4 py-2 text-gray-700 hover:bg-gray-50 hover:text-purple-600 transition-colors duration-200;
+}
+
+.cta-phone {
+  @apply px-4 py-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-l-lg hover:bg-white/20 transition-all duration-300;
+  color: white !important;
+}
+
+/* Ensure phone number stays visible when scrolled */
+.hero-navbar.scrolled .cta-phone {
+  background: rgba(168, 85, 247, 0.1);
+  border-color: rgba(168, 85, 247, 0.3);
+  color: #8b5cf6 !important;
+}
+
+.hero-navbar.scrolled .cta-phone:hover {
+  background: rgba(168, 85, 247, 0.2);
+  color: #7c3aed !important;
+}
+
+.cta-demo {
+  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
 }
 
 @media screen and (max-width: 768px) {
