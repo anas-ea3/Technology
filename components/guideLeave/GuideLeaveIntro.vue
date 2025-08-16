@@ -1,5 +1,6 @@
 <template>
-  <section id="guide-content" class="guide-intro-section py-20 bg-gray-50">
+  <section id="guide-content" class="guide-intro-section py-20" 
+           style="background-color: #f9fafb !important;">
     <div class="container mx-auto px-4 xl:px-6">
       <div class="max-w-6xl mx-auto">
         <!-- Section Header -->

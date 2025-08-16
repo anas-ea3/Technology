@@ -26,7 +26,7 @@
           
           <div class="process-steps">
             <div class="step-card">
-              <div class="step-number">1</div>
+              <div class="step-number" style="background: linear-gradient(90deg, #eab308 0%, #f97316 100%) !important;">1</div>
               <h4 class="step-title">Identify Issues</h4>
               <p class="step-description">Document specific performance gaps and behavioral concerns</p>
               <ul class="step-details">
@@ -37,7 +37,7 @@
             </div>
 
             <div class="step-card">
-              <div class="step-number">2</div>
+              <div class="step-number" style="background: linear-gradient(90deg, #eab308 0%, #f97316 100%) !important;">2</div>
               <h4 class="step-title">Create Action Plan</h4>
               <p class="step-description">Develop specific, measurable improvement objectives</p>
               <ul class="step-details">
@@ -48,7 +48,7 @@
             </div>
 
             <div class="step-card">
-              <div class="step-number">3</div>
+              <div class="step-number" style="background: linear-gradient(90deg, #eab308 0%, #f97316 100%) !important;">3</div>
               <h4 class="step-title">Provide Support</h4>
               <p class="step-description">Offer necessary resources and guidance for improvement</p>
               <ul class="step-details">
@@ -59,7 +59,7 @@
             </div>
 
             <div class="step-card">
-              <div class="step-number">4</div>
+              <div class="step-number" style="background: linear-gradient(90deg, #eab308 0%, #f97316 100%) !important;">4</div>
               <h4 class="step-title">Monitor Progress</h4>
               <p class="step-description">Regular check-ins and progress assessment</p>
               <ul class="step-details">
@@ -70,7 +70,7 @@
             </div>
 
             <div class="step-card">
-              <div class="step-number">5</div>
+              <div class="step-number" style="background: linear-gradient(90deg, #eab308 0%, #f97316 100%) !important;">5</div>
               <h4 class="step-title">Evaluate Outcomes</h4>
               <p class="step-description">Assess improvement and determine next steps</p>
               <ul class="step-details">
@@ -83,14 +83,14 @@
         </div>
 
         <!-- Common Performance Issues -->
-        <div class="common-issues bg-gradient-to-r from-yellow-50 to-orange-50 rounded-2xl p-8 mb-16">
+        <div class="common-issues rounded-2xl p-8 mb-16" style="background: linear-gradient(90deg, #fffbeb 0%, #fff7ed 100%) !important;">
           <h3 class="text-3xl font-bold text-gray-900 text-center mb-8">
             Common Performance Issues and Solutions
           </h3>
           
           <div class="issues-grid">
             <div class="issue-card">
-              <div class="issue-icon productivity-issue">
+              <div class="issue-icon" style="background: linear-gradient(135deg, #ef4444, #dc2626) !important;">
                 <font-awesome-icon :icon="['fas', 'clock']" />
               </div>
               <h4 class="issue-title">Low Productivity</h4>
@@ -106,7 +106,7 @@
             </div>
 
             <div class="issue-card">
-              <div class="issue-icon quality-issue">
+              <div class="issue-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706) !important;">
                 <font-awesome-icon :icon="['fas', 'exclamation-triangle']" />
               </div>
               <h4 class="issue-title">Quality Problems</h4>
@@ -122,7 +122,7 @@
             </div>
 
             <div class="issue-card">
-              <div class="issue-icon communication-issue">
+              <div class="issue-icon" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;">
                 <font-awesome-icon :icon="['fas', 'comments-slash']" />
               </div>
               <h4 class="issue-title">Communication Issues</h4>
@@ -138,7 +138,7 @@
             </div>
 
             <div class="issue-card">
-              <div class="issue-icon attendance-issue">
+              <div class="issue-icon" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;">
                 <font-awesome-icon :icon="['fas', 'calendar-times']" />
               </div>
               <h4 class="issue-title">Attendance Problems</h4>
@@ -163,7 +163,7 @@
           
           <div class="legal-grid">
             <div class="legal-card">
-              <div class="legal-icon documentation-icon">
+              <div class="legal-icon" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;">
                 <font-awesome-icon :icon="['fas', 'file-contract']" />
               </div>
               <h4 class="legal-title">Documentation Requirements</h4>
@@ -177,7 +177,7 @@
             </div>
 
             <div class="legal-card">
-              <div class="legal-icon fairness-icon">
+              <div class="legal-icon" style="background: linear-gradient(135deg, #10b981, #059669) !important;">
                 <font-awesome-icon :icon="['fas', 'balance-scale']" />
               </div>
               <h4 class="legal-title">Fair Treatment</h4>
@@ -191,7 +191,7 @@
             </div>
 
             <div class="legal-card">
-              <div class="legal-icon timeline-icon">
+              <div class="legal-icon" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;">
                 <font-awesome-icon :icon="['fas', 'hourglass-half']" />
               </div>
               <h4 class="legal-title">Timeline Compliance</h4>
@@ -214,7 +214,7 @@
           
           <div class="factors-grid">
             <div class="factor-item">
-              <div class="factor-icon">
+              <div class="factor-icon" style="background: linear-gradient(90deg, #eab308 0%, #f97316 100%) !important;">
                 <font-awesome-icon :icon="['fas', 'handshake']" />
               </div>
               <h4 class="factor-title">Collaboration</h4>
@@ -222,7 +222,7 @@
             </div>
 
             <div class="factor-item">
-              <div class="factor-icon">
+              <div class="factor-icon" style="background: linear-gradient(90deg, #eab308 0%, #f97316 100%) !important;">
                 <font-awesome-icon :icon="['fas', 'eye']" />
               </div>
               <h4 class="factor-title">Clear Expectations</h4>
@@ -230,7 +230,7 @@
             </div>
 
             <div class="factor-item">
-              <div class="factor-icon">
+              <div class="factor-icon" style="background: linear-gradient(90deg, #eab308 0%, #f97316 100%) !important;">
                 <font-awesome-icon :icon="['fas', 'heart']" />
               </div>
               <h4 class="factor-title">Support & Resources</h4>
@@ -238,7 +238,7 @@
             </div>
 
             <div class="factor-item">
-              <div class="factor-icon">
+              <div class="factor-icon" style="background: linear-gradient(90deg, #eab308 0%, #f97316 100%) !important;">
                 <font-awesome-icon :icon="['fas', 'chart-line']" />
               </div>
               <h4 class="factor-title">Regular Monitoring</h4>

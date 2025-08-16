@@ -185,20 +185,20 @@
                   <!-- Feature Icons -->
                   <div class="feature-icons grid grid-cols-3 gap-4 mt-6">
                     <div class="feature-icon-item">
-                      <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-2">
-                        <font-awesome-icon :icon="['fas', 'mobile-alt']" class="text-blue-600" />
+                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #dbeafe !important;">
+                        <font-awesome-icon :icon="['fas', 'mobile-alt']" style="color: #2563eb !important;" />
                       </div>
                       <div class="text-xs text-gray-600">Mobile App</div>
                     </div>
                     <div class="feature-icon-item">
-                      <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-2">
-                        <font-awesome-icon :icon="['fas', 'chart-bar']" class="text-blue-600" />
+                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #dbeafe !important;">
+                        <font-awesome-icon :icon="['fas', 'chart-bar']" style="color: #2563eb !important;" />
                       </div>
                       <div class="text-xs text-gray-600">Analytics</div>
                     </div>
                     <div class="feature-icon-item">
-                      <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-2">
-                        <font-awesome-icon :icon="['fas', 'sync']" class="text-blue-600" />
+                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #dbeafe !important;">
+                        <font-awesome-icon :icon="['fas', 'sync']" style="color: #2563eb !important;" />
                       </div>
                       <div class="text-xs text-gray-600">Integration</div>
                     </div>
@@ -220,20 +220,20 @@
                   <!-- Feature Icons -->
                   <div class="feature-icons grid grid-cols-3 gap-4 mt-6">
                     <div class="feature-icon-item">
-                      <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-2">
-                        <font-awesome-icon :icon="['fas', 'fingerprint']" class="text-purple-600" />
+                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #f3e8ff !important;">
+                        <font-awesome-icon :icon="['fas', 'fingerprint']" style="color: #9333ea !important;" />
                       </div>
                       <div class="text-xs text-gray-600">Biometric</div>
                     </div>
                     <div class="feature-icon-item">
-                      <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-2">
-                        <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-purple-600" />
+                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #f3e8ff !important;">
+                        <font-awesome-icon :icon="['fas', 'shield-alt']" style="color: #9333ea !important;" />
                       </div>
                       <div class="text-xs text-gray-600">Secure</div>
                     </div>
                     <div class="feature-icon-item">
-                      <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-2">
-                        <font-awesome-icon :icon="['fas', 'building']" class="text-purple-600" />
+                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #f3e8ff !important;">
+                        <font-awesome-icon :icon="['fas', 'building']" style="color: #9333ea !important;" />
                       </div>
                       <div class="text-xs text-gray-600">On-site</div>
                     </div>
@@ -299,35 +299,35 @@
               <h4 class="text-xl font-semibold text-gray-900 mb-6 text-center">Step 1: Organization Size</h4>
               <div class="size-options grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div class="size-option bg-white p-6 rounded-xl shadow-md text-center">
-                  <div class="size-icon bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <font-awesome-icon :icon="['fas', 'users']" class="text-2xl text-green-600" />
+                  <div class="size-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #dcfce7 !important;">
+                    <font-awesome-icon :icon="['fas', 'users']" class="text-2xl" style="color: #16a34a !important;" />
                   </div>
                   <h5 class="font-semibold text-gray-900 mb-2">Small (1-50)</h5>
                   <p class="text-sm text-gray-600 mb-4">Simple cloud-based solution with basic features</p>
-                  <div class="recommended-tech bg-green-50 p-2 rounded">
-                    <span class="text-xs font-medium text-green-800">Recommended: Digital/Cloud</span>
+                  <div class="recommended-tech p-2 rounded" style="background-color: #f0fdf4 !important;">
+                    <span class="text-xs font-medium" style="color: #166534 !important;">Recommended: Digital/Cloud</span>
                   </div>
                 </div>
                 
                 <div class="size-option bg-white p-6 rounded-xl shadow-md text-center">
-                  <div class="size-icon bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <font-awesome-icon :icon="['fas', 'building']" class="text-2xl text-blue-600" />
+                  <div class="size-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #dbeafe !important;">
+                    <font-awesome-icon :icon="['fas', 'building']" class="text-2xl" style="color: #2563eb !important;" />
                   </div>
                   <h5 class="font-semibold text-gray-900 mb-2">Medium (51-500)</h5>
                   <p class="text-sm text-gray-600 mb-4">Advanced cloud solution with integration capabilities</p>
-                  <div class="recommended-tech bg-blue-50 p-2 rounded">
-                    <span class="text-xs font-medium text-blue-800">Recommended: Cloud + Mobile</span>
+                  <div class="recommended-tech p-2 rounded" style="background-color: #eff6ff !important;">
+                    <span class="text-xs font-medium" style="color: #1e40af !important;">Recommended: Cloud + Mobile</span>
                   </div>
                 </div>
                 
                 <div class="size-option bg-white p-6 rounded-xl shadow-md text-center">
-                  <div class="size-icon bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <font-awesome-icon :icon="['fas', 'city']" class="text-2xl text-purple-600" />
+                  <div class="size-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #f3e8ff !important;">
+                    <font-awesome-icon :icon="['fas', 'city']" class="text-2xl" style="color: #9333ea !important;" />
                   </div>
                   <h5 class="font-semibold text-gray-900 mb-2">Large (500+)</h5>
                   <p class="text-sm text-gray-600 mb-4">Enterprise solution with biometric and advanced features</p>
-                  <div class="recommended-tech bg-purple-50 p-2 rounded">
-                    <span class="text-xs font-medium text-purple-800">Recommended: Hybrid Solution</span>
+                  <div class="recommended-tech p-2 rounded" style="background-color: #faf5ff !important;">
+                    <span class="text-xs font-medium" style="color: #7c3aed !important;">Recommended: Hybrid Solution</span>
                   </div>
                 </div>
               </div>

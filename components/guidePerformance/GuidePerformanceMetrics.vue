@@ -22,7 +22,7 @@
         <div class="kpi-categories mb-16">
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div class="kpi-category quantitative">
-              <div class="category-icon">
+              <div class="category-icon" style="background: linear-gradient(135deg, #ef4444, #dc2626) !important;">
                 <font-awesome-icon :icon="['fas', 'chart-bar']" />
               </div>
               <h3 class="text-lg font-semibold text-gray-900 mb-2">Quantitative KPIs</h3>
@@ -36,7 +36,7 @@
             </div>
 
             <div class="kpi-category qualitative">
-              <div class="category-icon">
+              <div class="category-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706) !important;">
                 <font-awesome-icon :icon="['fas', 'star']" />
               </div>
               <h3 class="text-lg font-semibold text-gray-900 mb-2">Qualitative KPIs</h3>
@@ -50,7 +50,7 @@
             </div>
 
             <div class="kpi-category leading">
-              <div class="category-icon">
+              <div class="category-icon" style="background: linear-gradient(135deg, #10b981, #059669) !important;">
                 <font-awesome-icon :icon="['fas', 'rocket']" />
               </div>
               <h3 class="text-lg font-semibold text-gray-900 mb-2">Leading Indicators</h3>
@@ -64,7 +64,7 @@
             </div>
 
             <div class="kpi-category lagging">
-              <div class="category-icon">
+              <div class="category-icon" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;">
                 <font-awesome-icon :icon="['fas', 'flag-checkered']" />
               </div>
               <h3 class="text-lg font-semibold text-gray-900 mb-2">Lagging Indicators</h3>
@@ -148,7 +148,7 @@
           
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div class="insight-card">
-              <div class="insight-icon analytics-icon">
+              <div class="insight-icon" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;">
                 <font-awesome-icon :icon="['fas', 'chart-line']" />
               </div>
               <h4 class="text-xl font-semibold text-gray-900 mb-4">Performance Analytics</h4>
@@ -161,7 +161,7 @@
             </div>
 
             <div class="insight-card">
-              <div class="insight-icon reporting-icon">
+              <div class="insight-icon" style="background: linear-gradient(135deg, #06b6d4, #0891b2) !important;">
                 <font-awesome-icon :icon="['fas', 'file-chart-column']" />
               </div>
               <h4 class="text-xl font-semibold text-gray-900 mb-4">Automated Reporting</h4>
@@ -183,7 +183,7 @@
           
           <div class="practices-grid">
             <div class="practice-item">
-              <div class="practice-number">1</div>
+              <div class="practice-number" style="background: linear-gradient(90deg, #ef4444 0%, #ec4899 100%) !important;">1</div>
               <div class="practice-content">
                 <h4 class="font-semibold text-gray-900 mb-2">Align with Strategy</h4>
                 <p class="text-sm text-gray-600">Ensure all metrics support organizational objectives and strategy.</p>
@@ -191,7 +191,7 @@
             </div>
             
             <div class="practice-item">
-              <div class="practice-number">2</div>
+              <div class="practice-number" style="background: linear-gradient(90deg, #ef4444 0%, #ec4899 100%) !important;">2</div>
               <div class="practice-content">
                 <h4 class="font-semibold text-gray-900 mb-2">Keep it Simple</h4>
                 <p class="text-sm text-gray-600">Focus on a manageable number of key metrics that matter most.</p>
@@ -199,7 +199,7 @@
             </div>
             
             <div class="practice-item">
-              <div class="practice-number">3</div>
+              <div class="practice-number" style="background: linear-gradient(90deg, #ef4444 0%, #ec4899 100%) !important;">3</div>
               <div class="practice-content">
                 <h4 class="font-semibold text-gray-900 mb-2">Regular Review</h4>
                 <p class="text-sm text-gray-600">Continuously assess and adjust metrics based on business changes.</p>
@@ -207,7 +207,7 @@
             </div>
             
             <div class="practice-item">
-              <div class="practice-number">4</div>
+              <div class="practice-number" style="background: linear-gradient(90deg, #ef4444 0%, #ec4899 100%) !important;">4</div>
               <div class="practice-content">
                 <h4 class="font-semibold text-gray-900 mb-2">Data Quality</h4>
                 <p class="text-sm text-gray-600">Ensure accurate, timely, and reliable data collection processes.</p>

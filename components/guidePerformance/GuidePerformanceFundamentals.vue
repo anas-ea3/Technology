@@ -22,7 +22,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
           <div class="fundamental-card">
             <div class="card-header">
-              <div class="icon-wrapper goals-icon">
+              <div class="icon-wrapper" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;">
                 <font-awesome-icon :icon="['fas', 'bullseye']" />
               </div>
               <h3 class="text-2xl font-bold text-gray-900 mb-2">Goal Setting & Alignment</h3>
@@ -42,7 +42,7 @@
 
           <div class="fundamental-card">
             <div class="card-header">
-              <div class="icon-wrapper feedback-icon">
+              <div class="icon-wrapper" style="background: linear-gradient(135deg, #06b6d4, #0891b2) !important;">
                 <font-awesome-icon :icon="['fas', 'comments']" />
               </div>
               <h3 class="text-2xl font-bold text-gray-900 mb-2">Continuous Feedback</h3>
@@ -62,7 +62,7 @@
 
           <div class="fundamental-card">
             <div class="card-header">
-              <div class="icon-wrapper development-icon">
+              <div class="icon-wrapper" style="background: linear-gradient(135deg, #10b981, #059669) !important;">
                 <font-awesome-icon :icon="['fas', 'graduation-cap']" />
               </div>
               <h3 class="text-2xl font-bold text-gray-900 mb-2">Employee Development</h3>
@@ -82,7 +82,7 @@
 
           <div class="fundamental-card">
             <div class="card-header">
-              <div class="icon-wrapper recognition-icon">
+              <div class="icon-wrapper" style="background: linear-gradient(135deg, #f59e0b, #d97706) !important;">
                 <font-awesome-icon :icon="['fas', 'award']" />
               </div>
               <h3 class="text-2xl font-bold text-gray-900 mb-2">Recognition & Rewards</h3>
@@ -115,7 +115,7 @@
           <div class="cycle-visual">
             <div class="cycle-steps">
               <div class="cycle-step">
-                <div class="step-circle">
+                <div class="step-circle" style="background: linear-gradient(90deg, #9333ea 0%, #3b82f6 100%) !important;">
                   <font-awesome-icon :icon="['fas', 'flag']" />
                 </div>
                 <h4 class="step-title">Planning</h4>
@@ -127,7 +127,7 @@
               </div>
               
               <div class="cycle-step">
-                <div class="step-circle">
+                <div class="step-circle" style="background: linear-gradient(90deg, #9333ea 0%, #3b82f6 100%) !important;">
                   <font-awesome-icon :icon="['fas', 'eye']" />
                 </div>
                 <h4 class="step-title">Monitoring</h4>
@@ -139,7 +139,7 @@
               </div>
               
               <div class="cycle-step">
-                <div class="step-circle">
+                <div class="step-circle" style="background: linear-gradient(90deg, #9333ea 0%, #3b82f6 100%) !important;">
                   <font-awesome-icon :icon="['fas', 'chart-bar']" />
                 </div>
                 <h4 class="step-title">Reviewing</h4>
@@ -151,7 +151,7 @@
               </div>
               
               <div class="cycle-step">
-                <div class="step-circle">
+                <div class="step-circle" style="background: linear-gradient(90deg, #9333ea 0%, #3b82f6 100%) !important;">
                   <font-awesome-icon :icon="['fas', 'trophy']" />
                 </div>
                 <h4 class="step-title">Rewarding</h4>
@@ -169,7 +169,7 @@
           
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <div class="principle-card">
-              <div class="principle-icon transparency-icon">
+              <div class="principle-icon" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;">
                 <font-awesome-icon :icon="['fas', 'eye']" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-2">Transparency</h4>
@@ -179,7 +179,7 @@
             </div>
             
             <div class="principle-card">
-              <div class="principle-icon fairness-icon">
+              <div class="principle-icon" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;">
                 <font-awesome-icon :icon="['fas', 'balance-scale']" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-2">Fairness</h4>
@@ -189,7 +189,7 @@
             </div>
             
             <div class="principle-card">
-              <div class="principle-icon relevance-icon">
+              <div class="principle-icon" style="background: linear-gradient(135deg, #ef4444, #dc2626) !important;">
                 <font-awesome-icon :icon="['fas', 'target']" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-2">Relevance</h4>
@@ -199,7 +199,7 @@
             </div>
             
             <div class="principle-card">
-              <div class="principle-icon development-focus-icon">
+              <div class="principle-icon" style="background: linear-gradient(135deg, #10b981, #059669) !important;">
                 <font-awesome-icon :icon="['fas', 'seedling']" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-2">Development Focus</h4>
@@ -209,7 +209,7 @@
             </div>
             
             <div class="principle-card">
-              <div class="principle-icon timeliness-icon">
+              <div class="principle-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706) !important;">
                 <font-awesome-icon :icon="['fas', 'clock']" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-2">Timeliness</h4>
@@ -219,7 +219,7 @@
             </div>
             
             <div class="principle-card">
-              <div class="principle-icon collaboration-icon">
+              <div class="principle-icon" style="background: linear-gradient(135deg, #06b6d4, #0891b2) !important;">
                 <font-awesome-icon :icon="['fas', 'handshake']" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-2">Collaboration</h4>

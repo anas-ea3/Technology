@@ -24,9 +24,9 @@
           </div>
 
           <!-- Main Heading -->
-          <h2 class="text-3xl lg:text-5xl xl:text-6xl font-bold leading-tight mb-6">
+          <h2 class="text-3xl lg:text-5xl xl:text-6xl font-bold leading-tight mb-6" style="color: white !important;">
             Ready to Transform Your
-            <span class="text-gradient-safe bg-gradient-to-r from-yellow-300 to-orange-300">
+            <span class="text-gradient-safe bg-gradient-to-r from-yellow-300 to-orange-300" style="color: #fbbf24 !important;">
               Attendance Management
             </span>?
           </h2>
@@ -76,7 +76,7 @@
 
         <!-- Features Highlight -->
         <div class="features-highlight bg-white/10 backdrop-blur-sm rounded-3xl p-8 lg:p-12 border border-white/20 mb-12">
-          <h3 class="text-2xl lg:text-3xl font-bold mb-8">
+          <h3 class="text-2xl lg:text-3xl font-bold mb-8" style="color: white !important;">
             What You Get with RadixHR
           </h3>
           
@@ -85,48 +85,48 @@
               <div class="feature-highlight-icon bg-white/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <font-awesome-icon :icon="['fas', 'fingerprint']" class="text-2xl text-white" />
               </div>
-              <h4 class="font-semibold mb-2">Biometric Integration</h4>
-              <p class="text-sm text-white/80">99.9% accurate biometric attendance with multiple authentication options</p>
+              <h4 class="font-semibold mb-2" style="color: white !important;">Biometric Integration</h4>
+              <p class="text-sm" style="color: rgba(255, 255, 255, 0.8) !important;">99.9% accurate biometric attendance with multiple authentication options</p>
             </div>
 
             <div class="feature-highlight-item text-center">
               <div class="feature-highlight-icon bg-white/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <font-awesome-icon :icon="['fas', 'mobile-alt']" class="text-2xl text-white" />
               </div>
-              <h4 class="font-semibold mb-2">Mobile & GPS Tracking</h4>
-              <p class="text-sm text-white/80">Complete mobile attendance solution with GPS verification for remote teams</p>
+              <h4 class="font-semibold mb-2" style="color: white !important;">Mobile & GPS Tracking</h4>
+              <p class="text-sm" style="color: rgba(255, 255, 255, 0.8) !important;">Complete mobile attendance solution with GPS verification for remote teams</p>
             </div>
 
             <div class="feature-highlight-item text-center">
               <div class="feature-highlight-icon bg-white/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <font-awesome-icon :icon="['fas', 'chart-line']" class="text-2xl text-white" />
               </div>
-              <h4 class="font-semibold mb-2">Real-time Analytics</h4>
-              <p class="text-sm text-white/80">Advanced reporting and analytics with customizable dashboards</p>
+              <h4 class="font-semibold mb-2" style="color: white !important;">Real-time Analytics</h4>
+              <p class="text-sm" style="color: rgba(255, 255, 255, 0.8) !important;">Advanced reporting and analytics with customizable dashboards</p>
             </div>
 
             <div class="feature-highlight-item text-center">
               <div class="feature-highlight-icon bg-white/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <font-awesome-icon :icon="['fas', 'sync']" class="text-2xl text-white" />
               </div>
-              <h4 class="font-semibold mb-2">Payroll Integration</h4>
-              <p class="text-sm text-white/80">Seamless integration with popular payroll and HR management systems</p>
+              <h4 class="font-semibold mb-2" style="color: white !important;">Payroll Integration</h4>
+              <p class="text-sm" style="color: rgba(255, 255, 255, 0.8) !important;">Seamless integration with popular payroll and HR management systems</p>
             </div>
 
             <div class="feature-highlight-item text-center">
               <div class="feature-highlight-icon bg-white/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-2xl text-white" />
               </div>
-              <h4 class="font-semibold mb-2">Enterprise Security</h4>
-              <p class="text-sm text-white/80">Bank-level security with data encryption and compliance certifications</p>
+              <h4 class="font-semibold mb-2" style="color: white !important;">Enterprise Security</h4>
+              <p class="text-sm" style="color: rgba(255, 255, 255, 0.8) !important;">Bank-level security with data encryption and compliance certifications</p>
             </div>
 
             <div class="feature-highlight-item text-center">
               <div class="feature-highlight-icon bg-white/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <font-awesome-icon :icon="['fas', 'headset']" class="text-2xl text-white" />
               </div>
-              <h4 class="font-semibold mb-2">24/7 Support</h4>
-              <p class="text-sm text-white/80">Dedicated customer support with local UAE presence and expertise</p>
+              <h4 class="font-semibold mb-2" style="color: white !important;">24/7 Support</h4>
+              <p class="text-sm" style="color: rgba(255, 255, 255, 0.8) !important;">Dedicated customer support with local UAE presence and expertise</p>
             </div>
           </div>
         </div>
@@ -137,8 +137,8 @@
             <div class="contact-icon bg-blue-500/20 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
               <font-awesome-icon :icon="['fas', 'phone']" class="text-xl text-white" />
             </div>
-            <h4 class="font-semibold mb-2">Call Us</h4>
-            <p class="text-sm text-white/80 mb-4">Speak with our attendance management experts</p>
+            <h4 class="font-semibold mb-2" style="color: white !important;">Call Us</h4>
+            <p class="text-sm mb-4" style="color: rgba(255, 255, 255, 0.8) !important;">Speak with our attendance management experts</p>
             <a href="tel:+971528621714" class="contact-link text-white hover:text-yellow-300 transition-colors">
               +971 52 86 21714
             </a>
@@ -148,8 +148,8 @@
             <div class="contact-icon bg-green-500/20 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
               <font-awesome-icon :icon="['fas', 'envelope']" class="text-xl text-white" />
             </div>
-            <h4 class="font-semibold mb-2">Email Us</h4>
-            <p class="text-sm text-white/80 mb-4">Get detailed information and custom quotes</p>
+            <h4 class="font-semibold mb-2" style="color: white !important;">Email Us</h4>
+            <p class="text-sm mb-4" style="color: rgba(255, 255, 255, 0.8) !important;">Get detailed information and custom quotes</p>
             <a href="mailto:info@radixhr.com" class="contact-link text-white hover:text-yellow-300 transition-colors">
               info@radixhr.com
             </a>
@@ -159,8 +159,8 @@
             <div class="contact-icon bg-purple-500/20 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
               <font-awesome-icon :icon="['fas', 'calendar-check']" class="text-xl text-white" />
             </div>
-            <h4 class="font-semibold mb-2">Book Demo</h4>
-            <p class="text-sm text-white/80 mb-4">See RadixHR in action with a personalized demo</p>
+            <h4 class="font-semibold mb-2" style="color: white !important;">Book Demo</h4>
+            <p class="text-sm mb-4" style="color: rgba(255, 255, 255, 0.8) !important;">See RadixHR in action with a personalized demo</p>
             <NuxtLink to="/contact" class="contact-link text-white hover:text-yellow-300 transition-colors">
               Schedule Now
             </NuxtLink>
