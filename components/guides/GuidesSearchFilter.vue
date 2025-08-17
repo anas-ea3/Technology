@@ -2,14 +2,19 @@
   <div class="py-16 bg-gray-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
-        <h2 class="text-4xl font-bold text-gray-900 mb-4">Find Exactly What You Need</h2>
+        <h2 class="text-4xl font-bold text-gray-900 mb-4">
+          Find Exactly What You Need
+        </h2>
         <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-          Use our advanced search and filters to quickly locate the perfect guide for your situation
+          Use our advanced search and filters to quickly locate the perfect
+          guide for your situation
         </p>
       </div>
 
       <!-- Search and Filter Bar -->
-      <div class="search-filter-container bg-white rounded-2xl p-8 shadow-lg mb-12">
+      <div
+        class="search-filter-container bg-white rounded-2xl p-8 shadow-lg mb-12"
+      >
         <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
           <!-- Search Input -->
           <div class="lg:col-span-2">
@@ -24,12 +29,22 @@
                 class="search-input w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300"
                 @input="performSearch"
               />
-              <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                <font-awesome-icon :icon="['fas', 'search']" class="text-gray-400" />
+              <div
+                class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none"
+              >
+                <font-awesome-icon
+                  :icon="['fas', 'search']"
+                  class="text-gray-400"
+                />
               </div>
-              <div v-if="searchQuery" 
-                   class="absolute inset-y-0 right-0 pr-3 flex items-center">
-                <button @click="clearSearch" class="text-gray-400 hover:text-gray-600">
+              <div
+                v-if="searchQuery"
+                class="absolute inset-y-0 right-0 pr-3 flex items-center"
+              >
+                <button
+                  @click="clearSearch"
+                  class="text-gray-400 hover:text-gray-600"
+                >
                   <font-awesome-icon :icon="['fas', 'times']" />
                 </button>
               </div>
@@ -54,8 +69,13 @@
                 <option value="performance">Performance</option>
                 <option value="compliance">Compliance</option>
               </select>
-              <div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
-                <font-awesome-icon :icon="['fas', 'chevron-down']" class="text-gray-400" />
+              <div
+                class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none"
+              >
+                <font-awesome-icon
+                  :icon="['fas', 'chevron-down']"
+                  class="text-gray-400"
+                />
               </div>
             </div>
           </div>
@@ -76,8 +96,13 @@
                 <option value="Intermediate">Intermediate</option>
                 <option value="Advanced">Advanced</option>
               </select>
-              <div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
-                <font-awesome-icon :icon="['fas', 'chevron-down']" class="text-gray-400" />
+              <div
+                class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none"
+              >
+                <font-awesome-icon
+                  :icon="['fas', 'chevron-down']"
+                  class="text-gray-400"
+                />
               </div>
             </div>
           </div>
@@ -91,14 +116,20 @@
           >
             <font-awesome-icon :icon="['fas', 'sliders-h']" class="mr-2" />
             Advanced Filters
-            <font-awesome-icon 
-              :icon="['fas', 'chevron-down']" 
-              :class="['ml-2 transition-transform duration-300', showAdvancedFilters ? 'rotate-180' : '']"
+            <font-awesome-icon
+              :icon="['fas', 'chevron-down']"
+              :class="[
+                'ml-2 transition-transform duration-300',
+                showAdvancedFilters ? 'rotate-180' : '',
+              ]"
             />
           </button>
 
           <!-- Advanced Filters Panel -->
-          <div v-if="showAdvancedFilters" class="advanced-filters mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div
+            v-if="showAdvancedFilters"
+            class="advanced-filters mt-6 grid grid-cols-1 md:grid-cols-3 gap-6"
+          >
             <!-- Reading Time Filter -->
             <div>
               <label class="block text-sm font-medium text-gray-700 mb-2">
@@ -113,7 +144,9 @@
                     class="filter-checkbox"
                     @change="applyFilters"
                   />
-                  <span class="ml-2 text-sm text-gray-600">Quick Read (< 10 min)</span>
+                  <span class="ml-2 text-sm text-gray-600"
+                    >Quick Read (< 10 min)</span
+                  >
                 </label>
                 <label class="flex items-center">
                   <input
@@ -123,7 +156,9 @@
                     class="filter-checkbox"
                     @change="applyFilters"
                   />
-                  <span class="ml-2 text-sm text-gray-600">Medium (10-20 min)</span>
+                  <span class="ml-2 text-sm text-gray-600"
+                    >Medium (10-20 min)</span
+                  >
                 </label>
                 <label class="flex items-center">
                   <input
@@ -133,7 +168,9 @@
                     class="filter-checkbox"
                     @change="applyFilters"
                   />
-                  <span class="ml-2 text-sm text-gray-600">In-depth (> 20 min)</span>
+                  <span class="ml-2 text-sm text-gray-600"
+                    >In-depth (> 20 min)</span
+                  >
                 </label>
               </div>
             </div>
@@ -150,12 +187,14 @@
                   @click="setMinimumRating(star)"
                   :class="[
                     'star-button text-2xl transition-colors duration-200',
-                    star <= minimumRating ? 'text-yellow-400' : 'text-gray-300'
+                    star <= minimumRating ? 'text-yellow-400' : 'text-gray-300',
                   ]"
                 >
                   <font-awesome-icon :icon="['fas', 'star']" />
                 </button>
-                <span class="text-sm text-gray-600 ml-2">{{ minimumRating }} stars & up</span>
+                <span class="text-sm text-gray-600 ml-2"
+                  >{{ minimumRating }} stars & up</span
+                >
               </div>
             </div>
 
@@ -171,32 +210,57 @@
                   class="filter-checkbox"
                   @change="applyFilters"
                 />
-                <span class="ml-2 text-sm text-gray-600">Show only guides updated in the last 7 days</span>
+                <span class="ml-2 text-sm text-gray-600"
+                  >Show only guides updated in the last 7 days</span
+                >
               </label>
             </div>
           </div>
         </div>
 
         <!-- Active Filters Display -->
-        <div v-if="hasActiveFilters" class="active-filters mt-6 pt-6 border-t border-gray-200">
+        <div
+          v-if="hasActiveFilters"
+          class="active-filters mt-6 pt-6 border-t border-gray-200"
+        >
           <div class="flex items-center justify-between">
             <div class="flex items-center flex-wrap gap-2">
-              <span class="text-sm font-medium text-gray-700 mr-2">Active Filters:</span>
+              <span class="text-sm font-medium text-gray-700 mr-2"
+                >Active Filters:</span
+              >
               <span v-if="selectedCategory" class="filter-tag">
                 Category: {{ getCategoryName(selectedCategory) }}
-                <button @click="selectedCategory = ''; applyFilters()" class="ml-1 text-red-500">
+                <button
+                  @click="
+                    selectedCategory = ''
+                    applyFilters()
+                  "
+                  class="ml-1 text-red-500"
+                >
                   <font-awesome-icon :icon="['fas', 'times']" />
                 </button>
               </span>
               <span v-if="selectedDifficulty" class="filter-tag">
                 Difficulty: {{ selectedDifficulty }}
-                <button @click="selectedDifficulty = ''; applyFilters()" class="ml-1 text-red-500">
+                <button
+                  @click="
+                    selectedDifficulty = ''
+                    applyFilters()
+                  "
+                  class="ml-1 text-red-500"
+                >
                   <font-awesome-icon :icon="['fas', 'times']" />
                 </button>
               </span>
               <span v-if="minimumRating > 1" class="filter-tag">
                 {{ minimumRating }}+ Stars
-                <button @click="minimumRating = 1; applyFilters()" class="ml-1 text-red-500">
+                <button
+                  @click="
+                    minimumRating = 1
+                    applyFilters()
+                  "
+                  class="ml-1 text-red-500"
+                >
                   <font-awesome-icon :icon="['fas', 'times']" />
                 </button>
               </span>
@@ -219,7 +283,11 @@
               {{ filteredResults.length }} guides found
             </h3>
             <p class="text-gray-600">
-              {{ searchQuery ? `Results for "${searchQuery}"` : 'Showing all guides' }}
+              {{
+                searchQuery
+                  ? `Results for "${searchQuery}"`
+                  : 'Showing all guides'
+              }}
             </p>
           </div>
           <div class="sort-options">
@@ -237,7 +305,10 @@
         </div>
 
         <!-- Results Grid -->
-        <div v-if="filteredResults.length > 0" class="results-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div
+          v-if="filteredResults.length > 0"
+          class="results-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
           <div
             v-for="guide in paginatedResults"
             :key="guide.id"
@@ -245,8 +316,12 @@
           >
             <div class="result-header mb-4">
               <div class="flex items-center justify-between mb-2">
-                <span class="category-badge"
-                      :style="`background: ${getCategoryGradient(guide.category)} !important;`">
+                <span
+                  class="category-badge"
+                  :style="`background: ${getCategoryGradient(
+                    guide.category
+                  )} !important;`"
+                >
                   {{ getCategoryName(guide.category) }}
                 </span>
                 <span class="reading-time text-sm text-gray-500">
@@ -254,7 +329,9 @@
                   {{ guide.readTime }}
                 </span>
               </div>
-              <h4 class="result-title text-lg font-bold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors">
+              <h4
+                class="result-title text-lg font-bold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors"
+              >
                 {{ guide.title }}
               </h4>
               <p class="result-description text-gray-600 text-sm">
@@ -270,21 +347,41 @@
                       v-for="star in 5"
                       :key="star"
                       :icon="['fas', 'star']"
-                      :class="star <= guide.rating ? 'text-yellow-400' : 'text-gray-300'"
+                      :class="
+                        star <= guide.rating
+                          ? 'text-yellow-400'
+                          : 'text-gray-300'
+                      "
                       class="text-xs"
                     />
                   </div>
-                  <span class="text-sm text-gray-600">({{ guide.reviews }})</span>
+                  <span class="text-sm text-gray-600"
+                    >({{ guide.reviews }})</span
+                  >
                 </div>
-                <span class="difficulty-badge"
-                      :class="getDifficultyClass(guide.difficulty)">
+                <span
+                  class="difficulty-badge"
+                  :class="getDifficultyClass(guide.difficulty)"
+                >
                   {{ guide.difficulty }}
                 </span>
               </div>
-              <button class="result-button w-full py-2 px-4 rounded-lg font-medium transition-all duration-300"
-                      style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important; color: white;">
+              <button
+                class="result-button w-full py-2 px-4 rounded-lg font-medium transition-all duration-300"
+                style="
+                  background: linear-gradient(
+                    135deg,
+                    #667eea 0%,
+                    #764ba2 100%
+                  ) !important;
+                  color: white;
+                "
+              >
                 Read Guide
-                <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2" />
+                <font-awesome-icon
+                  :icon="['fas', 'arrow-right']"
+                  class="ml-2"
+                />
               </button>
             </div>
           </div>
@@ -293,23 +390,37 @@
         <!-- No Results -->
         <div v-else class="no-results text-center py-12">
           <div class="no-results-icon mb-4">
-            <font-awesome-icon :icon="['fas', 'search']" class="text-6xl text-gray-300" />
+            <font-awesome-icon
+              :icon="['fas', 'search']"
+              class="text-6xl text-gray-300"
+            />
           </div>
           <h3 class="text-xl font-bold text-gray-900 mb-2">No guides found</h3>
           <p class="text-gray-600 mb-6">
-            Try adjusting your search terms or filters to find what you're looking for.
+            Try adjusting your search terms or filters to find what you're
+            looking for.
           </p>
           <button
             @click="clearAllFilters"
             class="clear-button px-6 py-3 rounded-lg font-semibold transition-all duration-300"
-            style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important; color: white;"
+            style="
+              background: linear-gradient(
+                135deg,
+                #667eea 0%,
+                #764ba2 100%
+              ) !important;
+              color: white;
+            "
           >
             Clear All Filters
           </button>
         </div>
 
         <!-- Pagination -->
-        <div v-if="filteredResults.length > resultsPerPage" class="pagination mt-12 flex justify-center">
+        <div
+          v-if="filteredResults.length > resultsPerPage"
+          class="pagination mt-12 flex justify-center"
+        >
           <div class="pagination-controls flex items-center space-x-2">
             <button
               @click="currentPage = Math.max(1, currentPage - 1)"
@@ -319,19 +430,16 @@
             >
               <font-awesome-icon :icon="['fas', 'chevron-left']" />
             </button>
-            
+
             <button
               v-for="page in visiblePages"
               :key="page"
               @click="currentPage = page"
-              :class="[
-                'pagination-btn',
-                currentPage === page ? 'active' : ''
-              ]"
+              :class="['pagination-btn', currentPage === page ? 'active' : '']"
             >
               {{ page }}
             </button>
-            
+
             <button
               @click="currentPage = Math.min(totalPages, currentPage + 1)"
               :disabled="currentPage === totalPages"
@@ -350,116 +458,137 @@
 <script lang="ts">
 import Vue from 'vue'
 
+interface Guide {
+  id: number
+  title: string
+  description: string
+  category: string
+  difficulty: string
+  readTime: string
+  rating: number
+  reviews: number
+  updated: string
+}
+
 export default Vue.extend({
   name: 'GuidesSearchFilter',
   data() {
     return {
-      searchQuery: '',
-      selectedCategory: '',
-      selectedDifficulty: '',
-      showAdvancedFilters: false,
+      searchQuery: '' as string,
+      selectedCategory: '' as string,
+      selectedDifficulty: '' as string,
+      showAdvancedFilters: false as boolean,
       readingTimeFilters: [] as string[],
-      minimumRating: 1,
-      showRecentOnly: false,
-      sortBy: 'relevance',
-      currentPage: 1,
-      resultsPerPage: 9,
-      
+      minimumRating: 1 as number,
+      showRecentOnly: false as boolean,
+      sortBy: 'relevance' as string,
+      currentPage: 1 as number,
+      resultsPerPage: 9 as number,
+
       // Sample data - in real app this would come from API
       allGuides: [
         {
           id: 1,
           title: 'Complete Employee Onboarding Guide',
-          description: 'Learn how to create a seamless onboarding experience that gets new employees productive quickly',
+          description:
+            'Learn how to create a seamless onboarding experience that gets new employees productive quickly',
           category: 'employee-management',
           difficulty: 'Beginner',
           readTime: '15 min',
           rating: 5,
           reviews: 234,
-          updated: '2024-01-15'
+          updated: '2024-01-15',
         },
         {
           id: 2,
           title: 'Performance Management Mastery',
-          description: 'Master the art of performance management with proven strategies for setting goals and conducting reviews',
+          description:
+            'Master the art of performance management with proven strategies for setting goals and conducting reviews',
           category: 'performance',
           difficulty: 'Intermediate',
           readTime: '12 min',
           rating: 4,
           reviews: 189,
-          updated: '2024-01-10'
+          updated: '2024-01-10',
         },
         {
           id: 3,
           title: 'HR Compliance Made Simple',
-          description: 'Navigate complex HR compliance requirements with confidence and practical guidance',
+          description:
+            'Navigate complex HR compliance requirements with confidence and practical guidance',
           category: 'compliance',
           difficulty: 'Advanced',
           readTime: '20 min',
           rating: 5,
           reviews: 156,
-          updated: '2024-01-12'
+          updated: '2024-01-12',
         },
-        // Add more sample guides as needed
-      ]
+      ] as Guide[],
     }
   },
   computed: {
-    filteredResults() {
+    filteredResults(): Guide[] {
       let results = [...this.allGuides]
-      
+
       // Apply search filter
       if (this.searchQuery) {
         const query = this.searchQuery.toLowerCase()
-        results = results.filter(guide =>
-          guide.title.toLowerCase().includes(query) ||
-          guide.description.toLowerCase().includes(query)
+        results = results.filter(
+          (guide) =>
+            guide.title.toLowerCase().includes(query) ||
+            guide.description.toLowerCase().includes(query)
         )
       }
-      
+
       // Apply category filter
       if (this.selectedCategory) {
-        results = results.filter(guide => guide.category === this.selectedCategory)
+        results = results.filter(
+          (guide) => guide.category === this.selectedCategory
+        )
       }
-      
+
       // Apply difficulty filter
       if (this.selectedDifficulty) {
-        results = results.filter(guide => guide.difficulty === this.selectedDifficulty)
+        results = results.filter(
+          (guide) => guide.difficulty === this.selectedDifficulty
+        )
       }
-      
+
       // Apply rating filter
       if (this.minimumRating > 1) {
-        results = results.filter(guide => guide.rating >= this.minimumRating)
+        results = results.filter((guide) => guide.rating >= this.minimumRating)
       }
-      
+
       return results
     },
-    paginatedResults() {
+    paginatedResults(): Guide[] {
       const start = (this.currentPage - 1) * this.resultsPerPage
       const end = start + this.resultsPerPage
       return this.filteredResults.slice(start, end)
     },
-    totalPages() {
+    totalPages(): number {
       return Math.ceil(this.filteredResults.length / this.resultsPerPage)
     },
-    visiblePages() {
-      const pages = []
+    visiblePages(): number[] {
+      const pages: number[] = []
       const start = Math.max(1, this.currentPage - 2)
       const end = Math.min(this.totalPages, this.currentPage + 2)
-      
+
       for (let i = start; i <= end; i++) {
         pages.push(i)
       }
-      
+
       return pages
     },
-    hasActiveFilters() {
-      return this.selectedCategory || 
-             this.selectedDifficulty || 
-             this.minimumRating > 1 || 
-             this.readingTimeFilters.length > 0 || 
-             this.showRecentOnly
-    }
+    hasActiveFilters(): boolean {
+      return !!(
+        this.selectedCategory ||
+        this.selectedDifficulty ||
+        this.minimumRating > 1 ||
+        this.readingTimeFilters.length > 0 ||
+        this.showRecentOnly
+      )
+    },
   },
   methods: {
     performSearch() {
@@ -492,23 +621,27 @@ export default Vue.extend({
     },
     getCategoryName(categoryId: string) {
       const categories: { [key: string]: string } = {
-        'recruitment': 'Recruitment',
+        recruitment: 'Recruitment',
         'employee-management': 'Employee Management',
-        'payroll': 'Payroll',
-        'performance': 'Performance',
-        'compliance': 'Compliance'
+        payroll: 'Payroll',
+        performance: 'Performance',
+        compliance: 'Compliance',
       }
       return categories[categoryId] || categoryId
     },
     getCategoryGradient(categoryId: string) {
       const gradients: { [key: string]: string } = {
-        'recruitment': 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-        'employee-management': 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
-        'payroll': 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)',
-        'performance': 'linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%)',
-        'compliance': 'linear-gradient(135deg, #ef4444 0%, #dc2626 100%)'
+        recruitment: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+        'employee-management':
+          'linear-gradient(135deg, #10b981 0%, #059669 100%)',
+        payroll: 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)',
+        performance: 'linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%)',
+        compliance: 'linear-gradient(135deg, #ef4444 0%, #dc2626 100%)',
       }
-      return gradients[categoryId] || 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)'
+      return (
+        gradients[categoryId] ||
+        'linear-gradient(135deg, #667eea 0%, #764ba2 100%)'
+      )
     },
     getDifficultyClass(difficulty: string) {
       switch (difficulty) {
@@ -521,8 +654,8 @@ export default Vue.extend({
         default:
           return 'difficulty-beginner'
       }
-    }
-  }
+    },
+  },
 })
 </script>
 

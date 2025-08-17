@@ -1,5 +1,7 @@
 <template>
-  <section class="self-service-stats py-20 bg-gradient-to-b from-gray-50 to-white">
+  <section
+    class="self-service-stats py-20 bg-gradient-to-b from-gray-50 to-white"
+  >
     <div class="container mx-auto px-4 xl:px-6">
       <!-- Section Header -->
       <div class="text-center mb-16">
@@ -15,23 +17,23 @@
           </div>
         </div>
 
-        <h2 class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6">
+        <h2
+          class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6"
+        >
           Proven Results with
-          <span
-            class="text-gradient-stats"
-          >
-            Self-Service Portal
-          </span>
+          <span class="text-gradient-stats"> Self-Service Portal </span>
         </h2>
 
         <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-          See how our self-service portal transforms HR operations and empowers 
+          See how our self-service portal transforms HR operations and empowers
           employees with instant access to their information.
         </p>
       </div>
 
       <!-- Statistics Grid -->
-      <div class="stats-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+      <div
+        class="stats-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16"
+      >
         <!-- Stat 1: HR Workload Reduction -->
         <div class="stat-card group">
           <div class="stat-visual mb-6">
@@ -41,12 +43,7 @@
             <div class="stat-progress">
               <div class="progress-ring">
                 <svg class="progress-svg" viewBox="0 0 100 100">
-                  <circle
-                    class="progress-background"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                  />
+                  <circle class="progress-background" cx="50" cy="50" r="45" />
                   <circle
                     class="progress-foreground workload-progress"
                     cx="50"
@@ -56,7 +53,9 @@
                   />
                 </svg>
                 <div class="progress-center">
-                  <span class="progress-number">{{ animatedStats.workloadReduction }}%</span>
+                  <span class="progress-number"
+                    >{{ animatedStats.workloadReduction }}%</span
+                  >
                 </div>
               </div>
             </div>
@@ -67,7 +66,10 @@
               Decrease in routine HR administrative tasks and employee inquiries
             </p>
             <div class="stat-trend">
-              <font-awesome-icon :icon="['fas', 'arrow-down']" class="text-green-500" />
+              <font-awesome-icon
+                :icon="['fas', 'arrow-down']"
+                class="text-green-500"
+              />
               <span class="trend-text">75% fewer routine requests</span>
             </div>
           </div>
@@ -82,12 +84,7 @@
             <div class="stat-progress">
               <div class="progress-ring">
                 <svg class="progress-svg" viewBox="0 0 100 100">
-                  <circle
-                    class="progress-background"
-                    cx="50"
-                    cy="50"
-                    r="45"
-                  />
+                  <circle class="progress-background" cx="50" cy="50" r="45" />
                   <circle
                     class="progress-foreground satisfaction-progress"
                     cx="50"
@@ -97,7 +94,9 @@
                   />
                 </svg>
                 <div class="progress-center">
-                  <span class="progress-number">{{ animatedStats.satisfaction }}%</span>
+                  <span class="progress-number"
+                    >{{ animatedStats.satisfaction }}%</span
+                  >
                 </div>
               </div>
             </div>
@@ -105,10 +104,14 @@
           <div class="stat-content text-center">
             <h3 class="stat-title">Employee Satisfaction</h3>
             <p class="stat-description">
-              Improvement in employee satisfaction scores with self-service access
+              Improvement in employee satisfaction scores with self-service
+              access
             </p>
             <div class="stat-trend">
-              <font-awesome-icon :icon="['fas', 'arrow-up']" class="text-green-500" />
+              <font-awesome-icon
+                :icon="['fas', 'arrow-up']"
+                class="text-green-500"
+              />
               <span class="trend-text">92% satisfaction rating</span>
             </div>
           </div>
@@ -122,20 +125,20 @@
             </div>
             <div class="stat-chart">
               <div class="speed-bars">
-                <div 
-                  class="speed-bar bar-1" 
+                <div
+                  class="speed-bar bar-1"
                   :style="{ height: isVisible ? '60%' : '0%' }"
                 ></div>
-                <div 
-                  class="speed-bar bar-2" 
+                <div
+                  class="speed-bar bar-2"
                   :style="{ height: isVisible ? '80%' : '0%' }"
                 ></div>
-                <div 
-                  class="speed-bar bar-3" 
+                <div
+                  class="speed-bar bar-3"
                   :style="{ height: isVisible ? '100%' : '0%' }"
                 ></div>
-                <div 
-                  class="speed-bar bar-4" 
+                <div
+                  class="speed-bar bar-4"
                   :style="{ height: isVisible ? '75%' : '0%' }"
                 ></div>
               </div>
@@ -147,7 +150,10 @@
               Average response time for employee requests and information access
             </p>
             <div class="stat-trend">
-              <font-awesome-icon :icon="['fas', 'clock']" class="text-blue-500" />
+              <font-awesome-icon
+                :icon="['fas', 'clock']"
+                class="text-blue-500"
+              />
               <span class="trend-text">Instant access 24/7</span>
             </div>
           </div>
@@ -162,9 +168,18 @@
             <div class="stat-chart savings-chart">
               <div class="savings-visual">
                 <div class="coin-stack">
-                  <div class="coin coin-1" :class="{ animate: isVisible }"></div>
-                  <div class="coin coin-2" :class="{ animate: isVisible }"></div>
-                  <div class="coin coin-3" :class="{ animate: isVisible }"></div>
+                  <div
+                    class="coin coin-1"
+                    :class="{ animate: isVisible }"
+                  ></div>
+                  <div
+                    class="coin coin-2"
+                    :class="{ animate: isVisible }"
+                  ></div>
+                  <div
+                    class="coin coin-3"
+                    :class="{ animate: isVisible }"
+                  ></div>
                 </div>
                 <div class="savings-arrow" :class="{ animate: isVisible }">
                   <font-awesome-icon :icon="['fas', 'arrow-up']" />
@@ -173,12 +188,18 @@
             </div>
           </div>
           <div class="stat-content text-center">
-            <h3 class="stat-title">AED {{ animatedStats.costSavings }}K+ Saved</h3>
+            <h3 class="stat-title">
+              AED {{ animatedStats.costSavings }}K+ Saved
+            </h3>
             <p class="stat-description">
-              Annual cost savings per 100 employees through automation and efficiency
+              Annual cost savings per 100 employees through automation and
+              efficiency
             </p>
             <div class="stat-trend">
-              <font-awesome-icon :icon="['fas', 'chart-line']" class="text-green-500" />
+              <font-awesome-icon
+                :icon="['fas', 'chart-line']"
+                class="text-green-500"
+              />
               <span class="trend-text">ROI in 3 months</span>
             </div>
           </div>
@@ -187,11 +208,13 @@
 
       <!-- Additional Metrics Row -->
       <div class="additional-metrics">
-        <div class="metrics-container bg-white p-8 rounded-3xl shadow-xl border border-gray-100">
+        <div
+          class="metrics-container bg-white p-8 rounded-3xl shadow-xl border border-gray-100"
+        >
           <h3 class="text-2xl font-bold text-gray-800 text-center mb-8">
             Key Performance Indicators
           </h3>
-          
+
           <div class="metrics-grid grid grid-cols-2 md:grid-cols-4 gap-8">
             <div class="metric-item text-center">
               <div class="metric-number text-3xl font-bold text-blue-600 mb-2">
@@ -212,16 +235,18 @@
             </div>
 
             <div class="metric-item text-center">
-              <div class="metric-number text-3xl font-bold text-purple-600 mb-2">
+              <div
+                class="metric-number text-3xl font-bold text-purple-600 mb-2"
+              >
                 {{ animatedStats.mobileUsage }}%
               </div>
-              <div class="metric-label text-sm text-gray-600">
-                Mobile Usage
-              </div>
+              <div class="metric-label text-sm text-gray-600">Mobile Usage</div>
             </div>
 
             <div class="metric-item text-center">
-              <div class="metric-number text-3xl font-bold text-orange-600 mb-2">
+              <div
+                class="metric-number text-3xl font-bold text-orange-600 mb-2"
+              >
                 {{ animatedStats.supportTickets }}%
               </div>
               <div class="metric-label text-sm text-gray-600">
@@ -249,9 +274,14 @@ interface AnimatedStats {
   supportTickets: number
 }
 
+interface ComponentData {
+  isVisible: boolean
+  animatedStats: AnimatedStats
+}
+
 export default Vue.extend({
   name: 'SelfServiceStats',
-  data() {
+  data(): ComponentData {
     return {
       isVisible: false,
       animatedStats: {
@@ -263,23 +293,24 @@ export default Vue.extend({
         uptime: 0,
         mobileUsage: 0,
         supportTickets: 0,
-      } as AnimatedStats,
+      },
     }
   },
   computed: {
-    workloadProgressStyle() {
+    workloadProgressStyle(): { strokeDasharray: string; strokeDashoffset: number } {
       const circumference = 2 * Math.PI * 45
-      // @ts-ignore
-      const offset = circumference - (this.animatedStats.workloadReduction / 100) * circumference
+      const offset =
+        circumference -
+        (this.animatedStats.workloadReduction / 100) * circumference
       return {
         strokeDasharray: `${circumference} ${circumference}`,
         strokeDashoffset: offset,
       }
     },
-    satisfactionProgressStyle() {
+    satisfactionProgressStyle(): { strokeDasharray: string; strokeDashoffset: number } {
       const circumference = 2 * Math.PI * 45
-      // @ts-ignore
-      const offset = circumference - (this.animatedStats.satisfaction / 100) * circumference
+      const offset =
+        circumference - (this.animatedStats.satisfaction / 100) * circumference
       return {
         strokeDasharray: `${circumference} ${circumference}`,
         strokeDashoffset: offset,
@@ -291,14 +322,17 @@ export default Vue.extend({
   },
   methods: {
     observeVisibility() {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            this.isVisible = true
-            this.animateStats()
-          }
-        })
-      }, { threshold: 0.3 })
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              this.isVisible = true
+              this.animateStats()
+            }
+          })
+        },
+        { threshold: 0.3 }
+      )
 
       observer.observe(this.$el)
     },
@@ -311,9 +345,9 @@ export default Vue.extend({
         activeUsers: 96,
         uptime: 99.9,
         mobileUsage: 78,
-        supportTickets: 85
+        supportTickets: 85,
       }
-      
+
       const duration = 2500
       const startTime = Date.now()
 
@@ -322,14 +356,29 @@ export default Vue.extend({
         const progress = Math.min((now - startTime) / duration, 1)
         const easeOut = 1 - Math.pow(1 - progress, 3)
 
-        this.animatedStats.workloadReduction = Math.round(targets.workloadReduction * easeOut)
-        this.animatedStats.satisfaction = Math.round(targets.satisfaction * easeOut)
-        this.animatedStats.responseTime = Math.round(targets.responseTime * easeOut)
-        this.animatedStats.costSavings = Math.round(targets.costSavings * easeOut)
-        this.animatedStats.activeUsers = Math.round(targets.activeUsers * easeOut)
-        this.animatedStats.uptime = Math.round(targets.uptime * easeOut * 10) / 10
-        this.animatedStats.mobileUsage = Math.round(targets.mobileUsage * easeOut)
-        this.animatedStats.supportTickets = Math.round(targets.supportTickets * easeOut)
+        this.animatedStats.workloadReduction = Math.round(
+          targets.workloadReduction * easeOut
+        )
+        this.animatedStats.satisfaction = Math.round(
+          targets.satisfaction * easeOut
+        )
+        this.animatedStats.responseTime = Math.round(
+          targets.responseTime * easeOut
+        )
+        this.animatedStats.costSavings = Math.round(
+          targets.costSavings * easeOut
+        )
+        this.animatedStats.activeUsers = Math.round(
+          targets.activeUsers * easeOut
+        )
+        this.animatedStats.uptime =
+          Math.round(targets.uptime * easeOut * 10) / 10
+        this.animatedStats.mobileUsage = Math.round(
+          targets.mobileUsage * easeOut
+        )
+        this.animatedStats.supportTickets = Math.round(
+          targets.supportTickets * easeOut
+        )
 
         if (progress < 1) {
           requestAnimationFrame(animate)
@@ -359,7 +408,11 @@ export default Vue.extend({
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(139, 92, 246, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(59, 130, 246, 0.05),
+    rgba(139, 92, 246, 0.05)
+  );
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -474,10 +527,18 @@ export default Vue.extend({
   transition: height 1s ease-out;
 }
 
-.bar-1 { transition-delay: 0.2s; }
-.bar-2 { transition-delay: 0.4s; }
-.bar-3 { transition-delay: 0.6s; }
-.bar-4 { transition-delay: 0.8s; }
+.bar-1 {
+  transition-delay: 0.2s;
+}
+.bar-2 {
+  transition-delay: 0.4s;
+}
+.bar-3 {
+  transition-delay: 0.6s;
+}
+.bar-4 {
+  transition-delay: 0.8s;
+}
 
 /* Savings Chart */
 .savings-chart {
@@ -516,9 +577,15 @@ export default Vue.extend({
   transform: translateY(0);
 }
 
-.coin-1 { transition-delay: 0.2s; }
-.coin-2 { transition-delay: 0.4s; }
-.coin-3 { transition-delay: 0.6s; }
+.coin-1 {
+  transition-delay: 0.2s;
+}
+.coin-2 {
+  transition-delay: 0.4s;
+}
+.coin-3 {
+  transition-delay: 0.6s;
+}
 
 .savings-arrow {
   @apply text-green-500 text-lg;
@@ -554,7 +621,6 @@ export default Vue.extend({
 .additional-metrics {
   max-width: 800px;
   margin: 80px auto;
-
 }
 
 .metrics-container {
@@ -609,7 +675,7 @@ export default Vue.extend({
   .stats-grid {
     @apply grid-cols-1 md:grid-cols-2 gap-6;
   }
-  
+
   .metrics-grid {
     @apply grid-cols-2;
   }
@@ -619,24 +685,24 @@ export default Vue.extend({
   .stat-card {
     @apply p-6;
   }
-  
+
   .stat-visual {
     height: 100px;
   }
-  
+
   .progress-ring {
     width: 80px;
     height: 80px;
   }
-  
+
   .stat-icon {
     @apply w-12 h-12 text-xl;
   }
-  
+
   .metrics-container {
     @apply p-6;
   }
-  
+
   .metrics-grid {
     @apply grid-cols-1 gap-6;
   }
