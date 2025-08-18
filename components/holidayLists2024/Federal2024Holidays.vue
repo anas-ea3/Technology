@@ -361,8 +361,8 @@ export default Vue.extend({
 
 /* Holiday Cards */
 .holiday-card {
-  @apply bg-white rounded-2xl overflow-hidden border transition-all duration-300 hover:shadow-lg;
-  min-height: 320px;
+  @apply bg-white rounded-2xl overflow-hidden border transition-all duration-300 hover:shadow-lg flex flex-col;
+  min-height: 400px;
 }
 
 .federal-card {
@@ -432,7 +432,7 @@ export default Vue.extend({
 
 /* Holiday Actions */
 .holiday-actions {
-  @apply px-6 pb-6 flex space-x-2;
+  @apply px-6 pb-6 flex space-x-2 mt-auto;
 }
 
 .action-btn {

@@ -336,7 +336,7 @@ export default Vue.extend({
 
 .path-card {
   @apply bg-white rounded-2xl shadow-lg border border-gray-200 overflow-hidden;
-  @apply transition-all duration-300 cursor-pointer relative;
+  @apply transition-all duration-300 cursor-pointer relative flex flex-col;
 }
 
 .path-card:hover {
@@ -458,7 +458,7 @@ export default Vue.extend({
 }
 
 .path-card-actions {
-  @apply flex space-x-3 p-6 pt-0;
+  @apply flex space-x-3 p-6 pt-0 mt-auto;
 }
 
 .path-btn {

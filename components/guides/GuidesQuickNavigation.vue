@@ -10,14 +10,14 @@
       
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
         <!-- Getting Started Guide -->
-        <div class="quick-nav-card group bg-white rounded-2xl p-8 border border-gray-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+        <div class="quick-nav-card group bg-white rounded-2xl p-8 border border-gray-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col">
           <div class="nav-icon-wrapper mb-6">
             <div class="nav-icon-large"
                  style="background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;">
               <font-awesome-icon :icon="['fas', 'rocket']" class="text-white text-2xl" />
             </div>
           </div>
-          <div class="nav-content">
+          <div class="nav-content flex flex-col flex-1">
             <h3 class="nav-title text-xl font-bold text-gray-900 mb-3">Getting Started Guide</h3>
             <p class="nav-description text-gray-600 mb-6">
               Perfect for new users. Learn the basics and get up and running quickly with RadixHR.
@@ -36,7 +36,7 @@
                 <span class="text-sm text-gray-600">First Steps</span>
               </div>
             </div>
-            <button class="nav-button w-full py-3 px-4 rounded-lg font-semibold transition-all duration-300"
+            <button class="nav-button w-full py-3 px-4 rounded-lg font-semibold transition-all duration-300 mt-auto"
                     style="background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important; color: white;">
               Start Learning
               <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2 group-hover:translate-x-1 transition-transform" />
@@ -45,14 +45,14 @@
         </div>
 
         <!-- Best Practices -->
-        <div class="quick-nav-card group bg-white rounded-2xl p-8 border border-gray-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+        <div class="quick-nav-card group bg-white rounded-2xl p-8 border border-gray-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col">
           <div class="nav-icon-wrapper mb-6">
             <div class="nav-icon-large"
                  style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%) !important;">
               <font-awesome-icon :icon="['fas', 'star']" class="text-white text-2xl" />
             </div>
           </div>
-          <div class="nav-content">
+          <div class="nav-content flex flex-col flex-1">
             <h3 class="nav-title text-xl font-bold text-gray-900 mb-3">Best Practices</h3>
             <p class="nav-description text-gray-600 mb-6">
               Proven HR methodologies and industry best practices to optimize your workflows.
@@ -71,7 +71,7 @@
                 <span class="text-sm text-gray-600">Performance Tips</span>
               </div>
             </div>
-            <button class="nav-button w-full py-3 px-4 rounded-lg font-semibold transition-all duration-300"
+            <button class="nav-button w-full py-3 px-4 rounded-lg font-semibold transition-all duration-300 mt-auto"
                     style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%) !important; color: white;">
               Explore Practices
               <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2 group-hover:translate-x-1 transition-transform" />
@@ -80,14 +80,14 @@
         </div>
 
         <!-- Compliance Guidelines -->
-        <div class="quick-nav-card group bg-white rounded-2xl p-8 border border-gray-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+        <div class="quick-nav-card group bg-white rounded-2xl p-8 border border-gray-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col">
           <div class="nav-icon-wrapper mb-6">
             <div class="nav-icon-large"
                  style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;">
               <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-white text-2xl" />
             </div>
           </div>
-          <div class="nav-content">
+          <div class="nav-content flex flex-col flex-1">
             <h3 class="nav-title text-xl font-bold text-gray-900 mb-3">Compliance Guidelines</h3>
             <p class="nav-description text-gray-600 mb-6">
               Legal and regulatory guidance to ensure your HR processes meet all requirements.
@@ -106,7 +106,7 @@
                 <span class="text-sm text-gray-600">Audit Preparation</span>
               </div>
             </div>
-            <button class="nav-button w-full py-3 px-4 rounded-lg font-semibold transition-all duration-300"
+            <button class="nav-button w-full py-3 px-4 rounded-lg font-semibold transition-all duration-300 mt-auto"
                     style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important; color: white;">
               View Guidelines
               <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2 group-hover:translate-x-1 transition-transform" />
@@ -115,14 +115,14 @@
         </div>
 
         <!-- Advanced Features -->
-        <div class="quick-nav-card group bg-white rounded-2xl p-8 border border-gray-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+        <div class="quick-nav-card group bg-white rounded-2xl p-8 border border-gray-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col">
           <div class="nav-icon-wrapper mb-6">
             <div class="nav-icon-large"
                  style="background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;">
               <font-awesome-icon :icon="['fas', 'cogs']" class="text-white text-2xl" />
             </div>
           </div>
-          <div class="nav-content">
+          <div class="nav-content flex flex-col flex-1">
             <h3 class="nav-title text-xl font-bold text-gray-900 mb-3">Advanced Features</h3>
             <p class="nav-description text-gray-600 mb-6">
               Power user tips and advanced configuration options to maximize your productivity.
@@ -141,7 +141,7 @@
                 <span class="text-sm text-gray-600">Advanced Reports</span>
               </div>
             </div>
-            <button class="nav-button w-full py-3 px-4 rounded-lg font-semibold transition-all duration-300"
+            <button class="nav-button w-full py-3 px-4 rounded-lg font-semibold transition-all duration-300 mt-auto"
                     style="background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important; color: white;">
               Master Features
               <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2 group-hover:translate-x-1 transition-transform" />

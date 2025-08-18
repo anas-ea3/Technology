@@ -312,7 +312,7 @@
           <div
             v-for="guide in paginatedResults"
             :key="guide.id"
-            class="result-card group bg-white rounded-xl p-6 border border-gray-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
+            class="result-card group bg-white rounded-xl p-6 border border-gray-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 flex flex-col"
           >
             <div class="result-header mb-4">
               <div class="flex items-center justify-between mb-2">
@@ -339,7 +339,7 @@
               </p>
             </div>
 
-            <div class="result-footer">
+            <div class="result-footer mt-auto">
               <div class="result-meta flex items-center justify-between mb-4">
                 <div class="rating flex items-center">
                   <div class="flex text-yellow-400 mr-2">

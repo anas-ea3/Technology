@@ -264,6 +264,7 @@
                     -webkit-background-clip: text;
                     -webkit-text-fill-color: transparent;
                     background-clip: text;
+                    color: #3b82f6;
                   "
                   >Knowledge Base</span
                 ><br />
@@ -1130,6 +1131,23 @@ export default Vue.extend({
 /* Hero Stats */
 .stat-item {
   @apply text-center;
+}
+
+/* Text Gradient Fallback */
+.text-gradient {
+  color: #3b82f6; /* Fallback color */
+  background: linear-gradient(to right, #3b82f6, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Fallback for browsers that don't support background-clip */
+@supports not (background-clip: text) {
+  .text-gradient {
+    color: #3b82f6 !important;
+    background: none !important;
+  }
 }
 
 /* Mobile Responsiveness */

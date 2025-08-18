@@ -377,7 +377,7 @@ export default Vue.extend({
 
 .ondemand-card {
   @apply bg-white rounded-2xl shadow-lg border border-gray-200 overflow-hidden;
-  @apply transition-all duration-300 cursor-pointer relative;
+  @apply transition-all duration-300 cursor-pointer relative flex flex-col;
 }
 
 .ondemand-card:hover {
@@ -394,12 +394,12 @@ export default Vue.extend({
 }
 
 .play-overlay {
-  @apply absolute inset-0 bg-black/40 flex items-center justify-center;
-  @apply opacity-0 transition-opacity duration-300;
+  @apply absolute inset-0 bg-black/20 flex items-center justify-center;
+  @apply opacity-100 transition-opacity duration-300;
 }
 
 .ondemand-card:hover .play-overlay {
-  opacity: 1;
+  @apply bg-black/40;
 }
 
 .play-button {
@@ -416,7 +416,7 @@ export default Vue.extend({
 }
 
 .ondemand-card-content {
-  @apply p-6;
+  @apply p-6 flex-1 flex flex-col;
 }
 
 .ondemand-card-header {
@@ -477,7 +477,7 @@ export default Vue.extend({
 }
 
 .webinar-topics {
-  @apply flex flex-wrap gap-2;
+  @apply flex flex-wrap gap-2 mt-auto;
 }
 
 .topic-tag {
@@ -485,7 +485,7 @@ export default Vue.extend({
 }
 
 .ondemand-card-actions {
-  @apply flex space-x-3 p-6 pt-0;
+  @apply flex space-x-3 p-6 pt-0 mt-auto;
 }
 
 .ondemand-btn {

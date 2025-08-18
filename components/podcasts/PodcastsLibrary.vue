@@ -76,7 +76,7 @@
       <!-- Episodes Grid -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
         <!-- Sample Episodes - Static Implementation -->
-        <div class="episode-library-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+        <div class="episode-library-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col">
           <div class="relative">
             <img 
               src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=300&h=200&fit=crop" 
@@ -88,7 +88,7 @@
             </div>
           </div>
           
-          <div class="p-6">
+          <div class="p-6 flex-1 flex flex-col">
             <div class="flex items-center mb-3">
               <span class="px-3 py-1 bg-purple-100 text-purple-600 text-xs font-semibold rounded-full">
                 Employee Engagement
@@ -103,14 +103,14 @@
               Strategies for supporting mental health and creating supportive work environments in the new normal.
             </p>
             
-            <div class="flex items-center justify-between text-sm text-gray-500">
+            <div class="flex items-center justify-between text-sm text-gray-500 mt-auto">
               <span>Dr. Amina Khalil</span>
               <span>Jan 8, 2024</span>
             </div>
           </div>
         </div>
 
-        <div class="episode-library-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+        <div class="episode-library-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col">
           <div class="relative">
             <img 
               src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop" 
@@ -122,7 +122,7 @@
             </div>
           </div>
           
-          <div class="p-6">
+          <div class="p-6 flex-1 flex flex-col">
             <div class="flex items-center mb-3">
               <span class="px-3 py-1 bg-purple-100 text-purple-600 text-xs font-semibold rounded-full">
                 HR Technology
@@ -137,14 +137,14 @@
               Best practices for selecting, implementing, and optimizing HR management systems for maximum ROI.
             </p>
             
-            <div class="flex items-center justify-between text-sm text-gray-500">
+            <div class="flex items-center justify-between text-sm text-gray-500 mt-auto">
               <span>Omar Al-Rashid</span>
               <span>Jan 5, 2024</span>
             </div>
           </div>
         </div>
 
-        <div class="episode-library-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+        <div class="episode-library-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col">
           <div class="relative">
             <img 
               src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=300&h=200&fit=crop" 
@@ -156,7 +156,7 @@
             </div>
           </div>
           
-          <div class="p-6">
+          <div class="p-6 flex-1 flex flex-col">
             <div class="flex items-center mb-3">
               <span class="px-3 py-1 bg-purple-100 text-purple-600 text-xs font-semibold rounded-full">
                 Payroll & Benefits
@@ -171,7 +171,7 @@
               Essential insights into UAE payroll regulations, tax implications, and compliance best practices.
             </p>
             
-            <div class="flex items-center justify-between text-sm text-gray-500">
+            <div class="flex items-center justify-between text-sm text-gray-500 mt-auto">
               <span>Rania Hassan</span>
               <span>Jan 3, 2024</span>
             </div>

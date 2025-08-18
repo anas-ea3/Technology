@@ -322,7 +322,7 @@ export default Vue.extend({
 
 .testimonial-card {
   @apply bg-white rounded-2xl shadow-lg border border-gray-200 p-6;
-  @apply transition-all duration-300 hover:shadow-xl;
+  @apply transition-all duration-300 hover:shadow-xl flex flex-col;
 }
 
 .testimonial-content {
@@ -338,7 +338,7 @@ export default Vue.extend({
 }
 
 .testimonial-author {
-  @apply flex items-center space-x-4;
+  @apply flex items-center space-x-4 mt-auto;
 }
 
 .author-avatar {
@@ -406,7 +406,7 @@ export default Vue.extend({
 
 .metric-card {
   @apply bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-lg border border-gray-200 p-6;
-  @apply text-center transition-all duration-300 hover:shadow-xl;
+  @apply text-center transition-all duration-300 hover:shadow-xl flex flex-col;
 }
 
 .metric-icon {

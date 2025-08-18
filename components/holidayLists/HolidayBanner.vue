@@ -342,7 +342,12 @@ export default Vue.extend({
 }
 
 .cta-demo {
-  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
+  @apply px-4 py-2 text-white rounded-r-lg transition-all duration-300 transform hover:scale-105;
+  background: linear-gradient(to right, #703a95, #5b2d75) !important;
+}
+
+.cta-demo:hover {
+  background: rgba(112, 58, 149, 0.8) !important;
 }
 
 /* Content Views */

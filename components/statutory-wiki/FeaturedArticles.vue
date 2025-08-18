@@ -78,13 +78,7 @@
                   <div class="author-title">Employment Law Specialists</div>
                 </div>
               </div>
-              <button class="article-read-btn">
-                Read Guide
-                <font-awesome-icon
-                  :icon="['fas', 'arrow-right']"
-                  class="ml-2"
-                />
-              </button>
+              
             </div>
           </div>
         </article>
@@ -131,13 +125,7 @@
                   <div class="author-title">Certified Tax Consultants</div>
                 </div>
               </div>
-              <button class="article-read-btn">
-                Read Guide
-                <font-awesome-icon
-                  :icon="['fas', 'arrow-right']"
-                  class="ml-2"
-                />
-              </button>
+             
             </div>
           </div>
         </article>
@@ -328,7 +316,7 @@
                   >2.4K downloads</span
                 >
               </div>
-              <button class="resource-download-btn">
+              <button class="resource-download-btn mt-auto">
                 <font-awesome-icon :icon="['fas', 'download']" class="mr-2" />
                 Download
               </button>
@@ -350,7 +338,7 @@
                   >1.8K downloads</span
                 >
               </div>
-              <button class="resource-download-btn">
+              <button class="resource-download-btn mt-auto">
                 <font-awesome-icon :icon="['fas', 'download']" class="mr-2" />
                 Download
               </button>
@@ -370,7 +358,7 @@
                   >3.1K downloads</span
                 >
               </div>
-              <button class="resource-download-btn">
+              <button class="resource-download-btn mt-auto">
                 <font-awesome-icon :icon="['fas', 'download']" class="mr-2" />
                 Download
               </button>
@@ -393,7 +381,7 @@
                   >1.5K downloads</span
                 >
               </div>
-              <button class="resource-download-btn">
+              <button class="resource-download-btn mt-auto">
                 <font-awesome-icon :icon="['fas', 'download']" class="mr-2" />
                 Download
               </button>
@@ -416,7 +404,7 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 /* Featured Article Cards */
 .featured-article-card {
-  @apply bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2;
+  @apply bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 flex flex-col;
 }
 
 .large-card {
@@ -485,7 +473,7 @@ export default Vue.extend({
 }
 
 .article-content {
-  @apply p-6;
+  @apply p-6 flex-1 flex flex-col;
 }
 
 .article-meta {
@@ -519,7 +507,7 @@ export default Vue.extend({
 }
 
 .article-footer {
-  @apply flex items-center justify-between;
+  @apply flex items-center justify-between mt-auto;
 }
 
 .article-author {
@@ -550,7 +538,7 @@ export default Vue.extend({
 }
 
 .article-read-btn-small {
-  @apply px-4 py-2 rounded-lg font-medium text-white transition-all duration-300 hover:scale-105 flex items-center text-sm;
+  @apply px-4 py-2 rounded-lg font-medium text-white transition-all duration-300 hover:scale-105 inline-flex items-center text-sm w-auto;
   background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;
 }
 
@@ -561,7 +549,7 @@ export default Vue.extend({
 
 /* Resource Cards */
 .resource-card {
-  @apply bg-white rounded-xl p-6 text-center transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+  @apply bg-white rounded-xl p-6 text-center transition-all duration-300 hover:shadow-lg hover:-translate-y-1 flex flex-col;
   border: 2px solid transparent;
 }
 

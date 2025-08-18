@@ -10,7 +10,7 @@
       
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
         <!-- Featured Guide 1 -->
-        <div class="featured-guide-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
+        <div class="featured-guide-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 flex flex-col">
           <div class="featured-image-container">
             <div class="featured-image"
                  style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;">
@@ -23,7 +23,7 @@
             </div>
           </div>
           
-          <div class="featured-content p-8">
+          <div class="featured-content p-8 flex-1 flex flex-col">
             <div class="featured-meta mb-4">
               <span class="meta-category">Getting Started</span>
               <span class="meta-divider">•</span>
@@ -69,7 +69,7 @@
               </div>
             </div>
             
-            <button class="featured-button w-full py-3 px-6 rounded-lg font-semibold transition-all duration-300 group"
+            <button class="featured-button w-full py-3 px-6 rounded-lg font-semibold transition-all duration-300 group mt-auto"
                     style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important; color: white;">
               Read Complete Guide
               <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2 group-hover:translate-x-1 transition-transform" />
@@ -78,7 +78,7 @@
         </div>
 
         <!-- Featured Guide 2 -->
-        <div class="featured-guide-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
+        <div class="featured-guide-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 flex flex-col">
           <div class="featured-image-container">
             <div class="featured-image"
                  style="background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;">
@@ -91,7 +91,7 @@
             </div>
           </div>
           
-          <div class="featured-content p-8">
+          <div class="featured-content p-8 flex-1 flex flex-col">
             <div class="featured-meta mb-4">
               <span class="meta-category">Performance</span>
               <span class="meta-divider">•</span>
@@ -137,7 +137,7 @@
               </div>
             </div>
             
-            <button class="featured-button w-full py-3 px-6 rounded-lg font-semibold transition-all duration-300 group"
+            <button class="featured-button w-full py-3 px-6 rounded-lg font-semibold transition-all duration-300 group mt-auto"
                     style="background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important; color: white;">
               Read Complete Guide
               <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2 group-hover:translate-x-1 transition-transform" />
@@ -146,7 +146,7 @@
         </div>
 
         <!-- Featured Guide 3 -->
-        <div class="featured-guide-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
+        <div class="featured-guide-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 flex flex-col">
           <div class="featured-image-container">
             <div class="featured-image"
                  style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;">
@@ -159,7 +159,7 @@
             </div>
           </div>
           
-          <div class="featured-content p-8">
+          <div class="featured-content p-8 flex-1 flex flex-col">
             <div class="featured-meta mb-4">
               <span class="meta-category">Compliance</span>
               <span class="meta-divider">•</span>
@@ -205,7 +205,7 @@
               </div>
             </div>
             
-            <button class="featured-button w-full py-3 px-6 rounded-lg font-semibold transition-all duration-300 group"
+            <button class="featured-button w-full py-3 px-6 rounded-lg font-semibold transition-all duration-300 group mt-auto"
                     style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important; color: white;">
               Read Complete Guide
               <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2 group-hover:translate-x-1 transition-transform" />

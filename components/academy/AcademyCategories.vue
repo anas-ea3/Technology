@@ -10,7 +10,7 @@
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         <!-- Category 1: HR Fundamentals -->
-        <div class="category-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100" style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(147, 197, 253, 0.05)) !important;">
+        <div class="category-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col" style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(147, 197, 253, 0.05)) !important;">
           <div class="category-header flex items-center mb-6">
             <div class="w-16 h-16 rounded-full flex items-center justify-center text-white mr-4" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;">
               <font-awesome-icon :icon="['fas', 'book-open']" class="text-2xl" />
@@ -32,13 +32,13 @@
               <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs">HRIS Systems</span>
             </div>
           </div>
-          <button class="btn-category w-full text-center py-3 px-6 rounded-lg font-semibold transition-all" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important; color: white;">
+          <button class="btn-category w-full text-center py-3 px-6 rounded-lg font-semibold transition-all mt-auto" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important; color: white;">
             Explore Fundamentals
           </button>
         </div>
 
         <!-- Category 2: Compliance & Legal -->
-        <div class="category-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.05), rgba(6, 182, 212, 0.05)) !important;">
+        <div class="category-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.05), rgba(6, 182, 212, 0.05)) !important;">
           <div class="category-header flex items-center mb-6">
             <div class="w-16 h-16 rounded-full flex items-center justify-center text-white mr-4" style="background: linear-gradient(135deg, #10b981, #059669) !important;">
               <font-awesome-icon :icon="['fas', 'balance-scale']" class="text-2xl" />
@@ -60,13 +60,13 @@
               <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs">WPS Compliance</span>
             </div>
           </div>
-          <button class="btn-category w-full text-center py-3 px-6 rounded-lg font-semibold transition-all" style="background: linear-gradient(135deg, #10b981, #059669) !important; color: white;">
+          <button class="btn-category w-full text-center py-3 px-6 rounded-lg font-semibold transition-all mt-auto" style="background: linear-gradient(135deg, #10b981, #059669) !important; color: white;">
             Explore Compliance
           </button>
         </div>
 
         <!-- Category 3: Employee Management -->
-        <div class="category-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100" style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(124, 58, 237, 0.05)) !important;">
+        <div class="category-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col" style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(124, 58, 237, 0.05)) !important;">
           <div class="category-header flex items-center mb-6">
             <div class="w-16 h-16 rounded-full flex items-center justify-center text-white mr-4" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;">
               <font-awesome-icon :icon="['fas', 'users-gear']" class="text-2xl" />
@@ -88,13 +88,13 @@
               <span class="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs">Talent Development</span>
             </div>
           </div>
-          <button class="btn-category w-full text-center py-3 px-6 rounded-lg font-semibold transition-all" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important; color: white;">
+          <button class="btn-category w-full text-center py-3 px-6 rounded-lg font-semibold transition-all mt-auto" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important; color: white;">
             Explore Management
           </button>
         </div>
 
         <!-- Category 4: Analytics & Reporting -->
-        <div class="category-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100" style="background: linear-gradient(135deg, rgba(245, 158, 11, 0.05), rgba(217, 119, 6, 0.05)) !important;">
+        <div class="category-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col" style="background: linear-gradient(135deg, rgba(245, 158, 11, 0.05), rgba(217, 119, 6, 0.05)) !important;">
           <div class="category-header flex items-center mb-6">
             <div class="w-16 h-16 rounded-full flex items-center justify-center text-white mr-4" style="background: linear-gradient(135deg, #f59e0b, #d97706) !important;">
               <font-awesome-icon :icon="['fas', 'chart-bar']" class="text-2xl" />
@@ -116,7 +116,7 @@
               <span class="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs">Dashboard Creation</span>
             </div>
           </div>
-          <button class="btn-category w-full text-center py-3 px-6 rounded-lg font-semibold transition-all" style="background: linear-gradient(135deg, #f59e0b, #d97706) !important; color: white;">
+          <button class="btn-category w-full text-center py-3 px-6 rounded-lg font-semibold transition-all mt-auto" style="background: linear-gradient(135deg, #f59e0b, #d97706) !important; color: white;">
             Explore Analytics
           </button>
         </div>

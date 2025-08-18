@@ -688,6 +688,8 @@ export default Vue.extend({
 
 .solution-card {
   @apply bg-white rounded-2xl p-6 border border-gray-200 shadow-sm transition-all duration-300 hover:shadow-lg;
+  @apply flex flex-col;
+  min-height: 400px;
 }
 
 .solution-card:hover {
@@ -721,6 +723,10 @@ export default Vue.extend({
 
 .solution-badge.integration {
   @apply bg-orange-100 text-orange-800;
+}
+
+.solution-content {
+  @apply flex-1 flex flex-col;
 }
 
 .solution-title {
@@ -768,7 +774,7 @@ export default Vue.extend({
 }
 
 .solution-actions {
-  @apply flex space-x-3;
+  @apply flex space-x-3 mt-auto;
 }
 
 .solution-btn {

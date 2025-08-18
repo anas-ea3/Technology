@@ -22,7 +22,7 @@
           class="host-card group cursor-pointer"
           @click="viewHost(host.id)"
         >
-          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 text-center">
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 text-center flex flex-col">
             <!-- Host Photo -->
             <div class="relative mb-6">
               <img 
@@ -78,7 +78,7 @@
             </div>
 
             <!-- Social Links & Action -->
-            <div class="flex items-center justify-between">
+            <div class="flex items-center justify-between mt-auto">
               <div class="flex items-center space-x-3">
                 <a
                   v-if="host.socialLinks.linkedin"
@@ -268,6 +268,7 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 .host-card {
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  height: 100%;
 }
 
 .host-card:hover {

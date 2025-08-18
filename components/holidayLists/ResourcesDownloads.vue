@@ -103,27 +103,29 @@
           </h3>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div class="tool-card holiday-calculator">
-              <div class="tool-header">
-                <div class="tool-icon">
-                  <font-awesome-icon :icon="['fas', 'calculator']" />
+              <div class="tool-content">
+                <div class="tool-header">
+                  <div class="tool-icon">
+                    <font-awesome-icon :icon="['fas', 'calculator']" />
+                  </div>
+                  <h4 class="tool-title">Holiday Pay Calculator</h4>
                 </div>
-                <h4 class="tool-title">Holiday Pay Calculator</h4>
-              </div>
-              <p class="tool-description">
-                Calculate holiday pay obligations and overtime costs for accurate budget planning.
-              </p>
-              <div class="calculator-demo">
-                <div class="calc-input">
-                  <label>Regular Hourly Rate:</label>
-                  <input type="number" v-model="hourlyRate" placeholder="25.00" />
-                </div>
-                <div class="calc-input">
-                  <label>Holiday Hours:</label>
-                  <input type="number" v-model="holidayHours" placeholder="8" />
-                </div>
-                <div class="calc-result">
-                  <span class="result-label">Holiday Pay:</span>
-                  <span class="result-value">${{ calculateHolidayPay }}</span>
+                <p class="tool-description">
+                  Calculate holiday pay obligations and overtime costs for accurate budget planning.
+                </p>
+                <div class="calculator-demo">
+                  <div class="calc-input">
+                    <label>Regular Hourly Rate:</label>
+                    <input type="number" v-model="hourlyRate" placeholder="25.00" />
+                  </div>
+                  <div class="calc-input">
+                    <label>Holiday Hours:</label>
+                    <input type="number" v-model="holidayHours" placeholder="8" />
+                  </div>
+                  <div class="calc-result">
+                    <span class="result-label">Holiday Pay:</span>
+                    <span class="result-value">${{ calculateHolidayPay }}</span>
+                  </div>
                 </div>
               </div>
               <button class="tool-action-btn" @click="openCalculator">
@@ -132,27 +134,29 @@
             </div>
 
             <div class="tool-card coverage-planner">
-              <div class="tool-header">
-                <div class="tool-icon">
-                  <font-awesome-icon :icon="['fas', 'users-cog']" />
+              <div class="tool-content">
+                <div class="tool-header">
+                  <div class="tool-icon">
+                    <font-awesome-icon :icon="['fas', 'users-cog']" />
+                  </div>
+                  <h4 class="tool-title">Coverage Planning Worksheet</h4>
                 </div>
-                <h4 class="tool-title">Coverage Planning Worksheet</h4>
-              </div>
-              <p class="tool-description">
-                Plan employee coverage during holidays to maintain business operations.
-              </p>
-              <div class="coverage-preview">
-                <div class="coverage-item">
-                  <span class="department">Sales Department</span>
-                  <span class="coverage-status adequate">✓ Adequate Coverage</span>
-                </div>
-                <div class="coverage-item">
-                  <span class="department">Customer Service</span>
-                  <span class="coverage-status needs-attention">⚠ Needs Attention</span>
-                </div>
-                <div class="coverage-item">
-                  <span class="department">Operations</span>
-                  <span class="coverage-status adequate">✓ Adequate Coverage</span>
+                <p class="tool-description">
+                  Plan employee coverage during holidays to maintain business operations.
+                </p>
+                <div class="coverage-preview">
+                  <div class="coverage-item">
+                    <span class="department">Sales Department</span>
+                    <span class="coverage-status adequate">✓ Adequate Coverage</span>
+                  </div>
+                  <div class="coverage-item">
+                    <span class="department">Customer Service</span>
+                    <span class="coverage-status needs-attention">⚠ Needs Attention</span>
+                  </div>
+                  <div class="coverage-item">
+                    <span class="department">Operations</span>
+                    <span class="coverage-status adequate">✓ Adequate Coverage</span>
+                  </div>
                 </div>
               </div>
               <button class="tool-action-btn" @click="openPlanner">
@@ -309,7 +313,9 @@ export default Vue.extend({
 
 .tool-card {
   @apply bg-white p-6 rounded-2xl border border-gray-200;
+  @apply flex flex-col;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  min-height: 400px;
 }
 
 .tool-header {
@@ -327,6 +333,10 @@ export default Vue.extend({
 
 .tool-description {
   @apply text-gray-600 mb-6;
+}
+
+.tool-content {
+  @apply flex-1 flex flex-col;
 }
 
 .calculator-demo {
@@ -378,7 +388,7 @@ export default Vue.extend({
 }
 
 .tool-action-btn {
-  @apply w-full px-4 py-2 rounded-lg font-medium transition-all duration-300;
+  @apply w-full px-4 py-2 rounded-lg font-medium transition-all duration-300 mt-auto;
   background: linear-gradient(135deg, #703a95, #8b5cf6) !important;
   color: white !important;
 }

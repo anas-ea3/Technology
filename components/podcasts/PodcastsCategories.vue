@@ -18,7 +18,7 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         <!-- Category 1: UAE Labor Law -->
         <div class="category-card group cursor-pointer transform transition-all duration-300 hover:scale-105">
-          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full">
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full flex flex-col">
             <!-- Category Icon -->
             <div class="flex items-center justify-center w-16 h-16 rounded-2xl mb-6 transition-all duration-300" 
                  style="background: linear-gradient(135deg, #ef4444, #dc2626) !important;">
@@ -61,7 +61,7 @@
             </div>
 
             <!-- Browse Button -->
-            <div class="flex items-center justify-between">
+            <div class="flex items-center justify-between mt-auto">
               <button class="inline-flex items-center text-sm font-medium text-purple-600 group-hover:text-purple-700 transition-colors">
                 Browse Episodes
                 <font-awesome-icon 
@@ -79,7 +79,7 @@
 
         <!-- Category 2: Leadership & Management -->
         <div class="category-card group cursor-pointer transform transition-all duration-300 hover:scale-105">
-          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full">
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full flex flex-col">
             <!-- Category Icon -->
             <div class="flex items-center justify-center w-16 h-16 rounded-2xl mb-6 transition-all duration-300" 
                  style="background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;">
@@ -122,7 +122,7 @@
             </div>
 
             <!-- Browse Button -->
-            <div class="flex items-center justify-between">
+            <div class="flex items-center justify-between mt-auto">
               <button class="inline-flex items-center text-sm font-medium text-purple-600 group-hover:text-purple-700 transition-colors">
                 Browse Episodes
                 <font-awesome-icon 
@@ -140,7 +140,7 @@
 
         <!-- Category 3: Recruitment & Talent -->
         <div class="category-card group cursor-pointer transform transition-all duration-300 hover:scale-105">
-          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full">
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full flex flex-col">
             <!-- Category Icon -->
             <div class="flex items-center justify-center w-16 h-16 rounded-2xl mb-6 transition-all duration-300" 
                  style="background: linear-gradient(135deg, #10b981, #059669) !important;">
@@ -183,7 +183,7 @@
             </div>
 
             <!-- Browse Button -->
-            <div class="flex items-center justify-between">
+            <div class="flex items-center justify-between mt-auto">
               <button class="inline-flex items-center text-sm font-medium text-purple-600 group-hover:text-purple-700 transition-colors">
                 Browse Episodes
                 <font-awesome-icon 
@@ -201,7 +201,7 @@
 
         <!-- Category 4: Employee Engagement -->
         <div class="category-card group cursor-pointer transform transition-all duration-300 hover:scale-105">
-          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full">
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full flex flex-col">
             <!-- Category Icon -->
             <div class="flex items-center justify-center w-16 h-16 rounded-2xl mb-6 transition-all duration-300" 
                  style="background: linear-gradient(135deg, #ec4899, #be185d) !important;">
@@ -244,7 +244,7 @@
             </div>
 
             <!-- Browse Button -->
-            <div class="flex items-center justify-between">
+            <div class="flex items-center justify-between mt-auto">
               <button class="inline-flex items-center text-sm font-medium text-purple-600 group-hover:text-purple-700 transition-colors">
                 Browse Episodes
                 <font-awesome-icon 
@@ -262,7 +262,7 @@
 
         <!-- Category 5: HR Technology -->
         <div class="category-card group cursor-pointer transform transition-all duration-300 hover:scale-105">
-          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full">
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full flex flex-col">
             <!-- Category Icon -->
             <div class="flex items-center justify-center w-16 h-16 rounded-2xl mb-6 transition-all duration-300" 
                  style="background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;">
@@ -305,7 +305,7 @@
             </div>
 
             <!-- Browse Button -->
-            <div class="flex items-center justify-between">
+            <div class="flex items-center justify-between mt-auto">
               <button class="inline-flex items-center text-sm font-medium text-purple-600 group-hover:text-purple-700 transition-colors">
                 Browse Episodes
                 <font-awesome-icon 
@@ -323,7 +323,7 @@
 
         <!-- Category 6: Payroll & Benefits -->
         <div class="category-card group cursor-pointer transform transition-all duration-300 hover:scale-105">
-          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full">
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 h-full flex flex-col">
             <!-- Category Icon -->
             <div class="flex items-center justify-center w-16 h-16 rounded-2xl mb-6 transition-all duration-300" 
                  style="background: linear-gradient(135deg, #f59e0b, #d97706) !important;">
@@ -366,7 +366,7 @@
             </div>
 
             <!-- Browse Button -->
-            <div class="flex items-center justify-between">
+            <div class="flex items-center justify-between mt-auto">
               <button class="inline-flex items-center text-sm font-medium text-purple-600 group-hover:text-purple-700 transition-colors">
                 Browse Episodes
                 <font-awesome-icon 

@@ -612,6 +612,8 @@ export default Vue.extend({
 
 .resource-card {
   @apply bg-white rounded-2xl border border-gray-200 shadow-sm transition-all duration-300 hover:shadow-lg overflow-hidden;
+  @apply flex flex-col;
+  min-height: 500px;
 }
 
 .resource-card:hover {
@@ -687,7 +689,7 @@ export default Vue.extend({
 }
 
 .resource-content {
-  @apply px-6 pb-4;
+  @apply px-6 pb-4 flex-1 flex flex-col;
 }
 
 .resource-title {
@@ -735,7 +737,7 @@ export default Vue.extend({
 }
 
 .resource-actions {
-  @apply px-6 pb-6 flex space-x-2;
+  @apply px-6 pb-6 flex space-x-2 mt-auto;
 }
 
 .download-btn {
@@ -772,7 +774,7 @@ export default Vue.extend({
 }
 
 .collection-card {
-  @apply bg-gradient-to-br from-emerald-50 to-green-50 rounded-2xl p-6 border border-emerald-200;
+  @apply bg-gradient-to-br from-emerald-50 to-green-50 rounded-2xl p-6 border border-emerald-200 flex flex-col;
 }
 
 .collection-header {
@@ -817,7 +819,7 @@ export default Vue.extend({
 }
 
 .collection-actions {
-  @apply flex items-center justify-between;
+  @apply flex items-center justify-between mt-auto;
 }
 
 .collection-download-btn {
