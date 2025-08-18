@@ -181,28 +181,6 @@
                   <font-awesome-icon :icon="['fas', 'cloud']" class="text-6xl text-blue-500 mb-4" />
                   <div class="text-lg font-semibold text-blue-700 mb-2">Cloud-Based Platform</div>
                   <div class="text-sm text-blue-600">SaaS attendance management solution</div>
-                  
-                  <!-- Feature Icons -->
-                  <div class="feature-icons grid grid-cols-3 gap-4 mt-6">
-                    <div class="feature-icon-item">
-                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #dbeafe !important;">
-                        <font-awesome-icon :icon="['fas', 'mobile-alt']" style="color: #2563eb !important;" />
-                      </div>
-                      <div class="text-xs text-gray-600">Mobile App</div>
-                    </div>
-                    <div class="feature-icon-item">
-                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #dbeafe !important;">
-                        <font-awesome-icon :icon="['fas', 'chart-line']" style="color: #2563eb !important;" />
-                      </div>
-                      <div class="text-xs text-gray-600">Analytics</div>
-                    </div>
-                    <div class="feature-icon-item">
-                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #dbeafe !important;">
-                        <font-awesome-icon :icon="['fas', 'sync-alt']" style="color: #2563eb !important;" />
-                      </div>
-                      <div class="text-xs text-gray-600">Integration</div>
-                    </div>
-                  </div>
                 </div>
               </div>
             </div>
@@ -217,27 +195,6 @@
                   <div class="text-lg font-semibold text-purple-700 mb-2">Hybrid Solution</div>
                   <div class="text-sm text-purple-600">Cloud + biometric hardware</div>
                   
-                  <!-- Feature Icons -->
-                  <div class="feature-icons grid grid-cols-3 gap-4 mt-6">
-                    <div class="feature-icon-item">
-                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #f3e8ff !important;">
-                        <font-awesome-icon :icon="['fas', 'fingerprint']" style="color: #9333ea !important;" />
-                      </div>
-                      <div class="text-xs text-gray-600">Biometric</div>
-                    </div>
-                    <div class="feature-icon-item">
-                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #f3e8ff !important;">
-                        <font-awesome-icon :icon="['fas', 'shield-alt']" style="color: #9333ea !important;" />
-                      </div>
-                      <div class="text-xs text-gray-600">Secure</div>
-                    </div>
-                    <div class="feature-icon-item">
-                      <div class="w-10 h-10 rounded-full flex items-center justify-center mx-auto mb-2" style="background-color: #f3e8ff !important;">
-                        <font-awesome-icon :icon="['fas', 'building']" style="color: #9333ea !important;" />
-                      </div>
-                      <div class="text-xs text-gray-600">On-site</div>
-                    </div>
-                  </div>
                 </div>
               </div>
               
