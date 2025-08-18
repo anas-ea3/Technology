@@ -15,19 +15,7 @@
 
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Explore
-          <span
-            class="relative inline-block"
-            style="
-              background: linear-gradient(
-                135deg,
-                #3b82f6 0%,
-                #9333ea 100%
-              ) !important;
-              -webkit-background-clip: text;
-              -webkit-text-fill-color: transparent;
-              background-clip: text;
-            "
-          >
+          <span class="relative inline-block gradient-text">
             Discussion Topics
           </span>
         </h2>
@@ -45,14 +33,7 @@
         >
           <div class="flex items-center mb-6">
             <div
-              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4"
-              style="
-                background: linear-gradient(
-                  135deg,
-                  #3b82f6 0%,
-                  #1d4ed8 100%
-                ) !important;
-              "
+              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4 icon-bg-blue"
             >
               <font-awesome-icon
                 :icon="['fas', 'lightbulb']"
@@ -106,14 +87,7 @@
         >
           <div class="flex items-center mb-6">
             <div
-              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4"
-              style="
-                background: linear-gradient(
-                  135deg,
-                  #10b981 0%,
-                  #059669 100%
-                ) !important;
-              "
+              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4 icon-bg-green"
             >
               <font-awesome-icon
                 :icon="['fas', 'gavel']"
@@ -169,14 +143,7 @@
         >
           <div class="flex items-center mb-6">
             <div
-              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4"
-              style="
-                background: linear-gradient(
-                  135deg,
-                  #8b5cf6 0%,
-                  #7c3aed 100%
-                ) !important;
-              "
+              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4 icon-bg-purple"
             >
               <font-awesome-icon
                 :icon="['fas', 'laptop-code']"
@@ -232,14 +199,7 @@
         >
           <div class="flex items-center mb-6">
             <div
-              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4"
-              style="
-                background: linear-gradient(
-                  135deg,
-                  #f59e0b 0%,
-                  #d97706 100%
-                ) !important;
-              "
+              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4 icon-bg-orange"
             >
               <font-awesome-icon
                 :icon="['fas', 'heart']"
@@ -295,14 +255,7 @@
         >
           <div class="flex items-center mb-6">
             <div
-              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4"
-              style="
-                background: linear-gradient(
-                  135deg,
-                  #ef4444 0%,
-                  #dc2626 100%
-                ) !important;
-              "
+              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4 icon-bg-red"
             >
               <font-awesome-icon
                 :icon="['fas', 'question-circle']"
@@ -356,14 +309,7 @@
         >
           <div class="flex items-center mb-6">
             <div
-              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4"
-              style="
-                background: linear-gradient(
-                  135deg,
-                  #06b6d4 0%,
-                  #0891b2 100%
-                ) !important;
-              "
+              class="w-16 h-16 rounded-2xl flex items-center justify-center mr-4 icon-bg-cyan"
             >
               <font-awesome-icon
                 :icon="['fas', 'chart-line']"
@@ -417,14 +363,7 @@
       <!-- CTA Section -->
       <div class="text-center mt-16">
         <button
-          class="px-8 py-4 rounded-xl font-semibold text-lg text-white transition-all duration-300 hover:transform hover:scale-105 shadow-lg hover:shadow-xl"
-          style="
-            background: linear-gradient(
-              135deg,
-              #3b82f6 0%,
-              #9333ea 100%
-            ) !important;
-          "
+          class="px-8 py-4 rounded-xl font-semibold text-lg text-white transition-all duration-300 hover:transform hover:scale-105 shadow-lg hover:shadow-xl view-categories-btn"
         >
           View All Categories
         </button>
@@ -461,6 +400,44 @@ export default Vue.extend({
 
 .category-card:hover::before {
   transform: scaleX(1);
+}
+
+/* Gradient text for heading */
+.gradient-text {
+  background: linear-gradient(135deg, #3b82f6 0%, #9333ea 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Button styles */
+.view-categories-btn {
+  background: linear-gradient(135deg, #3b82f6 0%, #9333ea 100%);
+}
+
+/* Icon background gradients */
+.icon-bg-blue {
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+}
+
+.icon-bg-green {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.icon-bg-purple {
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+}
+
+.icon-bg-orange {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+.icon-bg-red {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.icon-bg-cyan {
+  background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
 }
 
 /* Responsive adjustments */

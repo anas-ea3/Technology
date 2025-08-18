@@ -15,19 +15,7 @@
 
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Featured
-          <span
-            class="relative inline-block"
-            style="
-              background: linear-gradient(
-                135deg,
-                #f59e0b 0%,
-                #d97706 100%
-              ) !important;
-              -webkit-background-clip: text;
-              -webkit-text-fill-color: transparent;
-              background-clip: text;
-            "
-          >
+          <span class="relative inline-block gradient-text-orange">
             Discussions
           </span>
         </h2>
@@ -58,14 +46,7 @@
               </div>
             </div>
             <div
-              class="px-3 py-1 rounded-full text-xs font-medium text-white"
-              style="
-                background: linear-gradient(
-                  135deg,
-                  #3b82f6 0%,
-                  #1d4ed8 100%
-                ) !important;
-              "
+              class="px-3 py-1 rounded-full text-xs font-medium text-white badge-blue"
             >
               Hot Topic
             </div>
@@ -145,14 +126,7 @@
               </div>
             </div>
             <div
-              class="px-3 py-1 rounded-full text-xs font-medium text-white"
-              style="
-                background: linear-gradient(
-                  135deg,
-                  #10b981 0%,
-                  #059669 100%
-                ) !important;
-              "
+              class="px-3 py-1 rounded-full text-xs font-medium text-white badge-green"
             >
               Trending
             </div>
@@ -232,14 +206,7 @@
               </div>
             </div>
             <div
-              class="px-3 py-1 rounded-full text-xs font-medium text-white"
-              style="
-                background: linear-gradient(
-                  135deg,
-                  #8b5cf6 0%,
-                  #7c3aed 100%
-                ) !important;
-              "
+              class="px-3 py-1 rounded-full text-xs font-medium text-white badge-purple"
             >
               Expert
             </div>
@@ -319,14 +286,7 @@
               </div>
             </div>
             <div
-              class="px-3 py-1 rounded-full text-xs font-medium text-white"
-              style="
-                background: linear-gradient(
-                  135deg,
-                  #ef4444 0%,
-                  #dc2626 100%
-                ) !important;
-              "
+              class="px-3 py-1 rounded-full text-xs font-medium text-white badge-red"
             >
               Urgent
             </div>
@@ -392,14 +352,7 @@
       <!-- Bottom CTA -->
       <div class="text-center">
         <div
-          class="inline-block p-8 rounded-2xl text-white mb-8"
-          style="
-            background: linear-gradient(
-              135deg,
-              #667eea 0%,
-              #764ba2 100%
-            ) !important;
-          "
+          class="inline-block p-8 rounded-2xl text-white mb-8 discussion-cta-bg"
         >
           <h3 class="text-2xl font-bold mb-4">Start Your Own Discussion</h3>
           <p class="text-white/90 mb-6 max-w-md">
@@ -445,6 +398,36 @@ export default Vue.extend({
 
 .discussion-card:hover::before {
   transform: scaleX(1);
+}
+
+/* Gradient text for heading */
+.gradient-text-orange {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Badge styles */
+.badge-blue {
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+}
+
+.badge-green {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.badge-purple {
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+}
+
+.badge-red {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+/* CTA section background */
+.discussion-cta-bg {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
 }
 
 /* Responsive adjustments */

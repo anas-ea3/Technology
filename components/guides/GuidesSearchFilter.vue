@@ -367,15 +367,7 @@
                 </span>
               </div>
               <button
-                class="result-button w-full py-2 px-4 rounded-lg font-medium transition-all duration-300"
-                style="
-                  background: linear-gradient(
-                    135deg,
-                    #667eea 0%,
-                    #764ba2 100%
-                  ) !important;
-                  color: white;
-                "
+                class="result-button w-full py-2 px-4 rounded-lg font-medium transition-all duration-300 read-guide-btn"
               >
                 Read Guide
                 <font-awesome-icon
@@ -402,15 +394,7 @@
           </p>
           <button
             @click="clearAllFilters"
-            class="clear-button px-6 py-3 rounded-lg font-semibold transition-all duration-300"
-            style="
-              background: linear-gradient(
-                135deg,
-                #667eea 0%,
-                #764ba2 100%
-              ) !important;
-              color: white;
-            "
+            class="clear-button px-6 py-3 rounded-lg font-semibold transition-all duration-300 clear-filters-btn"
           >
             Clear All Filters
           </button>
@@ -725,6 +709,17 @@ export default Vue.extend({
 .result-button:hover {
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Button Styles */
+.read-guide-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.clear-filters-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
 }
 
 /* Pagination */
