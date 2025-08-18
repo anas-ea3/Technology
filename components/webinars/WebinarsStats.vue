@@ -307,7 +307,8 @@ export default Vue.extend({
 }
 
 .stat-number {
-  @apply text-3xl font-bold text-gray-800;
+  @apply text-3xl font-bold;
+  color: #374151 !important;
 }
 
 .stat-label {
@@ -429,7 +430,8 @@ export default Vue.extend({
 }
 
 .metric-number {
-  @apply text-4xl font-bold text-gray-800 mb-2;
+  @apply text-4xl font-bold mb-2;
+  color: #374151 !important;
 }
 
 .metric-label {

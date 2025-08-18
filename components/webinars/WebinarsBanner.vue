@@ -186,7 +186,7 @@
                   </div>
                 </div>
 
-                <div class="flex flex-col sm:flex-row gap-4">
+                <!-- <div class="flex flex-col sm:flex-row gap-4">
                   <button class="btn btn-primary group" @click="scrollToWebinars">
                     <font-awesome-icon :icon="['fas', 'play']" class="mr-2" />
                     View Upcoming Sessions
@@ -204,7 +204,7 @@
                       Schedule Custom Training
                     </button>
                   </NuxtLink>
-                </div>
+                </div> -->
               </div>
             </div>
 
@@ -497,16 +497,16 @@ export default Vue.extend({
 
 /* Text Gradient Safe */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #9333ea, #ec4899);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  color: #667eea;
+  color: #9333ea;
 }
 
 @supports not (background-clip: text) {
   .text-gradient-safe {
-    color: #667eea !important;
+    color: #9333ea !important;
     background: none !important;
   }
 }
@@ -578,22 +578,22 @@ export default Vue.extend({
   @apply text-center;
 }
 
-/* Buttons */
+/* Buttons - Match HomeBanner.vue styling exactly */
 .btn {
   @apply px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 hover:-translate-y-1;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
 .btn-primary {
-  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  background: linear-gradient(to right, #9333ea, #ec4899) !important;
   color: white !important;
   border: none !important;
-  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  box-shadow: 0 4px 15px rgba(147, 51, 234, 0.4);
 }
 
 .btn-primary:hover {
-  background: linear-gradient(90deg, #5a67d8 0%, #6b46c1 100%) !important;
-  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+  background: linear-gradient(to right, #7c3aed, #db2777) !important;
+  box-shadow: 0 8px 25px rgba(147, 51, 234, 0.6);
 }
 
 .btn-secondary {

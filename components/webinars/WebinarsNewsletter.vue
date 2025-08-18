@@ -12,7 +12,7 @@
             
             <h3 class="newsletter-title">
               Never Miss a 
-              <span class="text-gradient">Learning Opportunity</span>
+              <span class="text-gradient-safe">Learning Opportunity</span>
             </h3>
             
             <p class="newsletter-description">
@@ -262,6 +262,21 @@ export default Vue.extend({
   -webkit-text-fill-color: transparent;
 }
 
+.text-gradient-safe {
+  background: linear-gradient(135deg, #60a5fa, #34d399);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #60a5fa;
+}
+
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #60a5fa !important;
+    background: none !important;
+  }
+}
+
 .newsletter-description {
   @apply text-lg text-gray-200 leading-relaxed mb-8;
 }
@@ -335,15 +350,17 @@ export default Vue.extend({
 }
 
 .subscribe-btn {
-  @apply w-full px-6 py-4 bg-gradient-to-r from-blue-600 to-green-600 text-white rounded-lg;
+  @apply w-full px-6 py-4 text-white rounded-lg;
   @apply font-semibold transition-all duration-300 transform hover:scale-105;
   @apply flex items-center justify-center;
   @apply disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none;
-  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+  background: linear-gradient(to right, #2563eb, #16a34a) !important;
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
 }
 
 .subscribe-btn:hover:not(:disabled) {
-  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.6);
+  background: linear-gradient(to right, #1d4ed8, #15803d) !important;
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.6);
 }
 
 /* Success Message */
@@ -375,6 +392,7 @@ export default Vue.extend({
 
 .stat-number {
   @apply text-2xl font-bold;
+  color: white !important;
 }
 
 .stat-label {

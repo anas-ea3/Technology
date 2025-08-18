@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Follow Your
           <span
-            class="text-gradient bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
+            class="text-gradient-safe bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
           >
             Learning Journey
           </span>
@@ -307,6 +307,22 @@ export default Vue.extend({
   -webkit-text-fill-color: transparent;
 }
 
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #9333ea, #ec4899);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #9333ea;
+}
+
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #9333ea !important;
+    background: none !important;
+  }
+}
+
 /* Badge */
 .badge {
   backdrop-filter: blur(10px);
@@ -455,8 +471,15 @@ export default Vue.extend({
 }
 
 .start-btn {
-  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white;
-  @apply hover:from-purple-700 hover:to-pink-700 transform hover:scale-105;
+  background: linear-gradient(to right, #9333ea, #ec4899) !important;
+  color: white !important;
+  transform: scale(1);
+  transition: all 0.3s ease;
+}
+
+.start-btn:hover {
+  background: linear-gradient(to right, #7c3aed, #db2777) !important;
+  transform: scale(1.05);
 }
 
 .start-btn:disabled {

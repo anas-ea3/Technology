@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Choose from
           <span
-            class="text-gradient bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
+            class="text-gradient-safe bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
           >
             Professional
           </span>
@@ -275,6 +275,22 @@ export default Vue.extend({
   -webkit-text-fill-color: transparent;
 }
 
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #9333ea, #ec4899);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #9333ea;
+}
+
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #9333ea !important;
+    background: none !important;
+  }
+}
+
 /* Badge */
 .badge {
   backdrop-filter: blur(10px);
@@ -373,14 +389,16 @@ export default Vue.extend({
 }
 
 .category-btn {
-  @apply w-full px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl;
+  @apply w-full px-6 py-3 text-white rounded-xl;
   @apply font-semibold transition-all duration-300 transform hover:scale-105;
   @apply flex items-center justify-center;
-  box-shadow: 0 4px 15px rgba(168, 85, 247, 0.3);
+  background: linear-gradient(to right, #9333ea, #ec4899) !important;
+  box-shadow: 0 4px 15px rgba(147, 51, 234, 0.3);
 }
 
 .category-btn:hover {
-  box-shadow: 0 8px 25px rgba(168, 85, 247, 0.4);
+  background: linear-gradient(to right, #7c3aed, #db2777) !important;
+  box-shadow: 0 8px 25px rgba(147, 51, 234, 0.5);
 }
 
 /* Mobile Responsiveness */

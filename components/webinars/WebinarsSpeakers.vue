@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Learn from
           <span
-            class="text-gradient bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
+            class="text-gradient-safe bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
           >
             Industry Leaders
           </span>
@@ -278,6 +278,22 @@ export default Vue.extend({
   -webkit-text-fill-color: transparent;
 }
 
+/* Text Gradient Safe */
+.text-gradient-safe {
+  background: linear-gradient(135deg, #9333ea, #ec4899);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #9333ea;
+}
+
+@supports not (background-clip: text) {
+  .text-gradient-safe {
+    color: #9333ea !important;
+    background: none !important;
+  }
+}
+
 /* Badge */
 .badge {
   backdrop-filter: blur(10px);
@@ -291,7 +307,8 @@ export default Vue.extend({
 
 .speaker-card {
   @apply bg-white rounded-2xl shadow-lg border border-gray-200 overflow-hidden;
-  @apply transition-all duration-300 cursor-pointer relative;
+  @apply transition-all duration-300 cursor-pointer relative flex flex-col;
+  min-height: 600px;
 }
 
 .speaker-card:hover {
@@ -349,7 +366,7 @@ export default Vue.extend({
 }
 
 .speaker-card-content {
-  @apply p-6;
+  @apply p-6 flex-1 flex flex-col;
 }
 
 .speaker-card-name {
@@ -417,7 +434,7 @@ export default Vue.extend({
 }
 
 .speaker-card-actions {
-  @apply flex space-x-3 p-6 pt-0;
+  @apply flex space-x-3 p-6 pt-0 mt-auto;
 }
 
 .speaker-btn {
@@ -430,8 +447,15 @@ export default Vue.extend({
 }
 
 .follow-btn {
-  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white;
-  @apply hover:from-purple-700 hover:to-pink-700 transform hover:scale-105;
+  background: linear-gradient(to right, #9333ea, #ec4899) !important;
+  color: white !important;
+  transform: scale(1);
+  transition: all 0.3s ease;
+}
+
+.follow-btn:hover {
+  background: linear-gradient(to right, #7c3aed, #db2777) !important;
+  transform: scale(1.05);
 }
 
 .speaker-card-overlay {
@@ -453,14 +477,16 @@ export default Vue.extend({
 }
 
 .view-all-speakers-btn {
-  @apply px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full;
+  @apply px-8 py-4 text-white rounded-full;
   @apply font-semibold transition-all duration-300 transform hover:scale-105;
   @apply flex items-center;
-  box-shadow: 0 4px 15px rgba(168, 85, 247, 0.3);
+  background: linear-gradient(to right, #9333ea, #ec4899) !important;
+  box-shadow: 0 4px 15px rgba(147, 51, 234, 0.3);
 }
 
 .view-all-speakers-btn:hover {
-  box-shadow: 0 8px 25px rgba(168, 85, 247, 0.4);
+  background: linear-gradient(to right, #7c3aed, #db2777) !important;
+  box-shadow: 0 8px 25px rgba(147, 51, 234, 0.5);
 }
 
 /* Mobile Responsiveness */
