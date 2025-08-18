@@ -1,10 +1,5 @@
 <template>
   <div class="recruitment-page">
-    <!-- Navigation -->
-    <div class="navbar-container sticky top-0 z-50">
-      <Navbar />
-    </div>
-    
     <RecruitmentBanner />
     <RecruitmentServices />
     <RecruitmentProcess />
@@ -16,7 +11,6 @@
 
 <script lang="ts">
 import Vue from 'vue'
-import Navbar from '~/components/Navbar/index.vue'
 import RecruitmentBanner from '~/components/recruitment/RecruitmentBanner.vue'
 import RecruitmentServices from '~/components/recruitment/RecruitmentServices.vue'
 import RecruitmentProcess from '~/components/recruitment/RecruitmentProcess.vue'
@@ -28,7 +22,6 @@ export default Vue.extend({
   name: 'RecruitmentPage',
   layout: 'IndexLayout',
   components: {
-    Navbar,
     RecruitmentBanner,
     RecruitmentServices,
     RecruitmentProcess,

@@ -1,10 +1,5 @@
 <template>
   <div class="what-is-hrms">
-    <!-- Navigation -->
-    <div class="navbar-container sticky top-0 z-50">
-      <Navbar />
-    </div>
-
     <!-- Hero Section -->
     <HrmsHero />
 
@@ -32,7 +27,6 @@
 
 <script lang="ts">
 import Vue from 'vue'
-import Navbar from '~/components/Navbar/index.vue'
 import HrmsHero from '~/components/hrms/HrmsHero.vue'
 import HrmsDefinition from '~/components/hrms/HrmsDefinition.vue'
 import HrmsModules from '~/components/hrms/HrmsModules.vue'
@@ -45,7 +39,6 @@ import Footer from '~/components/Footer.vue'
 export default Vue.extend({
   name: 'WhatIsHrms',
   components: {
-    Navbar,
     HrmsHero,
     HrmsDefinition,
     HrmsModules,

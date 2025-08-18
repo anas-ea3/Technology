@@ -26,7 +26,7 @@
         <div class="ai-feature-card">
           <div class="feature-icon-wrapper">
             <div class="feature-icon predictive">
-              <font-awesome-icon :icon="['fas', 'crystal-ball']" />
+              <font-awesome-icon :icon="['fas', 'chart-simple']" />
             </div>
           </div>
           <h3 class="feature-title">Predictive Analytics</h3>
@@ -56,7 +56,7 @@
         <div class="ai-feature-card">
           <div class="feature-icon-wrapper">
             <div class="feature-icon reports">
-              <font-awesome-icon :icon="['fas', 'file-chart-column']" />
+              <font-awesome-icon :icon="['fas', 'file']" />
             </div>
           </div>
           <h3 class="feature-title">Auto Reports</h3>

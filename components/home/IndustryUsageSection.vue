@@ -60,7 +60,7 @@
           <div class="image-overlay"></div>
           <div class="image-content">
             <div class="industry-icon">
-              <font-awesome-icon :icon="['fas', 'heartbeat']" />
+              <font-awesome-icon :icon="['fas', 'notes-medical']" />
             </div>
             <h3 class="industry-title">Healthcare</h3>
             <p class="industry-description">Ensure compliance with healthcare regulations and complex shift schedules</p>

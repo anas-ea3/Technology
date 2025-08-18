@@ -3,124 +3,6 @@
     class="hero-banner-wrapper"
     :class="currentView === 0 ? 'ai-view' : 'hr-view'"
   >
-    <!-- Sticky Navbar integrated in hero -->
-    <nav
-      :class="
-        'hero-navbar fixed top-0 w-full z-50 transition-all duration-300' +
-        (scrolled
-          ? ' bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200/30 scrolled'
-          : ' bg-transparent')
-      "
-    >
-      <div class="container mx-auto px-4 xl:px-6">
-        <div class="flex justify-between items-center py-4">
-          <!-- Logo -->
-          <div class="navbar-brand">
-            <NuxtLink to="/" class="block">
-              <img
-                class="h-10 w-auto transition-all duration-300"
-                :class="scrolled ? 'h-8' : 'h-10'"
-                src="~/assets/logo.svg"
-                alt="RadixHR Logo"
-              />
-            </NuxtLink>
-          </div>
-
-          <!-- Desktop Navigation -->
-          <div class="hidden lg:flex items-center space-x-8">
-            <NuxtLink
-              to="/"
-              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
-            >
-              Home
-            </NuxtLink>
-            <NuxtLink
-              to="/why-radixhr"
-              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
-            >
-              Why RadixHR
-            </NuxtLink>
-            <div class="relative group">
-              <button
-                :class="
-                  'nav-link flex items-center ' +
-                  (scrolled ? 'text-gray-800' : 'text-white')
-                "
-              >
-                Product
-                <font-awesome-icon
-                  :icon="['fas', 'chevron-down']"
-                  class="ml-1 text-xs"
-                />
-              </button>
-              <div
-                class="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300"
-              >
-                <div class="py-2">
-                  <NuxtLink
-                    to="/product/people-management"
-                    class="dropdown-link"
-                  >
-                    <font-awesome-icon
-                      :icon="['fas', 'users-gear']"
-                      class="mr-3"
-                    />
-                    People Management
-                  </NuxtLink>
-                  <NuxtLink to="/product/payroll" class="dropdown-link">
-                    <font-awesome-icon
-                      :icon="['fas', 'money-check-dollar']"
-                      class="mr-3"
-                    />
-                    Payroll
-                  </NuxtLink>
-                  <NuxtLink to="/product/attendance" class="dropdown-link">
-                    <font-awesome-icon
-                      :icon="['fas', 'calendar']"
-                      class="mr-3"
-                    />
-                    Attendance
-                  </NuxtLink>
-                </div>
-              </div>
-            </div>
-            <NuxtLink
-              to="/blogs"
-              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
-            >
-              Blogs
-            </NuxtLink>
-            <NuxtLink
-              to="/contact"
-              :class="'nav-link ' + (scrolled ? 'text-gray-800' : 'text-white')"
-            >
-              Contact
-            </NuxtLink>
-          </div>
-
-          <!-- CTA Buttons -->
-          <div class="hidden lg:flex items-center space-x-4">
-            <a href="tel:+971528621714" class="cta-phone">
-              <font-awesome-icon :icon="['fas', 'phone']" class="mr-2" />
-              +971 52 86 21714
-            </a>
-            <NuxtLink to="/contact" class="cta-demo">
-              <font-awesome-icon :icon="['fas', 'circle-play']" class="mr-2" />
-              Book Demo
-            </NuxtLink>
-          </div>
-
-          <!-- Mobile Menu Button -->
-          <button
-            class="lg:hidden mobile-menu-btn"
-            :class="scrolled ? 'text-gray-800' : 'text-white'"
-            @click="toggleMobileMenu"
-          >
-            <font-awesome-icon :icon="['fas', 'bars']" class="text-xl" />
-          </button>
-        </div>
-      </div>
-    </nav>
 
     <!-- Hero Section -->
     <div
@@ -771,8 +653,6 @@ import Vue from 'vue'
 export default Vue.extend({
   data() {
     return {
-      scrolled: false,
-      mobileMenuOpen: false,
       activeCard: 0,
       cardRotationInterval: null as NodeJS.Timeout | null,
       currentView: 0, // 0 = AI Employee, 1 = HR Management
@@ -794,10 +674,8 @@ export default Vue.extend({
   },
   methods: {
     handleScroll() {
-      this.scrolled = window.scrollY > 50
-    },
-    toggleMobileMenu() {
-      this.mobileMenuOpen = !this.mobileMenuOpen
+      // Handle scroll events if needed
+      // This method was referenced in mounted/beforeDestroy but was missing
     },
     startCardRotation() {
       // Check current view and rotate cards accordingly
@@ -864,65 +742,6 @@ export default Vue.extend({
   background-image: url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
 }
 
-/* Navigation Styles */
-.hero-navbar {
-  backdrop-filter: blur(10px);
-}
-
-.nav-link {
-  @apply font-medium transition-all duration-300;
-  position: relative;
-}
-
-.nav-link:hover {
-  color: #a855f7 !important;
-}
-
-.nav-link:after {
-  content: '';
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 0;
-  height: 2px;
-  background: linear-gradient(90deg, #a855f7, #ec4899);
-  transition: width 0.3s ease;
-}
-
-.nav-link:hover:after,
-.nav-link.nuxt-link-exact-active:after {
-  width: 100%;
-}
-
-.nav-link.nuxt-link-exact-active {
-  color: #a855f7 !important;
-  font-weight: 600;
-}
-
-.dropdown-link {
-  @apply block px-4 py-2 text-gray-700 hover:bg-gray-50 hover:text-purple-600 transition-colors duration-200;
-}
-
-.cta-phone {
-  @apply px-4 py-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-l-lg hover:bg-white/20 transition-all duration-300;
-  color: white !important;
-}
-
-/* Ensure phone number stays visible when scrolled */
-.hero-navbar.scrolled .cta-phone {
-  background: rgba(168, 85, 247, 0.1);
-  border-color: rgba(168, 85, 247, 0.3);
-  color: #8b5cf6 !important;
-}
-
-.hero-navbar.scrolled .cta-phone:hover {
-  background: rgba(168, 85, 247, 0.2);
-  color: #7c3aed !important;
-}
-
-.cta-demo {
-  @apply px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-r-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105;
-}
 
 /* Content Views */
 .content-view {

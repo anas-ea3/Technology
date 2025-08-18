@@ -1,10 +1,5 @@
 <template>
   <div class="what-is-payroll">
-    <!-- Navigation -->
-    <div class="navbar-container sticky top-0 z-50">
-      <Navbar />
-    </div>
-
     <!-- Hero Section -->
     <PayrollHero />
 
@@ -32,7 +27,6 @@
 
 <script lang="ts">
 import Vue from 'vue'
-import Navbar from '~/components/Navbar/index.vue'
 import PayrollHero from '~/components/whatIsPayroll/PayrollHero.vue'
 import PayrollDefinition from '~/components/whatIsPayroll/PayrollDefinition.vue'
 import PayrollFeaturesList from '~/components/whatIsPayroll/PayrollFeaturesList.vue'
@@ -45,7 +39,6 @@ import Footer from '~/components/Footer.vue'
 export default Vue.extend({
   name: 'WhatIsPayroll',
   components: {
-    Navbar,
     PayrollHero,
     PayrollDefinition,
     PayrollFeaturesList,

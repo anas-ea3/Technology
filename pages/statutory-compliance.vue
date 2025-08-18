@@ -1,10 +1,5 @@
 <template>
   <div class="statutory-compliance">
-    <!-- Navigation -->
-    <div class="navbar-container sticky top-0 z-50">
-      <Navbar />
-    </div>
-
     <!-- Hero Section -->
     <StatutoryComplianceHero />
 
@@ -23,7 +18,6 @@
 
 <script lang="ts">
 import Vue from 'vue'
-import Navbar from '~/components/Navbar/index.vue'
 import StatutoryComplianceHero from '~/components/statutoryCompliance/StatutoryComplianceHero.vue'
 import StatutoryComplianceContent from '~/components/statutoryCompliance/StatutoryComplianceContent.vue'
 import StatutoryComplianceFeatures from '~/components/statutoryCompliance/StatutoryComplianceFeatures.vue'
@@ -33,7 +27,6 @@ import Footer from '~/components/Footer.vue'
 export default Vue.extend({
   name: 'StatutoryCompliance',
   components: {
-    Navbar,
     StatutoryComplianceHero,
     StatutoryComplianceContent,
     StatutoryComplianceFeatures,

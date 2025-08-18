@@ -524,25 +524,25 @@
                     </div>
                     <div class="dept-bars">
                       <div class="dept-bar-group">
-                        <div class="dept-bar sales" style="height: 85%">
+                        <div class="dept-bar sales" style="height: 180px">
                           <div class="bar-tooltip">Sales: 85%</div>
                         </div>
                         <span class="bar-label">Sales</span>
                       </div>
                       <div class="dept-bar-group">
-                        <div class="dept-bar engineering" style="height: 92%">
+                        <div class="dept-bar engineering" style="height: 220px">
                           <div class="bar-tooltip">Engineering: 92%</div>
                         </div>
                         <span class="bar-label">Engineering</span>
                       </div>
                       <div class="dept-bar-group">
-                        <div class="dept-bar marketing" style="height: 78%">
+                        <div class="dept-bar marketing" style="height: 160px">
                           <div class="bar-tooltip">Marketing: 78%</div>
                         </div>
                         <span class="bar-label">Marketing</span>
                       </div>
                       <div class="dept-bar-group">
-                        <div class="dept-bar finance" style="height: 88%">
+                        <div class="dept-bar finance" style="height: 200px">
                           <div class="bar-tooltip">Finance: 88%</div>
                         </div>
                         <span class="bar-label">Finance</span>
@@ -570,7 +570,7 @@
                   <div class="ai-insights-list">
                     <div class="ai-insight-item priority-high">
                       <div class="insight-indicator high">
-                        <font-awesome-icon :icon="['fas', 'exclamation-circle']" />
+                        <font-awesome-icon :icon="['fas', 'clock']" />
                       </div>
                       <div class="insight-details">
                         <p class="insight-message">3 employees approaching overtime limit</p>
@@ -1100,7 +1100,7 @@ export default Vue.extend({
 
 /* Performance Chart */
 .performance-chart {
-  @apply relative h-64;
+  @apply relative h-80;
 }
 
 .chart-grid {
