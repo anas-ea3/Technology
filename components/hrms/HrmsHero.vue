@@ -24,7 +24,7 @@
           
           <h1 class="hero-title text-5xl lg:text-6xl font-bold leading-tight mb-6">
             What is
-            <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">HRMS</span>?
+            <span class="hrms-gradient-text bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">HRMS</span>?
           </h1>
           
           <p class="hero-description text-xl text-gray-200 mb-8 leading-relaxed max-w-lg">
@@ -217,6 +217,23 @@ export default Vue.extend({
   to {
     opacity: 1;
     transform: translateX(0);
+  }
+}
+
+.hrms-gradient-text {
+  background: linear-gradient(135deg, #60a5fa 0%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  /* Fallback for browsers that don't support gradient text */
+  color: #60a5fa;
+}
+
+/* Ensure gradient text works in all browsers */
+@supports not (-webkit-background-clip: text) {
+  .hrms-gradient-text {
+    color: #60a5fa !important;
+    background: none !important;
   }
 }
 
