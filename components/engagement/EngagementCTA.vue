@@ -1,5 +1,5 @@
 <template>
-  <section class="engagement-cta py-20 relative overflow-hidden" style="background: linear-gradient(135deg, #dc2626 0%, #ec4899 50%, #b91c1c 100%) !important;">
+  <section class="engagement-cta py-20 relative overflow-hidden" style="background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 50%, #4c1d95 100%) !important;">
     <!-- Background Effects -->
     <div class="absolute inset-0">
       <div class="cta-background">
@@ -52,7 +52,7 @@
             </span>
           </h2>
 
-          <p class="text-xl text-red-100 leading-relaxed mb-8">
+          <p class="text-xl text-purple-100 leading-relaxed mb-8">
             Join over 500+ organizations that have already revolutionized their employee 
             engagement with RadixHR's proven strategies and cutting-edge tools.
           </p>
@@ -222,7 +222,7 @@
                 <h3 class="urgency-title text-2xl font-bold text-white mb-4">
                   Limited Time: Implementation Bonus
                 </h3>
-                <p class="urgency-description text-red-100 leading-relaxed mb-4">
+                <p class="urgency-description text-purple-100 leading-relaxed mb-4">
                   Organizations that start their engagement transformation this month receive 
                   complimentary setup, additional analytics features, and 3 months of premium support.
                 </p>

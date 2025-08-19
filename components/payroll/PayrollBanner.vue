@@ -43,7 +43,7 @@
               Streamlined
               <span
                 class="text-gradient-safe"
-                style="background: linear-gradient(90deg, #10b981 0%, #3b82f6 100%) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;"
+                style="background: linear-gradient(90deg, #703a95 0%, #9700ff 100%) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;"
                 >Payroll</span
               ><br />
               Management
@@ -145,10 +145,10 @@ export default Vue.extend({
 
 /* Text Gradient Safe - Production Compatible */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #10b981, #3b82f6) !important;
-  background: -webkit-linear-gradient(135deg, #10b981, #3b82f6) !important;
-  background: -moz-linear-gradient(135deg, #10b981, #3b82f6) !important;
-  background: -o-linear-gradient(135deg, #10b981, #3b82f6) !important;
+  background: linear-gradient(135deg, #703a95, #9700ff) !important;
+  background: -webkit-linear-gradient(135deg, #703a95, #9700ff) !important;
+  background: -moz-linear-gradient(135deg, #703a95, #9700ff) !important;
+  background: -o-linear-gradient(135deg, #703a95, #9700ff) !important;
   -webkit-background-clip: text !important;
   -moz-background-clip: text !important;
   background-clip: text !important;
@@ -163,9 +163,9 @@ export default Vue.extend({
 /* Fallback for unsupported browsers */
 @supports not (background-clip: text) {
   .text-gradient-safe {
-    color: #10b981 !important;
+    color: #703a95 !important;
     background: none !important;
-    -webkit-text-fill-color: #10b981 !important;
+    -webkit-text-fill-color: #703a95 !important;
   }
 }
 
@@ -175,8 +175,8 @@ export default Vue.extend({
   position: absolute;
   top: 0;
   left: 0;
-  background: linear-gradient(135deg, #10b981, #3b82f6);
-  background: -webkit-linear-gradient(135deg, #10b981, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #9700ff);
+  background: -webkit-linear-gradient(135deg, #703a95, #9700ff);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -186,8 +186,8 @@ export default Vue.extend({
 
 .badge {
   backdrop-filter: blur(10px);
-  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.15);
-  background: linear-gradient(135deg, #10b981, #3b82f6) !important;
+  box-shadow: 0 4px 15px rgba(112, 58, 149, 0.15);
+  background: linear-gradient(135deg, #703a95, #9700ff) !important;
   color: white !important;
 }
 
@@ -221,8 +221,8 @@ export default Vue.extend({
   position: absolute;
   background: linear-gradient(
     45deg,
-    rgba(16, 185, 129, 0.1),
-    rgba(59, 130, 246, 0.1)
+    rgba(112, 58, 149, 0.1),
+    rgba(151, 0, 255, 0.1)
   );
   border-radius: 50%;
   animation: float 6s ease-in-out infinite;
@@ -267,15 +267,15 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  background: linear-gradient(90deg, #10b981 0%, #3b82f6 100%) !important;
+  background: linear-gradient(90deg, #703a95 0%, #9700ff 100%) !important;
   color: white !important;
   border: none !important;
-  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+  box-shadow: 0 4px 15px rgba(112, 58, 149, 0.4);
 }
 
 .btn-primary:hover {
-  background: linear-gradient(90deg, #059669 0%, #2563eb 100%) !important;
-  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
+  background: linear-gradient(90deg, #532b6e 0%, #7a00cc 100%) !important;
+  box-shadow: 0 8px 25px rgba(112, 58, 149, 0.6);
 }
 
 .btn-secondary {

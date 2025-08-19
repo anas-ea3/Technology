@@ -44,7 +44,7 @@
           <!-- Stat 3: Uptime -->
           <div class="stat-card bg-white rounded-2xl shadow-lg p-8 text-center border border-gray-100 hover:shadow-xl transition-all duration-300">
             <div class="w-16 h-16 rounded-full mx-auto mb-6 flex items-center justify-center" style="background: linear-gradient(135deg, #10b981, #059669) !important;">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-white text-2xl" />
+              <font-awesome-icon :icon="['fas', 'shield']" class="text-white text-2xl" />
             </div>
             <div class="stat-number text-4xl font-bold text-gray-900 mb-2" data-target="99.9">0</div>
             <div class="text-lg font-semibold text-green-600 mb-2">Platform Uptime</div>

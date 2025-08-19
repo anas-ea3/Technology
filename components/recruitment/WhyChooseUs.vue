@@ -45,7 +45,7 @@
 
           <div class="benefit-item">
             <div class="benefit-icon bg-green-500">
-              <font-awesome-icon :icon="['fas', 'shield-check']" />
+              <font-awesome-icon :icon="['fas', 'percent']" />
             </div>
             <div class="benefit-content">
               <h3 class="benefit-title">Quality Guarantee</h3>
@@ -57,7 +57,7 @@
 
           <div class="benefit-item">
             <div class="benefit-icon bg-red-500">
-              <font-awesome-icon :icon="['fas', 'globe-asia']" />
+              <font-awesome-icon :icon="['fas', 'globe']" />
             </div>
             <div class="benefit-content">
               <h3 class="benefit-title">UAE Market Expertise</h3>

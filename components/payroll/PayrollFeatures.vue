@@ -14,7 +14,7 @@
               <path
                 d="M 10,0 L 0,0 0,10"
                 fill="none"
-                stroke="#10b981"
+                stroke="#703a95"
                 stroke-width="0.5"
               />
             </pattern>
@@ -28,12 +28,12 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-green-600 to-blue-600 px-6 py-3 rounded-full inline-block mb-6 border border-green-200"
+          class="badge bg-gradient-to-r from-primary to-purple-600 px-6 py-3 rounded-full inline-block mb-6 border border-primary/20"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
               :icon="['fas', 'money-check-dollar']"
-              class="mr-2 text-green-600"
+              class="mr-2 text-primary"
             />
             <span class="font-semibold" style="color: #fff"
               >Payroll Features</span
@@ -44,7 +44,7 @@
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Complete
           <span
-            class="text-gradient-safe bg-gradient-to-r from-green-600 to-blue-600"
+            class="text-gradient-safe bg-gradient-to-r from-primary to-purple-600"
             >Payroll Management</span
           >
           Suite
@@ -423,17 +423,17 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .text-gradient-safe {
-  background: linear-gradient(135deg, #10b981, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #9700ff);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  color: #10b981; /* Fallback color for browsers that don't support gradient text */
+  color: #703a95; /* Fallback color for browsers that don't support gradient text */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient-safe {
-    color: #10b981 !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }
@@ -441,14 +441,14 @@ export default Vue.extend({
 /* Additional fallback for specific browsers that may have issues */
 @media screen and (-webkit-min-device-pixel-ratio: 0) {
   .text-gradient-safe {
-    color: #10b981 !important;
+    color: #703a95 !important;
   }
 }
 
 /* Force color for production environments */
 .text-gradient-safe {
-  color: #10b981 !important;
-  background: linear-gradient(135deg, #10b981, #3b82f6) !important;
+  color: #703a95 !important;
+  background: linear-gradient(135deg, #703a95, #9700ff) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -456,8 +456,8 @@ export default Vue.extend({
 
 .badge {
   backdrop-filter: blur(10px);
-  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.15);
-  background: linear-gradient(135deg, #10b981, #3b82f6) !important;
+  box-shadow: 0 4px 15px rgba(112, 58, 149, 0.15);
+  background: linear-gradient(135deg, #703a95, #9700ff) !important;
   color: white !important;
 }
 
@@ -469,7 +469,7 @@ export default Vue.extend({
 .feature-card {
   @apply p-8 rounded-3xl border transition-all duration-500 cursor-pointer relative overflow-hidden;
   background: linear-gradient(135deg, #ffffff 0%, #fafbfc 100%);
-  border-color: rgba(16, 185, 129, 0.1);
+  border-color: rgba(112, 58, 149, 0.1);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
 }
 
@@ -478,16 +478,16 @@ export default Vue.extend({
   @apply absolute inset-0 opacity-0 transition-opacity duration-500;
   background: linear-gradient(
     135deg,
-    rgba(16, 185, 129, 0.05),
-    rgba(59, 130, 246, 0.05)
+    rgba(112, 58, 149, 0.05),
+    rgba(151, 0, 255, 0.05)
   );
 }
 
 .feature-card:hover,
 .feature-card.active {
   transform: translateY(-8px);
-  box-shadow: 0 20px 50px rgba(16, 185, 129, 0.15);
-  border-color: rgba(16, 185, 129, 0.3);
+  box-shadow: 0 20px 50px rgba(112, 58, 149, 0.15);
+  border-color: rgba(112, 58, 149, 0.3);
 }
 
 .feature-card:hover::before,
@@ -505,7 +505,7 @@ export default Vue.extend({
 }
 
 .automated-icon {
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, #703a95, #532b6e);
 }
 .groups-icon {
   background: linear-gradient(135deg, #3b82f6, #1d4ed8);
@@ -525,9 +525,9 @@ export default Vue.extend({
 
 .ai-badge {
   @apply flex items-center space-x-2 px-3 py-1 rounded-full text-xs font-medium;
-  background: linear-gradient(135deg, #10b981, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #9700ff);
   color: white;
-  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+  box-shadow: 0 4px 15px rgba(112, 58, 149, 0.3);
 }
 
 .feature-title {
@@ -540,7 +540,7 @@ export default Vue.extend({
 
 .feature-stats {
   @apply flex items-center justify-between mb-6 p-4 rounded-xl;
-  background: rgba(16, 185, 129, 0.05);
+  background: rgba(112, 58, 149, 0.05);
 }
 
 .stat-item {
@@ -548,7 +548,8 @@ export default Vue.extend({
 }
 
 .stat-number {
-  @apply block text-2xl font-bold text-green-600;
+  @apply block text-2xl font-bold;
+  color: #703a95;
 }
 
 .stat-label {
@@ -564,31 +565,31 @@ export default Vue.extend({
 }
 
 .check-icon {
-  @apply text-green-500;
+  color: #703a95;
 }
 
 /* Buttons */
 .btn-primary {
   @apply inline-flex items-center px-8 py-4 rounded-xl font-semibold text-white transition-all duration-300;
-  background: linear-gradient(135deg, #10b981, #3b82f6);
-  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3);
+  background: linear-gradient(135deg, #703a95, #9700ff);
+  box-shadow: 0 8px 25px rgba(112, 58, 149, 0.3);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 35px rgba(16, 185, 129, 0.4);
+  box-shadow: 0 12px 35px rgba(112, 58, 149, 0.4);
 }
 
 .btn-secondary {
   @apply inline-flex items-center px-8 py-4 rounded-xl font-semibold text-gray-700 border-2 transition-all duration-300;
   background: rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(20px);
-  border-color: rgba(16, 185, 129, 0.2);
+  border-color: rgba(112, 58, 149, 0.2);
 }
 
 .btn-secondary:hover {
   transform: translateY(-2px);
-  border-color: rgba(16, 185, 129, 0.4);
+  border-color: rgba(112, 58, 149, 0.4);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
 }
 

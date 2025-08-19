@@ -9,12 +9,12 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-red-100 to-pink-100 text-red-600 px-6 py-3 rounded-full inline-block mb-6 border border-red-200 backdrop-blur-sm"
+          class="badge bg-gradient-to-r from-purple-100 to-pink-100 text-purple-600 px-6 py-3 rounded-full inline-block mb-6 border border-purple-200 backdrop-blur-sm"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
               :icon="['fas', 'route']"
-              class="mr-2 text-red-500"
+              class="mr-2 text-purple-500"
             />
             <span class="font-medium">Our Process</span>
           </div>
@@ -23,7 +23,7 @@
         <h2 class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6">
           Our Employee Engagement
           <span
-            class="text-gradient-safe bg-gradient-to-r from-red-600 to-pink-600 bg-clip-text text-transparent"
+            class="text-gradient-safe bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
           >
             Journey
           </span>
@@ -257,7 +257,7 @@
                   <!-- Optimization cycle visualization -->
                   <div class="optimization-cycle">
                     <div class="cycle-center">
-                      <font-awesome-icon :icon="['fas', 'infinity']" class="text-red-500" />
+                      <font-awesome-icon :icon="['fas', 'infinity']" class="text-purple-500" />
                     </div>
                     <div class="cycle-elements">
                       <div class="cycle-element element-1"></div>
@@ -295,7 +295,7 @@
 
       <!-- Process Summary -->
       <div class="process-summary mt-16">
-        <div class="summary-card glassmorphism p-8 rounded-3xl border border-red-100" style="background: linear-gradient(90deg, rgba(254, 242, 242, 0.8) 0%, rgba(253, 242, 248, 0.8) 100%) !important;">
+        <div class="summary-card glassmorphism p-8 rounded-3xl border border-purple-100" style="background: linear-gradient(90deg, rgba(243, 232, 255, 0.8) 0%, rgba(253, 242, 248, 0.8) 100%) !important;">
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
               <h3 class="text-2xl font-bold text-gray-800 mb-4">
@@ -308,15 +308,15 @@
               </p>
               <div class="summary-stats grid grid-cols-3 gap-4">
                 <div class="stat-item text-center">
-                  <div class="stat-number text-2xl font-bold text-red-600">3-6</div>
+                  <div class="stat-number text-2xl font-bold text-purple-600">3-6</div>
                   <div class="stat-label text-sm text-gray-600">Months to Impact</div>
                 </div>
                 <div class="stat-item text-center">
-                  <div class="stat-number text-2xl font-bold text-red-600">24/7</div>
+                  <div class="stat-number text-2xl font-bold text-purple-600">24/7</div>
                   <div class="stat-label text-sm text-gray-600">Support Available</div>
                 </div>
                 <div class="stat-item text-center">
-                  <div class="stat-number text-2xl font-bold text-red-600">100%</div>
+                  <div class="stat-number text-2xl font-bold text-purple-600">100%</div>
                   <div class="stat-label text-sm text-gray-600">Satisfaction Rate</div>
                 </div>
               </div>
@@ -326,7 +326,7 @@
                 <!-- Circular process flow -->
                 <div class="circular-flow">
                   <div class="flow-center">
-                    <font-awesome-icon :icon="['fas', 'heart']" class="text-3xl text-red-500" />
+                    <font-awesome-icon :icon="['fas', 'heart']" class="text-3xl text-purple-500" />
                   </div>
                   <div class="flow-steps">
                     <div class="flow-step step-assess">Assess</div>
@@ -376,17 +376,17 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 /* Text gradient fallback styles for engagement colors */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #dc2626, #ec4899);
+  background: linear-gradient(135deg, #703a95, #ec4899);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  color: #dc2626; /* Fallback color for browsers that don't support gradient text */
+  color: #703a95; /* Fallback color for browsers that don't support gradient text */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient-safe {
-    color: #dc2626 !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }
@@ -394,14 +394,14 @@ export default Vue.extend({
 /* Additional fallback for specific browsers that may have issues */
 @media screen and (-webkit-min-device-pixel-ratio: 0) {
   .text-gradient-safe {
-    color: #dc2626 !important;
+    color: #703a95 !important;
   }
 }
 
 /* Force color for production environments */
 .text-gradient-safe {
-  color: #dc2626 !important;
-  background: linear-gradient(135deg, #dc2626, #ec4899) !important;
+  color: #703a95 !important;
+  background: linear-gradient(135deg, #703a95, #ec4899) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -410,9 +410,9 @@ export default Vue.extend({
 /* Background Pattern */
 .geometric-pattern {
   background-image: 
-    radial-gradient(circle at 20% 20%, rgba(239, 68, 68, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(244, 63, 94, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 40% 60%, rgba(239, 68, 68, 0.05) 0%, transparent 50%);
+    radial-gradient(circle at 20% 20%, rgba(112, 58, 149, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(124, 58, 237, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 60%, rgba(112, 58, 149, 0.05) 0%, transparent 50%);
   background-size: 400px 400px, 300px 300px, 500px 500px;
   background-position: 0 0, 100% 100%, 50% 50%;
   animation: patternFloat 20s ease-in-out infinite;
@@ -445,16 +445,16 @@ export default Vue.extend({
   width: 4px;
   height: 100%;
   background: linear-gradient(to bottom, 
-    rgba(239, 68, 68, 0.2) 0%, 
-    rgba(239, 68, 68, 0.4) 50%, 
-    rgba(239, 68, 68, 0.2) 100%) !important;
+    rgba(112, 58, 149, 0.2) 0%, 
+    rgba(112, 58, 149, 0.4) 50%, 
+    rgba(112, 58, 149, 0.2) 100%) !important;
   border-radius: 2px;
 }
 
 .timeline-progress {
   width: 100%;
   height: 0%;
-  background: linear-gradient(to bottom, #ef4444, #f87171) !important;
+  background: linear-gradient(to bottom, #703a95, #9d4edd) !important;
   border-radius: 2px;
   animation: timelineProgress 3s ease-out forwards;
   animation-delay: 1s;
@@ -488,7 +488,7 @@ export default Vue.extend({
   top: 50%;
   width: 60px;
   height: 2px;
-  background: linear-gradient(90deg, rgba(239, 68, 68, 0.4), rgba(239, 68, 68, 0.8));
+  background: linear-gradient(90deg, rgba(112, 58, 149, 0.4), rgba(112, 58, 149, 0.8));
   z-index: 15;
 }
 
@@ -533,7 +533,7 @@ export default Vue.extend({
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(239, 68, 68, 0.05), rgba(244, 63, 94, 0.05));
+  background: linear-gradient(135deg, rgba(112, 58, 149, 0.05), rgba(157, 78, 221, 0.05));
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -549,7 +549,7 @@ export default Vue.extend({
   right: 2rem;
   width: 60px;
   height: 60px;
-  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+  background: linear-gradient(135deg, #9d4edd, #703a95) !important;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -557,7 +557,7 @@ export default Vue.extend({
   color: white;
   font-weight: bold;
   font-size: 1.2rem;
-  box-shadow: 0 8px 25px rgba(239, 68, 68, 0.4);
+  box-shadow: 0 8px 25px rgba(112, 58, 149, 0.4);
   z-index: 20;
 }
 
@@ -578,14 +578,14 @@ export default Vue.extend({
 .step-icon {
   width: 80px;
   height: 80px;
-  background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(244, 63, 94, 0.1));
-  border: 2px solid rgba(239, 68, 68, 0.2);
+  background: linear-gradient(135deg, rgba(112, 58, 149, 0.1), rgba(157, 78, 221, 0.1));
+  border: 2px solid rgba(112, 58, 149, 0.2);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 2rem;
-  color: #ef4444;
+  color: #703a95;
   flex-shrink: 0;
 }
 
@@ -608,8 +608,8 @@ export default Vue.extend({
   position: relative;
   width: 40px;
   height: 50px;
-  background: rgba(239, 68, 68, 0.1);
-  border: 1px solid rgba(239, 68, 68, 0.2);
+  background: rgba(112, 58, 149, 0.1);
+  border: 1px solid rgba(112, 58, 149, 0.2);
   border-radius: 4px;
 }
 
@@ -618,7 +618,7 @@ export default Vue.extend({
   left: 6px;
   right: 6px;
   height: 2px;
-  background: rgba(239, 68, 68, 0.3);
+  background: rgba(112, 58, 149, 0.3);
   border-radius: 1px;
 }
 
@@ -632,7 +632,7 @@ export default Vue.extend({
   left: 6px;
   width: 8px;
   height: 8px;
-  background: #ef4444;
+  background: #703a95;
   border-radius: 2px;
 }
 
@@ -645,7 +645,7 @@ export default Vue.extend({
 .data-point {
   width: 6px;
   height: 6px;
-  background: rgba(239, 68, 68, 0.6);
+  background: rgba(112, 58, 149, 0.6);
   border-radius: 50%;
   animation: dataPointPulse 2s ease-in-out infinite;
 }
@@ -676,7 +676,7 @@ export default Vue.extend({
   position: absolute;
   width: 16px;
   height: 16px;
-  background: rgba(239, 68, 68, 0.6);
+  background: rgba(112, 58, 149, 0.6);
   border-radius: 4px;
   animation: elementFloat 3s ease-in-out infinite;
 }
@@ -714,7 +714,7 @@ export default Vue.extend({
   position: absolute;
   width: 2px;
   height: 20px;
-  background: rgba(239, 68, 68, 0.3);
+  background: rgba(112, 58, 149, 0.3);
 }
 
 .arrow-1 {
@@ -740,8 +740,8 @@ export default Vue.extend({
 .phase {
   width: 40px;
   height: 40px;
-  background: rgba(239, 68, 68, 0.1);
-  border: 2px solid rgba(239, 68, 68, 0.3);
+  background: rgba(112, 58, 149, 0.1);
+  border: 2px solid rgba(112, 58, 149, 0.3);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -764,7 +764,7 @@ export default Vue.extend({
   left: 0;
   right: 0;
   height: 2px;
-  background: linear-gradient(90deg, rgba(239, 68, 68, 0.2), rgba(239, 68, 68, 0.6), rgba(239, 68, 68, 0.2));
+  background: linear-gradient(90deg, rgba(112, 58, 149, 0.2), rgba(112, 58, 149, 0.6), rgba(112, 58, 149, 0.2));
   transform: translateY(-50%);
 }
 
@@ -784,7 +784,7 @@ export default Vue.extend({
 .metric-chart {
   position: absolute;
   border-radius: 2px;
-  background: rgba(239, 68, 68, 0.3);
+  background: rgba(112, 58, 149, 0.3);
   animation: chartGrow 3s ease-in-out infinite;
 }
 
@@ -851,7 +851,7 @@ export default Vue.extend({
   position: absolute;
   width: 12px;
   height: 12px;
-  background: rgba(239, 68, 68, 0.6);
+  background: rgba(112, 58, 149, 0.6);
   border-radius: 50%;
   animation: cycleRotate 4s linear infinite;
 }
@@ -914,7 +914,7 @@ export default Vue.extend({
 }
 
 .feature-icon {
-  color: #ef4444;
+  color: #703a95;
   margin-right: 0.75rem;
   width: 16px;
   flex-shrink: 0;
@@ -940,7 +940,7 @@ export default Vue.extend({
   width: 60px;
   height: 60px;
   background: white;
-  border: 3px solid #ef4444;
+  border: 3px solid #703a95;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -958,15 +958,15 @@ export default Vue.extend({
   position: absolute;
   width: 50px;
   height: 50px;
-  background: rgba(239, 68, 68, 0.1);
-  border: 2px solid rgba(239, 68, 68, 0.3);
+  background: rgba(112, 58, 149, 0.1);
+  border: 2px solid rgba(112, 58, 149, 0.3);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 0.7rem;
   font-weight: 600;
-  color: #ef4444;
+  color: #703a95;
   text-align: center;
   animation: flowStepFloat 6s ease-in-out infinite;
 }

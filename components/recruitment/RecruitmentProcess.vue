@@ -45,7 +45,7 @@
           <div class="step-indicator">
             <div class="step-number">2</div>
             <div class="step-icon bg-blue-500">
-              <font-awesome-icon :icon="['fas', 'search']" />
+              <font-awesome-icon :icon="['fas', 'question']" />
             </div>
           </div>
           <div class="step-content">
@@ -108,7 +108,7 @@
           <div class="step-indicator">
             <div class="step-number">5</div>
             <div class="step-icon bg-red-500">
-              <font-awesome-icon :icon="['fas', 'calendar-alt']" />
+              <font-awesome-icon :icon="['fas', 'calendar']" />
             </div>
           </div>
           <div class="step-content">
@@ -161,14 +161,14 @@
           </div>
           <div class="benefit-card">
             <div class="benefit-icon bg-green-100 text-green-600">
-              <font-awesome-icon :icon="['fas', 'target']" />
+              <font-awesome-icon :icon="['fas', 'bullseye']" />
             </div>
             <h4 class="benefit-title">High Accuracy</h4>
             <p class="benefit-description">95% candidate retention rate after 1 year</p>
           </div>
           <div class="benefit-card">
             <div class="benefit-icon bg-blue-100 text-blue-600">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" />
+              <font-awesome-icon :icon="['fas', 'shield']" />
             </div>
             <h4 class="benefit-title">Quality Assurance</h4>
             <p class="benefit-description">Comprehensive screening and verification process</p>

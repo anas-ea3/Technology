@@ -32,7 +32,7 @@
             </div>
             <div class="benefit-item">
               <div class="benefit-icon">
-                <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-purple-600" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="text-purple-600" />
               </div>
               <h3 class="benefit-title">100% Secure</h3>
               <p class="benefit-description">Enterprise-grade security with full UAE compliance</p>
@@ -106,7 +106,7 @@
           <div class="process-step">
             <div class="step-number">2</div>
             <div class="step-icon">
-              <font-awesome-icon :icon="['fas', 'cogs']" />
+              <font-awesome-icon :icon="['fas', 'user-gear']" />
             </div>
             <h4 class="step-title">Setup</h4>
             <p class="step-description">

@@ -1,32 +1,22 @@
 <template>
-  <!-- Mobile Menu Overlay -->
-  <div
-    :class="`fixed inset-0 bg-black/50 backdrop-blur-sm z-40 transition-opacity duration-300 ${
-      isOpen ? 'opacity-100' : 'opacity-0 pointer-events-none'
-    }`"
-    @click="closeMobileMenu"
-  >
-    <!-- Mobile Menu Panel -->
+  <div>
+    <!-- Mobile Menu Overlay -->
     <div
-      :class="`fixed top-0 right-0 w-full max-w-sm h-full bg-white shadow-2xl transform transition-transform duration-300 z-50 ${
-        isOpen ? 'translate-x-0' : 'translate-x-full'
+      v-if="isOpen"
+      class="fixed inset-0 bg-transparent z-30"
+      @click="closeMobileMenu"
+    />
+    
+    <!-- Mobile Menu Dropdown -->
+    <div
+      :class="`fixed left-4 right-4 top-full bg-white/95 backdrop-blur-md shadow-xl rounded-lg border border-gray-200/30 z-40 transition-all duration-300 ${
+        isOpen ? 'opacity-100 translate-y-2' : 'opacity-0 -translate-y-4 pointer-events-none'
       }`"
       @click.stop
     >
-      <!-- Mobile Menu Header -->
-      <div class="flex items-center justify-end p-4 border-b border-gray-200">
-        <button
-          @click="closeMobileMenu"
-          class="p-2 text-gray-600 hover:text-gray-900 transition-colors duration-200 rounded-full hover:bg-gray-100"
-          aria-label="Close menu"
-        >
-          <font-awesome-icon :icon="['fas', 'times']" class="text-xl" />
-        </button>
-      </div>
-
       <!-- Mobile Menu Content -->
-      <div class="flex flex-col h-full overflow-y-auto">
-        <nav class="p-4 space-y-3 flex-1 w-full">
+      <div class="max-h-80 overflow-y-auto">
+        <nav class="p-3 space-y-1">
           <!-- Simple Links -->
           <NuxtLink
             v-for="(item, index) in simpleNavItems"
@@ -63,7 +53,7 @@
                 activeDropdown === index ? 'open' : ''
               }`"
             >
-              <div class="py-2 pl-4 space-y-2">
+              <div class="py-1 pl-3 space-y-1">
                 <div v-for="(item, itemIndex) in dropdown.items" :key="itemIndex" class="block w-full">
                   <!-- Regular Item -->
                   <NuxtLink
@@ -96,7 +86,7 @@
                         activeSubmenu[index] === itemIndex ? 'open' : ''
                       }`"
                     >
-                      <div class="py-2 pl-4 space-y-2">
+                      <div class="py-1 pl-3 space-y-1">
                         <NuxtLink
                           v-for="(subItem, subIndex) in item.submenu"
                           :key="subIndex"
@@ -116,7 +106,7 @@
         </nav>
 
         <!-- Mobile CTA Section -->
-        <div class="mt-auto p-4 border-t border-gray-200 space-y-3 bg-gray-50">
+        <div class="p-3 border-t border-gray-200/50 space-y-2 bg-gray-50/80">
           <a
             href="tel:+971528621714"
             class="mobile-cta-phone"
@@ -205,6 +195,10 @@ export default Vue.extend({
         this.resetMobileMenu()
       }
     },
+    '$route'() {
+      // Close mobile menu when route changes
+      this.closeMobileMenu()
+    },
   },
   beforeDestroy() {
     document.body.style.overflow = ''
@@ -237,10 +231,11 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .mobile-nav-link {
-  @apply block px-4 py-4 text-gray-800 font-medium rounded-lg hover:bg-gray-50 hover:text-purple-600 transition-all duration-200 text-base border-b border-gray-100;
-  min-height: 56px;
+  @apply block px-3 py-2.5 text-gray-800 font-medium rounded-md hover:bg-gray-50/80 hover:text-purple-600 transition-all duration-200 text-sm;
+  min-height: 40px;
   display: flex;
   align-items: center;
+  border-bottom: 1px solid rgba(229, 231, 235, 0.2);
 }
 
 .mobile-nav-link.nuxt-link-exact-active {
@@ -264,10 +259,11 @@ export default Vue.extend({
 }
 
 .mobile-sub-link {
-  @apply block px-4 py-3 text-gray-600 text-base font-medium rounded-md hover:bg-gray-50 hover:text-purple-600 transition-all duration-200 border-b border-gray-50;
-  min-height: 48px;
+  @apply block px-3 py-2 text-gray-600 text-sm font-medium rounded-md hover:bg-gray-50/60 hover:text-purple-600 transition-all duration-200;
+  min-height: 36px;
   display: flex;
   align-items: center;
+  border-bottom: 1px solid rgba(229, 231, 235, 0.15);
 }
 
 .mobile-sub-link.nuxt-link-exact-active {
@@ -290,11 +286,12 @@ export default Vue.extend({
 }
 
 .mobile-subsub-link {
-  @apply block px-4 py-3 text-gray-500 text-sm rounded-md hover:bg-gray-50 hover:text-purple-600 transition-all duration-200 border-b border-gray-50;
-  min-height: 44px;
+  @apply block px-3 py-1.5 text-gray-500 text-sm rounded-md hover:bg-gray-50/40 hover:text-purple-600 transition-all duration-200;
+  min-height: 32px;
   display: flex;
   align-items: center;
-  margin-left: 1rem;
+  margin-left: 0.75rem;
+  border-bottom: 1px solid rgba(229, 231, 235, 0.1);
 }
 
 .mobile-subsub-link.nuxt-link-exact-active {
@@ -303,11 +300,11 @@ export default Vue.extend({
 }
 
 .mobile-cta-phone {
-  @apply flex items-center w-full px-4 py-3 text-gray-700 bg-gray-100 rounded-lg hover:bg-gray-200 transition-all duration-200;
+  @apply flex items-center w-full px-3 py-2.5 text-gray-700 bg-gray-100/60 rounded-lg hover:bg-gray-200/60 transition-all duration-200 text-sm;
 }
 
 .mobile-cta-demo {
-  @apply flex items-center justify-center w-full px-4 py-3 text-white rounded-lg transition-all duration-200 transform hover:scale-105;
+  @apply flex items-center justify-center w-full px-3 py-2.5 text-white rounded-lg transition-all duration-200 transform hover:scale-105 text-sm;
   background: linear-gradient(90deg, #703a95 0%, #9333ea 100%) !important;
 }
 

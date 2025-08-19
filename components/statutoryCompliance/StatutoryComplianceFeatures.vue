@@ -35,7 +35,7 @@
         <!-- Risk Mitigation -->
         <div class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
           <div class="feature-icon w-16 h-16 bg-gradient-to-br from-red-500 to-pink-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl">
-            <font-awesome-icon :icon="['fas', 'shield-alt']" />
+            <font-awesome-icon :icon="['fas', 'shield']" />
           </div>
           <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Risk Mitigation</h3>
           <p class="text-gray-600 leading-relaxed text-center">
@@ -59,7 +59,7 @@
         <!-- Operational Excellence -->
         <div class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
           <div class="feature-icon w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl">
-            <font-awesome-icon :icon="['fas', 'cogs']" />
+            <font-awesome-icon :icon="['fas', 'plus']" />
           </div>
           <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Operational Excellence</h3>
           <p class="text-gray-600 leading-relaxed text-center">
@@ -83,7 +83,7 @@
         <!-- Employee Protection -->
         <div class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
           <div class="feature-icon w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl">
-            <font-awesome-icon :icon="['fas', 'users-cog']" />
+            <font-awesome-icon :icon="['fas', 'users']" />
           </div>
           <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Employee Protection</h3>
           <p class="text-gray-600 leading-relaxed text-center">
@@ -121,7 +121,7 @@
           <div class="practice-item bg-white p-6 rounded-xl border border-gray-200">
             <div class="flex items-start gap-4">
               <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-500 rounded-lg flex items-center justify-center">
-                <font-awesome-icon :icon="['fas', 'sync-alt']" class="text-white" />
+                <font-awesome-icon :icon="['fas', 'pen-to-square']" class="text-white" />
               </div>
               <div>
                 <h3 class="text-lg font-bold text-gray-800 mb-2">Stay Updated</h3>
@@ -137,7 +137,7 @@
           <div class="practice-item bg-white p-6 rounded-xl border border-gray-200">
             <div class="flex items-start gap-4">
               <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-green-500 to-teal-500 rounded-lg flex items-center justify-center">
-                <font-awesome-icon :icon="['fas', 'file-alt']" class="text-white" />
+                <font-awesome-icon :icon="['fas', 'file']" class="text-white" />
               </div>
               <div>
                 <h3 class="text-lg font-bold text-gray-800 mb-2">Maintain Documentation</h3>

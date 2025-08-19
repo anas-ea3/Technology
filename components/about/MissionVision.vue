@@ -135,7 +135,7 @@
             <!-- Reliability Pillar -->
             <div class="purpose-pillar text-center">
               <div class="w-16 h-16 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #10b981, #059669) !important;">
-                <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-white text-xl" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="text-white text-xl" />
               </div>
               <h4 class="text-xl font-bold text-gray-900 mb-3">Reliability</h4>
               <p class="text-gray-600 leading-relaxed">

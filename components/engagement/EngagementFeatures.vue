@@ -425,7 +425,7 @@
           <div class="feature-card group">
             <div class="feature-visual">
               <div class="feature-icon">
-                <font-awesome-icon :icon="['fas', 'tasks']" />
+                <font-awesome-icon :icon="['fas', 'circle-play']" />
               </div>
               <div class="feature-animation">
                 <div class="planning-viz">
@@ -461,7 +461,7 @@
           <div class="feature-card group">
             <div class="feature-visual">
               <div class="feature-icon">
-                <font-awesome-icon :icon="['fas', 'mobile-alt']" />
+                <font-awesome-icon :icon="['fas', 'mobile']" />
               </div>
               <div class="feature-animation">
                 <div class="mobile-viz">
@@ -729,7 +729,7 @@ export default Vue.extend({
   border-radius: 50%;
 }
 
-.control-dot.red { background: #ef4444; }
+.control-dot.red { background: #703a95; }
 .control-dot.yellow { background: #f59e0b; }
 .control-dot.green { background: #10b981; }
 
@@ -1020,8 +1020,8 @@ export default Vue.extend({
 }
 
 .action-item.priority-high {
-  background: #fef2f2;
-  border-color: #ef4444;
+  background: #f5f0f9;
+  border-color: #703a95;
 }
 
 .action-item.priority-medium {
@@ -1046,8 +1046,8 @@ export default Vue.extend({
 }
 
 .priority-high .action-icon {
-  background: #fecaca;
-  color: #dc2626;
+  background: #e9d5ff;
+  color: #703a95;
 }
 
 .priority-medium .action-icon {

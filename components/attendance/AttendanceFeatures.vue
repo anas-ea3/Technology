@@ -109,7 +109,7 @@
               </div>
               <div class="feature-list-item flex items-center">
                 <div class="feature-list-icon">
-                  <font-awesome-icon :icon="['fas', 'mobile-alt']" />
+                  <font-awesome-icon :icon="['fas', 'mobile']" />
                 </div>
                 <span>Mobile & Cloud Support</span>
               </div>
@@ -171,7 +171,7 @@
               </div>
               <div class="feature-list-item flex items-center">
                 <div class="feature-list-icon">
-                  <font-awesome-icon :icon="['fas', 'user-cog']" />
+                  <font-awesome-icon :icon="['fas', 'cloud-bolt']" />
                 </div>
                 <span>Easily Manage and Assign</span>
               </div>
@@ -183,7 +183,7 @@
               </div>
               <div class="feature-list-item flex items-center">
                 <div class="feature-list-icon">
-                  <font-awesome-icon :icon="['fas', 'sync-alt']" />
+                  <font-awesome-icon :icon="['fas', 'rotate']" />
                 </div>
                 <span>Avoid Rotating Shifts</span>
               </div>
@@ -200,7 +200,7 @@
         <div class="feature-card">
           <div class="feature-card-header">
             <div class="feature-card-icon holiday-icon">
-              <font-awesome-icon :icon="['fas', 'calendar-alt']" />
+              <font-awesome-icon :icon="['fas', 'calendar']" />
             </div>
             <h4 class="feature-card-title">Weekly Off & Holiday Management</h4>
           </div>
@@ -256,7 +256,7 @@
         <div class="feature-card">
           <div class="feature-card-header">
             <div class="feature-card-icon policy-icon">
-              <font-awesome-icon :icon="['fas', 'file-alt']" />
+              <font-awesome-icon :icon="['fas', 'file']" />
             </div>
             <h4 class="feature-card-title">Multiple Attendance Policies</h4>
           </div>

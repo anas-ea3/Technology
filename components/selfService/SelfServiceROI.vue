@@ -4,12 +4,12 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge badge-gradient-roi text-emerald-600 px-6 py-3 rounded-full inline-block mb-6 border border-emerald-200"
+          class="badge badge-gradient-roi text-primary px-6 py-3 rounded-full inline-block mb-6 border border-gray-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
               :icon="['fas', 'calculator']"
-              class="mr-2 text-emerald-500"
+              class="mr-2 text-primary"
             />
             <span class="font-medium">ROI Calculator</span>
           </div>
@@ -150,7 +150,7 @@
           </div>
 
           <!-- ROI Results -->
-          <div class="roi-results bg-gradient-to-br from-emerald-50 to-green-50 p-8 rounded-3xl border border-emerald-200">
+          <div class="roi-results bg-gradient-to-br from-gray-50 to-purple-50 p-8 rounded-3xl border border-gray-200">
             <h3 class="text-2xl font-bold text-gray-800 mb-6">Your ROI Projection</h3>
             
             <!-- Main ROI Display -->
@@ -178,8 +178,8 @@
                   />
                   <defs>
                     <linearGradient id="roi-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-                      <stop offset="0%" style="stop-color:#10b981" />
-                      <stop offset="100%" style="stop-color:#059669" />
+                      <stop offset="0%" style="stop-color:#703a95" />
+                      <stop offset="100%" style="stop-color:#9700ff" />
                     </linearGradient>
                   </defs>
                 </svg>
@@ -231,7 +231,7 @@
               <div class="breakdown-list space-y-3">
                 <div class="breakdown-item flex items-center justify-between">
                   <div class="item-label flex items-center">
-                    <div class="w-3 h-3 bg-emerald-500 rounded-full mr-3"></div>
+                    <div class="w-3 h-3 bg-primary rounded-full mr-3"></div>
                     <span class="text-sm text-gray-600">Reduced HR Admin Time</span>
                   </div>
                   <div class="item-value text-sm font-medium text-gray-800">
@@ -241,7 +241,7 @@
 
                 <div class="breakdown-item flex items-center justify-between">
                   <div class="item-label flex items-center">
-                    <div class="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
+                    <div class="w-3 h-3 bg-purple-500 rounded-full mr-3"></div>
                     <span class="text-sm text-gray-600">Faster Request Processing</span>
                   </div>
                   <div class="item-value text-sm font-medium text-gray-800">
@@ -251,7 +251,7 @@
 
                 <div class="breakdown-item flex items-center justify-between">
                   <div class="item-label flex items-center">
-                    <div class="w-3 h-3 bg-teal-500 rounded-full mr-3"></div>
+                    <div class="w-3 h-3 bg-purple-400 rounded-full mr-3"></div>
                     <span class="text-sm text-gray-600">Reduced Error Costs</span>
                   </div>
                   <div class="item-value text-sm font-medium text-gray-800">
@@ -261,7 +261,7 @@
 
                 <div class="breakdown-item flex items-center justify-between">
                   <div class="item-label flex items-center">
-                    <div class="w-3 h-3 bg-cyan-500 rounded-full mr-3"></div>
+                    <div class="w-3 h-3 bg-purple-300 rounded-full mr-3"></div>
                     <span class="text-sm text-gray-600">Paper & Storage Savings</span>
                   </div>
                   <div class="item-value text-sm font-medium text-gray-800">
@@ -299,7 +299,7 @@
               </div>
             </div>
             <div class="roi-highlight text-center mb-4">
-              <div class="roi-number text-3xl font-bold text-emerald-600">387%</div>
+              <div class="roi-number text-3xl font-bold text-primary">387%</div>
               <div class="roi-period text-sm text-gray-600">First-year ROI</div>
             </div>
             <p class="testimonial-quote text-gray-600 text-sm italic">
@@ -315,7 +315,7 @@
               </div>
             </div>
             <div class="roi-highlight text-center mb-4">
-              <div class="roi-number text-3xl font-bold text-emerald-600">2.8M</div>
+              <div class="roi-number text-3xl font-bold text-primary">2.8M</div>
               <div class="roi-period text-sm text-gray-600">AED saved in 2 years</div>
             </div>
             <p class="testimonial-quote text-gray-600 text-sm italic">
@@ -331,7 +331,7 @@
               </div>
             </div>
             <div class="roi-highlight text-center mb-4">
-              <div class="roi-number text-3xl font-bold text-emerald-600">3 Months</div>
+              <div class="roi-number text-3xl font-bold text-primary">3 Months</div>
               <div class="roi-period text-sm text-gray-600">Payback period</div>
             </div>
             <p class="testimonial-quote text-gray-600 text-sm italic">
@@ -545,7 +545,7 @@ export default Vue.extend({
 
 .range-slider {
   @apply w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer;
-  background-image: linear-gradient(to right, #10b981, #059669);
+  background-image: linear-gradient(to right, #703a95, #9700ff);
   background-size: 0% 100%;
   background-repeat: no-repeat;
   transition: background-size 0.3s ease;
@@ -553,18 +553,18 @@ export default Vue.extend({
 
 .range-slider::-webkit-slider-thumb {
   @apply appearance-none w-6 h-6 rounded-full bg-white border-4 cursor-pointer;
-  border-color: #10b981;
-  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
+  border-color: #703a95;
+  box-shadow: 0 2px 8px rgba(112, 58, 149, 0.3);
 }
 
 .range-slider::-moz-range-thumb {
   @apply w-6 h-6 rounded-full bg-white border-4 cursor-pointer;
-  border-color: #10b981;
-  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
+  border-color: #703a95;
+  box-shadow: 0 2px 8px rgba(112, 58, 149, 0.3);
 }
 
 .range-value {
-  @apply absolute -top-10 left-1/2 transform -translate-x-1/2 bg-emerald-600 text-white px-3 py-1 rounded-lg text-sm font-semibold;
+  @apply absolute -top-10 left-1/2 transform -translate-x-1/2 bg-primary text-white px-3 py-1 rounded-lg text-sm font-semibold;
 }
 
 .range-value::after {
@@ -574,7 +574,7 @@ export default Vue.extend({
   left: 50%;
   transform: translateX(-50%);
   border: 4px solid transparent;
-  border-top-color: #059669;
+  border-top-color: #532b6e;
 }
 
 /* Radio Options */
@@ -587,7 +587,7 @@ export default Vue.extend({
 }
 
 .radio-option:hover {
-  @apply border-emerald-300 bg-emerald-50;
+  @apply border-purple-300 bg-purple-50;
 }
 
 .radio-input {
@@ -595,11 +595,11 @@ export default Vue.extend({
 }
 
 .radio-input:checked + .radio-content {
-  @apply text-emerald-700;
+  @apply text-primary;
 }
 
 .radio-option:has(.radio-input:checked) {
-  @apply border-emerald-500 bg-emerald-50;
+  @apply border-primary bg-purple-50;
 }
 
 .radio-title {
@@ -643,7 +643,7 @@ export default Vue.extend({
 
 .roi-percentage {
   @apply text-4xl font-bold;
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, #703a95, #9700ff);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -667,7 +667,7 @@ export default Vue.extend({
 }
 
 .cost-savings {
-  @apply bg-emerald-500;
+  @apply bg-primary;
 }
 
 .time-savings {
@@ -702,17 +702,17 @@ export default Vue.extend({
 /* CTA Button */
 .cta-button {
   @apply flex items-center justify-center px-8 py-4 text-white rounded-xl font-semibold transition-all duration-300 transform hover:scale-105;
-  background: linear-gradient(135deg, #059669, #10b981);
-  background: -webkit-linear-gradient(135deg, #059669, #10b981);
-  background: -moz-linear-gradient(135deg, #059669, #10b981);
-  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+  background: linear-gradient(135deg, #703a95, #9700ff);
+  background: -webkit-linear-gradient(135deg, #703a95, #9700ff);
+  background: -moz-linear-gradient(135deg, #703a95, #9700ff);
+  box-shadow: 0 4px 15px rgba(112, 58, 149, 0.3);
 }
 
 .cta-button:hover {
-  background: linear-gradient(135deg, #047857, #059669);
-  background: -webkit-linear-gradient(135deg, #047857, #059669);
-  background: -moz-linear-gradient(135deg, #047857, #059669);
-  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.5);
+  background: linear-gradient(135deg, #532b6e, #703a95);
+  background: -webkit-linear-gradient(135deg, #532b6e, #703a95);
+  background: -moz-linear-gradient(135deg, #532b6e, #703a95);
+  box-shadow: 0 8px 25px rgba(112, 58, 149, 0.5);
 }
 
 /* Testimonial Cards */
@@ -748,27 +748,27 @@ export default Vue.extend({
 
 /* Production-Safe Gradients */
 .badge-gradient-roi {
-  background: linear-gradient(135deg, #d1fae5, #dcfce7);
-  background: -webkit-linear-gradient(135deg, #d1fae5, #dcfce7);
-  background: -moz-linear-gradient(135deg, #d1fae5, #dcfce7);
+  background: linear-gradient(135deg, rgba(112, 58, 149, 0.1), rgba(151, 0, 255, 0.1));
+  background: -webkit-linear-gradient(135deg, rgba(112, 58, 149, 0.1), rgba(151, 0, 255, 0.1));
+  background: -moz-linear-gradient(135deg, rgba(112, 58, 149, 0.1), rgba(151, 0, 255, 0.1));
 }
 
 .text-gradient-roi {
-  background: linear-gradient(135deg, #059669, #10b981);
-  background: -webkit-linear-gradient(135deg, #059669, #10b981);
-  background: -moz-linear-gradient(135deg, #059669, #10b981);
+  background: linear-gradient(135deg, #703a95, #9700ff);
+  background: -webkit-linear-gradient(135deg, #703a95, #9700ff);
+  background: -moz-linear-gradient(135deg, #703a95, #9700ff);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   color: transparent;
   /* Fallback color */
-  color: #059669;
+  color: #703a95;
 }
 
 /* Ensure gradient works in all browsers */
 @supports not (-webkit-background-clip: text) {
   .text-gradient-roi {
-    color: #059669;
+    color: #703a95;
   }
 }
 

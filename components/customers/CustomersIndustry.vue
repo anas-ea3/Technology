@@ -66,7 +66,7 @@
         <!-- Healthcare -->
         <div class="industry-card">
           <div class="industry-icon healthcare">
-            <font-awesome-icon :icon="['fas', 'user-md']" />
+            <font-awesome-icon :icon="['fas', 'heart']" />
           </div>
           <h3 class="industry-name">Healthcare</h3>
           <div class="industry-stats">
@@ -116,7 +116,7 @@
         <!-- Retail & E-commerce -->
         <div class="industry-card">
           <div class="industry-icon retail">
-            <font-awesome-icon :icon="['fas', 'shopping-cart']" />
+            <font-awesome-icon :icon="['fas', 'cart-shopping']" />
           </div>
           <h3 class="industry-name">Retail & E-commerce</h3>
           <div class="industry-stats">
@@ -166,7 +166,7 @@
         <!-- Construction -->
         <div class="industry-card">
           <div class="industry-icon construction">
-            <font-awesome-icon :icon="['fas', 'hard-hat']" />
+            <font-awesome-icon :icon="['fas', 'helmet-safety']" />
           </div>
           <h3 class="industry-name">Construction</h3>
           <div class="industry-stats">

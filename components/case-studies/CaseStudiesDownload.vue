@@ -162,7 +162,7 @@
         <div class="included-grid">
           <div class="included-item">
             <div class="included-icon case-studies">
-              <font-awesome-icon :icon="['fas', 'file-alt']" />
+              <font-awesome-icon :icon="['fas', 'file-circle-check']" />
             </div>
             <h3>15+ Case Studies</h3>
             <p>Detailed success stories from real companies across different industries and sizes</p>
@@ -189,7 +189,7 @@
 
           <div class="included-item">
             <div class="included-icon checklist">
-              <font-awesome-icon :icon="['fas', 'tasks']" />
+              <font-awesome-icon :icon="['fas', 'square-check']" />
             </div>
             <h3>Best Practices Checklist</h3>
             <p>Industry-specific guidelines and compliance requirements checklist</p>

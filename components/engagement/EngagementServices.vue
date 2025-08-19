@@ -4,12 +4,12 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-red-100 to-pink-100 text-red-600 px-6 py-3 rounded-full inline-block mb-6 border border-red-200"
+          class="badge bg-gradient-to-r from-purple-100 to-indigo-100 text-[#703a95] px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
               :icon="['fas', 'cogs']"
-              class="mr-2 text-red-500"
+              class="mr-2 text-[#703a95]"
             />
             <span class="font-medium">Our Engagement Services</span>
           </div>
@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6">
           Comprehensive
           <span
-            class="text-gradient-safe bg-gradient-to-r from-red-600 to-pink-600 bg-clip-text text-transparent"
+            class="text-gradient-safe bg-gradient-to-r from-[#703a95] to-purple-600 bg-clip-text text-transparent"
           >
             Engagement Solutions
           </span>
@@ -56,7 +56,7 @@
               <span>Real-time feedback collection</span>
             </div>
             <div class="feature-item">
-              <font-awesome-icon :icon="['fas', 'balance-scale']" class="feature-icon" />
+              <font-awesome-icon :icon="['fas', 'chart-line']" class="feature-icon" />
               <span>Benchmarking against industry standards</span>
             </div>
             <div class="feature-item">
@@ -90,7 +90,7 @@
 
           <div class="service-features">
             <div class="feature-item">
-              <font-awesome-icon :icon="['fas', 'search']" class="feature-icon" />
+              <font-awesome-icon :icon="['fas', 'chart-line']" class="feature-icon" />
               <span>Organizational culture analysis</span>
             </div>
             <div class="feature-item">
@@ -163,7 +163,7 @@
         <div class="info-card bg-white p-8 rounded-3xl shadow-xl border border-gray-100">
           <div class="text-center">
             <div class="info-icon mb-4">
-              <font-awesome-icon :icon="['fas', 'handshake']" class="text-4xl text-red-500" />
+              <font-awesome-icon :icon="['fas', 'handshake']" class="text-4xl text-[#703a95]" />
             </div>
             <h3 class="text-2xl font-bold text-gray-800 mb-4">
               Customized Solutions for Your Organization
@@ -191,17 +191,17 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 /* Text gradient fallback styles for engagement colors */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #dc2626, #ec4899);
+  background: linear-gradient(135deg, #703a95, #8b5cf6);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  color: #dc2626; /* Fallback color for browsers that don't support gradient text */
+  color: #703a95; /* Fallback color for browsers that don't support gradient text */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient-safe {
-    color: #dc2626 !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }
@@ -209,14 +209,14 @@ export default Vue.extend({
 /* Additional fallback for specific browsers that may have issues */
 @media screen and (-webkit-min-device-pixel-ratio: 0) {
   .text-gradient-safe {
-    color: #dc2626 !important;
+    color: #703a95 !important;
   }
 }
 
 /* Force color for production environments */
 .text-gradient-safe {
-  color: #dc2626 !important;
-  background: linear-gradient(135deg, #dc2626, #ec4899) !important;
+  color: #703a95 !important;
+  background: linear-gradient(135deg, #703a95, #8b5cf6) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -241,7 +241,7 @@ export default Vue.extend({
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(239, 68, 68, 0.05), rgba(244, 63, 94, 0.05)) !important;
+  background: linear-gradient(135deg, rgba(112, 58, 149, 0.05), rgba(139, 92, 246, 0.05)) !important;
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -263,8 +263,8 @@ export default Vue.extend({
 
 .service-icon {
   @apply w-16 h-16 mx-auto mb-4 rounded-2xl flex items-center justify-center text-white text-2xl;
-  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
-  box-shadow: 0 8px 25px rgba(239, 68, 68, 0.3);
+  background: linear-gradient(135deg, #703a95, #8b5cf6) !important;
+  box-shadow: 0 8px 25px rgba(112, 58, 149, 0.3);
 }
 
 .service-title {
@@ -289,7 +289,7 @@ export default Vue.extend({
 }
 
 .feature-icon {
-  @apply text-red-500 mr-3 flex-shrink-0;
+  @apply text-[#703a95] mr-3 flex-shrink-0;
   width: 16px;
 }
 
@@ -301,16 +301,16 @@ export default Vue.extend({
 }
 
 .cta-button {
-  background: linear-gradient(90deg, #ef4444 0%, #ec4899 100%) !important;
+  background: linear-gradient(90deg, #703a95 0%, #8b5cf6 100%) !important;
   color: white !important;
   border: none !important;
   @apply px-6 py-3 rounded-full font-semibold text-sm transition-all duration-300 transform hover:scale-105;
-  box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+  box-shadow: 0 4px 15px rgba(112, 58, 149, 0.3);
 }
 
 .cta-button:hover {
-  background: linear-gradient(90deg, #dc2626 0%, #db2777 100%) !important;
-  box-shadow: 0 8px 25px rgba(239, 68, 68, 0.4);
+  background: linear-gradient(90deg, #5b2e78 0%, #7c3aed 100%) !important;
+  box-shadow: 0 8px 25px rgba(112, 58, 149, 0.4);
 }
 
 /* Additional Info */

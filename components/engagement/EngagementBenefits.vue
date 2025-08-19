@@ -4,12 +4,12 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-red-100 to-pink-100 text-red-600 px-6 py-3 rounded-full inline-block mb-6 border border-red-200"
+          class="badge bg-gradient-to-r from-purple-100 to-indigo-100 text-[#703a95] px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
               :icon="['fas', 'star']"
-              class="mr-2 text-red-500"
+              class="mr-2 text-[#703a95]"
             />
             <span class="font-medium">Why Choose RadixHR</span>
           </div>
@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6">
           Why Choose
           <span
-            class="text-gradient-safe bg-gradient-to-r from-red-600 to-pink-600 bg-clip-text text-transparent"
+            class="text-gradient-safe bg-gradient-to-r from-[#703a95] to-purple-600 bg-clip-text text-transparent"
           >
             RadixHR for Engagement?
           </span>
@@ -129,7 +129,7 @@
 
       <!-- Success Metrics -->
       <div class="success-metrics">
-        <div class="metrics-container p-8 rounded-3xl border border-red-100" style="background: linear-gradient(135deg, #fef2f2 0%, #fdf2f8 100%) !important;">
+        <div class="metrics-container p-8 rounded-3xl border border-purple-100" style="background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%) !important;">
           <div class="text-center mb-8">
             <h3 class="text-2xl font-bold text-gray-800 mb-2">
               Proven Results Across Industries
@@ -141,7 +141,7 @@
           
           <div class="metrics-grid grid grid-cols-2 md:grid-cols-4 gap-8">
             <div class="metric-item text-center">
-              <div class="metric-number text-3xl font-bold text-red-600 mb-2">
+              <div class="metric-number text-3xl font-bold text-[#703a95] mb-2">
                 95%
               </div>
               <div class="metric-label text-sm text-gray-600">
@@ -150,7 +150,7 @@
             </div>
 
             <div class="metric-item text-center">
-              <div class="metric-number text-3xl font-bold text-red-600 mb-2">
+              <div class="metric-number text-3xl font-bold text-[#703a95] mb-2">
                 40%
               </div>
               <div class="metric-label text-sm text-gray-600">
@@ -159,7 +159,7 @@
             </div>
 
             <div class="metric-item text-center">
-              <div class="metric-number text-3xl font-bold text-red-600 mb-2">
+              <div class="metric-number text-3xl font-bold text-[#703a95] mb-2">
                 28%
               </div>
               <div class="metric-label text-sm text-gray-600">
@@ -168,7 +168,7 @@
             </div>
 
             <div class="metric-item text-center">
-              <div class="metric-number text-3xl font-bold text-red-600 mb-2">
+              <div class="metric-number text-3xl font-bold text-[#703a95] mb-2">
                 500+
               </div>
               <div class="metric-label text-sm text-gray-600">
@@ -193,17 +193,17 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 /* Text gradient fallback styles for engagement colors */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #dc2626, #ec4899);
+  background: linear-gradient(135deg, #703a95, #8b5cf6);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  color: #dc2626; /* Fallback color for browsers that don't support gradient text */
+  color: #703a95; /* Fallback color for browsers that don't support gradient text */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient-safe {
-    color: #dc2626 !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }
@@ -211,14 +211,14 @@ export default Vue.extend({
 /* Additional fallback for specific browsers that may have issues */
 @media screen and (-webkit-min-device-pixel-ratio: 0) {
   .text-gradient-safe {
-    color: #dc2626 !important;
+    color: #703a95 !important;
   }
 }
 
 /* Force color for production environments */
 .text-gradient-safe {
-  color: #dc2626 !important;
-  background: linear-gradient(135deg, #dc2626, #ec4899) !important;
+  color: #703a95 !important;
+  background: linear-gradient(135deg, #703a95, #8b5cf6) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -250,14 +250,14 @@ export default Vue.extend({
 .benefit-card:hover {
   transform: translateY(-8px);
   box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
-  border-color: rgba(239, 68, 68, 0.2);
+  border-color: rgba(112, 58, 149, 0.2);
 }
 
 .benefit-card::before {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(239, 68, 68, 0.05), rgba(244, 63, 94, 0.05)) !important;
+  background: linear-gradient(135deg, rgba(112, 58, 149, 0.05), rgba(139, 92, 246, 0.05)) !important;
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -277,8 +277,8 @@ export default Vue.extend({
 
 .benefit-icon {
   @apply absolute w-16 h-16 rounded-2xl flex items-center justify-center text-white text-2xl z-10;
-  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
-  box-shadow: 0 8px 25px rgba(239, 68, 68, 0.3);
+  background: linear-gradient(135deg, #703a95, #8b5cf6) !important;
+  box-shadow: 0 8px 25px rgba(112, 58, 149, 0.3);
 }
 
 .benefit-background {
@@ -299,7 +299,7 @@ export default Vue.extend({
 
 .data-bar {
   width: 8px;
-  background: linear-gradient(to top, rgba(239, 68, 68, 0.3), rgba(239, 68, 68, 0.6)) !important;
+  background: linear-gradient(to top, rgba(112, 58, 149, 0.3), rgba(112, 58, 149, 0.6)) !important;
   border-radius: 4px 4px 0 0;
   animation: barGrow 2s ease-out infinite;
 }
@@ -342,7 +342,7 @@ export default Vue.extend({
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: linear-gradient(135deg, rgba(239, 68, 68, 0.4), rgba(239, 68, 68, 0.6));
+  background: linear-gradient(135deg, rgba(112, 58, 149, 0.4), rgba(112, 58, 149, 0.6));
   animation: stepPulse 3s ease-in-out infinite;
 }
 
@@ -356,7 +356,7 @@ export default Vue.extend({
   left: 8px;
   right: 8px;
   height: 2px;
-  background: linear-gradient(90deg, rgba(239, 68, 68, 0.2), rgba(239, 68, 68, 0.4));
+  background: linear-gradient(90deg, rgba(112, 58, 149, 0.2), rgba(112, 58, 149, 0.4));
   transform: translateY(-50%);
 }
 
@@ -383,7 +383,7 @@ export default Vue.extend({
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: rgba(239, 68, 68, 0.6);
+  background: rgba(112, 58, 149, 0.6);
   animation: nodeFloat 4s ease-in-out infinite;
 }
 
@@ -409,7 +409,7 @@ export default Vue.extend({
 .connection-line {
   position: absolute;
   height: 1px;
-  background: rgba(239, 68, 68, 0.3);
+  background: rgba(112, 58, 149, 0.3);
 }
 
 .line-1 {
@@ -447,7 +447,7 @@ export default Vue.extend({
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: rgba(239, 68, 68, 0.6);
+  background: rgba(112, 58, 149, 0.6);
   animation: cycleRotate 4s linear infinite;
 }
 

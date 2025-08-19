@@ -84,7 +84,7 @@
             <div class="hexagon-shape">
               <div class="hexagon-content">
                 <div class="industry-icon">
-                  <font-awesome-icon :icon="['fas', 'heartbeat']" />
+                  <font-awesome-icon :icon="['fas', 'heart']" />
                 </div>
                 <h3 class="industry-title">Healthcare</h3>
                 <div class="industry-stats">
@@ -208,7 +208,7 @@
             <div class="hexagon-shape">
               <div class="hexagon-content">
                 <div class="industry-icon">
-                  <font-awesome-icon :icon="['fas', 'shopping-cart']" />
+                  <font-awesome-icon :icon="['fas', 'shopping']" />
                 </div>
                 <h3 class="industry-title">Retail</h3>
                 <div class="industry-stats">
@@ -239,7 +239,7 @@
             <div class="hexagon-shape">
               <div class="hexagon-content">
                 <div class="industry-icon">
-                  <font-awesome-icon :icon="['fas', 'concierge-bell']" />
+                  <font-awesome-icon :icon="['fas', 'plus']" />
                 </div>
                 <h3 class="industry-title">Hospitality</h3>
                 <div class="industry-stats">

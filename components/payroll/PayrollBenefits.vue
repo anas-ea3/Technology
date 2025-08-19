@@ -4,7 +4,7 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-green-600 to-blue-600 px-6 py-3 rounded-full inline-block mb-6 border border-green-200"
+          class="badge bg-gradient-to-r from-primary to-purple-600 px-6 py-3 rounded-full inline-block mb-6 border border-primary/20"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
@@ -20,7 +20,7 @@
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           Transform Your
           <span
-            class="text-gradient-safe bg-gradient-to-r from-green-600 to-blue-600"
+            class="text-gradient-safe bg-gradient-to-r from-primary to-purple-600"
             >Payroll Process</span
           >
         </h2>
@@ -75,7 +75,7 @@
           <div class="benefit-item">
             <div class="benefit-icon-wrapper">
               <div class="benefit-icon compliance-icon">
-                <font-awesome-icon :icon="['fas', 'shield-check']" />
+                <font-awesome-icon :icon="['fas', 'shield']" />
               </div>
             </div>
             <div class="benefit-content">
@@ -162,7 +162,7 @@
         <div class="grid md:grid-cols-3 gap-8">
           <div class="highlight-card">
             <div class="highlight-icon">
-              <font-awesome-icon :icon="['fas', 'zap']" />
+              <font-awesome-icon :icon="['fas', 'computer-mouse']" />
             </div>
             <h4 class="text-xl font-bold text-gray-800 mb-3">
               One-Click Processing
@@ -175,7 +175,7 @@
 
           <div class="highlight-card">
             <div class="highlight-icon">
-              <font-awesome-icon :icon="['fas', 'mobile-alt']" />
+              <font-awesome-icon :icon="['fas', 'mobile']" />
             </div>
             <h4 class="text-xl font-bold text-gray-800 mb-3">
               Mobile Accessibility
@@ -238,17 +238,17 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .text-gradient-safe {
-  background: linear-gradient(135deg, #10b981, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #9700ff);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  color: #10b981; /* Fallback color for browsers that don't support gradient text */
+  color: #703a95; /* Fallback color for browsers that don't support gradient text */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient-safe {
-    color: #10b981 !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }
@@ -256,14 +256,14 @@ export default Vue.extend({
 /* Additional fallback for specific browsers that may have issues */
 @media screen and (-webkit-min-device-pixel-ratio: 0) {
   .text-gradient-safe {
-    color: #10b981 !important;
+    color: #703a95 !important;
   }
 }
 
 /* Force color for production environments */
 .text-gradient-safe {
-  color: #10b981 !important;
-  background: linear-gradient(135deg, #10b981, #3b82f6) !important;
+  color: #703a95 !important;
+  background: linear-gradient(135deg, #703a95, #9700ff) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -271,8 +271,8 @@ export default Vue.extend({
 
 .badge {
   backdrop-filter: blur(10px);
-  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.15);
-  background: linear-gradient(135deg, #10b981, #3b82f6) !important;
+  box-shadow: 0 4px 15px rgba(112, 58, 149, 0.15);
+  background: linear-gradient(135deg, #703a95, #9700ff) !important;
   color: white !important;
 }
 
@@ -295,7 +295,7 @@ export default Vue.extend({
 }
 
 .accuracy-icon {
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, #703a95, #532b6e);
 }
 
 .compliance-icon {
@@ -339,8 +339,8 @@ export default Vue.extend({
   @apply absolute inset-0 -m-6 rounded-3xl;
   background: linear-gradient(
     45deg,
-    rgba(16, 185, 129, 0.15),
-    rgba(59, 130, 246, 0.15)
+    rgba(112, 58, 149, 0.15),
+    rgba(151, 0, 255, 0.15)
   );
   filter: blur(30px);
   z-index: -1;
@@ -407,7 +407,7 @@ export default Vue.extend({
 
 .stat-icon {
   @apply w-12 h-12 rounded-xl flex items-center justify-center text-white;
-  background: linear-gradient(135deg, #10b981, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #9700ff);
 }
 
 .stat-number {
@@ -425,18 +425,18 @@ export default Vue.extend({
 
 .highlight-card {
   @apply text-center p-6 bg-white rounded-2xl border transition-all duration-300 hover:shadow-lg;
-  border-color: rgba(16, 185, 129, 0.1);
+  border-color: rgba(112, 58, 149, 0.1);
 }
 
 .highlight-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(16, 185, 129, 0.3);
+  border-color: rgba(112, 58, 149, 0.3);
 }
 
 .highlight-icon {
   @apply w-16 h-16 rounded-2xl mx-auto mb-4 flex items-center justify-center text-white text-2xl;
-  background: linear-gradient(135deg, #10b981, #3b82f6);
-  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3);
+  background: linear-gradient(135deg, #703a95, #9700ff);
+  box-shadow: 0 8px 25px rgba(112, 58, 149, 0.3);
 }
 
 /* Mobile Responsiveness */

@@ -205,7 +205,7 @@
 
               <div class="contact-item">
                 <div class="contact-icon bg-purple-500">
-                  <font-awesome-icon :icon="['fas', 'map-marker-alt']" />
+                  <font-awesome-icon :icon="['fas', 'map']" />
                 </div>
                 <div class="contact-details">
                   <div class="contact-label">Visit Us</div>

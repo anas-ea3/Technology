@@ -10,7 +10,7 @@
     <GuideLeaveTechnology />
     <GuideLeaveChallenges />
     <GuideLeaveResources />
-    <GuideLeaveContactCTA />
+    <!-- <GuideLeaveContactCTA /> -->
   </div>
 </template>
 

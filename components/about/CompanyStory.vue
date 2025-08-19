@@ -192,7 +192,7 @@
             <!-- Milestone 3 -->
             <div class="milestone-card bg-white rounded-xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-all duration-300">
               <div class="w-12 h-12 rounded-full mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
-                <font-awesome-icon :icon="['fas', 'cogs']" class="text-white text-lg" />
+                <font-awesome-icon :icon="['fas', 'robot']" class="text-white text-lg" />
               </div>
               <h4 class="text-xl font-bold text-gray-900 mb-2">AI Integration</h4>
               <p class="text-gray-600">Launched revolutionary AI Employee for intelligent automation</p>

@@ -131,12 +131,12 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 .more-feature-item {
   @apply text-center p-6 bg-white rounded-2xl border transition-all duration-300 hover:shadow-lg;
-  border-color: rgba(16, 185, 129, 0.1);
+  border-color: rgba(112, 58, 149, 0.1);
 }
 
 .more-feature-item:hover {
   transform: translateY(-4px);
-  border-color: rgba(16, 185, 129, 0.3);
+  border-color: rgba(112, 58, 149, 0.3);
 }
 
 .feature-icon-wrapper {
@@ -153,15 +153,15 @@ export default Vue.extend({
 }
 
 .overtime-icon {
-  background: linear-gradient(135deg, #f59e0b, #d97706);
+  background: linear-gradient(135deg, #703a95, #532b6e);
 }
 
 .bonus-icon {
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: linear-gradient(135deg, #9700ff, #7a00cc);
 }
 
 .tax-icon {
-  background: linear-gradient(135deg, #ef4444, #dc2626);
+  background: linear-gradient(135deg, #703a95, #532b6e);
 }
 
 .feature-title {

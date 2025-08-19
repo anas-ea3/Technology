@@ -139,7 +139,7 @@
           <!-- Highlight 4 -->
           <div class="highlight-card">
             <div class="highlight-icon">
-              <font-awesome-icon :icon="['fas', 'shopping-cart']" class="text-orange-600" />
+              <font-awesome-icon :icon="['fas', 'cart-shopping']" class="text-orange-600" />
             </div>
             <h4 class="highlight-company">Retail Dynamics</h4>
             <p class="highlight-industry">Retail • 600 employees</p>

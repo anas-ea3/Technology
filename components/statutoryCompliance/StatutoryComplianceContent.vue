@@ -75,7 +75,7 @@
           <!-- Data Protection -->
           <div class="compliance-area bg-gradient-to-br from-purple-50 to-violet-100 p-6 rounded-2xl border border-purple-200">
             <div class="area-icon w-12 h-12 bg-purple-500 rounded-xl flex items-center justify-center mb-4 text-white">
-              <font-awesome-icon :icon="['fas', 'shield-check']" />
+              <font-awesome-icon :icon="['fas', 'shield']" />
             </div>
             <h3 class="text-xl font-bold text-gray-800 mb-3">Data Protection</h3>
             <p class="text-gray-600 leading-relaxed">
@@ -111,7 +111,7 @@
           <!-- Corporate Governance -->
           <div class="compliance-area bg-gradient-to-br from-red-50 to-pink-100 p-6 rounded-2xl border border-red-200">
             <div class="area-icon w-12 h-12 bg-red-500 rounded-xl flex items-center justify-center mb-4 text-white">
-              <font-awesome-icon :icon="['fas', 'balance-scale']" />
+              <font-awesome-icon :icon="['fas', 'stop']" />
             </div>
             <h3 class="text-xl font-bold text-gray-800 mb-3">Corporate Governance</h3>
             <p class="text-gray-600 leading-relaxed">

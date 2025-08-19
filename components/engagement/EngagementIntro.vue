@@ -4,12 +4,12 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-red-100 to-pink-100 text-red-600 px-6 py-3 rounded-full inline-block mb-6 border border-red-200"
+          class="badge bg-gradient-to-r from-purple-100 to-indigo-100 text-[#703a95] px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
               :icon="['fas', 'heart']"
-              class="mr-2 text-red-500"
+              class="mr-2 text-[#703a95]"
             />
             <span class="font-medium">What is Employee Engagement?</span>
           </div>
@@ -18,7 +18,7 @@
         <h2 class="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mb-6">
           Understanding Employee
           <span
-            class="text-gradient-safe bg-gradient-to-r from-red-600 to-pink-600 bg-clip-text text-transparent"
+            class="text-gradient-safe bg-gradient-to-r from-[#703a95] to-purple-600 bg-clip-text text-transparent"
           >
             Engagement
           </span>
@@ -47,8 +47,8 @@
             <div class="key-points space-y-4">
               <div class="flex items-start">
                 <div class="flex-shrink-0">
-                  <div class="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4">
-                    <font-awesome-icon :icon="['fas', 'check']" class="text-red-600 text-sm" />
+                  <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-4">
+                    <font-awesome-icon :icon="['fas', 'check']" class="text-[#703a95] text-sm" />
                   </div>
                 </div>
                 <div>
@@ -59,8 +59,8 @@
 
               <div class="flex items-start">
                 <div class="flex-shrink-0">
-                  <div class="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4">
-                    <font-awesome-icon :icon="['fas', 'check']" class="text-red-600 text-sm" />
+                  <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-4">
+                    <font-awesome-icon :icon="['fas', 'check']" class="text-[#703a95] text-sm" />
                   </div>
                 </div>
                 <div>
@@ -71,8 +71,8 @@
 
               <div class="flex items-start">
                 <div class="flex-shrink-0">
-                  <div class="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4">
-                    <font-awesome-icon :icon="['fas', 'check']" class="text-red-600 text-sm" />
+                  <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-4">
+                    <font-awesome-icon :icon="['fas', 'check']" class="text-[#703a95] text-sm" />
                   </div>
                 </div>
                 <div>
@@ -90,7 +90,7 @@
             <!-- Central Circle -->
             <div class="central-circle">
               <div class="inner-circle">
-                <font-awesome-icon :icon="['fas', 'heart']" class="text-4xl text-red-500" />
+                <font-awesome-icon :icon="['fas', 'heart']" class="text-4xl text-[#703a95]" />
                 <p class="text-sm font-semibold text-gray-700 mt-2">Employee<br>Engagement</p>
               </div>
             </div>
@@ -142,7 +142,7 @@
 
             <!-- Connection Lines -->
             <svg class="connection-lines" viewBox="0 0 400 400">
-              <g stroke="rgba(239, 68, 68, 0.2)" stroke-width="2" fill="none">
+              <g stroke="rgba(112, 58, 149, 0.2)" stroke-width="2" fill="none">
                 <line x1="200" y1="200" x2="200" y2="80" />
                 <line x1="200" y1="200" x2="320" y2="140" />
                 <line x1="200" y1="200" x2="320" y2="260" />
@@ -169,17 +169,17 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 /* Text gradient fallback styles for engagement colors */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #dc2626, #ec4899);
+  background: linear-gradient(135deg, #703a95, #8b5cf6);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  color: #dc2626; /* Fallback color for browsers that don't support gradient text */
+  color: #703a95; /* Fallback color for browsers that don't support gradient text */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient-safe {
-    color: #dc2626 !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }
@@ -187,14 +187,14 @@ export default Vue.extend({
 /* Additional fallback for specific browsers that may have issues */
 @media screen and (-webkit-min-device-pixel-ratio: 0) {
   .text-gradient-safe {
-    color: #dc2626 !important;
+    color: #703a95 !important;
   }
 }
 
 /* Force color for production environments */
 .text-gradient-safe {
-  color: #dc2626 !important;
-  background: linear-gradient(135deg, #dc2626, #ec4899) !important;
+  color: #703a95 !important;
+  background: linear-gradient(135deg, #703a95, #8b5cf6) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -276,8 +276,8 @@ h2 {
   transform: translate(-50%, -50%);
   width: 120px;
   height: 120px;
-  background: linear-gradient(135deg, #fee2e2, #fecaca);
-  border: 3px solid #ef4444;
+  background: linear-gradient(135deg, #e9d5ff, #ddd6fe);
+  border: 3px solid #703a95;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -294,11 +294,11 @@ h2 {
 @keyframes pulse {
   0%, 100% {
     transform: translate(-50%, -50%) scale(1);
-    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4);
+    box-shadow: 0 0 0 0 rgba(112, 58, 149, 0.4);
   }
   50% {
     transform: translate(-50%, -50%) scale(1.05);
-    box-shadow: 0 0 0 20px rgba(239, 68, 68, 0);
+    box-shadow: 0 0 0 20px rgba(112, 58, 149, 0);
   }
 }
 
@@ -320,13 +320,13 @@ h2 {
   width: 60px;
   height: 60px;
   background: white;
-  border: 2px solid #ef4444;
+  border: 2px solid #703a95;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 20px;
-  color: #ef4444;
+  color: #703a95;
   margin-bottom: 8px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }

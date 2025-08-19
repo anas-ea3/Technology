@@ -80,7 +80,7 @@
               </div>
 
               <div class="flex flex-col sm:flex-row gap-4">
-                <NuxtLink to="/contact">
+                <NuxtLink to="/ai-employee">
                   <button class="btn btn-ai group">
                     <font-awesome-icon :icon="['fas', 'robot']" class="mr-2" />
                     Meet AI Employee

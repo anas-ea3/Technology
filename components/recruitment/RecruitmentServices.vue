@@ -68,7 +68,7 @@
         <!-- Service Card 4 -->
         <div class="service-card group">
           <div class="service-icon bg-red-500">
-            <font-awesome-icon :icon="['fas', 'search']" />
+            <font-awesome-icon :icon="['fas', 'person']" />
           </div>
           <h3 class="service-title">Specialized Roles</h3>
           <p class="service-description">
@@ -100,7 +100,7 @@
         <!-- Service Card 6 -->
         <div class="service-card group">
           <div class="service-icon bg-indigo-500">
-            <font-awesome-icon :icon="['fas', 'handshake']" />
+            <font-awesome-icon :icon="['fas', 'question']" />
           </div>
           <h3 class="service-title">End-to-End Support</h3>
           <p class="service-description">

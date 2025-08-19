@@ -125,6 +125,7 @@ export default Vue.extend({
           dropdown: true,
           items: [
             //{ name: "People Management", url: "/product/people-management" },
+            { name: "AI Employee", url: "/ai-employee" },
             { name: "Payroll", url: "/product/payroll" },
             { name: "Leave Management", url: "/product/leave-management" },
             { name: "Attendance", url: "/product/attendance" },
@@ -167,12 +168,12 @@ export default Vue.extend({
       pageColorSchemes: {
         "/": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/about": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
-        "/customers": { navbar: "dark", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
+        "/customers": { navbar: "transparent", text: "dark", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/hr-software": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/payroll": { navbar: "blue", text: "white", ctaPhone: "blue-bg", ctaDemo: "white" },
         // "/people-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/product/leave-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
-        "/product/attendance": { navbar: "transparent", text: "dark", ctaPhone: "white-bg", ctaDemo: "gradient" },
+        "/product/attendance": { navbar: "transparent", text: "dark", ctaPhone: "purple-bg", ctaDemo: "gradient" },
         "/performance": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/product/self-service": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/engagement": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
@@ -187,8 +188,8 @@ export default Vue.extend({
         "/guide-attendance-management": { navbar: "transparent", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
         "/guide-leave-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/guide-performance-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "purple" },
-
-        "/why-radixhr": { navbar: "gradient", text: "white", ctaPhone: "white-bg", ctaDemo: "white" }
+        "/ai-employee": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
+        "/why-radixhr": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" }
       }
     }
   },

@@ -7,8 +7,8 @@
         style="
           background: linear-gradient(
             135deg,
-            rgba(16, 185, 129, 0.95) 0%,
-            rgba(59, 130, 246, 0.95) 100%
+            rgba(112, 58, 149, 0.95) 0%,
+            rgba(151, 0, 255, 0.95) 100%
           ) !important;
         "
       ></div>
@@ -182,7 +182,7 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 /* Background gradient with fallback */
 .payroll-cta {
-  background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%) !important;
+  background: linear-gradient(135deg, #703a95 0%, #9700ff 100%) !important;
   color: white !important;
 }
 
@@ -278,7 +278,7 @@ export default Vue.extend({
 
 .btn-primary {
   background: white !important;
-  color: #10b981 !important;
+  color: #703a95 !important;
   border: none !important;
   box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
 }

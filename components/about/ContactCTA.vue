@@ -204,7 +204,7 @@
             <div class="trust-badge bg-white rounded-lg p-6 shadow-md border border-gray-100">
               <div class="text-center">
                 <div class="w-12 h-12 rounded-full mx-auto mb-2 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
-                  <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-white text-lg" />
+                  <font-awesome-icon :icon="['fas', 'shield']" class="text-white text-lg" />
                 </div>
                 <div class="text-sm font-semibold text-gray-700">ISO Certified</div>
               </div>

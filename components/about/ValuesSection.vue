@@ -76,7 +76,7 @@
           <!-- Value 3: Data Security -->
           <div class="value-card bg-white rounded-2xl shadow-lg p-8 border border-gray-100 hover:shadow-xl transition-all duration-300 group">
             <div class="w-16 h-16 rounded-full mb-6 flex items-center justify-center group-hover:scale-110 transition-transform duration-300" style="background: linear-gradient(135deg, #ef4444, #dc2626) !important;">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-white text-2xl" />
+              <font-awesome-icon :icon="['fas', 'shield']" class="text-white text-2xl" />
             </div>
             <h3 class="text-2xl font-bold text-gray-900 mb-4">Data Security</h3>
             <p class="text-gray-600 leading-relaxed mb-4">
