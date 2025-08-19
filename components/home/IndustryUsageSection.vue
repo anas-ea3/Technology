@@ -21,7 +21,7 @@
         
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
           Powering Success Across
-          <span class="text-gradient bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
+          <span class="text-gradient bg-gradient-to-r from-blue-600 via-[#703a95] to-indigo-600 bg-clip-text text-transparent">
             Every Industry
           </span>
         </h2>
@@ -244,7 +244,7 @@ export default Vue.extend({
 
 .badge-icon {
   @apply w-6 h-6 rounded-full flex items-center justify-center;
-  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  background: linear-gradient(135deg, #3b82f6, #703a95);
   color: white;
   font-size: 12px;
 }
@@ -351,13 +351,13 @@ export default Vue.extend({
 
 .metric-icon {
   @apply w-16 h-16 rounded-2xl mx-auto mb-4 flex items-center justify-center text-white text-xl;
-  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  background: linear-gradient(135deg, #3b82f6, #703a95);
   box-shadow: 0 8px 24px rgba(59, 130, 246, 0.3);
 }
 
 .metric-number {
   @apply text-3xl font-bold mb-2;
-  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  background: linear-gradient(135deg, #3b82f6, #703a95);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -528,7 +528,7 @@ export default Vue.extend({
 
 .btn-primary {
   @apply inline-flex items-center px-8 py-4 rounded-xl font-semibold text-white transition-all duration-300;
-  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  background: linear-gradient(135deg, #3b82f6, #703a95);
   box-shadow: 0 8px 25px rgba(59, 130, 246, 0.3);
 }
 

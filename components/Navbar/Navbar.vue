@@ -124,7 +124,7 @@ export default Vue.extend({
         "Product": {
           dropdown: true,
           items: [
-            { name: "People Management", url: "/product/people-management" },
+            //{ name: "People Management", url: "/product/people-management" },
             { name: "Payroll", url: "/product/payroll" },
             { name: "Leave Management", url: "/product/leave-management" },
             { name: "Attendance", url: "/product/attendance" },
@@ -132,7 +132,7 @@ export default Vue.extend({
             { name: "Self-Service", url: "/product/self-service" },
             { name: "Engagement", url: "/product/engagement" },
             // { name: "Workflows & Automations", url: "/workflows-automations" },
-            { name: "Document Management", url: "/document-management" }
+            // { name: "Document Management", url: "/document-management" }
           ]
         },
         "Solutions": {
@@ -149,19 +149,19 @@ export default Vue.extend({
           items: [
             { name: "Blogs", url: "/blogs" },
             { name: "Case Studies", url: "/case-studies" },
+            { name: "About", url: "/about" },
+            { name: "Customers", url: "/customers" },
             { 
               name: "Guides", 
               submenu: [
-                { name: "Payroll Guide", url: "/guides/payroll-guide" },
-                { name: "Leave Management Guide", url: "/guides/leave-management-guide" },
-                { name: "Attendance Guide", url: "/guides/attendance-guide" },
-                { name: "Performance Guide", url: "/guides/performance-guide" }
+                // { name: "Payroll Guide", url: "/guides/payroll-guide" },
+                { name: "Leave Management Guide", url: "/guide-leave-management" },
+                { name: "Attendance Management Guide", url: "/guide-attendance-management" },
+                { name: "Performance Management Guide", url: "/guide-performance-management" }
               ]
             }
           ]
         },
-        "About": "/about",
-        "Customers": "/customers",
         "Contact": "/contact"
       },
       pageColorSchemes: {
@@ -170,20 +170,24 @@ export default Vue.extend({
         "/customers": { navbar: "dark", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/hr-software": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/payroll": { navbar: "blue", text: "white", ctaPhone: "blue-bg", ctaDemo: "white" },
-        "/people-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
-        "/leave-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
+        // "/people-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
+        "/product/leave-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/product/attendance": { navbar: "transparent", text: "dark", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/performance": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/product/self-service": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/engagement": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
-        "/workflows-automations": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
-        "/document-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
-        "/recruitment": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
+        // "/workflows-automations": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
+        // "/document-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
+        "/recruitment": { navbar: "transparent", text: "dark", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/marketplace": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
-        "/statutory-compliance": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
+        "/statutory-compliance": { navbar: "transparent", text: "dark", ctaPhone: "purple-bg", ctaDemo: "gradient" },
         "/contact": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
         "/blogs": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
-        "/case-studies": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
+        "/case-studies": { navbar: "transparent", text: "white", ctaPhone: "purple-bg", ctaDemo: "purple" },
+        "/guide-attendance-management": { navbar: "transparent", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
+        "/guide-leave-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
+        "/guide-performance-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "purple" },
+
         "/why-radixhr": { navbar: "gradient", text: "white", ctaPhone: "white-bg", ctaDemo: "white" }
       }
     }

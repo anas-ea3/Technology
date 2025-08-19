@@ -11,7 +11,7 @@
           </div>
           <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
             RadixHR by the
-            <span class="text-gradient" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Numbers</span>
+            <span class="text-gradient" style="background: linear-gradient(135deg, #703a95, #703a95) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Numbers</span>
           </h2>
           <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Our achievements and growth reflect our commitment to delivering exceptional 
@@ -23,7 +23,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
           <!-- Stat 1: Clients -->
           <div class="stat-card bg-white rounded-2xl shadow-lg p-8 text-center border border-gray-100 hover:shadow-xl transition-all duration-300">
-            <div class="w-16 h-16 rounded-full mx-auto mb-6 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+            <div class="w-16 h-16 rounded-full mx-auto mb-6 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
               <font-awesome-icon :icon="['fas', 'building']" class="text-white text-2xl" />
             </div>
             <div class="stat-number text-4xl font-bold text-gray-900 mb-2" data-target="1000">0</div>
@@ -159,7 +159,7 @@
 
             <!-- Award 2 -->
             <div class="award text-center">
-              <div class="w-20 h-20 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #c084fc, #9333ea) !important;">
+              <div class="w-20 h-20 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #c084fc, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'medal']" class="text-white text-2xl" />
               </div>
               <h4 class="text-xl font-bold text-gray-900 mb-2">Innovation Leader</h4>
@@ -198,7 +198,7 @@
                 <div class="text-sm text-gray-600 mt-2">2020</div>
               </div>
               <div class="flex flex-col items-center">
-                <div class="w-8 rounded-t growth-bar" style="height: 100%; background: linear-gradient(135deg, #9333ea, #ec4899) !important; animation: growBar 2s ease-out 2s both;"></div>
+                <div class="w-8 rounded-t growth-bar" style="height: 100%; background: linear-gradient(135deg, #703a95, #703a95) !important; animation: growBar 2s ease-out 2s both;"></div>
                 <div class="text-sm text-gray-600 mt-2">2024</div>
               </div>
             </div>
@@ -253,17 +253,17 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .text-gradient {
-  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: linear-gradient(135deg, #703a95, #703a95) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
-  color: #9333ea !important; /* Fallback */
+  color: #703a95 !important; /* Fallback */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient {
-    color: #9333ea !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }

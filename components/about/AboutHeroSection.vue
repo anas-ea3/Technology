@@ -41,7 +41,7 @@
 
               <h1 class="hero-title text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6">
                 Transforming HR
-                <span class="text-gradient-safe" style="background: linear-gradient(135deg, #a855f7, #ec4899) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Through Technology</span><br />
+                <span class="text-gradient-safe" style="background: linear-gradient(135deg, #703a95, #703a95) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Through Technology</span><br />
                 The All-in-One HR Solution
               </h1>
 
@@ -321,7 +321,7 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  background: linear-gradient(90deg, #9333ea 0%, #ec4899 100%) !important;
+  background: linear-gradient(90deg, #703a95 0%, #703a95 100%) !important;
   color: white !important;
   border: none !important;
   box-shadow: 0 4px 15px rgba(147, 51, 234, 0.4);
@@ -397,17 +397,17 @@ export default Vue.extend({
 
 /* Text Gradient Safe */
 .text-gradient-safe {
-  background: linear-gradient(135deg, #a855f7, #ec4899) !important;
+  background: linear-gradient(135deg, #703a95, #703a95) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
-  color: #a855f7 !important; /* Fallback color for browsers that don't support gradient text */
+  color: #703a95 !important; /* Fallback color for browsers that don't support gradient text */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient-safe {
-    color: #a855f7 !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }

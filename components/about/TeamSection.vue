@@ -11,7 +11,7 @@
           </div>
           <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
             Meet the
-            <span class="text-gradient" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Visionaries</span>
+            <span class="text-gradient" style="background: linear-gradient(135deg, #703a95, #703a95) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Visionaries</span>
           </h2>
           <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Behind RadixHR's success is a diverse team of passionate professionals, 
@@ -196,7 +196,7 @@
         <!-- Team Stats -->
         <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-16">
           <div class="stat-card text-center p-6 bg-white rounded-xl shadow-lg border border-gray-100">
-            <div class="w-16 h-16 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+            <div class="w-16 h-16 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
               <font-awesome-icon :icon="['fas', 'users']" class="text-white text-xl" />
             </div>
             <div class="text-3xl font-bold text-gray-900 mb-2">50+</div>
@@ -230,7 +230,7 @@
 
         <!-- Join Our Team CTA -->
         <div class="text-center bg-gray-50 rounded-2xl p-8 lg:p-12">
-          <div class="w-20 h-20 rounded-full mx-auto mb-6 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+          <div class="w-20 h-20 rounded-full mx-auto mb-6 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
             <font-awesome-icon :icon="['fas', 'handshake']" class="text-white text-2xl" />
           </div>
           <h3 class="text-3xl font-bold text-gray-900 mb-4">Join Our Growing Team</h3>
@@ -264,17 +264,17 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .text-gradient {
-  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: linear-gradient(135deg, #703a95, #703a95) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
-  color: #9333ea !important; /* Fallback */
+  color: #703a95 !important; /* Fallback */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient {
-    color: #9333ea !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }
@@ -310,7 +310,7 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: linear-gradient(135deg, #703a95, #703a95) !important;
   color: white !important;
   border: none !important;
 }

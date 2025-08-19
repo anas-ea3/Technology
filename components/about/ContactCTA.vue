@@ -11,7 +11,7 @@
           </div>
           <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
             Ready to Transform
-            <span class="text-gradient" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Your HR?</span>
+            <span class="text-gradient" style="background: linear-gradient(135deg, #703a95, #703a95) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Your HR?</span>
           </h2>
           <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-8">
             Join over 1,000 companies who trust RadixHR to streamline their workforce management. 
@@ -111,7 +111,7 @@
               <div class="space-y-6">
                 <!-- Phone -->
                 <div class="flex items-center">
-                  <div class="w-12 h-12 rounded-full mr-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+                  <div class="w-12 h-12 rounded-full mr-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                     <font-awesome-icon :icon="['fas', 'phone']" class="text-white text-lg" />
                   </div>
                   <div>
@@ -203,7 +203,7 @@
             <!-- Trust badges/logos would go here -->
             <div class="trust-badge bg-white rounded-lg p-6 shadow-md border border-gray-100">
               <div class="text-center">
-                <div class="w-12 h-12 rounded-full mx-auto mb-2 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+                <div class="w-12 h-12 rounded-full mx-auto mb-2 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                   <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-white text-lg" />
                 </div>
                 <div class="text-sm font-semibold text-gray-700">ISO Certified</div>
@@ -250,17 +250,17 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .text-gradient {
-  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: linear-gradient(135deg, #703a95, #703a95) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
-  color: #9333ea !important; /* Fallback */
+  color: #703a95 !important; /* Fallback */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient {
-    color: #9333ea !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }
@@ -271,7 +271,7 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: linear-gradient(135deg, #703a95, #703a95) !important;
   color: white !important;
   border: none !important;
   box-shadow: 0 4px 15px rgba(147, 51, 234, 0.4);
@@ -301,7 +301,7 @@ export default Vue.extend({
 }
 
 .btn-option {
-  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: linear-gradient(135deg, #703a95, #703a95) !important;
   @apply text-white font-semibold px-6 py-3 rounded-full transition-all duration-300 transform hover:scale-105;
   border: none !important;
 }

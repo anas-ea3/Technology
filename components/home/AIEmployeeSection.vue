@@ -1,6 +1,6 @@
 <template>
   <div
-    class="ai-employee-section relative py-20 bg-gradient-to-br from-slate-50 via-purple-50 to-blue-50 overflow-hidden"
+    class="ai-employee-section relative py-20 bg-gradient-to-br from-slate-50 via-[#703a95]/10 to-blue-50 overflow-hidden"
   >
     <!-- Animated Background -->
     <div class="absolute inset-0">
@@ -25,7 +25,7 @@
               x2="100%"
               y2="100%"
             >
-              <stop offset="0%" style="stop-color: #8b5cf6; stop-opacity: 1" />
+              <stop offset="0%" style="stop-color: #703a95; stop-opacity: 1" />
               <stop
                 offset="100%"
                 style="stop-color: #3b82f6; stop-opacity: 1"
@@ -174,11 +174,11 @@
                       >
                         <stop
                           offset="0%"
-                          style="stop-color: #8b5cf6; stop-opacity: 1"
+                          style="stop-color: #703a95; stop-opacity: 1"
                         />
                         <stop
                           offset="100%"
-                          style="stop-color: #7c3aed; stop-opacity: 1"
+                          style="stop-color: #703a95; stop-opacity: 1"
                         />
                       </linearGradient>
                     </defs>
@@ -580,7 +580,7 @@
           <h2 class="text-3xl lg:text-4xl font-bold text-gray-800 mb-4">
             Available
             <span
-              class="text-gradient bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
+              class="text-gradient bg-gradient-to-r from-[#703a95] to-pink-600 bg-clip-text text-transparent"
             >
               Everywhere
             </span>
@@ -940,14 +940,14 @@ export default Vue.extend({
   );
   border: 2px solid rgba(139, 92, 246, 0.2);
   backdrop-filter: blur(20px);
-  color: #8b5cf6;
+  color: #703a95;
   animation: badgeGlow 3s ease-in-out infinite;
 }
 
 .badge-glow {
   position: absolute;
   inset: -2px;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #3b82f6);
   border-radius: inherit;
   opacity: 0.3;
   animation: badgeGlowPulse 2s ease-in-out infinite;
@@ -998,7 +998,7 @@ export default Vue.extend({
 }
 
 .ai-text-gradient {
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6, #ec4899);
+  background: linear-gradient(135deg, #703a95, #3b82f6, #ec4899);
   background-size: 300% 300%;
   background-clip: text;
   -webkit-background-clip: text;
@@ -1121,7 +1121,7 @@ export default Vue.extend({
 
 .block-icon {
   @apply w-12 h-12 rounded-xl mb-4 flex items-center justify-center text-white;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #3b82f6);
   box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
 }
 
@@ -1295,7 +1295,7 @@ export default Vue.extend({
 
 .float-icon {
   @apply absolute w-10 h-10 rounded-full flex items-center justify-center text-white text-sm;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #3b82f6);
   box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
 }
 
@@ -1469,7 +1469,7 @@ export default Vue.extend({
 
 .metric-value {
   @apply text-sm font-bold;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #3b82f6);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -1481,7 +1481,7 @@ export default Vue.extend({
 
 .wave {
   @apply flex-1;
-  background: linear-gradient(to top, #8b5cf6, #3b82f6);
+  background: linear-gradient(to top, #703a95, #3b82f6);
   border-radius: 2px;
   animation: waveAnimation 2s ease-in-out infinite;
 }
@@ -1553,7 +1553,7 @@ export default Vue.extend({
   height: 60px;
   margin: 0 auto 16px;
   border-radius: 16px;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #3b82f6);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1602,7 +1602,7 @@ export default Vue.extend({
 .capability-stat {
   font-size: 14px;
   font-weight: 600;
-  color: #8b5cf6;
+  color: #703a95;
   background: rgba(139, 92, 246, 0.1);
   padding: 4px 12px;
   border-radius: 12px;
@@ -1730,7 +1730,7 @@ export default Vue.extend({
 .stat-number {
   font-size: 28px;
   font-weight: 700;
-  color: #8b5cf6;
+  color: #703a95;
   display: block;
   margin-bottom: 4px;
 }
@@ -1751,7 +1751,7 @@ export default Vue.extend({
 
 .btn-primary {
   @apply inline-flex items-center px-8 py-4 rounded-xl font-semibold text-white transition-all duration-300;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #3b82f6);
   box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
 }
 
@@ -1795,7 +1795,7 @@ export default Vue.extend({
   position: absolute;
   width: 4px;
   height: 4px;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #3b82f6);
   border-radius: 50%;
   animation: badgeParticleFloat 8s ease-in-out infinite;
 }
@@ -1830,7 +1830,7 @@ export default Vue.extend({
 
 .badge-icon-new {
   @apply w-8 h-8 rounded-xl flex items-center justify-center relative z-10;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #3b82f6);
   color: white;
   font-size: 14px;
   box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
@@ -1843,7 +1843,7 @@ export default Vue.extend({
 }
 
 .capabilities-gradient-text {
-  background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 50%, #ec4899 100%);
+  background: linear-gradient(135deg, #703a95 0%, #3b82f6 50%, #ec4899 100%);
   background-size: 200% 200%;
   background-clip: text;
   -webkit-background-clip: text;
@@ -1955,7 +1955,7 @@ export default Vue.extend({
     rgba(139, 92, 246, 0.1),
     rgba(59, 130, 246, 0.1)
   );
-  color: #6b5cf6;
+  color: #703a95;
   letter-spacing: 0.025em;
 }
 
@@ -1985,7 +1985,7 @@ export default Vue.extend({
 
 .stat-value {
   @apply block text-2xl font-bold mb-1;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #3b82f6);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -2016,7 +2016,7 @@ export default Vue.extend({
 
 .progress-fill {
   @apply h-full rounded-full;
-  background: linear-gradient(90deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(90deg, #703a95, #3b82f6);
   animation: progressSlide 2s ease-out;
 }
 
@@ -2053,7 +2053,7 @@ export default Vue.extend({
 
 .avatar {
   @apply w-8 h-8 rounded-full border-2 border-white;
-  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  background: linear-gradient(135deg, #703a95, #ec4899);
   margin-left: -8px;
 }
 
@@ -2422,7 +2422,7 @@ export default Vue.extend({
 
 .employee-avatar {
   @apply w-6 h-6 rounded-full;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6, #ec4899);
+  background: linear-gradient(135deg, #703a95, #3b82f6, #ec4899);
   animation: avatarPulse 2s ease-in-out infinite;
 }
 

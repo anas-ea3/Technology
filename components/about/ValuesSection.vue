@@ -11,7 +11,7 @@
           </div>
           <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
             Core
-            <span class="text-gradient" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Values</span>
+            <span class="text-gradient" style="background: linear-gradient(135deg, #703a95, #703a95) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Values</span>
           </h2>
           <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             The principles that guide our decisions, shape our culture, and drive our commitment 
@@ -190,7 +190,7 @@
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <!-- Action 1 -->
             <div class="action-item text-center p-6 bg-white rounded-xl shadow-md border border-gray-100">
-              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'robot']" class="text-white text-lg" />
               </div>
               <h4 class="text-lg font-bold text-gray-900 mb-2">AI Employee Launch</h4>
@@ -199,7 +199,7 @@
 
             <!-- Action 2 -->
             <div class="action-item text-center p-6 bg-white rounded-xl shadow-md border border-gray-100">
-              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'headset']" class="text-white text-lg" />
               </div>
               <h4 class="text-lg font-bold text-gray-900 mb-2">24/7 Support</h4>
@@ -208,7 +208,7 @@
 
             <!-- Action 3 -->
             <div class="action-item text-center p-6 bg-white rounded-xl shadow-md border border-gray-100">
-              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'lock']" class="text-white text-lg" />
               </div>
               <h4 class="text-lg font-bold text-gray-900 mb-2">Zero Breaches</h4>
@@ -217,7 +217,7 @@
 
             <!-- Action 4 -->
             <div class="action-item text-center p-6 bg-white rounded-xl shadow-md border border-gray-100">
-              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'chart-line']" class="text-white text-lg" />
               </div>
               <h4 class="text-lg font-bold text-gray-900 mb-2">99.9% Uptime</h4>
@@ -226,7 +226,7 @@
 
             <!-- Action 5 -->
             <div class="action-item text-center p-6 bg-white rounded-xl shadow-md border border-gray-100">
-              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'stopwatch']" class="text-white text-lg" />
               </div>
               <h4 class="text-lg font-bold text-gray-900 mb-2">80% Time Savings</h4>
@@ -235,7 +235,7 @@
 
             <!-- Action 6 -->
             <div class="action-item text-center p-6 bg-white rounded-xl shadow-md border border-gray-100">
-              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+              <div class="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'certificate']" class="text-white text-lg" />
               </div>
               <h4 class="text-lg font-bold text-gray-900 mb-2">100% Compliance</h4>
@@ -246,7 +246,7 @@
 
         <!-- Culture Statement -->
         <div class="text-center">
-          <div class="inline-block p-8 rounded-2xl" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+          <div class="inline-block p-8 rounded-2xl" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
             <h3 class="text-2xl font-bold text-white mb-4">Our Culture Promise</h3>
             <p class="text-purple-100 mb-6 max-w-2xl">
               These values aren't just words on a wall – they're the foundation of every decision we make, 
@@ -283,17 +283,17 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .text-gradient {
-  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: linear-gradient(135deg, #703a95, #703a95) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
-  color: #9333ea !important; /* Fallback */
+  color: #703a95 !important; /* Fallback */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient {
-    color: #9333ea !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }

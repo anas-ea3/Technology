@@ -11,7 +11,7 @@
           </div>
           <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
             The Story Behind
-            <span class="text-gradient" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">RadixHR</span>
+            <span class="text-gradient" style="background: linear-gradient(135deg, #703a95, #703a95) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">RadixHR</span>
           </h2>
           <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             From a vision to revolutionize HR management to becoming a trusted partner 
@@ -22,7 +22,7 @@
         <!-- Story Timeline -->
         <div class="relative">
           <!-- Timeline Line -->
-          <div class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full rounded-full" style="background: linear-gradient(180deg, #9333ea, #ec4899) !important;"></div>
+          <div class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full rounded-full" style="background: linear-gradient(180deg, #703a95, #703a95) !important;"></div>
 
           <!-- Timeline Items -->
           <div class="space-y-16">
@@ -50,7 +50,7 @@
                 </div>
               </div>
               <!-- Timeline Dot -->
-              <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important; border: 3px solid white; box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.2);"></div>
+              <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full" style="background: linear-gradient(135deg, #703a95, #703a95) !important; border: 3px solid white; box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.2);"></div>
               <div class="w-1/2"></div>
             </div>
 
@@ -58,7 +58,7 @@
             <div class="relative flex items-center">
               <div class="w-1/2"></div>
               <!-- Timeline Dot -->
-              <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important; border: 3px solid white; box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.2);"></div>
+              <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full" style="background: linear-gradient(135deg, #703a95, #703a95) !important; border: 3px solid white; box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.2);"></div>
               <div class="w-1/2 pl-8">
                 <div class="text-left">
                   <div class="inline-block mb-2">
@@ -105,7 +105,7 @@
                 </div>
               </div>
               <!-- Timeline Dot -->
-              <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important; border: 3px solid white; box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.2);"></div>
+              <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full" style="background: linear-gradient(135deg, #703a95, #703a95) !important; border: 3px solid white; box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.2);"></div>
               <div class="w-1/2"></div>
             </div>
 
@@ -113,7 +113,7 @@
             <div class="relative flex items-center">
               <div class="w-1/2"></div>
               <!-- Timeline Dot -->
-              <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important; border: 3px solid white; box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.2);"></div>
+              <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full" style="background: linear-gradient(135deg, #703a95, #703a95) !important; border: 3px solid white; box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.2);"></div>
               <div class="w-1/2 pl-8">
                 <div class="text-left">
                   <div class="inline-block mb-2">
@@ -161,7 +161,7 @@
                 </div>
               </div>
               <!-- Timeline Dot -->
-              <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important; border: 3px solid white; box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.2);"></div>
+              <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full" style="background: linear-gradient(135deg, #703a95, #703a95) !important; border: 3px solid white; box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.2);"></div>
               <div class="w-1/2"></div>
             </div>
           </div>
@@ -173,7 +173,7 @@
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <!-- Milestone 1 -->
             <div class="milestone-card bg-white rounded-xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-all duration-300">
-              <div class="w-12 h-12 rounded-full mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+              <div class="w-12 h-12 rounded-full mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'rocket']" class="text-white text-lg" />
               </div>
               <h4 class="text-xl font-bold text-gray-900 mb-2">Company Founded</h4>
@@ -182,7 +182,7 @@
 
             <!-- Milestone 2 -->
             <div class="milestone-card bg-white rounded-xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-all duration-300">
-              <div class="w-12 h-12 rounded-full mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+              <div class="w-12 h-12 rounded-full mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'users']" class="text-white text-lg" />
               </div>
               <h4 class="text-xl font-bold text-gray-900 mb-2">100+ Clients</h4>
@@ -191,7 +191,7 @@
 
             <!-- Milestone 3 -->
             <div class="milestone-card bg-white rounded-xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-all duration-300">
-              <div class="w-12 h-12 rounded-full mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+              <div class="w-12 h-12 rounded-full mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'cogs']" class="text-white text-lg" />
               </div>
               <h4 class="text-xl font-bold text-gray-900 mb-2">AI Integration</h4>
@@ -200,7 +200,7 @@
 
             <!-- Milestone 4 -->
             <div class="milestone-card bg-white rounded-xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-all duration-300">
-              <div class="w-12 h-12 rounded-full mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+              <div class="w-12 h-12 rounded-full mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'trophy']" class="text-white text-lg" />
               </div>
               <h4 class="text-xl font-bold text-gray-900 mb-2">Market Leader</h4>
@@ -223,17 +223,17 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .text-gradient {
-  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: linear-gradient(135deg, #703a95, #703a95) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
-  color: #9333ea !important; /* Fallback */
+  color: #703a95 !important; /* Fallback */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient {
-    color: #9333ea !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }

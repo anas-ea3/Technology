@@ -14,7 +14,7 @@
               <path
                 d="M 10,0 L 0,0 0,10"
                 fill="none"
-                stroke="#8B5CF6"
+                stroke="#703a95"
                 stroke-width="0.5"
               />
             </pattern>
@@ -28,12 +28,12 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="badge bg-gradient-to-r from-purple-100 to-blue-100 text-purple-600 px-6 py-3 rounded-full inline-block mb-6 border border-purple-200"
+          class="badge bg-gradient-to-r from-[#703a95]/10 to-blue-100 text-[#703a95] px-6 py-3 rounded-full inline-block mb-6 border border-[#703a95]/20"
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
               :icon="['fas', 'building']"
-              class="mr-2 text-purple-600"
+              class="mr-2 text-[#703a95]"
             />
             <span class="font-semibold">Complete HR Suite</span>
           </div>
@@ -42,7 +42,7 @@
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
           All-in-One
           <span
-            class="text-gradient bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
+            class="text-gradient bg-gradient-to-r from-[#703a95] to-pink-600 bg-clip-text text-transparent"
           >
             HR & Payroll
           </span>
@@ -723,7 +723,7 @@ export default Vue.extend({
   background: linear-gradient(135deg, #f59e0b, #d97706);
 }
 .performance-icon {
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: linear-gradient(135deg, #703a95, #703a95);
 }
 .documents-icon {
   background: linear-gradient(135deg, #06b6d4, #0891b2);
@@ -734,7 +734,7 @@ export default Vue.extend({
 
 .ai-badge {
   @apply flex items-center space-x-2 px-3 py-1 rounded-full text-xs font-medium;
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: linear-gradient(135deg, #703a95, #703a95);
   color: white;
   box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
 }
@@ -757,7 +757,7 @@ export default Vue.extend({
 }
 
 .stat-number {
-  @apply block text-2xl font-bold text-purple-600;
+  @apply block text-2xl font-bold text-[#703a95];
 }
 
 .stat-label {
@@ -835,7 +835,7 @@ export default Vue.extend({
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.2);
-  color: #8b5cf6;
+  color: #703a95;
   box-shadow: 0 8px 32px rgba(139, 92, 246, 0.1);
 }
 
@@ -844,7 +844,7 @@ export default Vue.extend({
 }
 
 .title-gradient {
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6, #10b981);
+  background: linear-gradient(135deg, #703a95, #3b82f6, #10b981);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -886,7 +886,7 @@ export default Vue.extend({
 
 .dashboard-logo {
   @apply w-12 h-12 rounded-xl flex items-center justify-center;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #3b82f6);
   color: white;
   box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
 }
@@ -959,7 +959,7 @@ export default Vue.extend({
 
 .stat-icon-container {
   @apply w-12 h-12 rounded-xl flex items-center justify-center text-white;
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  background: linear-gradient(135deg, #703a95, #3b82f6);
   box-shadow: 0 6px 20px rgba(139, 92, 246, 0.3);
 }
 
@@ -1004,7 +1004,7 @@ export default Vue.extend({
 
 .chart-bar {
   @apply w-1 rounded-full;
-  background: linear-gradient(to top, #8b5cf6, #3b82f6);
+  background: linear-gradient(to top, #703a95, #3b82f6);
   animation: chartBarGrow 1.5s ease-out;
 }
 
@@ -1095,7 +1095,7 @@ export default Vue.extend({
 
 .period-btn.active {
   background: rgba(139, 92, 246, 0.2);
-  color: #8b5cf6;
+  color: #703a95;
 }
 
 /* Performance Chart */
@@ -1140,7 +1140,7 @@ export default Vue.extend({
   background: linear-gradient(to top, #f59e0b, #fbbf24);
 }
 .dept-bar.finance {
-  background: linear-gradient(to top, #8b5cf6, #a78bfa);
+  background: linear-gradient(to top, #703a95, #703a95);
 }
 
 @keyframes barSlideUp {
@@ -1180,7 +1180,7 @@ export default Vue.extend({
 
 .ai-icon-badge {
   @apply w-10 h-10 rounded-xl flex items-center justify-center text-white;
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: linear-gradient(135deg, #703a95, #703a95);
 }
 
 .ai-glass-header h5 {
@@ -1254,7 +1254,7 @@ export default Vue.extend({
 .insight-action {
   @apply w-8 h-8 rounded-full flex items-center justify-center transition-colors;
   background: rgba(139, 92, 246, 0.1);
-  color: #8b5cf6;
+  color: #703a95;
 }
 
 .insight-action:hover {

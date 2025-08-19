@@ -27,18 +27,15 @@
     <!-- Call to Action -->
     <SelfServiceCTA />
 
-    <!-- Footer -->
-    <Footer />
-
   </div>
 </template>
 
 <script lang="ts">
 import Vue from 'vue'
-import Footer from '~/components/Footer.vue';
 
 export default Vue.extend({
   name: 'SelfServicePage',
+  layout: 'IndexLayout',
   head() {
     return {
       title: 'Self-Service HR Portal - RadixHR',

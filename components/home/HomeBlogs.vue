@@ -4,7 +4,7 @@
       <!-- Section Header -->
       <div class="text-center mb-12">
         <div
-          class="inline-flex items-center gap-2 bg-purple-100 text-purple-700 px-4 py-2 rounded-full text-sm font-semibold mb-4"
+          class="inline-flex items-center gap-2 bg-[#703a95]/10 text-[#703a95] px-4 py-2 rounded-full text-sm font-semibold mb-4"
         >
           <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
             <path
@@ -19,7 +19,7 @@
         >
           What's Fresh in the
           <span
-            class="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-purple-800"
+            class="text-transparent bg-clip-text bg-gradient-to-r from-[#703a95] to-[#703a95]"
             >RadixHR</span
           >
           World
@@ -49,7 +49,7 @@
               ></div>
               <div class="absolute top-4 left-4">
                 <span
-                  class="bg-purple-600 text-white px-3 py-1 rounded-full text-xs font-semibold"
+                  class="bg-[#703a95] text-white px-3 py-1 rounded-full text-xs font-semibold"
                 >
                   Featured
                 </span>
@@ -76,7 +76,7 @@
               </div>
               <NuxtLink :to="'/blogs/' + blogs[0].slug" class="block">
                 <h3
-                  class="text-xl font-bold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors leading-tight"
+                  class="text-xl font-bold text-gray-900 mb-3 group-hover:text-[#703a95] transition-colors leading-tight"
                 >
                   {{ blogs[0].title }}
                 </h3>
@@ -84,7 +84,7 @@
                   {{ blogs[0].desc.substring(0, 150) }}...
                 </p>
                 <div
-                  class="flex items-center text-purple-600 font-semibold group-hover:gap-2 transition-all text-sm"
+                  class="flex items-center text-[#703a95] font-semibold group-hover:gap-2 transition-all text-sm"
                 >
                   Read More
                   <svg
@@ -145,7 +145,7 @@
                   </div>
                   <NuxtLink :to="'/blogs/' + blog.slug">
                     <h4
-                      class="font-bold text-gray-900 text-sm mb-1 leading-tight group-hover:text-purple-600 transition-colors line-clamp-2"
+                      class="font-bold text-gray-900 text-sm mb-1 leading-tight group-hover:text-[#703a95] transition-colors line-clamp-2"
                     >
                       {{ blog.title.substring(0, 65) }}...
                     </h4>
@@ -157,7 +157,7 @@
                   >
                   <NuxtLink
                     :to="'/blogs/' + blog.slug"
-                    class="text-purple-600 hover:text-purple-700 transition-colors"
+                    class="text-[#703a95] hover:text-[#703a95] transition-colors"
                   >
                     <svg
                       class="w-4 h-4"
@@ -214,7 +214,7 @@
             </div>
             <NuxtLink :to="'/blogs/' + blog.slug">
               <h4
-                class="font-bold text-gray-900 text-base mb-2 group-hover:text-purple-600 transition-colors leading-tight"
+                class="font-bold text-gray-900 text-base mb-2 group-hover:text-[#703a95] transition-colors leading-tight"
               >
                 {{
                   blog.title.length > 55
@@ -228,7 +228,7 @@
                 {{ blog.desc.substring(0, 110) }}...
               </p>
               <div
-                class="flex items-center text-purple-600 font-medium text-sm group-hover:gap-2 transition-all"
+                class="flex items-center text-[#703a95] font-medium text-sm group-hover:gap-2 transition-all"
               >
                 Read Article
                 <svg
@@ -254,7 +254,7 @@
       <div class="text-center mt-12">
         <NuxtLink
           to="/blogs"
-          class="group inline-flex items-center gap-2 bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-lg font-semibold transition-all shadow-lg hover:shadow-xl hover:scale-105"
+          class="group inline-flex items-center gap-2 bg-[#703a95] hover:bg-[#703a95]/90 text-white px-6 py-3 rounded-lg font-semibold transition-all shadow-lg hover:shadow-xl hover:scale-105"
         >
           <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
             <path

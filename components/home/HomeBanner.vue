@@ -124,7 +124,7 @@
               >
                 The
                 <span
-                  class="text-gradient bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent"
+                  class="text-gradient bg-gradient-to-r from-[#703a95] to-pink-400 bg-clip-text text-transparent"
                   >one-stop shop</span
                 ><br />
                 for all your organization needs
@@ -229,7 +229,7 @@
                       <div class="stat-icon ai-automation">
                         <font-awesome-icon
                           :icon="['fas', 'gear']"
-                          class="text-purple-400"
+                          class="text-[#703a95]"
                         />
                       </div>
                       <div>
@@ -936,7 +936,7 @@ export default Vue.extend({
 }
 
 .progress {
-  @apply h-full rounded-full bg-gradient-to-r from-blue-400 to-purple-500;
+  @apply h-full rounded-full bg-gradient-to-r from-blue-400 to-[#703a95];
   animation: progressGrow 2s ease-out forwards;
   animation-delay: 1.8s;
   width: 0;
@@ -971,7 +971,7 @@ export default Vue.extend({
 }
 
 .ai-automation {
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: linear-gradient(135deg, #703a95, #703a95);
 }
 
 .ai-actions {
@@ -1104,7 +1104,7 @@ export default Vue.extend({
 
 .analytics-icon-new {
   @apply text-white;
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: linear-gradient(135deg, #703a95, #703a95);
 }
 
 .recruitment-icon {
@@ -1125,7 +1125,7 @@ export default Vue.extend({
 
 .ai-report-icon {
   @apply text-white;
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: linear-gradient(135deg, #703a95, #703a95);
 }
 
 .ai-predict-icon {
@@ -1138,7 +1138,7 @@ export default Vue.extend({
 }
 
 .card-metric {
-  @apply text-purple-300 font-bold text-lg mb-2;
+  @apply text-[#703a95] font-bold text-lg mb-2;
 }
 
 .card-desc {
@@ -1214,7 +1214,7 @@ export default Vue.extend({
 }
 
 .ai-automation-icon {
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: linear-gradient(135deg, #703a95, #703a95);
 }
 
 .ai-insights-icon {
@@ -1447,7 +1447,7 @@ export default Vue.extend({
 
 .ai-voice-icon {
   @apply text-white;
-  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+  background: linear-gradient(135deg, #703a95, #703a95);
 }
 
 .ai-notification-icon {
@@ -1467,7 +1467,7 @@ export default Vue.extend({
 
 .ai-policy-icon {
   @apply text-white;
-  background: linear-gradient(135deg, #9333ea, #7c3aed);
+  background: linear-gradient(135deg, #703a95, #703a95);
 }
 
 .ai-automation-full-icon {
@@ -1521,7 +1521,7 @@ export default Vue.extend({
 }
 
 .voice-wave {
-  @apply w-1 bg-purple-400 rounded-full;
+  @apply w-1 bg-[#703a95] rounded-full;
   animation: voiceWave 1.5s ease-in-out infinite;
 }
 
@@ -1618,7 +1618,7 @@ export default Vue.extend({
 }
 
 .policy-badge.company {
-  @apply bg-purple-500/20 text-purple-300;
+  @apply bg-[#703a95]/20 text-[#703a95];
 }
 
 /* Automation Stats */
@@ -1999,12 +1999,12 @@ export default Vue.extend({
 }
 
 .btn-primary {
-  @apply bg-gradient-to-r from-purple-600 to-pink-600 text-white border-none;
+  @apply bg-gradient-to-r from-[#703a95] to-pink-600 text-white border-none;
   box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
 }
 
 .btn-primary:hover {
-  @apply from-purple-700 to-pink-700;
+  @apply from-[#703a95] to-pink-700;
   box-shadow: 0 8px 25px rgba(168, 85, 247, 0.6);
 }
 

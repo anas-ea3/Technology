@@ -11,7 +11,7 @@
           </div>
           <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
             Mission &
-            <span class="text-gradient" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Vision</span>
+            <span class="text-gradient" style="background: linear-gradient(135deg, #703a95, #703a95) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Vision</span>
           </h2>
           <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Our core purpose and the future we envision for HR management in the digital age.
@@ -23,7 +23,7 @@
           <!-- Mission Card -->
           <div class="mission-card bg-white rounded-2xl shadow-xl p-8 border border-gray-100 hover:shadow-2xl transition-all duration-300">
             <div class="flex items-center mb-6">
-              <div class="w-16 h-16 rounded-full flex items-center justify-center mr-4" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+              <div class="w-16 h-16 rounded-full flex items-center justify-center mr-4" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'bullseye']" class="text-white text-2xl" />
               </div>
               <h3 class="text-3xl font-bold text-gray-900">Our Mission</h3>
@@ -35,25 +35,25 @@
               <h4 class="text-xl font-semibold text-gray-900 mb-4">We are committed to:</h4>
               <ul class="space-y-3">
                 <li class="flex items-start">
-                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                     <font-awesome-icon :icon="['fas', 'check']" class="text-white text-xs" />
                   </div>
                   <span class="text-gray-700">Simplifying complex HR processes through innovative technology</span>
                 </li>
                 <li class="flex items-start">
-                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                     <font-awesome-icon :icon="['fas', 'check']" class="text-white text-xs" />
                   </div>
                   <span class="text-gray-700">Ensuring 100% compliance with local labor laws and regulations</span>
                 </li>
                 <li class="flex items-start">
-                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                     <font-awesome-icon :icon="['fas', 'check']" class="text-white text-xs" />
                   </div>
                   <span class="text-gray-700">Delivering exceptional customer support and service excellence</span>
                 </li>
                 <li class="flex items-start">
-                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                     <font-awesome-icon :icon="['fas', 'check']" class="text-white text-xs" />
                   </div>
                   <span class="text-gray-700">Enabling data-driven decisions through intelligent analytics</span>
@@ -65,7 +65,7 @@
           <!-- Vision Card -->
           <div class="vision-card bg-white rounded-2xl shadow-xl p-8 border border-gray-100 hover:shadow-2xl transition-all duration-300">
             <div class="flex items-center mb-6">
-              <div class="w-16 h-16 rounded-full flex items-center justify-center mr-4" style="background: linear-gradient(135deg, #ec4899, #9333ea) !important;">
+              <div class="w-16 h-16 rounded-full flex items-center justify-center mr-4" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                 <font-awesome-icon :icon="['fas', 'eye']" class="text-white text-2xl" />
               </div>
               <h3 class="text-3xl font-bold text-gray-900">Our Vision</h3>
@@ -77,25 +77,25 @@
               <h4 class="text-xl font-semibold text-gray-900 mb-4">We envision a future where:</h4>
               <ul class="space-y-3">
                 <li class="flex items-start">
-                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #ec4899, #9333ea) !important;">
+                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                     <font-awesome-icon :icon="['fas', 'star']" class="text-white text-xs" />
                   </div>
                   <span class="text-gray-700">Every business has access to enterprise-grade HR technology</span>
                 </li>
                 <li class="flex items-start">
-                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #ec4899, #9333ea) !important;">
+                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                     <font-awesome-icon :icon="['fas', 'star']" class="text-white text-xs" />
                   </div>
                   <span class="text-gray-700">AI assistants handle routine HR tasks automatically</span>
                 </li>
                 <li class="flex items-start">
-                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #ec4899, #9333ea) !important;">
+                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                     <font-awesome-icon :icon="['fas', 'star']" class="text-white text-xs" />
                   </div>
                   <span class="text-gray-700">Workplace cultures are built on data-driven insights</span>
                 </li>
                 <li class="flex items-start">
-                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #ec4899, #9333ea) !important;">
+                  <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
                     <font-awesome-icon :icon="['fas', 'star']" class="text-white text-xs" />
                   </div>
                   <span class="text-gray-700">Global business standards are achieved with local expertise</span>
@@ -108,7 +108,7 @@
         <!-- Core Purpose Section -->
         <div class="core-purpose bg-white rounded-2xl shadow-xl p-8 lg:p-12 border border-gray-100">
           <div class="text-center mb-8">
-            <div class="w-20 h-20 rounded-full mx-auto mb-6 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+            <div class="w-20 h-20 rounded-full mx-auto mb-6 flex items-center justify-center" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
               <font-awesome-icon :icon="['fas', 'heart']" class="text-white text-3xl" />
             </div>
             <h3 class="text-3xl font-bold text-gray-900 mb-4">Our Core Purpose</h3>
@@ -160,7 +160,7 @@
 
         <!-- Call to Action -->
         <div class="text-center mt-16">
-          <div class="inline-block p-8 rounded-2xl" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
+          <div class="inline-block p-8 rounded-2xl" style="background: linear-gradient(135deg, #703a95, #703a95) !important;">
             <h3 class="text-2xl font-bold text-white mb-4">Ready to Join Our Mission?</h3>
             <p class="text-purple-100 mb-6 max-w-2xl">
               Experience how RadixHR can transform your HR processes and align with our vision 
@@ -189,17 +189,17 @@ export default Vue.extend({
 
 <style lang="postcss" scoped>
 .text-gradient {
-  background: linear-gradient(135deg, #9333ea, #ec4899) !important;
+  background: linear-gradient(135deg, #703a95, #703a95) !important;
   background-clip: text !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
-  color: #9333ea !important; /* Fallback */
+  color: #703a95 !important; /* Fallback */
 }
 
 /* Support check for gradient text */
 @supports not (background-clip: text) {
   .text-gradient {
-    color: #9333ea !important;
+    color: #703a95 !important;
     background: none !important;
   }
 }

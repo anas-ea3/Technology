@@ -12,7 +12,6 @@
     <!-- Call-to-Action Section -->
     <StatutoryComplianceCTA />
 
-    <Footer />
   </div>
 </template>
 
@@ -22,16 +21,15 @@ import StatutoryComplianceHero from '~/components/statutoryCompliance/StatutoryC
 import StatutoryComplianceContent from '~/components/statutoryCompliance/StatutoryComplianceContent.vue'
 import StatutoryComplianceFeatures from '~/components/statutoryCompliance/StatutoryComplianceFeatures.vue'
 import StatutoryComplianceCTA from '~/components/statutoryCompliance/StatutoryComplianceCTA.vue'
-import Footer from '~/components/Footer.vue'
 
 export default Vue.extend({
   name: 'StatutoryCompliance',
+  layout: 'IndexLayout',
   components: {
     StatutoryComplianceHero,
     StatutoryComplianceContent,
     StatutoryComplianceFeatures,
     StatutoryComplianceCTA,
-    Footer,
   },
   head() {
     return {
