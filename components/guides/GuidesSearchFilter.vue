@@ -33,7 +33,7 @@
                 class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none"
               >
                 <font-awesome-icon
-                  :icon="['fas', 'search']"
+                  :icon="['fas', 'searchengin']"
                   class="text-gray-400"
                 />
               </div>
@@ -383,7 +383,7 @@
         <div v-else class="no-results text-center py-12">
           <div class="no-results-icon mb-4">
             <font-awesome-icon
-              :icon="['fas', 'search']"
+              :icon="['fas', 'searchengin']"
               class="text-6xl text-gray-300"
             />
           </div>

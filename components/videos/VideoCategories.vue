@@ -35,7 +35,7 @@
             class="w-full pl-12 pr-6 py-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 text-lg"
           />
           <font-awesome-icon
-            :icon="['fas', 'search']"
+            :icon="['fas', 'searchengin']"
             class="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 text-lg"
           />
         </div>
@@ -112,7 +112,7 @@ export default Vue.extend({
         {
           id: 3,
           name: 'Compliance Training',
-          icon: ['fas', 'shield-alt'],
+          icon: ['fas', 'shield'],
           count: 28,
           active: false,
         },
@@ -140,7 +140,7 @@ export default Vue.extend({
         {
           id: 7,
           name: 'Policy Explanations',
-          icon: ['fas', 'file-alt'],
+          icon: ['fas', 'file'],
           count: 12,
           active: false,
         },

@@ -146,7 +146,7 @@
                       <div class="action-item bg-gradient-to-br from-blue-500/20 to-purple-500/20 p-3 rounded-lg border border-white/10">
                         <div class="flex items-center">
                           <div class="w-8 h-8 bg-blue-500 rounded-lg flex items-center justify-center mr-3">
-                            <font-awesome-icon :icon="['fas', 'calendar-alt']" class="text-white text-xs" />
+                            <font-awesome-icon :icon="['fas', 'calendar']" class="text-white text-xs" />
                           </div>
                           <div>
                             <div class="text-white text-sm font-medium">Leave</div>
@@ -219,7 +219,7 @@
                 <div class="floating-cards">
                   <div class="feature-card card-1" :class="{ active: activeCard === 0 }">
                     <div class="card-icon mobile-icon">
-                      <font-awesome-icon :icon="['fas', 'mobile-alt']" />
+                      <font-awesome-icon :icon="['fas', 'mobile']" />
                     </div>
                     <div class="card-title">Mobile Ready</div>
                     <div class="card-metric">24/7 Access</div>
@@ -227,7 +227,7 @@
 
                   <div class="feature-card card-2" :class="{ active: activeCard === 1 }">
                     <div class="card-icon security-icon">
-                      <font-awesome-icon :icon="['fas', 'shield-alt']" />
+                      <font-awesome-icon :icon="['fas', 'shield']" />
                     </div>
                     <div class="card-title">Secure Access</div>
                     <div class="card-metric">Bank-Grade</div>

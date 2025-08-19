@@ -224,7 +224,7 @@
                     class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center mr-3"
                   >
                     <font-awesome-icon
-                      :icon="['fas', 'shield-check']"
+                      :icon="['fas', 'shield-halved']"
                       class="text-white text-sm"
                     />
                   </div>
@@ -350,7 +350,7 @@
                 style="background: linear-gradient(135deg, #ec4899 0%, #db2777 100%) !important;"
               >
                 <font-awesome-icon
-                  :icon="['fas', 'mobile-alt']"
+                  :icon="['fas', 'mobile']"
                   class="text-white text-2xl"
                 />
               </div>
@@ -391,7 +391,7 @@
             class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6"
           >
             <font-awesome-icon
-              :icon="['fas', 'cogs']"
+              :icon="['fas', 'shield']"
               class="text-white text-2xl"
             />
           </div>

@@ -596,7 +596,7 @@ export default Vue.extend({
         {
           id: 2,
           name: 'Mobile-First',
-          icon: ['fas', 'mobile-alt'],
+          icon: ['fas', 'mobile'],
           count: 234,
         },
         { id: 3, name: 'Integration-Ready', icon: ['fas', 'plug'], count: 198 },

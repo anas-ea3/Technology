@@ -148,6 +148,7 @@ export default Vue.extend({
         "Resources": {
           dropdown: true,
           items: [
+          { name: "Contact", url: "/contact" },
             { name: "Blogs", url: "/blogs" },
             { name: "Case Studies", url: "/case-studies" },
             { name: "About", url: "/about" },
@@ -163,7 +164,7 @@ export default Vue.extend({
             }
           ]
         },
-        "Contact": "/contact"
+        // "Contact": "/contact"
       },
       pageColorSchemes: {
         "/": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },

@@ -41,7 +41,7 @@
         <div class="stat-card">
           <div class="stat-icon-wrapper">
             <div class="stat-icon articles-icon">
-              <font-awesome-icon :icon="['fas', 'file-alt']" class="text-2xl" />
+              <font-awesome-icon :icon="['fas', 'file']" class="text-2xl" />
             </div>
           </div>
           <div class="stat-content">
@@ -87,7 +87,7 @@
         <div class="stat-card">
           <div class="stat-icon-wrapper">
             <div class="stat-icon updates-icon">
-              <font-awesome-icon :icon="['fas', 'sync-alt']" class="text-2xl" />
+              <font-awesome-icon :icon="['fas', 'rotate']" class="text-2xl" />
             </div>
           </div>
           <div class="stat-content">
@@ -162,7 +162,7 @@
               <div class="usage-metric">
                 <div class="metric-header">
                   <font-awesome-icon
-                    :icon="['fas', 'search']"
+                    :icon="['fas', 'searchengin']"
                     class="text-purple-400"
                   />
                   <span class="metric-label">Searches</span>
@@ -298,7 +298,7 @@
             <!-- Accuracy Score -->
             <div class="quality-metric-card">
               <div class="quality-icon accuracy-icon">
-                <font-awesome-icon :icon="['fas', 'check-circle']" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" />
               </div>
               <div class="quality-score">98.5%</div>
               <div class="quality-label">Accuracy Rate</div>

@@ -307,7 +307,7 @@ export default Vue.extend({
         {
           id: 'compliance',
           name: 'Compliance',
-          icon: ['fas', 'shield-alt'],
+          icon: ['fas', 'shield'],
           description: 'Stay compliant with labor laws and regulations',
           gradient: 'linear-gradient(135deg, #ef4444 0%, #dc2626 100%)',
           guides: [

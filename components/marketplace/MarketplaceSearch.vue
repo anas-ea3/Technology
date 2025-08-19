@@ -102,7 +102,7 @@
 
                 <div class="feature-item flex items-center space-x-4">
                   <div class="feature-icon bg-orange-100 text-orange-600 p-3 rounded-full">
-                    <font-awesome-icon :icon="['fas', 'shield-check']" />
+                    <font-awesome-icon :icon="['fas', 'shield-halved']" />
                   </div>
                   <div>
                     <h4 class="font-semibold text-gray-800">Secure Integration</h4>

@@ -112,7 +112,7 @@
               
               <div class="guideline-item">
                 <div class="guideline-icon">
-                  <font-awesome-icon :icon="['fas', 'calendar-alt']" />
+                  <font-awesome-icon :icon="['fas', 'calendar']" />
                 </div>
                 <div class="guideline-content">
                   <h4 class="guideline-title">Flexible Scheduling</h4>
@@ -136,7 +136,7 @@
               
               <div class="guideline-item">
                 <div class="guideline-icon">
-                  <font-awesome-icon :icon="['fas', 'balance-scale']" />
+                  <font-awesome-icon :icon="['fas', 'scale-balanced']" />
                 </div>
                 <div class="guideline-content">
                   <h4 class="guideline-title">Equal Treatment</h4>

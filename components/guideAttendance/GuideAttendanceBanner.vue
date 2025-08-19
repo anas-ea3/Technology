@@ -94,7 +94,7 @@
                 
                 <div class="floating-card card-2">
                   <div class="card-icon bg-green-500">
-                    <font-awesome-icon :icon="['fas', 'mobile-alt']" class="text-white" />
+                    <font-awesome-icon :icon="['fas', 'mobile']" class="text-white" />
                   </div>
                   <div class="card-content">
                     <div class="card-title">Mobile App</div>

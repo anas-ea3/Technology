@@ -117,7 +117,7 @@
           <div class="cta-option secondary-option glassmorphism-light group">
             <div class="option-header">
               <div class="option-icon">
-                <font-awesome-icon :icon="['fas', 'play-circle']" />
+                <font-awesome-icon :icon="['fas', 'play']" />
               </div>
               <h3 class="option-title">See It In Action</h3>
               <p class="option-subtitle">Watch our platform demo</p>
@@ -173,7 +173,7 @@
             <div class="indicators-grid grid grid-cols-2 md:grid-cols-4 gap-6">
               <div class="indicator-item">
                 <div class="indicator-icon">
-                  <font-awesome-icon :icon="['fas', 'shield-alt']" />
+                  <font-awesome-icon :icon="['fas', 'shield']" />
                 </div>
                 <div class="indicator-text">
                   <div class="indicator-title">Secure & Compliant</div>
@@ -307,7 +307,7 @@
 
             <div class="contact-item">
               <div class="contact-icon">
-                <font-awesome-icon :icon="['fas', 'map-marker-alt']" />
+                <font-awesome-icon :icon="['fas', 'map-location']" />
               </div>
               <div class="contact-details">
                 <div class="contact-label">Visit Our Office</div>

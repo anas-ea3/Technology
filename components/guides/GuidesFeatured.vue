@@ -151,7 +151,7 @@
             <div class="featured-image"
                  style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;">
               <div class="image-overlay">
-                <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-white text-4xl" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="text-white text-4xl" />
               </div>
             </div>
             <div class="featured-badge essential">

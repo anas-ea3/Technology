@@ -37,7 +37,7 @@
         <!-- Risk Mitigation -->
         <div class="benefit-card">
           <div class="benefit-icon risk-icon">
-            <font-awesome-icon :icon="['fas', 'shield-check']" />
+            <font-awesome-icon :icon="['fas', 'shield-halved']" />
           </div>
           <h3 class="benefit-title">Risk Mitigation</h3>
           <p class="benefit-description">
@@ -129,7 +129,7 @@
         <!-- Operational Efficiency -->
         <div class="benefit-card">
           <div class="benefit-icon efficiency-icon">
-            <font-awesome-icon :icon="['fas', 'cogs']" />
+            <font-awesome-icon :icon="['fas', 'shield']" />
           </div>
           <h3 class="benefit-title">Operational Efficiency</h3>
           <p class="benefit-description">
@@ -211,7 +211,7 @@
           </div>
           <div class="roi-metric">
             <div class="roi-icon">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" />
+              <font-awesome-icon :icon="['fas', 'shield']" />
             </div>
             <div class="roi-number">Zero</div>
             <div class="roi-label">Compliance Risks</div>

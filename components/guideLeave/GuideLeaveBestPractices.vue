@@ -39,7 +39,7 @@
             <div class="space-y-4">
               <div class="flex items-start">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="text-emerald-500 mr-3 mt-1"
                 />
                 <div>
@@ -54,7 +54,7 @@
               </div>
               <div class="flex items-start">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="text-emerald-500 mr-3 mt-1"
                 />
                 <div>
@@ -68,7 +68,7 @@
               </div>
               <div class="flex items-start">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="text-emerald-500 mr-3 mt-1"
                 />
                 <div>
@@ -90,7 +90,7 @@
               class="w-16 h-16 bg-blue-500 rounded-xl flex items-center justify-center mb-6"
             >
               <font-awesome-icon
-                :icon="['fas', 'cog']"
+                :icon="['fas', 'shield']"
                 class="text-white text-2xl"
               />
             </div>
@@ -100,7 +100,7 @@
             <div class="space-y-4">
               <div class="flex items-start">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="text-blue-500 mr-3 mt-1"
                 />
                 <div>
@@ -114,7 +114,7 @@
               </div>
               <div class="flex items-start">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="text-blue-500 mr-3 mt-1"
                 />
                 <div>
@@ -128,7 +128,7 @@
               </div>
               <div class="flex items-start">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="text-blue-500 mr-3 mt-1"
                 />
                 <div>
@@ -175,7 +175,7 @@
                 style="background: linear-gradient(135deg, #f97316 0%, #ea580c 100%) !important;"
               >
                 <font-awesome-icon
-                  :icon="['fas', 'users-cog']"
+                  :icon="['fas', 'shield']"
                   class="text-white text-2xl"
                 />
               </div>

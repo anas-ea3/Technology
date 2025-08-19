@@ -6,7 +6,7 @@
         <div class="text-center mb-12">
           <div class="inline-block mb-4">
             <span class="bg-blue-100 text-blue-800 px-6 py-2 rounded-full text-sm font-semibold flex items-center">
-              <font-awesome-icon :icon="['fas', 'map-marked-alt']" class="mr-2" />
+              <font-awesome-icon :icon="['fas', 'map-location']" class="mr-2" />
               State & Regional Observances 2024
             </span>
           </div>
@@ -134,7 +134,7 @@
               
               <div class="insight-item">
                 <div class="insight-icon">
-                  <font-awesome-icon :icon="['fas', 'users-cog']" />
+                  <font-awesome-icon :icon="['fas', 'shield']" />
                 </div>
                 <div class="insight-content">
                   <h4 class="insight-title">HR Best Practices</h4>
@@ -186,7 +186,7 @@
                   </div>
                 </div>
                 <button class="compare-btn" @click="runComparison" :disabled="!compareState1 || !compareState2">
-                  <font-awesome-icon :icon="['fas', 'balance-scale']" class="mr-2" />
+                  <font-awesome-icon :icon="['fas', 'scale-balanced']" class="mr-2" />
                   Compare Holidays
                 </button>
               </div>

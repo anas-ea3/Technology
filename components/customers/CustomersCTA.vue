@@ -66,7 +66,7 @@
                 <span class="badge-text">4.9/5 Rating</span>
               </div>
               <div class="trust-badge">
-                <font-awesome-icon :icon="['fas', 'shield-check']" class="text-green-500" />
+                <font-awesome-icon :icon="['fas', 'shield-halved']" class="text-green-500" />
                 <span class="badge-text">UAE Compliant</span>
               </div>
               <div class="trust-badge">

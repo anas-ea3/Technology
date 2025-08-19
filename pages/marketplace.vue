@@ -171,7 +171,7 @@ export default Vue.extend({
               {
                 '@type': 'ListItem',
                 position: 1,
-                name: 'Home',
+                name: 'house',
                 item: 'https://radixhr.com',
               },
               {

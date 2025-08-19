@@ -8,7 +8,7 @@
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
-              :icon="['fas', 'calendar-alt']"
+              :icon="['fas', 'calendar']"
               class="mr-2 text-purple-600"
             />
             <span class="font-semibold">Webinar Schedule</span>

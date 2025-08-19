@@ -37,7 +37,7 @@
 
           <div class="benefit-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
             <div class="benefit-icon bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-2xl text-purple-600" />
+              <font-awesome-icon :icon="['fas', 'shield']" class="text-2xl text-purple-600" />
             </div>
             <h3 class="text-xl font-semibold text-gray-900 mb-3 text-center">Compliance Assurance</h3>
             <p class="text-gray-600 text-center leading-relaxed">
@@ -89,7 +89,7 @@
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div class="challenge-item flex items-start gap-4 p-6 bg-white rounded-xl shadow-md">
               <div class="challenge-icon bg-red-100 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
-                <font-awesome-icon :icon="['fas', 'exclamation-triangle']" class="text-red-600" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="text-red-600" />
               </div>
               <div>
                 <h4 class="font-semibold text-gray-900 mb-2">Time Theft & Buddy Punching</h4>
@@ -109,7 +109,7 @@
 
             <div class="challenge-item flex items-start gap-4 p-6 bg-white rounded-xl shadow-md">
               <div class="challenge-icon bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
-                <font-awesome-icon :icon="['fas', 'mobile-alt']" class="text-blue-600" />
+                <font-awesome-icon :icon="['fas', 'mobile']" class="text-blue-600" />
               </div>
               <div>
                 <h4 class="font-semibold text-gray-900 mb-2">Remote Work Tracking</h4>
@@ -119,7 +119,7 @@
 
             <div class="challenge-item flex items-start gap-4 p-6 bg-white rounded-xl shadow-md">
               <div class="challenge-icon bg-green-100 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
-                <font-awesome-icon :icon="['fas', 'file-alt']" class="text-green-600" />
+                <font-awesome-icon :icon="['fas', 'file']" class="text-green-600" />
               </div>
               <div>
                 <h4 class="font-semibold text-gray-900 mb-2">Compliance Reporting</h4>

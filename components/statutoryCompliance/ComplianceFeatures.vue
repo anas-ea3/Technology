@@ -38,7 +38,7 @@
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
-              :icon="['fas', 'shield-check']"
+              :icon="['fas', 'shield-halved']"
               class="mr-2 text-white"
             />
             <span class="text-white font-semibold"
@@ -103,7 +103,7 @@
               </div>
               <div class="feature-list-item flex items-center">
                 <div class="feature-list-icon">
-                  <font-awesome-icon :icon="['fas', 'shield-alt']" />
+                  <font-awesome-icon :icon="['fas', 'shield']" />
                 </div>
                 <span>Risk assessment dashboard</span>
               </div>
@@ -144,10 +144,10 @@
           <div class="feature-content flex-1">
             <div class="feature-header mb-6">
               <div class="feature-icon reporting-icon">
-                <font-awesome-icon :icon="['fas', 'file-alt']" />
+                <font-awesome-icon :icon="['fas', 'file']" />
               </div>
               <div class="ai-badge">
-                <font-awesome-icon :icon="['fas', 'magic-wand-sparkles']" />
+                <font-awesome-icon :icon="['fas', 'hand-sparkles']" />
                 <span>Automated</span>
               </div>
             </div>
@@ -165,7 +165,7 @@
             <div class="feature-list space-y-3">
               <div class="feature-list-item flex items-center">
                 <div class="feature-list-icon">
-                  <font-awesome-icon :icon="['fas', 'calendar-alt']" />
+                  <font-awesome-icon :icon="['fas', 'calendar']" />
                 </div>
                 <span>Automated report scheduling</span>
               </div>
@@ -200,7 +200,7 @@
         <div class="feature-card">
           <div class="feature-card-header">
             <div class="feature-card-icon law-icon">
-              <font-awesome-icon :icon="['fas', 'balance-scale']" />
+              <font-awesome-icon :icon="['fas', 'scale-balanced']" />
             </div>
             <h4 class="feature-card-title">Labor Law Updates</h4>
           </div>
@@ -258,7 +258,7 @@
         <div class="feature-card">
           <div class="feature-card-header">
             <div class="feature-card-icon audit-icon">
-              <font-awesome-icon :icon="['fas', 'search']" />
+              <font-awesome-icon :icon="['fas', 'searchengin']" />
             </div>
             <h4 class="feature-card-title">Audit Trail</h4>
           </div>
@@ -295,7 +295,7 @@
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <NuxtLink to="/contact" class="btn-primary">
-            <font-awesome-icon :icon="['fas', 'shield-check']" class="mr-2" />
+            <font-awesome-icon :icon="['fas', 'shield-halved']" class="mr-2" />
             Start Compliance Management
             <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2" />
           </NuxtLink>

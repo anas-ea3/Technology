@@ -18,7 +18,7 @@
             <!-- Left Content -->
             <div class="hero-text-content">
               <div class="security-badge">
-                <font-awesome-icon :icon="['fas', 'shield-check']" />
+                <font-awesome-icon :icon="['fas', 'shield-halved']" />
                 <span>Enterprise Security</span>
               </div>
               
@@ -99,7 +99,7 @@
                     <h4>GDPR Compliant</h4>
                     <p>European data protection standards</p>
                     <div class="cert-status verified">
-                      <font-awesome-icon :icon="['fas', 'check-circle']" />
+                      <font-awesome-icon :icon="['fas', 'circle-check']" />
                       <span>Verified</span>
                     </div>
                   </div>

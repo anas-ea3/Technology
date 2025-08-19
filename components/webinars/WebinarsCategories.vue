@@ -75,7 +75,7 @@
         >
           <div class="category-header">
             <div class="category-icon compliance-icon">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" />
+              <font-awesome-icon :icon="['fas', 'shield']" />
             </div>
             <div class="webinar-count">
               <span class="count-number">{{ categories.compliance.count }}</span>
@@ -109,7 +109,7 @@
         >
           <div class="category-header">
             <div class="category-icon leadership-icon">
-              <font-awesome-icon :icon="['fas', 'users-cog']" />
+              <font-awesome-icon :icon="['fas', 'shield']" />
             </div>
             <div class="webinar-count">
               <span class="count-number">{{ categories.leadership.count }}</span>

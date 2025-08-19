@@ -399,7 +399,7 @@
                   Export
                 </button>
                 <button class="glass-btn primary">
-                  <font-awesome-icon :icon="['fas', 'magic-wand-sparkles']" />
+                  <font-awesome-icon :icon="['fas', 'hand-sparkles']" />
                   AI Insights
                 </button>
               </div>

@@ -19,7 +19,7 @@
             <div class="download-card calendar-downloads">
               <div class="download-header">
                 <div class="download-icon">
-                  <font-awesome-icon :icon="['fas', 'calendar-alt']" />
+                  <font-awesome-icon :icon="['fas', 'calendar']" />
                 </div>
                 <h3 class="download-title">Holiday Calendars</h3>
               </div>
@@ -137,7 +137,7 @@
               <div class="tool-content">
                 <div class="tool-header">
                   <div class="tool-icon">
-                    <font-awesome-icon :icon="['fas', 'users-cog']" />
+                    <font-awesome-icon :icon="['fas', 'shield']" />
                   </div>
                   <h4 class="tool-title">Coverage Planning Worksheet</h4>
                 </div>

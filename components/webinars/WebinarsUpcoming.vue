@@ -107,7 +107,7 @@
       <!-- Call to Action -->
       <div class="text-center mt-12">
         <button class="view-all-btn">
-          <font-awesome-icon :icon="['fas', 'calendar-alt']" class="mr-2" />
+          <font-awesome-icon :icon="['fas', 'calendar']" class="mr-2" />
           View Full Schedule
         </button>
       </div>

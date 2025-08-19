@@ -63,7 +63,7 @@
 
               <div class="resource-details">
                 <div class="detail-item">
-                  <font-awesome-icon :icon="['fas', 'file-alt']" class="detail-icon" />
+                  <font-awesome-icon :icon="['fas', 'file']" class="detail-icon" />
                   <span class="detail-text">{{ resource.format }}</span>
                 </div>
                 <div class="detail-item">
@@ -187,7 +187,7 @@
 
             <div class="builder-features">
               <div class="builder-feature">
-                <font-awesome-icon :icon="['fas', 'calendar-alt']" class="feature-icon" />
+                <font-awesome-icon :icon="['fas', 'calendar']" class="feature-icon" />
                 <div class="feature-content">
                   <h4 class="feature-title">Custom Calendar Generator</h4>
                   <p class="feature-description">Generate personalized holiday calendars with your selected observances and company-specific dates.</p>
@@ -311,7 +311,7 @@ export default Vue.extend({
         { id: 'all', name: 'All Resources', icon: ['fas', 'th-large'] },
         { id: 'calendars', name: 'Calendars', icon: ['fas', 'calendar'] },
         { id: 'policies', name: 'Policies', icon: ['fas', 'file-contract'] },
-        { id: 'templates', name: 'Templates', icon: ['fas', 'file-alt'] },
+        { id: 'templates', name: 'Templates', icon: ['fas', 'file'] },
         { id: 'guides', name: 'Guides', icon: ['fas', 'book'] },
         { id: 'checklists', name: 'Checklists', icon: ['fas', 'tasks'] },
         { id: 'analytics', name: 'Analytics', icon: ['fas', 'chart-bar'] }

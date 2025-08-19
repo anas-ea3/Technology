@@ -73,7 +73,7 @@
                 <font-awesome-icon :icon="['fas', 'calendar-check']" />
               </div>
               <div class="ai-badge">
-                <font-awesome-icon :icon="['fas', 'magic-wand-sparkles']" />
+                <font-awesome-icon :icon="['fas', 'hand-sparkles']" />
                 <span>Smart Processing</span>
               </div>
             </div>
@@ -147,7 +147,7 @@
                 <font-awesome-icon :icon="['fas', 'clock']" />
               </div>
               <div class="ai-badge">
-                <font-awesome-icon :icon="['fas', 'cogs']" />
+                <font-awesome-icon :icon="['fas', 'shield']" />
                 <span>Flexible</span>
               </div>
             </div>

@@ -141,7 +141,7 @@
               <div class="space-y-4">
                 <div class="approach-item">
                   <div class="approach-icon">
-                    <font-awesome-icon :icon="['fas', 'sync-alt']" />
+                    <font-awesome-icon :icon="['fas', 'rotate']" />
                   </div>
                   <div>
                     <h4 class="font-semibold text-gray-900 mb-1">Continuous Feedback</h4>
@@ -177,7 +177,7 @@
                 
                 <div class="approach-item">
                   <div class="approach-icon">
-                    <font-awesome-icon :icon="['fas', 'mobile-alt']" />
+                    <font-awesome-icon :icon="['fas', 'mobile']" />
                   </div>
                   <div>
                     <h4 class="font-semibold text-gray-900 mb-1">Technology Integration</h4>

@@ -97,7 +97,7 @@
           </div>
           
           <div class="benefit-item">
-            <font-awesome-icon :icon="['fas', 'magic-wand-sparkles']" class="benefit-icon" />
+            <font-awesome-icon :icon="['fas', 'hand-sparkles']" class="benefit-icon" />
             <span class="benefit-text">Automated insights from 500+ data points</span>
           </div>
         </div>

@@ -163,7 +163,7 @@ export default Vue.extend({
           year: '2025',
           dayOfWeek: 'Wednesday',
           description: 'Celebration of the beginning of the Gregorian calendar year.',
-          icon: ['fas', 'calendar-alt'],
+          icon: ['fas', 'calendar'],
           featured: true
         },
         {

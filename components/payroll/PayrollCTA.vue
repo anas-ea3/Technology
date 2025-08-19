@@ -95,14 +95,11 @@
         <div class="additional-features mt-12 grid md:grid-cols-3 gap-6">
           <div class="feature-item">
             <div class="feature-icon">
-              <font-awesome-icon :icon="['fas', 'shield-check']" />
+              <font-awesome-icon :icon="['fas', 'shield']" />
             </div>
             <h4 class="text-lg font-semibold text-white mb-2">
               Secure & Compliant
             </h4>
-            <p class="text-gray-200 text-sm">
-              Bank-level security with full UAE labor law compliance
-            </p>
           </div>
 
           <div class="feature-item">
@@ -112,9 +109,6 @@
             <h4 class="text-lg font-semibold text-white mb-2">
               Quick Implementation
             </h4>
-            <p class="text-gray-200 text-sm">
-              Get started in minutes with our easy setup process
-            </p>
           </div>
 
           <div class="feature-item">
@@ -124,9 +118,6 @@
             <h4 class="text-lg font-semibold text-white mb-2">
               Expert Support
             </h4>
-            <p class="text-gray-200 text-sm">
-              Dedicated support team to help you every step of the way
-            </p>
           </div>
         </div>
 
@@ -159,7 +150,7 @@
             </div>
             <div class="trust-item">
               <font-awesome-icon
-                :icon="['fas', 'map-marker-alt']"
+                :icon="['fas', 'location-dot']"
                 class="text-2xl mb-1"
               />
               <div class="text-xs">UAE Based</div>

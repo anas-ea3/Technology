@@ -18,7 +18,7 @@
           <div class="year-number year-2025-2">2025</div>
           <div class="calendar-icons">
             <div class="calendar-icon calendar-1">
-              <font-awesome-icon :icon="['fas', 'calendar-alt']" />
+              <font-awesome-icon :icon="['fas', 'calendar']" />
             </div>
             <div class="calendar-icon calendar-2">
               <font-awesome-icon :icon="['fas', 'calendar-check']" />

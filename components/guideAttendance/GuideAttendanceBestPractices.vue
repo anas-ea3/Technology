@@ -18,9 +18,9 @@
           <!-- System Selection -->
           <div class="practice-section rounded-2xl p-8" style="background: linear-gradient(135deg, #eff6ff 0%, #e0e7ff 100%) !important;">
             <div class="practice-header mb-6">
-              <div class="practice-icon bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
-                <font-awesome-icon :icon="['fas', 'search']" class="text-2xl text-blue-600" />
-              </div>
+              <!-- <div class="practice-icon bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                <font-awesome-icon :icon="['fas', 'searchengin']" class="text-2xl text-blue-600" />
+              </div> -->
               <h3 class="text-2xl font-semibold text-gray-900 mb-3">Choosing the Right System</h3>
               <p class="text-gray-600">Select an attendance system that aligns with your organizational needs and growth plans.</p>
             </div>
@@ -53,9 +53,9 @@
           <!-- Employee Training -->
           <div class="practice-section rounded-2xl p-8" style="background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%) !important;">
             <div class="practice-header mb-6">
-              <div class="practice-icon bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+              <!-- <div class="practice-icon bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
                 <font-awesome-icon :icon="['fas', 'chalkboard-teacher']" class="text-2xl text-green-600" />
-              </div>
+              </div> -->
               <h3 class="text-2xl font-semibold text-gray-900 mb-3">Employee Training & Adoption</h3>
               <p class="text-gray-600">Ensure smooth adoption with comprehensive training and change management strategies.</p>
             </div>
@@ -89,7 +89,7 @@
           <div class="practice-section rounded-2xl p-8" style="background: linear-gradient(135deg, #faf5ff 0%, #f3e8ff 100%) !important;">
             <div class="practice-header mb-6">
               <div class="practice-icon bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
-                <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-2xl text-purple-600" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="text-2xl text-purple-600" />
               </div>
               <h3 class="text-2xl font-semibold text-gray-900 mb-3">Data Security & Privacy</h3>
               <p class="text-gray-600">Implement robust security measures to protect sensitive employee attendance data.</p>
@@ -199,7 +199,7 @@
             <!-- Implementation Phase -->
             <div class="checklist-section">
               <h4 class="text-xl font-semibold text-gray-900 mb-6 flex items-center">
-                <font-awesome-icon :icon="['fas', 'cogs']" class="mr-3 text-blue-600" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="mr-3 text-blue-600" />
                 Implementation Phase
               </h4>
               <div class="checklist-items space-y-3">

@@ -208,7 +208,7 @@
             <div class="hexagon-shape">
               <div class="hexagon-content">
                 <div class="industry-icon">
-                  <font-awesome-icon :icon="['fas', 'shopping']" />
+                  <font-awesome-icon :icon="['fas', 'cart-shopping']" />
                 </div>
                 <h3 class="industry-title">Retail</h3>
                 <div class="industry-stats">

@@ -21,7 +21,7 @@
               <div class="challenge-content">
                 <div class="challenge-header flex items-center mb-6">
                   <div class="challenge-icon bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mr-4">
-                    <font-awesome-icon :icon="['fas', 'exclamation-triangle']" class="text-2xl text-red-600" />
+                    <font-awesome-icon :icon="['fas', 'shield']" class="text-2xl text-red-600" />
                   </div>
                   <div>
                     <h3 class="text-2xl font-bold text-gray-900">Time Theft & Buddy Punching</h3>
@@ -92,7 +92,7 @@
               <div class="challenge-content lg:order-2">
                 <div class="challenge-header flex items-center mb-6">
                   <div class="challenge-icon bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mr-4">
-                    <font-awesome-icon :icon="['fas', 'home']" class="text-2xl text-blue-600" />
+                    <font-awesome-icon :icon="['fas', 'house']" class="text-2xl text-blue-600" />
                   </div>
                   <div>
                     <h3 class="text-2xl font-bold text-gray-900">Remote Work Tracking</h3>
@@ -163,7 +163,7 @@
               <div class="challenge-content">
                 <div class="challenge-header flex items-center mb-6">
                   <div class="challenge-icon bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mr-4">
-                    <font-awesome-icon :icon="['fas', 'calendar-alt']" class="text-2xl text-purple-600" />
+                    <font-awesome-icon :icon="['fas', 'calendar']" class="text-2xl text-purple-600" />
                   </div>
                   <div>
                     <h3 class="text-2xl font-bold text-gray-900">Complex Shift Scheduling</h3>
@@ -311,7 +311,7 @@
           <div class="strategies-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div class="strategy-card p-6 rounded-2xl" style="background: linear-gradient(135deg, #eff6ff 0%, #e0e7ff 100%) !important;">
               <div class="strategy-icon bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
-                <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-xl text-blue-600" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="text-xl text-blue-600" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-3">Clear Policies</h4>
               <p class="text-sm text-gray-600 mb-4">Establish comprehensive attendance policies with specific consequences for violations.</p>

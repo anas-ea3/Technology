@@ -88,7 +88,7 @@
 
             <div class="highlight-item flex items-start">
               <div class="highlight-icon">
-                <font-awesome-icon :icon="['fas', 'shield-check']" />
+                <font-awesome-icon :icon="['fas', 'shield-halved']" />
               </div>
               <div class="highlight-content">
                 <h4 class="font-semibold text-gray-800 mb-2">

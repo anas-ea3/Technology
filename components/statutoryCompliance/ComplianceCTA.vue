@@ -50,7 +50,7 @@
         <!-- CTA Buttons -->
         <div class="flex flex-col sm:flex-row gap-6 justify-center mb-16">
           <NuxtLink to="/contact" class="cta-button primary">
-            <font-awesome-icon :icon="['fas', 'shield-check']" class="mr-3" />
+            <font-awesome-icon :icon="['fas', 'shield-halved']" class="mr-3" />
             Start Your Compliance Journey
             <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-3" />
           </NuxtLink>

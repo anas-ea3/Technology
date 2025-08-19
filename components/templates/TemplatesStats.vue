@@ -4,7 +4,7 @@
       <div class="stats-container">
         <div class="stat-item">
           <div class="stat-icon">
-            <font-awesome-icon :icon="['fas', 'file-alt']" />
+            <font-awesome-icon :icon="['fas', 'file']" />
           </div>
           <div class="stat-content">
             <div class="stat-number">{{ globalStats.totalTemplates }}+</div>

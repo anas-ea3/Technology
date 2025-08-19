@@ -30,7 +30,7 @@
       <!-- Search Bar -->
       <div class="search-container">
         <div class="search-bar">
-          <font-awesome-icon :icon="['fas', 'search']" class="search-icon" />
+          <font-awesome-icon :icon="['fas', 'searchengin']" class="search-icon" />
           <input
             type="text"
             placeholder="Search case studies by company name, industry, or challenge..."

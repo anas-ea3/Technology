@@ -8,7 +8,7 @@
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
-              :icon="['fas', 'cogs']"
+              :icon="['fas', 'shield']"
               class="mr-2 text-[#703a95]"
             />
             <span class="font-medium">Our Engagement Services</span>

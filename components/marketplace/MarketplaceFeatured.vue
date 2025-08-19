@@ -420,7 +420,7 @@ export default Vue.extend({
       // Floating elements
       floatingCards: [
         { icon: 'TrendingUpIcon', text: '+25% efficiency' },
-        { icon: 'UsersIcon', text: '50K+ users' },
+        { icon: 'user', text: '50K+ users' },
         { icon: 'AwardIcon', text: 'Top rated' },
       ],
 

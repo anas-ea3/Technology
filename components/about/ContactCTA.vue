@@ -48,7 +48,7 @@
           <!-- Contact Option 1: Schedule Demo -->
           <div class="contact-option bg-white rounded-2xl shadow-lg p-8 text-center border border-gray-100 hover:shadow-xl transition-all duration-300">
             <div class="w-16 h-16 rounded-full mx-auto mb-6 flex items-center justify-center" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;">
-              <font-awesome-icon :icon="['fas', 'calendar-alt']" class="text-white text-2xl" />
+              <font-awesome-icon :icon="['fas', 'calendar']" class="text-white text-2xl" />
             </div>
             <h3 class="text-2xl font-bold text-gray-900 mb-4">Schedule a Demo</h3>
             <p class="text-gray-600 leading-relaxed mb-6">
@@ -134,7 +134,7 @@
                 <!-- Office -->
                 <div class="flex items-start">
                   <div class="w-12 h-12 rounded-full mr-4 flex items-center justify-center" style="background: linear-gradient(135deg, #10b981, #059669) !important;">
-                    <font-awesome-icon :icon="['fas', 'map-marker-alt']" class="text-white text-lg" />
+                    <font-awesome-icon :icon="['fas', 'map-location']" class="text-white text-lg" />
                   </div>
                   <div>
                     <div class="font-semibold text-gray-900">Office</div>

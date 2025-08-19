@@ -32,7 +32,7 @@
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
-              :icon="['fas', 'money-check-dollar']"
+              :icon="['fas', 'money-bill-1-wave']"
               class="mr-2 text-primary"
             />
             <span class="font-semibold" style="color: #fff"
@@ -70,7 +70,7 @@
               <font-awesome-icon :icon="['fas', 'robot']" />
             </div>
             <div class="ai-badge">
-              <font-awesome-icon :icon="['fas', 'magic-wand-sparkles']" />
+              <font-awesome-icon :icon="['fas', 'hand-sparkles']" />
               <span>Automated</span>
             </div>
           </div>
@@ -268,10 +268,10 @@
         >
           <div class="feature-header">
             <div class="feature-icon compliance-icon">
-              <font-awesome-icon :icon="['fas', 'shield-check']" />
+              <font-awesome-icon :icon="['fas', 'shield']" />
             </div>
             <div class="ai-badge">
-              <font-awesome-icon :icon="['fas', 'gavel']" />
+              <font-awesome-icon :icon="['fas', 'shield']" />
               <span>Compliant</span>
             </div>
           </div>

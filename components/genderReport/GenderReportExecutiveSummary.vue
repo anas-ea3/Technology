@@ -13,7 +13,7 @@
           <div class="space-y-4">
             <div class="summary-point flex items-start">
               <div class="summary-icon">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 text-xl mt-1" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 text-xl mt-1" />
               </div>
               <div class="ml-4">
                 <h4 class="font-semibold text-gray-900 mb-2">Pay Equity Progress</h4>
@@ -23,7 +23,7 @@
             
             <div class="summary-point flex items-start">
               <div class="summary-icon">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 text-xl mt-1" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 text-xl mt-1" />
               </div>
               <div class="ml-4">
                 <h4 class="font-semibold text-gray-900 mb-2">Leadership Representation</h4>
@@ -33,7 +33,7 @@
             
             <div class="summary-point flex items-start">
               <div class="summary-icon">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 text-xl mt-1" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 text-xl mt-1" />
               </div>
               <div class="ml-4">
                 <h4 class="font-semibold text-gray-900 mb-2">Cultural Transformation</h4>

@@ -28,9 +28,9 @@
             v-for="stat in integrationStats"
             :key="stat.label"
           >
-            <div class="stat-icon">
+            <!-- <div class="stat-icon">
               <component :is="stat.icon" />
-            </div>
+            </div> -->
             <div class="stat-content">
               <span class="stat-number">{{ stat.value }}</span>
               <span class="stat-label">{{ stat.label }}</span>
@@ -153,9 +153,9 @@
             class="category-section"
           >
             <div class="category-header">
-              <div class="category-icon">
+              <!-- <div class="category-icon">
                 <component :is="category.icon" />
-              </div>
+              </div> -->
               <h3 class="category-title">{{ category.name }}</h3>
               <span class="category-count"
                 >{{ category.partners.length }} partners</span
@@ -450,12 +450,12 @@ const generateFeaturedPartners = (): Partner[] => {
 
 const generateCategoryPartners = (): PartnerCategory[] => {
   const categories = [
-    { name: 'Human Resources', icon: 'UsersIcon' },
-    { name: 'Finance & Accounting', icon: 'CurrencyIcon' },
-    { name: 'Project Management', icon: 'ClipboardIcon' },
-    { name: 'Communication', icon: 'ChatIcon' },
-    { name: 'Analytics & BI', icon: 'ChartIcon' },
-    { name: 'Security & Compliance', icon: 'ShieldIcon' },
+    { name: 'Human Resources', icon: 'user' },
+    { name: 'Finance & Accounting', icon: 'dollar' },
+    { name: 'Project Management', icon: 'clipboard' },
+    { name: 'Communication', icon: 'chat' },
+    { name: 'Analytics & BI', icon: 'chart' },
+    { name: 'Security & Compliance', icon: 'shield' },
   ]
 
   return categories.map((category, categoryIndex) => ({
@@ -496,7 +496,7 @@ export default Vue.extend({
 
       // Integration statistics
       integrationStats: [
-        { icon: 'ConnectIcon', label: 'Connected Apps', value: '150+' },
+        { icon: 'connectdevelop', label: 'Connected Apps', value: '150+' },
         { icon: 'SyncIcon', label: 'Data Syncs/Day', value: '2.5M' },
         { icon: 'SpeedIcon', label: 'Avg Setup Time', value: '5min' },
         { icon: 'ReliabilityIcon', label: 'Uptime', value: '99.9%' },

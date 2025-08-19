@@ -4,7 +4,7 @@
       <div class="max-w-4xl mx-auto">
         <div class="search-filter-container">
           <div class="search-input-wrapper">
-            <font-awesome-icon :icon="['fas', 'search']" class="search-icon" />
+            <font-awesome-icon :icon="['fas', 'searchengin']" class="search-icon" />
             <input
               type="text"
               placeholder="Search templates by name, category, or keyword..."
@@ -63,7 +63,7 @@ export default Vue.extend({
   },
   methods: {
     handleSearch() {
-      this.$emit('search', this.searchQuery)
+      this.$emit('searchengin', this.searchQuery)
     },
     
     handleFilter() {

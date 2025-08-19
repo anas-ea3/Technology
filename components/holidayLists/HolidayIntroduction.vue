@@ -36,7 +36,7 @@
 
           <div class="benefit-card">
             <div class="benefit-icon compliance-management">
-              <font-awesome-icon :icon="['fas', 'balance-scale']" />
+              <font-awesome-icon :icon="['fas', 'scale-balanced']" />
             </div>
             <h3 class="text-lg font-semibold text-gray-900 mb-3">Legal Compliance</h3>
             <p class="text-gray-600 text-sm">

@@ -49,7 +49,7 @@
 
             <div class="benefit-card accessibility">
               <div class="benefit-icon">
-                <font-awesome-icon :icon="['fas', 'mobile-alt']" />
+                <font-awesome-icon :icon="['fas', 'mobile']" />
               </div>
               <h4 class="benefit-title">Mobile Accessibility</h4>
               <p class="benefit-description">
@@ -248,7 +248,7 @@
 
             <div class="metric-card">
               <div class="metric-icon efficiency-icon">
-                <font-awesome-icon :icon="['fas', 'tachometer-alt']" />
+                <font-awesome-icon :icon="['fas', 'gauge-high']" />
               </div>
               <h4 class="metric-title">Process Efficiency</h4>
               <div class="metric-value">60%</div>
@@ -266,7 +266,7 @@
 
             <div class="metric-card">
               <div class="metric-icon completion-icon">
-                <font-awesome-icon :icon="['fas', 'check-circle']" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" />
               </div>
               <h4 class="metric-title">Review Completion</h4>
               <div class="metric-value">98%</div>

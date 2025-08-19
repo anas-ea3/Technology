@@ -72,7 +72,7 @@
 
             <div class="benefit-item">
               <div class="benefit-icon compliance-icon">
-                <font-awesome-icon :icon="['fas', 'shield-check']" />
+                <font-awesome-icon :icon="['fas', 'shield-halved']" />
               </div>
               <h4 class="benefit-title">UAE Compliance</h4>
               <p class="benefit-description">
@@ -149,7 +149,7 @@
 
             <div class="process-step">
               <div class="step-icon implementation-icon">
-                <font-awesome-icon :icon="['fas', 'cogs']" />
+                <font-awesome-icon :icon="['fas', 'shield']" />
               </div>
               <h4 class="step-title">3. Implementation</h4>
               <p class="step-description">

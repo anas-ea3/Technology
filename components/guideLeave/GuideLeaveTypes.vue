@@ -327,7 +327,7 @@
                 class="text-lg font-semibold text-gray-800 mb-4 flex items-center"
               >
                 <font-awesome-icon
-                  :icon="['fas', 'cogs']"
+                  :icon="['fas', 'shield']"
                   class="text-purple-500 mr-2"
                 />
                 System Implementation
@@ -375,7 +375,7 @@
             class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6"
           >
             <font-awesome-icon
-              :icon="['fas', 'exclamation-triangle']"
+              :icon="['fas', 'shield']"
               class="text-white text-2xl"
             />
           </div>

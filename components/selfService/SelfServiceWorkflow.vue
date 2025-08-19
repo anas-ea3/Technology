@@ -89,7 +89,7 @@
                     class="security-badge"
                     :class="{ show: activeStep >= 1 }"
                   >
-                    <font-awesome-icon :icon="['fas', 'shield-alt']" />
+                    <font-awesome-icon :icon="['fas', 'shield']" />
                   </div>
                 </div>
               </div>
@@ -376,7 +376,7 @@
                       :class="{ success: activeStep >= 4 }"
                     >
                       <div
-                        class="check-circle"
+                        class="circle-check"
                         :class="{ animate: activeStep >= 4 }"
                       >
                         <font-awesome-icon :icon="['fas', 'check']" />
@@ -843,7 +843,7 @@ export default Vue.extend({
   gap: 1rem;
 }
 
-.check-circle {
+.circle-check {
   width: 30px;
   height: 30px;
   border: 3px solid #e5e7eb;
@@ -856,7 +856,7 @@ export default Vue.extend({
   transition: all 0.8s ease;
 }
 
-.check-circle.animate {
+.circle-check.animate {
   border-color: #10b981;
   background: #10b981;
   color: white;

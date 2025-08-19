@@ -86,7 +86,7 @@
           <div class="tip-icon-wrapper mb-6">
             <div class="tip-icon-large"
                  style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-white text-2xl" />
+              <font-awesome-icon :icon="['fas', 'shield']" class="text-white text-2xl" />
             </div>
           </div>
           <div class="tip-content">
@@ -110,7 +110,7 @@
             </div>
             <div class="tip-impact">
               <div class="impact-badge orange">
-                <font-awesome-icon :icon="['fas', 'shield-alt']" class="mr-2" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="mr-2" />
                 <span class="font-semibold">Risk Reduction</span>
               </div>
             </div>
@@ -146,7 +146,7 @@
             </div>
             <div class="tip-impact">
               <div class="impact-badge red">
-                <font-awesome-icon :icon="['fas', 'target']" class="mr-2" />
+                <font-awesome-icon :icon="['fas', 'bullseye']" class="mr-2" />
                 <span class="font-semibold">Quality +60%</span>
               </div>
             </div>
@@ -182,7 +182,7 @@
             </div>
             <div class="tip-impact">
               <div class="impact-badge blue">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="mr-2" />
                 <span class="font-semibold">95% Error Reduction</span>
               </div>
             </div>

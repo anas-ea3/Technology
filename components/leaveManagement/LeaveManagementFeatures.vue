@@ -35,7 +35,7 @@
               <div class="feature-badge mb-6">
                 <div class="flex items-center">
                   <font-awesome-icon
-                    :icon="['fas', 'check-circle']"
+                    :icon="['fas', 'circle-check']"
                     class="mr-2 text-green-500"
                   />
                   <span class="font-semibold text-gray-700"
@@ -156,7 +156,7 @@
               <div class="feature-badge mb-6">
                 <div class="flex items-center">
                   <font-awesome-icon
-                    :icon="['fas', 'cogs']"
+                    :icon="['fas', 'shield']"
                     class="mr-2 text-purple-500"
                   />
                   <span class="font-semibold text-gray-700"

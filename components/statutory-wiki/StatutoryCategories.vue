@@ -202,7 +202,7 @@
         <div class="category-card group">
           <div class="category-icon-wrapper mb-6">
             <div class="category-icon statutory-forms-icon">
-              <font-awesome-icon :icon="['fas', 'file-alt']" class="text-2xl" />
+              <font-awesome-icon :icon="['fas', 'file']" class="text-2xl" />
             </div>
           </div>
           <h3 class="text-xl font-bold text-gray-900 mb-3">Statutory Forms</h3>
@@ -313,7 +313,7 @@
             <!-- Compliance Checker -->
             <div class="quick-access-card">
               <div class="quick-access-icon compliance-checker-icon">
-                <font-awesome-icon :icon="['fas', 'check-circle']" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" />
               </div>
               <h4 class="font-bold text-gray-900 mb-2">Compliance Checker</h4>
               <p class="text-gray-600 text-sm mb-4">
@@ -339,7 +339,7 @@
             <!-- Legal Calendar -->
             <div class="quick-access-card">
               <div class="quick-access-icon legal-calendar-icon">
-                <font-awesome-icon :icon="['fas', 'calendar-alt']" />
+                <font-awesome-icon :icon="['fas', 'calendar']" />
               </div>
               <h4 class="font-bold text-gray-900 mb-2">Legal Calendar</h4>
               <p class="text-gray-600 text-sm mb-4">

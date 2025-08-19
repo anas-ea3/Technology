@@ -50,7 +50,7 @@
             <div class="comparison-grid">
               <div class="comparison-side before">
                 <h3 class="comparison-title before-title">
-                  <font-awesome-icon :icon="['fas', 'times-circle']" class="mr-2" />
+                  <font-awesome-icon :icon="['fas', 'circle-xmark']" class="mr-2" />
                   Before HRMS
                 </h3>
                 <ul class="comparison-list">
@@ -60,7 +60,7 @@
               
               <div class="comparison-side after">
                 <h3 class="comparison-title after-title">
-                  <font-awesome-icon :icon="['fas', 'check-circle']" class="mr-2" />
+                  <font-awesome-icon :icon="['fas', 'circle-check']" class="mr-2" />
                   After HRMS
                 </h3>
                 <ul class="comparison-list">
@@ -191,7 +191,7 @@ export default Vue.extend({
         {
           title: 'Data Accuracy',
           description: 'Eliminate manual data entry errors and maintain 99.9% accuracy in HR records.',
-          icon: ['fas', 'check-circle'],
+          icon: ['fas', 'circle-check'],
           iconClass: 'accuracy-icon',
           cardClass: 'accent',
           metric: { value: '99.9%', label: 'Accuracy Rate' },
@@ -200,7 +200,7 @@ export default Vue.extend({
         {
           title: 'Compliance Management',
           description: 'Stay compliant with labor laws and regulations with automated compliance tracking.',
-          icon: ['fas', 'shield-alt'],
+          icon: ['fas', 'shield'],
           iconClass: 'compliance-icon',
           cardClass: 'success',
           metric: { value: '100%', label: 'Compliance' },

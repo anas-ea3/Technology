@@ -181,7 +181,7 @@
             <div class="trust-items">
               <div class="trust-item">
                 <div class="trust-icon">
-                  <font-awesome-icon :icon="['fas', 'shield-check']" />
+                  <font-awesome-icon :icon="['fas', 'shield-halved']" />
                 </div>
                 <div class="trust-text">Enterprise Security</div>
               </div>
@@ -195,7 +195,7 @@
               
               <div class="trust-item">
                 <div class="trust-icon">
-                  <font-awesome-icon :icon="['fas', 'users-cog']" />
+                  <font-awesome-icon :icon="['fas', 'shield']" />
                 </div>
                 <div class="trust-text">24/7 Support</div>
               </div>

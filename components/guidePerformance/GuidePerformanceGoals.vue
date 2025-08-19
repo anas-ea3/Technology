@@ -184,7 +184,7 @@
             
             <div class="alignment-level team-level">
               <div class="level-header">
-                <font-awesome-icon :icon="['fas', 'user-friends']" />
+                <font-awesome-icon :icon="['fas', 'user-group']" />
                 <span>Team Level</span>
               </div>
               <div class="level-content">
@@ -239,7 +239,7 @@
 
             <div class="practice-card">
               <div class="practice-icon documentation-icon">
-                <font-awesome-icon :icon="['fas', 'file-alt']" />
+                <font-awesome-icon :icon="['fas', 'file']" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-2">Clear Documentation</h4>
               <p class="text-sm text-gray-600">
@@ -249,7 +249,7 @@
 
             <div class="practice-card">
               <div class="practice-icon balance-icon">
-                <font-awesome-icon :icon="['fas', 'balance-scale']" />
+                <font-awesome-icon :icon="['fas', 'scale-balanced']" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-2">Balanced Portfolio</h4>
               <p class="text-sm text-gray-600">

@@ -36,7 +36,7 @@
               <div class="pros-cons">
                 <div class="cons-section">
                   <h5 class="font-semibold text-red-700 mb-3 flex items-center">
-                    <font-awesome-icon :icon="['fas', 'times-circle']" class="mr-2" />
+                    <font-awesome-icon :icon="['fas', 'circle-xmark']" class="mr-2" />
                     Limitations
                   </h5>
                   <ul class="space-y-2">
@@ -53,7 +53,7 @@
             <div class="comparison-card modern">
               <div class="card-header">
                 <div class="icon-wrapper modern-icon">
-                  <font-awesome-icon :icon="['fas', 'sync-alt']" />
+                  <font-awesome-icon :icon="['fas', 'rotate']" />
                 </div>
                 <h4 class="text-xl font-bold text-gray-900">Continuous Performance Management</h4>
               </div>
@@ -61,7 +61,7 @@
               <div class="pros-cons">
                 <div class="pros-section">
                   <h5 class="font-semibold text-green-700 mb-3 flex items-center">
-                    <font-awesome-icon :icon="['fas', 'check-circle']" class="mr-2" />
+                    <font-awesome-icon :icon="['fas', 'circle-check']" class="mr-2" />
                     Benefits
                   </h5>
                   <ul class="space-y-2">
@@ -131,7 +131,7 @@
 
             <div class="method-card">
               <div class="method-icon peer-review">
-                <font-awesome-icon :icon="['fas', 'user-friends']" />
+                <font-awesome-icon :icon="['fas', 'user-group']" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-3">Peer Reviews</h4>
               <p class="text-sm text-gray-600 mb-4">
@@ -227,7 +227,7 @@
 
             <div class="practice-group">
               <h4 class="text-xl font-semibold text-gray-900 mb-4 flex items-center">
-                <font-awesome-icon :icon="['fas', 'balance-scale']" class="mr-3 text-orange-600" />
+                <font-awesome-icon :icon="['fas', 'scale-balanced']" class="mr-3 text-orange-600" />
                 Fairness & Consistency
               </h4>
               <ul class="practice-list">

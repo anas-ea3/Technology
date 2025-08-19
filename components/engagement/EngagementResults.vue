@@ -75,7 +75,7 @@
 
           <div class="metric-card glassmorphism-dark">
             <div class="metric-icon">
-              <font-awesome-icon :icon="['fas', 'smile']" />
+              <font-awesome-icon :icon="['fas', 'face-smile']" />
             </div>
             <div class="metric-value" data-target="92">0%</div>
             <div class="metric-label">Client Satisfaction</div>
@@ -171,7 +171,7 @@
             <div class="story-header">
               <div class="company-logo">
                 <div class="logo-placeholder">
-                  <font-awesome-icon :icon="['fas', 'heartbeat']" />
+                  <font-awesome-icon :icon="['fas', 'heart']" />
                 </div>
               </div>
               <div class="company-info">
@@ -447,7 +447,7 @@
 
             <div class="roi-metric text-center">
               <div class="roi-icon mb-4">
-                <font-awesome-icon :icon="['fas', 'trending-up']" />
+                <font-awesome-icon :icon="['fas', 'arrow-up']" />
               </div>
               <div class="roi-value text-3xl font-bold text-emerald-400 mb-2">
                 180%

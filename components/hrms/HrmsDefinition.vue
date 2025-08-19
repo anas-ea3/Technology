@@ -14,7 +14,7 @@
           <div class="definition-card">
             <div class="flex items-start space-x-4">
               <div class="definition-icon">
-                <font-awesome-icon :icon="['fas', 'cogs']" class="text-primary" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="text-primary" />
               </div>
               <div>
                 <h3 class="text-xl font-semibold text-gray-900 mb-2">Centralized Management</h3>

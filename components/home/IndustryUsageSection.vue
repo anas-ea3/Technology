@@ -130,15 +130,15 @@
             
             <div class="cta-features">
               <div class="cta-feature">
-                <font-awesome-icon :icon="['fas', 'check-circle']" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" />
                 <span>Industry-specific customization</span>
               </div>
               <div class="cta-feature">
-                <font-awesome-icon :icon="['fas', 'check-circle']" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" />
                 <span>Regulatory compliance built-in</span>
               </div>
               <div class="cta-feature">
-                <font-awesome-icon :icon="['fas', 'check-circle']" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" />
                 <span>Expert implementation support</span>
               </div>
             </div>
@@ -158,7 +158,7 @@
             
             <div class="cta-trust">
               <div class="trust-item">
-                <font-awesome-icon :icon="['fas', 'shield-check']" />
+                <font-awesome-icon :icon="['fas', 'shield-halved']" />
                 <span>Enterprise Security</span>
               </div>
               <div class="trust-item">

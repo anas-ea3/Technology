@@ -5,7 +5,7 @@
       <div class="text-center mb-16">
         <div class="inline-block px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-6">
           <span class="text-primary text-sm font-medium">
-            <font-awesome-icon :icon="['fas', 'cogs']" class="mr-2" />
+            <font-awesome-icon :icon="['fas', 'shield']" class="mr-2" />
             AI Capabilities
           </span>
         </div>

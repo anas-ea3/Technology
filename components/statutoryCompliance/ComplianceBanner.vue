@@ -70,7 +70,7 @@
                 <NuxtLink to="/contact">
                   <button class="btn btn-primary group">
                     <font-awesome-icon
-                      :icon="['fas', 'shield-check']"
+                      :icon="['fas', 'shield-halved']"
                       class="mr-2"
                     />
                     Ensure Compliance

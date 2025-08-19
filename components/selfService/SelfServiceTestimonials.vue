@@ -273,7 +273,7 @@ export default Vue.extend({
           role: 'HR Manager',
           metricValue: '90%',
           metricLabel: 'Mobile usage adoption',
-          metricIcon: ['fas', 'mobile-alt'],
+          metricIcon: ['fas', 'mobile'],
           metricColor: 'bg-orange-500'
         },
         {
@@ -325,7 +325,7 @@ export default Vue.extend({
           role: 'Head of People Operations',
           metricValue: '100%',
           metricLabel: 'Security compliance',
-          metricIcon: ['fas', 'shield-alt'],
+          metricIcon: ['fas', 'shield'],
           metricColor: 'bg-indigo-500'
         }
       ] as Testimonial[]

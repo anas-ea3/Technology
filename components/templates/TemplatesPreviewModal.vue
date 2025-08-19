@@ -13,7 +13,7 @@
           <div class="preview-document">
             <div class="document-header">
               <div class="doc-icon">
-                <font-awesome-icon :icon="template?.icon || ['fas', 'file-alt']" />
+                <font-awesome-icon :icon="template?.icon || ['fas', 'file']" />
               </div>
               <div class="doc-info">
                 <h4>{{ template?.name }}</h4>
@@ -23,7 +23,7 @@
             
             <div class="document-preview-area">
               <div class="preview-placeholder">
-                <font-awesome-icon :icon="['fas', 'file-alt']" class="placeholder-icon" />
+                <font-awesome-icon :icon="['fas', 'file']" class="placeholder-icon" />
                 <p>Template Preview</p>
                 <span>{{ template?.name }}</span>
               </div>

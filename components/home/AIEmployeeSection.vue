@@ -692,7 +692,7 @@
                 :class="{ active: activePlatform === 'asana' }"
               >
                 <div class="platform-icon asana-icon">
-                  <font-awesome-icon :icon="['fas', 'tasks']" />
+                  <font-awesome-icon :icon="['fas', 'shield']" />
                 </div>
                 <span class="platform-name">Asana</span>
                 <div class="status-dot"></div>

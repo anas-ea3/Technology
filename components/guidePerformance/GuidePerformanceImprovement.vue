@@ -107,7 +107,7 @@
 
             <div class="issue-card">
               <div class="issue-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706) !important;">
-                <font-awesome-icon :icon="['fas', 'exclamation-triangle']" />
+                <font-awesome-icon :icon="['fas', 'shield']" />
               </div>
               <h4 class="issue-title">Quality Problems</h4>
               <div class="issue-solutions">
@@ -178,7 +178,7 @@
 
             <div class="legal-card">
               <div class="legal-icon" style="background: linear-gradient(135deg, #10b981, #059669) !important;">
-                <font-awesome-icon :icon="['fas', 'balance-scale']" />
+                <font-awesome-icon :icon="['fas', 'scale-balanced']" />
               </div>
               <h4 class="legal-title">Fair Treatment</h4>
               <ul class="legal-list">

@@ -158,7 +158,7 @@
         >
           <div class="trust-badge">
             <font-awesome-icon
-              :icon="['fas', 'shield-alt']"
+              :icon="['fas', 'shield']"
               class="text-2xl mr-2"
             />
             <span>ISO 27001 Certified</span>

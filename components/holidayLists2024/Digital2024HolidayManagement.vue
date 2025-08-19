@@ -393,7 +393,7 @@ export default Vue.extend({
           id: 'automated-scheduling',
           title: 'Automated Holiday Scheduling',
           description: 'AI-powered scheduling system that automatically manages holiday requests and workforce coverage.',
-          icon: ['fas', 'calendar-alt'],
+          icon: ['fas', 'calendar'],
           category: 'automation',
           categoryName: 'Automation',
           features: [
@@ -409,7 +409,7 @@ export default Vue.extend({
           id: 'mobile-app',
           title: 'Mobile Holiday Management',
           description: 'Comprehensive mobile application for employees and managers to handle holiday requests on-the-go.',
-          icon: ['fas', 'mobile-alt'],
+          icon: ['fas', 'mobile'],
           category: 'mobile',
           categoryName: 'Mobile',
           features: [
@@ -458,7 +458,7 @@ export default Vue.extend({
         {
           id: 'hr-systems',
           title: 'HR Management Systems',
-          icon: ['fas', 'users-cog'],
+          icon: ['fas', 'shield'],
           tools: [
             { id: 'workday', name: 'Workday', type: 'HRIS', status: 'available', statusText: 'Available' },
             { id: 'bamboo', name: 'BambooHR', type: 'HRIS', status: 'available', statusText: 'Available' },
@@ -501,7 +501,7 @@ export default Vue.extend({
           id: 'smart-scheduling',
           title: 'Smart Conflict Resolution',
           description: 'Automatically resolves scheduling conflicts using fairness algorithms and business priority rules.',
-          icon: ['fas', 'balance-scale'],
+          icon: ['fas', 'scale-balanced'],
           example: 'When multiple employees request the same day off, AI suggests alternative dates or coverage solutions.'
         },
         {
@@ -548,7 +548,7 @@ export default Vue.extend({
           id: 'manager-dashboard',
           title: 'Manager Mobile Dashboard',
           description: 'Comprehensive management tools for approving requests and monitoring team coverage.',
-          icon: ['fas', 'tachometer-alt'],
+          icon: ['fas', 'gauge-high'],
           benefits: [
             'One-tap approval/rejection',
             'Coverage gap alerts',

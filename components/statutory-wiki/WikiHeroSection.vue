@@ -91,7 +91,7 @@
                     class="absolute right-4 top-1/2 transform -translate-y-1/2 text-white/70 hover:text-white transition-colors duration-300"
                   >
                     <font-awesome-icon
-                      :icon="['fas', 'search']"
+                      :icon="['fas', 'searchengin']"
                       class="text-lg"
                     />
                   </button>
@@ -233,7 +233,7 @@
                       <div class="legal-update-item">
                         <span class="update-icon">
                           <font-awesome-icon
-                            :icon="['fas', 'users-cog']"
+                            :icon="['fas', 'shield']"
                             class="text-green-400"
                           />
                         </span>

@@ -55,7 +55,7 @@
             </form>
             
             <p class="text-white/70 text-sm mt-4">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" class="mr-2" />
+              <font-awesome-icon :icon="['fas', 'shield']" class="mr-2" />
               No spam, unsubscribe anytime. We respect your privacy.
             </p>
           </div>

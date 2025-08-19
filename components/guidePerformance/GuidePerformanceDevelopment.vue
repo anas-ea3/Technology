@@ -27,7 +27,7 @@
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div class="framework-pillar">
               <div class="pillar-icon skills-icon">
-                <font-awesome-icon :icon="['fas', 'cogs']" />
+                <font-awesome-icon :icon="['fas', 'shield']" />
               </div>
               <h4 class="text-xl font-semibold text-gray-900 mb-4">Skills Development</h4>
               <ul class="pillar-items">
@@ -41,7 +41,7 @@
 
             <div class="framework-pillar">
               <div class="pillar-icon leadership-icon">
-                <font-awesome-icon :icon="['fas', 'users-cog']" />
+                <font-awesome-icon :icon="['fas', 'shield']" />
               </div>
               <h4 class="text-xl font-semibold text-gray-900 mb-4">Leadership Development</h4>
               <ul class="pillar-items">
@@ -129,7 +129,7 @@
           <div class="process-flow">
             <div class="process-step">
               <div class="step-icon assess-icon">
-                <font-awesome-icon :icon="['fas', 'search']" />
+                <font-awesome-icon :icon="['fas', 'searchengin']" />
               </div>
               <h4 class="step-title">Assess</h4>
               <p class="step-description">Current skills, interests, and career aspirations</p>

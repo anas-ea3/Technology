@@ -31,7 +31,7 @@
               style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;"
             >
               <font-awesome-icon
-                :icon="['fas', 'file-alt']"
+                :icon="['fas', 'file']"
                 class="text-white text-2xl"
               />
             </div>

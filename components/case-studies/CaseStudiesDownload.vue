@@ -18,19 +18,19 @@
           <!-- Benefits List -->
           <div class="benefits-list">
             <div class="benefit-item">
-              <font-awesome-icon :icon="['fas', 'check-circle']" class="benefit-icon" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" class="benefit-icon" />
               <span>15+ detailed case studies with implementation timelines</span>
             </div>
             <div class="benefit-item">
-              <font-awesome-icon :icon="['fas', 'check-circle']" class="benefit-icon" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" class="benefit-icon" />
               <span>ROI calculator template used by our clients</span>
             </div>
             <div class="benefit-item">
-              <font-awesome-icon :icon="['fas', 'check-circle']" class="benefit-icon" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" class="benefit-icon" />
               <span>Step-by-step implementation framework</span>
             </div>
             <div class="benefit-item">
-              <font-awesome-icon :icon="['fas', 'check-circle']" class="benefit-icon" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" class="benefit-icon" />
               <span>Industry-specific best practices guide</span>
             </div>
           </div>

@@ -3,14 +3,26 @@
     <!-- Hero Section -->
     <AiEmployeeHero />
     
+    <!-- AI Capabilities Showcase -->
+    <AiEmployeeShowcase />
+    
     <!-- Features Section -->
     <AiEmployeeFeatures />
+    
+    <!-- AI vs Traditional Comparison -->
+    <AiEmployeeComparison />
     
     <!-- Benefits Section -->
     <AiEmployeeBenefits />
     
+    <!-- Customer Success Stories -->
+    <AiEmployeeTestimonials />
+    
+    <!-- Technical Specifications -->
+    <AiEmployeeSpecs />
+    
     <!-- Call to Action Section -->
-    <AiEmployeeCTA />
+    <!-- <AiEmployeeCTA /> -->
   </div>
 </template>
 
@@ -78,7 +90,11 @@ export default Vue.extend({
     AiEmployeeHero,
     AiEmployeeFeatures,
     AiEmployeeBenefits,
-    AiEmployeeCTA
+    AiEmployeeCTA,
+    AiEmployeeShowcase: () => import('~/components/aiEmployee/AiEmployeeShowcase.vue'),
+    AiEmployeeComparison: () => import('~/components/aiEmployee/AiEmployeeComparison.vue'),
+    AiEmployeeTestimonials: () => import('~/components/aiEmployee/AiEmployeeTestimonials.vue'),
+    AiEmployeeSpecs: () => import('~/components/aiEmployee/AiEmployeeSpecs.vue')
   },
 })
 </script>

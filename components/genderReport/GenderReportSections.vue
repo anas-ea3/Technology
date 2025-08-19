@@ -53,7 +53,7 @@
           <div class="section-nav-content">
             <div class="section-icon"
                  style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;">
-              <font-awesome-icon :icon="['fas', 'cogs']" class="text-white text-xl" />
+              <font-awesome-icon :icon="['fas', 'shield']" class="text-white text-xl" />
             </div>
             <h3 class="section-title">Practices</h3>
             <p class="section-description">Implementation strategies and best practices</p>

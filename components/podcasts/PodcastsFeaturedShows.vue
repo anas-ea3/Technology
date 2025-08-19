@@ -55,7 +55,7 @@
                 <!-- Stats -->
                 <div class="flex items-center space-x-6 mb-4">
                   <div class="flex items-center text-sm text-gray-500">
-                    <font-awesome-icon :icon="['fas', 'calendar-alt']" class="mr-2" />
+                    <font-awesome-icon :icon="['fas', 'calendar']" class="mr-2" />
                     Weekly
                   </div>
                   <div class="flex items-center text-sm text-gray-500">
@@ -129,7 +129,7 @@
                 <!-- Stats -->
                 <div class="flex items-center space-x-6 mb-4">
                   <div class="flex items-center text-sm text-gray-500">
-                    <font-awesome-icon :icon="['fas', 'calendar-alt']" class="mr-2" />
+                    <font-awesome-icon :icon="['fas', 'calendar']" class="mr-2" />
                     Bi-weekly
                   </div>
                   <div class="flex items-center text-sm text-gray-500">
@@ -203,7 +203,7 @@
                 <!-- Stats -->
                 <div class="flex items-center space-x-6 mb-4">
                   <div class="flex items-center text-sm text-gray-500">
-                    <font-awesome-icon :icon="['fas', 'calendar-alt']" class="mr-2" />
+                    <font-awesome-icon :icon="['fas', 'calendar']" class="mr-2" />
                     Monthly
                   </div>
                   <div class="flex items-center text-sm text-gray-500">
@@ -277,7 +277,7 @@
                 <!-- Stats -->
                 <div class="flex items-center space-x-6 mb-4">
                   <div class="flex items-center text-sm text-gray-500">
-                    <font-awesome-icon :icon="['fas', 'calendar-alt']" class="mr-2" />
+                    <font-awesome-icon :icon="['fas', 'calendar']" class="mr-2" />
                     Bi-weekly
                   </div>
                   <div class="flex items-center text-sm text-gray-500">

@@ -75,7 +75,7 @@
                   v-for="item in path.curriculum"
                   :key="item"
                 >
-                  <font-awesome-icon :icon="['fas', 'check-circle']" class="curriculum-check" />
+                  <font-awesome-icon :icon="['fas', 'circle-check']" class="curriculum-check" />
                   <span>{{ item }}</span>
                 </div>
               </div>
@@ -234,7 +234,7 @@ export default Vue.extend({
             'Legal Documentation & Contracts'
           ],
           features: ['Legal Updates', 'Case Studies', 'Compliance Toolkit'],
-          icon: ['fas', 'shield-alt'],
+          icon: ['fas', 'shield'],
           iconClass: 'compliance-path',
           difficultyClass: 'intermediate-badge',
           isEnrolled: true,

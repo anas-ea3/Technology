@@ -231,7 +231,7 @@
                 class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center mx-auto mb-4"
               >
                 <font-awesome-icon
-                  :icon="['fas', 'map-marker-alt']"
+                  :icon="['fas', 'map-location']"
                   class="text-white text-xl"
                 />
               </div>

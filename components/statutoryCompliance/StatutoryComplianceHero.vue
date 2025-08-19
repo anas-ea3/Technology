@@ -44,7 +44,7 @@
           >
             <div class="flex items-center justify-center">
               <font-awesome-icon
-                :icon="['fas', 'shield-check']"
+                :icon="['fas', 'shield-halved']"
                 class="mr-2 text-white"
               />
               <span class="text-white text-sm font-medium"

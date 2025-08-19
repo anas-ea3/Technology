@@ -91,7 +91,7 @@
 
             <div class="feature-highlight-item text-center">
               <div class="feature-highlight-icon bg-white/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                <font-awesome-icon :icon="['fas', 'mobile-alt']" class="text-2xl text-white" />
+                <font-awesome-icon :icon="['fas', 'mobile']" class="text-2xl text-white" />
               </div>
               <h4 class="font-semibold mb-2" style="color: white !important;">Mobile & GPS Tracking</h4>
               <p class="text-sm" style="color: rgba(255, 255, 255, 0.8) !important;">Complete mobile attendance solution with GPS verification for remote teams</p>
@@ -107,7 +107,7 @@
 
             <div class="feature-highlight-item text-center">
               <div class="feature-highlight-icon bg-white/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                <font-awesome-icon :icon="['fas', 'sync']" class="text-2xl text-white" />
+                <font-awesome-icon :icon="['fas', 'rotate']" class="text-2xl text-white" />
               </div>
               <h4 class="font-semibold mb-2" style="color: white !important;">Payroll Integration</h4>
               <p class="text-sm" style="color: rgba(255, 255, 255, 0.8) !important;">Seamless integration with popular payroll and HR management systems</p>
@@ -115,7 +115,7 @@
 
             <div class="feature-highlight-item text-center">
               <div class="feature-highlight-icon bg-white/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-2xl text-white" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="text-2xl text-white" />
               </div>
               <h4 class="font-semibold mb-2" style="color: white !important;">Enterprise Security</h4>
               <p class="text-sm" style="color: rgba(255, 255, 255, 0.8) !important;">Bank-level security with data encryption and compliance certifications</p>

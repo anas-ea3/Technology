@@ -71,7 +71,7 @@
 
             <div class="practice-card compliance">
               <div class="practice-icon">
-                <font-awesome-icon :icon="['fas', 'balance-scale']" />
+                <font-awesome-icon :icon="['fas', 'scale-balanced']" />
               </div>
               <h4 class="practice-title">Legal Compliance</h4>
               <div class="practice-content">
@@ -146,7 +146,7 @@ export default Vue.extend({
           period: 'February - March',
           description: 'Roll out holiday calendar and train managers on new procedures.',
           color: '#16a34a',
-          icon: ['fas', 'cogs'],
+          icon: ['fas', 'shield'],
           tasks: [
             'Manager training sessions',
             'Employee communication',

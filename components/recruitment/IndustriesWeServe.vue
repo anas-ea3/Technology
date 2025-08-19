@@ -204,21 +204,21 @@
             </p>
             <div class="expertise-list">
               <div class="expertise-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="expertise-icon" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="expertise-icon" />
                 <div>
                   <h4 class="expertise-title">Market Intelligence</h4>
                   <p class="expertise-desc">Real-time salary benchmarks and hiring trends</p>
                 </div>
               </div>
               <div class="expertise-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="expertise-icon" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="expertise-icon" />
                 <div>
                   <h4 class="expertise-title">Compliance Knowledge</h4>
                   <p class="expertise-desc">UAE labor laws and industry regulations</p>
                 </div>
               </div>
               <div class="expertise-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="expertise-icon" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="expertise-icon" />
                 <div>
                   <h4 class="expertise-title">Network Access</h4>
                   <p class="expertise-desc">Extensive industry connections and partnerships</p>

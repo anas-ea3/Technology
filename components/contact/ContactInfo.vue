@@ -10,7 +10,7 @@
         <div class="space-y-4">
           <div class="flex items-start space-x-4">
             <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-white" />
+              <font-awesome-icon :icon="['fas', 'shield']" class="text-white" />
             </div>
             <div>
               <h4 class="font-semibold text-white mb-1">UAE Labor Law Compliant</h4>

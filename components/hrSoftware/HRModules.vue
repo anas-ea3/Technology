@@ -64,21 +64,21 @@
             <div class="module-features">
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Employee profiles & records</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Organizational hierarchy</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Document management</span>
@@ -122,21 +122,21 @@
             <div class="module-features">
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Automatic calculations</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Tax compliance</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Bank integrations</span>
@@ -180,21 +180,21 @@
             <div class="module-features">
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Time tracking & attendance</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Leave management</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Overtime calculations</span>
@@ -238,21 +238,21 @@
             <div class="module-features">
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Performance reviews</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Goal setting & tracking</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Career development</span>
@@ -297,21 +297,21 @@
             <div class="module-features">
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Self-service portal</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Leave requests</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Document access</span>
@@ -356,21 +356,21 @@
             <div class="module-features">
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Real-time dashboards</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Custom reports</span>
               </div>
               <div class="feature-item">
                 <font-awesome-icon
-                  :icon="['fas', 'check-circle']"
+                  :icon="['fas', 'circle-check']"
                   class="feature-check"
                 />
                 <span>Predictive analytics</span>

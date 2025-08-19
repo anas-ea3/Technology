@@ -135,7 +135,7 @@
                           </div>
                           <div class="guide-card">
                             <div class="guide-icon">
-                              <font-awesome-icon :icon="['fas', 'shield-alt']" />
+                              <font-awesome-icon :icon="['fas', 'shield']" />
                             </div>
                             <div class="guide-title">Compliance Setup</div>
                             <div class="guide-progress">

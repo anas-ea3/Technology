@@ -180,7 +180,7 @@
             
             <div class="principle-card">
               <div class="principle-icon" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;">
-                <font-awesome-icon :icon="['fas', 'balance-scale']" />
+                <font-awesome-icon :icon="['fas', 'scale-balanced']" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-2">Fairness</h4>
               <p class="text-sm text-gray-600">
@@ -190,7 +190,7 @@
             
             <div class="principle-card">
               <div class="principle-icon" style="background: linear-gradient(135deg, #ef4444, #dc2626) !important;">
-                <font-awesome-icon :icon="['fas', 'target']" />
+                <font-awesome-icon :icon="['fas', 'bullseye']" />
               </div>
               <h4 class="text-lg font-semibold text-gray-900 mb-2">Relevance</h4>
               <p class="text-sm text-gray-600">

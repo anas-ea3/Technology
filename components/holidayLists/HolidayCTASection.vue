@@ -23,7 +23,7 @@
             </div>
             <div class="benefit-item">
               <div class="benefit-icon">
-                <font-awesome-icon :icon="['fas', 'shield-check']" />
+                <font-awesome-icon :icon="['fas', 'shield-halved']" />
               </div>
               <span class="benefit-text">100% Compliance</span>
             </div>

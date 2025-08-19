@@ -195,7 +195,7 @@
             <div class="badges-grid">
               <div class="badge-item">
                 <div class="badge-icon verified-badge">
-                  <font-awesome-icon :icon="['fas', 'check-circle']" />
+                  <font-awesome-icon :icon="['fas', 'circle-check']" />
                 </div>
                 <span class="badge-label">Verified Expert</span>
               </div>

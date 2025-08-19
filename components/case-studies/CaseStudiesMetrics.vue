@@ -87,21 +87,21 @@
                 </div>
               </div>
               <div class="cost-item">
-                <font-awesome-icon :icon="['fas', 'file-alt']" class="cost-icon paper" />
+                <font-awesome-icon :icon="['fas', 'file']" class="cost-icon paper" />
                 <div class="cost-details">
                   <span class="cost-label">Paper & Manual Processes</span>
                   <span class="cost-value">-85%</span>
                 </div>
               </div>
               <div class="cost-item">
-                <font-awesome-icon :icon="['fas', 'exclamation-triangle']" class="cost-icon error" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="cost-icon error" />
                 <div class="cost-details">
                   <span class="cost-label">Error-Related Costs</span>
                   <span class="cost-value">-95%</span>
                 </div>
               </div>
               <div class="cost-item">
-                <font-awesome-icon :icon="['fas', 'balance-scale']" class="cost-icon compliance" />
+                <font-awesome-icon :icon="['fas', 'scale-balanced']" class="cost-icon compliance" />
                 <div class="cost-details">
                   <span class="cost-label">Compliance Risks</span>
                   <span class="cost-value">-100%</span>
@@ -213,7 +213,7 @@ export default Vue.extend({
           numericValue: 98,
           label: 'Compliance Improvement',
           description: 'Average compliance score increase across all clients',
-          icon: ['fas', 'shield-alt'],
+          icon: ['fas', 'shield'],
           iconClass: 'compliance-icon',
           trend: '+15% vs last year',
           trendClass: 'positive',
@@ -277,7 +277,7 @@ export default Vue.extend({
           iconClass: 'uptime-icon',
           trend: '99.9% uptime',
           trendClass: 'excellent',
-          trendIcon: ['fas', 'check-circle'],
+          trendIcon: ['fas', 'circle-check'],
         },
       ],
     }

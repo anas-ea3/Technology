@@ -98,7 +98,7 @@
             </div>
             <div class="stat-card state-stat">
               <div class="stat-icon">
-                <font-awesome-icon :icon="['fas', 'map-marked-alt']" />
+                <font-awesome-icon :icon="['fas', 'map-location']" />
               </div>
               <div class="stat-number">25+</div>
               <div class="stat-label">State Holidays</div>

@@ -101,7 +101,7 @@
                         class="text-white font-semibold text-lg flex items-center"
                       >
                         <font-awesome-icon
-                          :icon="['fas', 'file-alt']"
+                          :icon="['fas', 'file']"
                           class="mr-2 text-blue-400"
                         />
                         Template Library

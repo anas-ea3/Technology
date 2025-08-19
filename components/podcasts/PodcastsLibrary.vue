@@ -20,7 +20,7 @@
           <!-- Search -->
           <div class="flex-1 w-full lg:w-auto">
             <div class="relative">
-              <font-awesome-icon :icon="['fas', 'search']" class="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" />
+              <font-awesome-icon :icon="['fas', 'searchengin']" class="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" />
               <input
                 type="text"
                 placeholder="Search episodes, hosts, or topics..."

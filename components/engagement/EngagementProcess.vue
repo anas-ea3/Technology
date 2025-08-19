@@ -53,7 +53,7 @@
               </div>
               <div class="step-visual">
                 <div class="step-icon">
-                  <font-awesome-icon :icon="['fas', 'search-plus']" />
+                  <font-awesome-icon :icon="['fas', 'shield']" />
                 </div>
                 <div class="step-illustration">
                   <!-- AI-generated assessment visualization -->
@@ -138,7 +138,7 @@
                     <span>Strategic roadmap creation</span>
                   </div>
                   <div class="feature-item">
-                    <font-awesome-icon :icon="['fas', 'calendar-alt']" class="feature-icon" />
+                    <font-awesome-icon :icon="['fas', 'calendar']" class="feature-icon" />
                     <span>Implementation timeline</span>
                   </div>
                 </div>
@@ -181,7 +181,7 @@
                 </p>
                 <div class="step-features">
                   <div class="feature-item">
-                    <font-awesome-icon :icon="['fas', 'users-cog']" class="feature-icon" />
+                    <font-awesome-icon :icon="['fas', 'shield']" class="feature-icon" />
                     <span>Team training and workshops</span>
                   </div>
                   <div class="feature-item">
@@ -227,11 +227,11 @@
                 </p>
                 <div class="step-features">
                   <div class="feature-item">
-                    <font-awesome-icon :icon="['fas', 'tachometer-alt']" class="feature-icon" />
+                    <font-awesome-icon :icon="['fas', 'gauge-high']" class="feature-icon" />
                     <span>Real-time engagement dashboard</span>
                   </div>
                   <div class="feature-item">
-                    <font-awesome-icon :icon="['fas', 'sync-alt']" class="feature-icon" />
+                    <font-awesome-icon :icon="['fas', 'rotate']" class="feature-icon" />
                     <span>Regular pulse surveys</span>
                   </div>
                   <div class="feature-item">
@@ -251,13 +251,13 @@
               </div>
               <div class="step-visual">
                 <div class="step-icon">
-                  <font-awesome-icon :icon="['fas', 'sync']" />
+                  <font-awesome-icon :icon="['fas', 'rotate']" />
                 </div>
                 <div class="step-illustration">
                   <!-- Optimization cycle visualization -->
                   <div class="optimization-cycle">
                     <div class="cycle-center">
-                      <font-awesome-icon :icon="['fas', 'infinity']" class="text-purple-500" />
+                      <font-awesome-icon :icon="['fas', 'money-bill-1-wave']" class="text-purple-500" />
                     </div>
                     <div class="cycle-elements">
                       <div class="cycle-element element-1"></div>

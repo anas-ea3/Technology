@@ -6,7 +6,7 @@
         <div class="text-center mb-12">
           <div class="inline-block mb-4">
             <span class="bg-purple-100 text-purple-800 px-6 py-2 rounded-full text-sm font-semibold flex items-center">
-              <font-awesome-icon :icon="['fas', 'calendar-alt']" class="mr-2" />
+              <font-awesome-icon :icon="['fas', 'calendar']" class="mr-2" />
               Interactive Holiday Calendar 2024
             </span>
           </div>

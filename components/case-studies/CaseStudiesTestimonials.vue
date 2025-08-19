@@ -56,7 +56,7 @@
           <!-- Case Study Link -->
           <div class="case-study-link">
             <NuxtLink :to="testimonial.caseStudyUrl" class="view-case-study">
-              <font-awesome-icon :icon="['fas', 'file-alt']" class="mr-2" />
+              <font-awesome-icon :icon="['fas', 'file']" class="mr-2" />
               View Full Case Study
               <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2" />
             </NuxtLink>

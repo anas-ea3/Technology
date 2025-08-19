@@ -79,7 +79,7 @@
               style="background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;"
             >
               <font-awesome-icon
-                :icon="['fas', 'mobile-alt']"
+                :icon="['fas', 'mobile']"
                 class="text-white text-2xl"
               />
             </div>
@@ -203,7 +203,7 @@
                     class="w-8 h-8 bg-teal-500 rounded-full flex items-center justify-center mr-3 mt-1"
                   >
                     <font-awesome-icon
-                      :icon="['fas', 'shield-alt']"
+                      :icon="['fas', 'shield']"
                       class="text-white text-sm"
                     />
                   </div>
@@ -221,7 +221,7 @@
                     class="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center mr-3 mt-1"
                   >
                     <font-awesome-icon
-                      :icon="['fas', 'sync']"
+                      :icon="['fas', 'rotate']"
                       class="text-white text-sm"
                     />
                   </div>
@@ -308,7 +308,7 @@
               style="background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%) !important;"
             >
               <font-awesome-icon
-                :icon="['fas', 'tachometer-alt']"
+                :icon="['fas', 'gauge-high']"
                 class="text-white text-2xl"
               />
             </div>
@@ -345,7 +345,7 @@
               style="background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%) !important;"
             >
               <font-awesome-icon
-                :icon="['fas', 'smile']"
+                :icon="['fas', 'face-smile']"
                 class="text-white text-2xl"
               />
             </div>

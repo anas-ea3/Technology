@@ -77,7 +77,7 @@
             <div class="floating-elements">
               <div class="floating-card card-1">
                 <div class="card-icon bg-green-100 text-green-600">
-                  <font-awesome-icon :icon="['fas', 'check-circle']" />
+                  <font-awesome-icon :icon="['fas', 'circle-check']" />
                 </div>
                 <div class="card-text">
                   <div class="font-semibold text-gray-800">Quality Match</div>

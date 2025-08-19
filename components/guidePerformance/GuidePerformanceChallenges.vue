@@ -82,7 +82,7 @@
 
           <div class="challenge-card consistency-challenge">
             <div class="challenge-icon">
-              <font-awesome-icon :icon="['fas', 'balance-scale']" />
+              <font-awesome-icon :icon="['fas', 'scale-balanced']" />
             </div>
             <h3 class="challenge-title">Inconsistent Standards</h3>
             <p class="challenge-description">

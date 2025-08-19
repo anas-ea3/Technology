@@ -128,7 +128,7 @@
         </div>
         <div class="flex flex-wrap justify-center items-center gap-8 opacity-70">
           <div class="trust-badge">
-            <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-2xl mr-2" />
+            <font-awesome-icon :icon="['fas', 'shield']" class="text-2xl mr-2" />
             <span>ISO 27001 Certified</span>
           </div>
           <div class="trust-badge">

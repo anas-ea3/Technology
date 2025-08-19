@@ -300,7 +300,7 @@
         >
           <h3 class="text-2xl font-bold text-red-800 mb-8 text-center">
             <font-awesome-icon
-              :icon="['fas', 'exclamation-triangle']"
+              :icon="['fas', 'shield']"
               class="mr-3"
             />
             Common Compliance Pitfalls to Avoid
@@ -314,28 +314,28 @@
               <ul class="space-y-3">
                 <li class="flex items-start text-sm text-red-600">
                   <font-awesome-icon
-                    :icon="['fas', 'times-circle']"
+                    :icon="['fas', 'circle-xmark']"
                     class="text-red-500 mr-2 mt-1"
                   />
                   Denying leave without valid business reason
                 </li>
                 <li class="flex items-start text-sm text-red-600">
                   <font-awesome-icon
-                    :icon="['fas', 'times-circle']"
+                    :icon="['fas', 'circle-xmark']"
                     class="text-red-500 mr-2 mt-1"
                   />
                   Requiring employees to find replacement coverage
                 </li>
                 <li class="flex items-start text-sm text-red-600">
                   <font-awesome-icon
-                    :icon="['fas', 'times-circle']"
+                    :icon="['fas', 'circle-xmark']"
                     class="text-red-500 mr-2 mt-1"
                   />
                   Incorrect accrual calculations or balance tracking
                 </li>
                 <li class="flex items-start text-sm text-red-600">
                   <font-awesome-icon
-                    :icon="['fas', 'times-circle']"
+                    :icon="['fas', 'circle-xmark']"
                     class="text-red-500 mr-2 mt-1"
                   />
                   Failing to pay for unused leave upon termination
@@ -350,28 +350,28 @@
               <ul class="space-y-3">
                 <li class="flex items-start text-sm text-red-600">
                   <font-awesome-icon
-                    :icon="['fas', 'times-circle']"
+                    :icon="['fas', 'circle-xmark']"
                     class="text-red-500 mr-2 mt-1"
                   />
                   Inadequate record-keeping of leave transactions
                 </li>
                 <li class="flex items-start text-sm text-red-600">
                   <font-awesome-icon
-                    :icon="['fas', 'times-circle']"
+                    :icon="['fas', 'circle-xmark']"
                     class="text-red-500 mr-2 mt-1"
                   />
                   Missing or invalid medical certificates
                 </li>
                 <li class="flex items-start text-sm text-red-600">
                   <font-awesome-icon
-                    :icon="['fas', 'times-circle']"
+                    :icon="['fas', 'circle-xmark']"
                     class="text-red-500 mr-2 mt-1"
                   />
                   Unclear or inconsistent leave policies
                 </li>
                 <li class="flex items-start text-sm text-red-600">
                   <font-awesome-icon
-                    :icon="['fas', 'times-circle']"
+                    :icon="['fas', 'circle-xmark']"
                     class="text-red-500 mr-2 mt-1"
                   />
                   Failure to update employment contracts
@@ -470,7 +470,7 @@
             class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6"
           >
             <font-awesome-icon
-              :icon="['fas', 'shield-check']"
+              :icon="['fas', 'shield-halved']"
               class="text-white text-2xl"
             />
           </div>
@@ -487,7 +487,7 @@
               <button
                 class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-300"
               >
-                <font-awesome-icon :icon="['fas', 'search']" class="mr-2" />
+                <font-awesome-icon :icon="['fas', 'searchengin']" class="mr-2" />
                 Compliance Audit
               </button>
             </NuxtLink>

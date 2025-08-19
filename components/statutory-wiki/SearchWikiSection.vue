@@ -6,7 +6,7 @@
         <div
           class="inline-flex items-center px-4 py-2 rounded-full bg-purple-100 text-purple-600 text-sm font-medium mb-6"
         >
-          <font-awesome-icon :icon="['fas', 'search']" class="mr-2" />
+          <font-awesome-icon :icon="['fas', 'searchengin']" class="mr-2" />
           Advanced Search
         </div>
         <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
@@ -49,7 +49,7 @@
                 <font-awesome-icon :icon="['fas', 'microphone']" />
               </button>
               <button class="search-main-btn">
-                <font-awesome-icon :icon="['fas', 'search']" class="mr-2" />
+                <font-awesome-icon :icon="['fas', 'searchengin']" class="mr-2" />
                 Search
               </button>
             </div>

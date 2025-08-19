@@ -22,19 +22,19 @@
 
             <div class="newsletter-benefits">
               <div class="benefit-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="benefit-icon" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="benefit-icon" />
                 <span>Early access to new webinars</span>
               </div>
               <div class="benefit-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="benefit-icon" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="benefit-icon" />
                 <span>Exclusive HR resources & templates</span>
               </div>
               <div class="benefit-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="benefit-icon" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="benefit-icon" />
                 <span>Industry insights & best practices</span>
               </div>
               <div class="benefit-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="benefit-icon" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="benefit-icon" />
                 <span>Special discounts on premium content</span>
               </div>
             </div>
@@ -116,7 +116,7 @@
 
             <!-- Success Message -->
             <div v-if="showSuccess" class="success-message">
-              <font-awesome-icon :icon="['fas', 'check-circle']" class="success-icon" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" class="success-icon" />
               <div class="success-content">
                 <h5>Successfully Subscribed!</h5>
                 <p>Thank you for joining our community. Check your email for confirmation.</p>

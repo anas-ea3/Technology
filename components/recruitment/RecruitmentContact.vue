@@ -167,7 +167,7 @@
               <!-- Form Footer -->
               <div class="form-footer">
                 <p class="privacy-note">
-                  <font-awesome-icon :icon="['fas', 'shield-alt']" class="mr-2" />
+                  <font-awesome-icon :icon="['fas', 'shield']" class="mr-2" />
                   Your information is secure and will only be used to contact you about recruitment services.
                 </p>
               </div>
@@ -256,15 +256,15 @@
           <!-- Quick Benefits -->
           <div class="quick-benefits">
             <div class="benefit-tag">
-              <font-awesome-icon :icon="['fas', 'check-circle']" class="benefit-check" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" class="benefit-check" />
               Free consultation
             </div>
             <div class="benefit-tag">
-              <font-awesome-icon :icon="['fas', 'check-circle']" class="benefit-check" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" class="benefit-check" />
               No upfront costs
             </div>
             <div class="benefit-tag">
-              <font-awesome-icon :icon="['fas', 'check-circle']" class="benefit-check" />
+              <font-awesome-icon :icon="['fas', 'circle-check']" class="benefit-check" />
               Replacement guarantee
             </div>
           </div>

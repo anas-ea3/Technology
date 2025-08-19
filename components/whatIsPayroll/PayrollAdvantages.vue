@@ -59,7 +59,7 @@
 
         <div class="benefit-card">
           <div class="benefit-icon compliance-icon">
-            <font-awesome-icon :icon="['fas', 'shield-check']" />
+            <font-awesome-icon :icon="['fas', 'shield-halved']" />
           </div>
           <h3 class="benefit-title">Full Compliance</h3>
           <p class="benefit-description">

@@ -224,7 +224,7 @@
                       <span class="text-sm text-purple-800">Government</span>
                     </div>
                     <div class="use-case-item bg-purple-100 p-3 rounded-lg">
-                      <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-purple-600 mr-2" />
+                      <font-awesome-icon :icon="['fas', 'shield']" class="text-purple-600 mr-2" />
                       <span class="text-sm text-purple-800">High Security</span>
                     </div>
                   </div>

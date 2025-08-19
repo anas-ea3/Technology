@@ -111,7 +111,7 @@
               style="background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%) !important;"
             >
               <font-awesome-icon
-                :icon="['fas', 'shield-check']"
+                :icon="['fas', 'shield-halved']"
                 class="text-white text-2xl"
               />
             </div>

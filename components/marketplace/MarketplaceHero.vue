@@ -189,7 +189,7 @@
                 <div class="search-preview">
                   <div class="search-input">
                     <font-awesome-icon
-                      :icon="['fas', 'search']"
+                      :icon="['fas', 'searchengin']"
                       class="search-icon"
                     />
                     <div class="search-text typing-effect">

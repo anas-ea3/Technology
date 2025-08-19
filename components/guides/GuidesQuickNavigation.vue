@@ -24,15 +24,15 @@
             </p>
             <div class="nav-features mb-6">
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">Account Setup</span>
               </div>
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">Basic Configuration</span>
               </div>
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">First Steps</span>
               </div>
             </div>
@@ -59,15 +59,15 @@
             </p>
             <div class="nav-features mb-6">
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">Workflow Optimization</span>
               </div>
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">Team Management</span>
               </div>
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">Performance Tips</span>
               </div>
             </div>
@@ -84,7 +84,7 @@
           <div class="nav-icon-wrapper mb-6">
             <div class="nav-icon-large"
                  style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" class="text-white text-2xl" />
+              <font-awesome-icon :icon="['fas', 'shield']" class="text-white text-2xl" />
             </div>
           </div>
           <div class="nav-content flex flex-col flex-1">
@@ -94,15 +94,15 @@
             </p>
             <div class="nav-features mb-6">
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">Legal Requirements</span>
               </div>
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">Documentation</span>
               </div>
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">Audit Preparation</span>
               </div>
             </div>
@@ -119,7 +119,7 @@
           <div class="nav-icon-wrapper mb-6">
             <div class="nav-icon-large"
                  style="background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;">
-              <font-awesome-icon :icon="['fas', 'cogs']" class="text-white text-2xl" />
+              <font-awesome-icon :icon="['fas', 'shield']" class="text-white text-2xl" />
             </div>
           </div>
           <div class="nav-content flex flex-col flex-1">
@@ -129,15 +129,15 @@
             </p>
             <div class="nav-features mb-6">
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">Custom Automation</span>
               </div>
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">Integration Setup</span>
               </div>
               <div class="feature-item">
-                <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mr-2" />
+                <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mr-2" />
                 <span class="text-sm text-gray-600">Advanced Reports</span>
               </div>
             </div>

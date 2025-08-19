@@ -190,7 +190,7 @@ export default Vue.extend({
         {
           title: 'Features & Modules',
           description: 'Detailed information about HRMS capabilities',
-          icon: ['fas', 'cogs'],
+          icon: ['fas', 'shield'],
           iconClass: 'features',
           count: 8
         },
@@ -204,7 +204,7 @@ export default Vue.extend({
         {
           title: 'Security & Compliance',
           description: 'Data protection, security, and regulatory compliance',
-          icon: ['fas', 'shield-alt'],
+          icon: ['fas', 'shield'],
           iconClass: 'security',
           count: 6
         }

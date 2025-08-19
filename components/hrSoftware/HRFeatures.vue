@@ -32,7 +32,7 @@
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
-              :icon="['fas', 'cogs']"
+              :icon="['fas', 'shield']"
               class="mr-2 text-purple-600"
             />
             <span class="font-semibold" style="color:#fff">HR Software Features</span>
@@ -65,7 +65,7 @@
               <font-awesome-icon :icon="['fas', 'users-gear']" />
             </div>
             <div class="ai-badge">
-              <font-awesome-icon :icon="['fas', 'magic-wand-sparkles']" />
+              <font-awesome-icon :icon="['fas', 'hand-sparkles']" />
               <span>Smart</span>
             </div>
           </div>
@@ -266,7 +266,7 @@
               <font-awesome-icon :icon="['fas', 'handshake']" />
             </div>
             <div class="ai-badge">
-              <font-awesome-icon :icon="['fas', 'search']" />
+              <font-awesome-icon :icon="['fas', 'searchengin']" />
               <span>Smart Match</span>
             </div>
           </div>

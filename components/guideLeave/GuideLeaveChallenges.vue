@@ -33,7 +33,7 @@
                     class="w-12 h-12 bg-red-500 rounded-full flex items-center justify-center mr-4"
                   >
                     <font-awesome-icon
-                      :icon="['fas', 'exclamation-triangle']"
+                      :icon="['fas', 'shield']"
                       class="text-white"
                     />
                   </div>
@@ -179,7 +179,7 @@
                     class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center mr-4"
                   >
                     <font-awesome-icon
-                      :icon="['fas', 'exclamation-triangle']"
+                      :icon="['fas', 'shield']"
                       class="text-white"
                     />
                   </div>
@@ -233,7 +233,7 @@
                     class="w-12 h-12 bg-teal-500 rounded-full flex items-center justify-center mr-4"
                   >
                     <font-awesome-icon
-                      :icon="['fas', 'exclamation-triangle']"
+                      :icon="['fas', 'shield']"
                       class="text-white"
                     />
                   </div>

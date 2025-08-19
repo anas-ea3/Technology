@@ -58,7 +58,7 @@
         <div class="cta-buttons flex flex-col sm:flex-row gap-6 justify-center items-center mb-12">
           <NuxtLink to="/contact">
             <button class="btn btn-primary group">
-              <font-awesome-icon :icon="['fas', 'shield-check']" class="mr-3" />
+              <font-awesome-icon :icon="['fas', 'shield-halved']" class="mr-3" />
               Start Compliance Assessment
               <font-awesome-icon 
                 :icon="['fas', 'arrow-right']" 
@@ -85,7 +85,7 @@
               <span class="text-sm">Certified Compliance Experts</span>
             </div>
             <div class="trust-badge flex items-center text-gray-300">
-              <font-awesome-icon :icon="['fas', 'shield-check']" class="text-blue-400 mr-2" />
+              <font-awesome-icon :icon="['fas', 'shield-halved']" class="text-blue-400 mr-2" />
               <span class="text-sm">100% UAE Compliant</span>
             </div>
             <div class="trust-badge flex items-center text-gray-300">

@@ -76,7 +76,7 @@
                     <p class="text-sm font-medium">Chat Assistant</p>
                   </div>
                   <div class="text-center p-4 bg-white/10 rounded-xl backdrop-blur-sm">
-                    <font-awesome-icon :icon="['fas', 'tasks']" class="text-2xl mb-2" />
+                    <font-awesome-icon :icon="['fas', 'circle-check']" class="text-2xl mb-2" />
                     <p class="text-sm font-medium">Task Automation</p>
                   </div>
                   <div class="text-center p-4 bg-white/10 rounded-xl backdrop-blur-sm">
@@ -96,7 +96,7 @@
               </div>
               <div class="floating-element floating-element-2">
                 <div class="p-3 bg-white rounded-lg shadow-lg">
-                  <font-awesome-icon :icon="['fas', 'calendar-alt']" class="text-primary text-xl" />
+                  <font-awesome-icon :icon="['fas', 'calendar']" class="text-primary text-xl" />
                 </div>
               </div>
               <div class="floating-element floating-element-3">

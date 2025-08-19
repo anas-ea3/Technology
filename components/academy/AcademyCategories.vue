@@ -41,7 +41,7 @@
         <div class="category-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.05), rgba(6, 182, 212, 0.05)) !important;">
           <div class="category-header flex items-center mb-6">
             <div class="w-16 h-16 rounded-full flex items-center justify-center text-white mr-4" style="background: linear-gradient(135deg, #10b981, #059669) !important;">
-              <font-awesome-icon :icon="['fas', 'balance-scale']" class="text-2xl" />
+              <font-awesome-icon :icon="['fas', 'scale-balanced']" class="text-2xl" />
             </div>
             <div>
               <h3 class="text-2xl font-bold text-gray-900">Compliance & Legal</h3>

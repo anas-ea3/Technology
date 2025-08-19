@@ -172,7 +172,7 @@
             </div>
             <div class="inclusion-tip">
               <div class="tip-icon equal-treatment">
-                <font-awesome-icon :icon="['fas', 'balance-scale']" />
+                <font-awesome-icon :icon="['fas', 'scale-balanced']" />
               </div>
               <div class="tip-content">
                 <h4 class="font-semibold text-gray-900 mb-2">Equal Treatment</h4>
@@ -325,7 +325,7 @@ export default Vue.extend({
               description: 'Beginning of the Islamic calendar year.',
               significance: 'Marks Prophet Muhammad\'s migration to Medina.',
               observance: 'Reflection, prayer, historical remembrance',
-              icon: ['fas', 'calendar-alt'],
+              icon: ['fas', 'calendar'],
               major: false
             }
           ]

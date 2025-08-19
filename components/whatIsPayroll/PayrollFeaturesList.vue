@@ -8,7 +8,7 @@
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
-              :icon="['fas', 'cogs']"
+              :icon="['fas', 'shield']"
               class="mr-2 text-white"
             />
             <span class="text-white font-semibold">Core Payroll Features</span>
@@ -63,7 +63,7 @@
         <!-- Tax & Compliance -->
         <div class="feature-card">
           <div class="feature-icon tax-icon">
-            <font-awesome-icon :icon="['fas', 'shield-check']" />
+            <font-awesome-icon :icon="['fas', 'shield']" />
           </div>
           <h3 class="feature-title">Tax & Compliance Management</h3>
           <p class="feature-description">

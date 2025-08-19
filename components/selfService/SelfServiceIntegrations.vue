@@ -485,7 +485,7 @@
           <div class="spec-item">
             <div class="spec-header flex items-center mb-4">
               <font-awesome-icon
-                :icon="['fas', 'shield-alt']"
+                :icon="['fas', 'shield']"
                 class="text-green-500 text-xl mr-3"
               />
               <h4 class="text-lg font-semibold text-gray-800">

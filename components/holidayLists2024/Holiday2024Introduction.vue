@@ -54,7 +54,7 @@
 
           <div class="feature-card">
             <div class="feature-icon">
-              <font-awesome-icon :icon="['fas', 'mobile-alt']" />
+              <font-awesome-icon :icon="['fas', 'mobile']" />
             </div>
             <h3 class="feature-title">Mobile-First Design</h3>
             <p class="feature-description">
@@ -74,7 +74,7 @@
 
           <div class="feature-card">
             <div class="feature-icon">
-              <font-awesome-icon :icon="['fas', 'shield-check']" />
+              <font-awesome-icon :icon="['fas', 'shield-halved']" />
             </div>
             <h3 class="feature-title">Compliance Ready</h3>
             <p class="feature-description">
@@ -135,7 +135,7 @@
 
             <div class="category-card regional">
               <div class="category-icon">
-                <font-awesome-icon :icon="['fas', 'map-marked-alt']" />
+                <font-awesome-icon :icon="['fas', 'map-location']" />
               </div>
               <h4 class="category-title">Regional Observances</h4>
               <p class="category-count">State & Local</p>

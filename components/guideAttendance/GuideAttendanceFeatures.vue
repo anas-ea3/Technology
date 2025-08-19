@@ -68,7 +68,7 @@
           <!-- Leave Management -->
           <div class="feature-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
             <div class="feature-icon bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
-              <font-awesome-icon :icon="['fas', 'calendar-alt']" class="text-2xl text-purple-600" />
+              <font-awesome-icon :icon="['fas', 'calendar']" class="text-2xl text-purple-600" />
             </div>
             <h3 class="text-xl font-semibold text-gray-900 mb-3">Leave Management</h3>
             <p class="text-gray-600 mb-4 leading-relaxed">
@@ -93,7 +93,7 @@
           <!-- Compliance Reporting -->
           <div class="feature-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
             <div class="feature-icon bg-orange-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
-              <font-awesome-icon :icon="['fas', 'file-alt']" class="text-2xl text-orange-600" />
+              <font-awesome-icon :icon="['fas', 'file']" class="text-2xl text-orange-600" />
             </div>
             <h3 class="text-xl font-semibold text-gray-900 mb-3">Compliance Reporting</h3>
             <p class="text-gray-600 mb-4 leading-relaxed">
@@ -118,7 +118,7 @@
           <!-- Mobile Accessibility -->
           <div class="feature-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
             <div class="feature-icon bg-pink-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
-              <font-awesome-icon :icon="['fas', 'mobile-alt']" class="text-2xl text-pink-600" />
+              <font-awesome-icon :icon="['fas', 'mobile']" class="text-2xl text-pink-600" />
             </div>
             <h3 class="text-xl font-semibold text-gray-900 mb-3">Mobile Accessibility</h3>
             <p class="text-gray-600 mb-4 leading-relaxed">
@@ -235,7 +235,7 @@
             <!-- Workflow Automation -->
             <div class="advanced-feature flex gap-6">
               <div class="feature-icon-large bg-orange-100 w-16 h-16 rounded-xl flex items-center justify-center flex-shrink-0">
-                <font-awesome-icon :icon="['fas', 'cogs']" class="text-2xl text-orange-600" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="text-2xl text-orange-600" />
               </div>
               <div>
                 <h4 class="text-xl font-semibold text-gray-900 mb-3">Workflow Automation</h4>
@@ -269,23 +269,23 @@
               <div class="column-content bg-white p-6 rounded-b-2xl shadow-lg">
                 <ul class="space-y-4">
                   <li class="flex items-start gap-3">
-                    <font-awesome-icon :icon="['fas', 'times-circle']" class="text-red-500 mt-1" />
+                    <font-awesome-icon :icon="['fas', 'circle-xmark']" class="text-red-500 mt-1" />
                     <span class="text-gray-700">Manual data entry and processing</span>
                   </li>
                   <li class="flex items-start gap-3">
-                    <font-awesome-icon :icon="['fas', 'times-circle']" class="text-red-500 mt-1" />
+                    <font-awesome-icon :icon="['fas', 'circle-xmark']" class="text-red-500 mt-1" />
                     <span class="text-gray-700">Prone to errors and time theft</span>
                   </li>
                   <li class="flex items-start gap-3">
-                    <font-awesome-icon :icon="['fas', 'times-circle']" class="text-red-500 mt-1" />
+                    <font-awesome-icon :icon="['fas', 'circle-xmark']" class="text-red-500 mt-1" />
                     <span class="text-gray-700">Limited reporting capabilities</span>
                   </li>
                   <li class="flex items-start gap-3">
-                    <font-awesome-icon :icon="['fas', 'times-circle']" class="text-red-500 mt-1" />
+                    <font-awesome-icon :icon="['fas', 'circle-xmark']" class="text-red-500 mt-1" />
                     <span class="text-gray-700">No remote work support</span>
                   </li>
                   <li class="flex items-start gap-3">
-                    <font-awesome-icon :icon="['fas', 'times-circle']" class="text-red-500 mt-1" />
+                    <font-awesome-icon :icon="['fas', 'circle-xmark']" class="text-red-500 mt-1" />
                     <span class="text-gray-700">Difficult compliance tracking</span>
                   </li>
                 </ul>
@@ -299,23 +299,23 @@
               <div class="column-content bg-white p-6 rounded-b-2xl shadow-lg">
                 <ul class="space-y-4">
                   <li class="flex items-start gap-3">
-                    <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mt-1" />
+                    <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mt-1" />
                     <span class="text-gray-700">Fully automated with real-time sync</span>
                   </li>
                   <li class="flex items-start gap-3">
-                    <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mt-1" />
+                    <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mt-1" />
                     <span class="text-gray-700">99.9% accuracy with biometric options</span>
                   </li>
                   <li class="flex items-start gap-3">
-                    <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mt-1" />
+                    <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mt-1" />
                     <span class="text-gray-700">Advanced analytics and insights</span>
                   </li>
                   <li class="flex items-start gap-3">
-                    <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mt-1" />
+                    <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mt-1" />
                     <span class="text-gray-700">Full remote and mobile support</span>
                   </li>
                   <li class="flex items-start gap-3">
-                    <font-awesome-icon :icon="['fas', 'check-circle']" class="text-green-500 mt-1" />
+                    <font-awesome-icon :icon="['fas', 'circle-check']" class="text-green-500 mt-1" />
                     <span class="text-gray-700">Built-in compliance and reporting</span>
                   </li>
                 </ul>

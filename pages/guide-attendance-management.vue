@@ -7,7 +7,7 @@
     <GuideAttendanceBestPractices />
     <GuideAttendanceChallenges />
     <GuideAttendanceTechnology />
-    <GuideAttendanceContactCTA />
+    <!-- <GuideAttendanceContactCTA /> -->
   </div>
 </template>
 

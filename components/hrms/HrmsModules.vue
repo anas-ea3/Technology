@@ -51,7 +51,7 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div class="benefit-item">
             <div class="benefit-icon">
-              <font-awesome-icon :icon="['fas', 'sync-alt']" class="text-blue-500" />
+              <font-awesome-icon :icon="['fas', 'rotate']" class="text-blue-500" />
             </div>
             <h4 class="benefit-title">Seamless Data Flow</h4>
             <p class="benefit-description">
@@ -143,7 +143,7 @@ export default Vue.extend({
         {
           title: 'Leave Management',
           description: 'Leave applications, approval workflows, balance tracking, and holiday management.',
-          icon: ['fas', 'calendar-alt'],
+          icon: ['fas', 'calendar'],
           iconClass: 'leave-management',
           features: ['Leave Requests', 'Approval Workflow', 'Balance Tracking'],
           stats: { value: '90%', label: 'Approval Speed' }

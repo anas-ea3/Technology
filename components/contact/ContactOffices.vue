@@ -30,7 +30,7 @@
             <div class="space-y-4">
               <div class="flex items-start space-x-3">
                 <div class="w-8 h-8 bg-gray-100 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                  <font-awesome-icon :icon="['fas', 'map-marker-alt']" class="text-primary text-sm" />
+                  <font-awesome-icon :icon="['fas', 'map-location']" class="text-primary text-sm" />
                 </div>
                 <div>
                   <h4 class="font-semibold text-gray-900 mb-1">Address</h4>
@@ -87,7 +87,7 @@
             <div class="space-y-4">
               <div class="flex items-start space-x-3">
                 <div class="w-8 h-8 bg-gray-100 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                  <font-awesome-icon :icon="['fas', 'map-marker-alt']" class="text-primary text-sm" />
+                  <font-awesome-icon :icon="['fas', 'map-location']" class="text-primary text-sm" />
                 </div>
                 <div>
                   <h4 class="font-semibold text-gray-900 mb-1">Address</h4>

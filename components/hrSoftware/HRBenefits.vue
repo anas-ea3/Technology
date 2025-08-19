@@ -237,7 +237,7 @@
                 <div class="comparison-items space-y-4">
                   <div class="comparison-item negative">
                     <font-awesome-icon
-                      :icon="['fas', 'exclamation-triangle']"
+                      :icon="['fas', 'shield']"
                       class="item-icon"
                     />
                     <div class="item-content">
@@ -303,7 +303,7 @@
                 <div class="comparison-items space-y-4">
                   <div class="comparison-item positive">
                     <font-awesome-icon
-                      :icon="['fas', 'magic-wand-sparkles']"
+                      :icon="['fas', 'hand-sparkles']"
                       class="item-icon"
                     />
                     <div class="item-content">
@@ -316,7 +316,7 @@
 
                   <div class="comparison-item positive">
                     <font-awesome-icon
-                      :icon="['fas', 'shield-check']"
+                      :icon="['fas', 'shield-halved']"
                       class="item-icon"
                     />
                     <div class="item-content">
@@ -329,7 +329,7 @@
 
                   <div class="comparison-item positive">
                     <font-awesome-icon
-                      :icon="['fas', 'tachometer-alt']"
+                      :icon="['fas', 'gauge-high']"
                       class="item-icon"
                     />
                     <div class="item-content">

@@ -474,7 +474,7 @@
     </div>
 
     <!-- Global Presence Section -->
-    <div class="bg-gray-50 py-16">
+    <!-- <div class="bg-gray-50 py-16">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-12">
           <h3 class="text-3xl font-bold text-gray-900 mb-4">
@@ -487,7 +487,7 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
-          <!-- Dubai Office Card -->
+          
           <div
             class="group bg-white border border-primaryLight rounded-xl p-8 hover:shadow-xl transition-all duration-300"
           >
@@ -537,7 +537,6 @@
             </div>
           </div>
 
-          <!-- India Office Card -->
           <div
             class="group bg-white border border-primaryLight rounded-xl p-8 hover:shadow-xl transition-all duration-300"
           >
@@ -588,7 +587,6 @@
           </div>
         </div>
 
-        <!-- Contact CTA -->
         <div
           class="rounded-2xl p-8 text-center relative overflow-hidden"
           style="background: linear-gradient(90deg, #703a95 0%, #9700ff 100%) !important;"
@@ -667,7 +665,7 @@
           </div>
         </div>
       </div>
-    </div>
+    </div> -->
 
     <!-- Trust Indicators Section -->
     <div class="bg-white py-12">

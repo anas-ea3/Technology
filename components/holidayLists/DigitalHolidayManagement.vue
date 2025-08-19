@@ -31,7 +31,7 @@
               </p>
               <div class="solution-features">
                 <div class="feature-item">
-                  <font-awesome-icon :icon="['fas', 'sync']" class="feature-icon" />
+                  <font-awesome-icon :icon="['fas', 'rotate']" class="feature-icon" />
                   <span>Automatic calendar sync</span>
                 </div>
                 <div class="feature-item">
@@ -48,7 +48,7 @@
             <div class="solution-card self-service">
               <div class="solution-header">
                 <div class="solution-icon">
-                  <font-awesome-icon :icon="['fas', 'mobile-alt']" />
+                  <font-awesome-icon :icon="['fas', 'mobile']" />
                 </div>
                 <h4 class="solution-title">Employee Self-Service</h4>
               </div>
@@ -98,7 +98,7 @@
               </div>
               <div class="feature-highlight multi-location">
                 <div class="highlight-icon">
-                  <font-awesome-icon :icon="['fas', 'map-marked-alt']" />
+                  <font-awesome-icon :icon="['fas', 'map-location']" />
                 </div>
                 <h4 class="highlight-title">Multi-Location Support</h4>
                 <p class="highlight-description">
@@ -107,7 +107,7 @@
               </div>
               <div class="feature-highlight compliance">
                 <div class="highlight-icon">
-                  <font-awesome-icon :icon="['fas', 'shield-alt']" />
+                  <font-awesome-icon :icon="['fas', 'shield']" />
                 </div>
                 <h4 class="highlight-title">Compliance Monitoring</h4>
                 <p class="highlight-description">

@@ -275,7 +275,7 @@ export default Vue.extend({
         { id: 'environment', name: 'Environment', icon: ['fas', 'leaf'] },
         { id: 'health', name: 'Health', icon: ['fas', 'heart'] },
         { id: 'education', name: 'Education', icon: ['fas', 'graduation-cap'] },
-        { id: 'human-rights', name: 'Human Rights', icon: ['fas', 'balance-scale'] },
+        { id: 'human-rights', name: 'Human Rights', icon: ['fas', 'scale-balanced'] },
         { id: 'peace', name: 'Peace & Justice', icon: ['fas', 'dove'] },
         { id: 'awareness', name: 'Social Awareness', icon: ['fas', 'users'] }
       ] as Category[],

@@ -90,7 +90,7 @@
           </div>
           
           <div class="flow-item processing">
-            <font-awesome-icon :icon="['fas', 'cogs']" class="flow-arrow rotating" />
+            <font-awesome-icon :icon="['fas', 'shield']" class="flow-arrow rotating" />
             <div class="flow-content">
               <h4 class="flow-title">Processing</h4>
               <p class="flow-desc">Validation, calculation, workflow triggers</p>
@@ -133,7 +133,7 @@ export default Vue.extend({
         {
           title: 'Process Automation',
           description: 'Automate routine HR tasks like payroll, leave approvals, and performance reviews.',
-          icon: ['fas', 'cogs'],
+          icon: ['fas', 'shield'],
           iconClass: 'process-automation',
           features: [
             'Payroll calculations',
@@ -204,7 +204,7 @@ export default Vue.extend({
         {
           title: 'Security Systems',
           description: 'Connect with identity management and security systems for secure access.',
-          icon: ['fas', 'shield-alt'],
+          icon: ['fas', 'shield'],
           iconClass: 'security-integration',
           examples: ['Active Directory', 'LDAP', 'SSO', 'Two-Factor Auth']
         }

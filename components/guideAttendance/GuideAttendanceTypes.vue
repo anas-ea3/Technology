@@ -43,7 +43,7 @@
               <div class="pros-cons grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div class="pros bg-green-50 p-4 rounded-xl">
                   <h4 class="font-semibold text-green-800 mb-3 flex items-center">
-                    <font-awesome-icon :icon="['fas', 'check-circle']" class="mr-2 text-green-600" />
+                    <font-awesome-icon :icon="['fas', 'circle-check']" class="mr-2 text-green-600" />
                     Advantages
                   </h4>
                   <ul class="space-y-2 text-sm text-green-700">
@@ -54,7 +54,7 @@
                 </div>
                 <div class="cons bg-red-50 p-4 rounded-xl">
                   <h4 class="font-semibold text-red-800 mb-3 flex items-center">
-                    <font-awesome-icon :icon="['fas', 'times-circle']" class="mr-2 text-red-600" />
+                    <font-awesome-icon :icon="['fas', 'circle-xmark']" class="mr-2 text-red-600" />
                     Limitations
                   </h4>
                   <ul class="space-y-2 text-sm text-red-700">
@@ -118,7 +118,7 @@
               <div class="pros-cons grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div class="pros bg-green-50 p-4 rounded-xl">
                   <h4 class="font-semibold text-green-800 mb-3 flex items-center">
-                    <font-awesome-icon :icon="['fas', 'check-circle']" class="mr-2 text-green-600" />
+                    <font-awesome-icon :icon="['fas', 'circle-check']" class="mr-2 text-green-600" />
                     Advantages
                   </h4>
                   <ul class="space-y-2 text-sm text-green-700">
@@ -130,7 +130,7 @@
                 </div>
                 <div class="cons bg-yellow-50 p-4 rounded-xl">
                   <h4 class="font-semibold text-yellow-800 mb-3 flex items-center">
-                    <font-awesome-icon :icon="['fas', 'exclamation-triangle']" class="mr-2 text-yellow-600" />
+                    <font-awesome-icon :icon="['fas', 'shield']" class="mr-2 text-yellow-600" />
                     Considerations
                   </h4>
                   <ul class="space-y-2 text-sm text-yellow-700">
@@ -199,7 +199,7 @@
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div class="image-column lg:order-1">
               <div class="system-illustration bg-green-50 rounded-2xl p-8 text-center">
-                <font-awesome-icon :icon="['fas', 'map-marker-alt']" class="text-6xl text-green-500 mb-4" />
+                <font-awesome-icon :icon="['fas', 'map-location']" class="text-6xl text-green-500 mb-4" />
                 <div class="text-lg font-semibold text-green-700">GPS Tracking</div>
                 <div class="text-sm text-green-600 mt-2">Location-based attendance verification</div>
               </div>
@@ -217,11 +217,11 @@
               
               <div class="features-list space-y-3 mb-6">
                 <div class="feature-item flex items-center gap-3">
-                  <font-awesome-icon :icon="['fas', 'mobile-alt']" class="text-green-500" />
+                  <font-awesome-icon :icon="['fas', 'mobile']" class="text-green-500" />
                   <span class="text-gray-700">Mobile GPS tracking</span>
                 </div>
                 <div class="feature-item flex items-center gap-3">
-                  <font-awesome-icon :icon="['fas', 'map-marked-alt']" class="text-green-500" />
+                  <font-awesome-icon :icon="['fas', 'map-location']" class="text-green-500" />
                   <span class="text-gray-700">Geofencing technology</span>
                 </div>
                 <div class="feature-item flex items-center gap-3">

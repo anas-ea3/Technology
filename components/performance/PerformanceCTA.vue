@@ -80,7 +80,7 @@
         <div class="trust-indicators">
           <div class="trust-badges flex flex-wrap justify-center items-center gap-8 mb-8">
             <div class="trust-badge flex items-center text-gray-300">
-              <font-awesome-icon :icon="['fas', 'shield-check']" class="text-green-400 mr-2" />
+              <font-awesome-icon :icon="['fas', 'shield-halved']" class="text-green-400 mr-2" />
               <span class="text-sm">Enterprise Security</span>
             </div>
             <div class="trust-badge flex items-center text-gray-300">

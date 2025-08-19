@@ -58,7 +58,7 @@
           <div class="stat-icon-wrapper mb-6">
             <div class="stat-icon-large"
                  style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;">
-              <font-awesome-icon :icon="['fas', 'balance-scale']" class="text-white text-2xl" />
+              <font-awesome-icon :icon="['fas', 'scale-balanced']" class="text-white text-2xl" />
             </div>
           </div>
           <div class="stat-content">

@@ -8,7 +8,7 @@
         >
           <div class="flex items-center justify-center">
             <font-awesome-icon
-              :icon="['fas', 'balance-scale']"
+              :icon="['fas', 'scale-balanced']"
               class="mr-2 text-white"
             />
             <span class="text-white font-semibold">UAE Labor Laws</span>
@@ -49,21 +49,21 @@
           <div class="law-requirements">
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>Written contract mandatory</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>Clear terms & conditions</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>MOHRE registration required</span>
@@ -85,21 +85,21 @@
           <div class="law-requirements">
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>8 hours per day maximum</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>48 hours per week limit</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>Overtime compensation</span>
@@ -110,7 +110,7 @@
         <!-- Leave Entitlements -->
         <div class="law-card">
           <div class="law-icon leave-icon">
-            <font-awesome-icon :icon="['fas', 'calendar-alt']" />
+            <font-awesome-icon :icon="['fas', 'calendar']" />
           </div>
           <h3 class="law-title">Leave Entitlements</h3>
           <p class="law-description">
@@ -120,21 +120,21 @@
           <div class="law-requirements">
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>30 days annual leave</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>90 days sick leave</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>45 days maternity leave</span>
@@ -156,21 +156,21 @@
           <div class="law-requirements">
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>21 days salary per year</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>30 days after 5 years</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>Automatic calculation</span>
@@ -191,21 +191,21 @@
           <div class="law-requirements">
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>Valid work permit</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>Labor card registration</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>Regular renewals</span>
@@ -216,7 +216,7 @@
         <!-- Salary Protection -->
         <div class="law-card">
           <div class="law-icon salary-icon">
-            <font-awesome-icon :icon="['fas', 'shield-alt']" />
+            <font-awesome-icon :icon="['fas', 'shield']" />
           </div>
           <h3 class="law-title">Salary Protection</h3>
           <p class="law-description">
@@ -226,21 +226,21 @@
           <div class="law-requirements">
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>Electronic salary transfers</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>WPS compliance</span>
             </div>
             <div class="requirement-item">
               <font-awesome-icon
-                :icon="['fas', 'check-circle']"
+                :icon="['fas', 'circle-check']"
                 class="requirement-icon"
               />
               <span>Timely payment mandate</span>

@@ -443,7 +443,7 @@
               <button
                 class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-300"
               >
-                <font-awesome-icon :icon="['fas', 'cog']" class="mr-2" />
+                <font-awesome-icon :icon="['fas', 'shield']" class="mr-2" />
                 See System Demo
               </button>
             </NuxtLink>

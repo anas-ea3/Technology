@@ -228,8 +228,8 @@
                     <div class="stat-box-large">
                       <div class="stat-icon ai-automation">
                         <font-awesome-icon
-                          :icon="['fas', 'gear']"
-                          class="text-[#703a95]"
+                          :icon="['fas', 'gears']"
+                          
                         />
                       </div>
                       <div>
@@ -249,7 +249,7 @@
                       <div class="ai-action-item">
                         <span class="action-icon">
                           <font-awesome-icon
-                            :icon="['fas', 'file-alt']"
+                            :icon="['fas', 'file']"
                             class="text-green-400"
                           />
                         </span>
@@ -267,7 +267,7 @@
                       <div class="ai-action-item">
                         <span class="action-icon">
                           <font-awesome-icon
-                            :icon="['fas', 'shield-alt']"
+                            :icon="['fas', 'shield']"
                             class="text-red-400"
                           />
                         </span>
@@ -366,7 +366,7 @@
                     :class="{ active: activeCard === 4 }"
                   >
                     <div class="card-icon ai-document-icon">
-                      <font-awesome-icon :icon="['fas', 'file-alt']" />
+                      <font-awesome-icon :icon="['fas', 'file']" />
                     </div>
                     <div class="card-title">Document AI</div>
                     <div class="card-metric">Auto Process</div>
@@ -614,7 +614,7 @@
                     :class="{ active: activeCard === 5 }"
                   >
                     <div class="card-icon compliance-icon">
-                      <font-awesome-icon :icon="['fas', 'shield-alt']" />
+                      <font-awesome-icon :icon="['fas', 'shield']" />
                     </div>
                     <div class="card-title">Compliance Suite</div>
                     <div class="card-metric">100% Secure</div>

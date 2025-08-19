@@ -455,7 +455,7 @@ export default Vue.extend({
 
       // Trust indicators
       trustIndicators: [
-        { icon: 'UsersIcon', label: 'Active Users', value: '50K+' },
+        { icon: 'user', label: 'Active Users', value: '50K+' },
         { icon: 'StarIcon', label: 'Avg Rating', value: '4.9/5' },
         { icon: 'TrendingUpIcon', label: 'Success Rate', value: '98%' },
         { icon: 'ShieldCheckIcon', label: 'Uptime', value: '99.9%' },
@@ -480,7 +480,7 @@ export default Vue.extend({
       // Filter state
       testimonialFilters: [
         { key: 'all', label: 'All Reviews', icon: 'AllIcon', count: 847 },
-        { key: 'hr', label: 'HR Teams', icon: 'UsersIcon', count: 342 },
+        { key: 'hr', label: 'HR Teams', icon: 'user', count: 342 },
         {
           key: 'managers',
           label: 'Managers',

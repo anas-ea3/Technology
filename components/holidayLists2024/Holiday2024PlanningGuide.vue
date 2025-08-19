@@ -361,7 +361,7 @@ export default Vue.extend({
           id: 'flexible-policies',
           title: 'Flexible Time-Off Policies',
           description: 'Implement adaptable policies that accommodate varying cultural and personal needs.',
-          icon: ['fas', 'calendar-alt'],
+          icon: ['fas', 'calendar'],
           benefits: [
             'Improved work-life balance',
             'Reduced absenteeism and burnout',
@@ -398,7 +398,7 @@ export default Vue.extend({
         {
           id: 'policy-legal',
           title: 'Policy & Legal Compliance',
-          icon: ['fas', 'balance-scale'],
+          icon: ['fas', 'scale-balanced'],
           items: [
             { id: 'review-laws', text: 'Review federal, state, and local holiday laws', completed: false },
             { id: 'update-policies', text: 'Update employee handbook with holiday policies', completed: false },
@@ -410,7 +410,7 @@ export default Vue.extend({
         {
           id: 'workforce-planning',
           title: 'Workforce Planning',
-          icon: ['fas', 'users-cog'],
+          icon: ['fas', 'shield'],
           items: [
             { id: 'staffing-analysis', text: 'Analyze historical staffing patterns', completed: false },
             { id: 'coverage-plans', text: 'Develop coverage plans for each holiday', completed: false },
@@ -507,7 +507,7 @@ export default Vue.extend({
           id: 'holiday-policy-template',
           title: 'Holiday Policy Template',
           description: 'Comprehensive template for creating inclusive holiday policies.',
-          icon: ['fas', 'file-alt'],
+          icon: ['fas', 'file'],
           format: 'Word Document',
           size: '2.1 MB'
         },

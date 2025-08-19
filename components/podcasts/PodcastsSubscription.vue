@@ -112,7 +112,7 @@
           <!-- Privacy Notice -->
           <div class="text-center">
             <p class="text-gray-500 text-xs mb-4">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" class="mr-1" />
+              <font-awesome-icon :icon="['fas', 'shield']" class="mr-1" />
               We respect your privacy. Unsubscribe at any time. No spam, ever.
             </p>
             

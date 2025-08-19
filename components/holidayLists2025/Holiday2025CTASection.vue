@@ -72,7 +72,7 @@
         <div class="features-list grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
           <div class="feature-item">
             <div class="feature-icon">
-              <font-awesome-icon :icon="['fas', 'shield-alt']" />
+              <font-awesome-icon :icon="['fas', 'shield']" />
             </div>
             <div class="feature-content">
               <h4 class="feature-title">100% UAE Compliant</h4>
@@ -84,7 +84,7 @@
 
           <div class="feature-item">
             <div class="feature-icon">
-              <font-awesome-icon :icon="['fas', 'sync-alt']" />
+              <font-awesome-icon :icon="['fas', 'rotate']" />
             </div>
             <div class="feature-content">
               <h4 class="feature-title">Regular Updates</h4>
