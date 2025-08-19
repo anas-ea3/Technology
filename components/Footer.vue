@@ -1,30 +1,65 @@
 <template>
   <footer class="w-full bg-white">
     <!-- Newsletter Section -->
-    <div class="newsletter-bg" style="background: linear-gradient(90deg, #9333ea 0%, #7c3aed 100%) !important;">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div class="text-center">
-          <h2 class="text-3xl font-bold text-white mb-2">
-            Stay Updated with RadixHR
+    <div class="relative overflow-hidden" style="background: linear-gradient(135deg, #703a95 0%, #9700ff 100%) !important;">
+      <!-- Decorative Pattern -->
+      <div class="absolute inset-0 opacity-10">
+        <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <defs>
+            <pattern id="newsletter-pattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r="1" fill="white" />
+              <circle cx="12" cy="12" r="1" fill="white" />
+            </pattern>
+          </defs>
+          <rect width="100" height="100" fill="url(#newsletter-pattern)" />
+        </svg>
+      </div>
+      
+      <!-- Animated Background Shapes -->
+      <div class="absolute top-0 left-0 w-40 h-40 bg-white opacity-5 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+      <div class="absolute bottom-0 right-0 w-60 h-60 bg-white opacity-5 rounded-full translate-x-1/3 translate-y-1/3"></div>
+      
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="max-w-2xl mx-auto text-center">
+          <h2 class="text-2xl md:text-3xl font-bold text-white mb-3">
+            Stay Updated with <span class="bg-gradient-to-r from-white to-primaryLight bg-clip-text text-transparent">RadixHR</span>
           </h2>
-          <p class="text-purple-100 mb-6">
-            Get the latest HR insights, product updates, and exclusive offers
-            delivered to your inbox
+          <p class="text-white text-opacity-90 mb-6 max-w-xl mx-auto">
+            Get the latest HR insights and exclusive product updates
           </p>
-          <div class="max-w-md mx-auto flex gap-3">
-            <input
-              type="email"
-              placeholder="Enter your email address"
-              class="flex-1 px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-300"
-            />
-            <button
-              class="px-6 py-3 rounded-lg font-semibold transition-colors"
-              style="background: white !important; color: #9333ea !important;"
-              onmouseover="this.style.background='#faf5ff'"
-              onmouseout="this.style.background='white'"
-            >
-              Subscribe
-            </button>
+          
+          <!-- Email Form -->
+          <div class="max-w-md mx-auto">
+            <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-1.5">
+              <div class="flex flex-col sm:flex-row gap-2">
+                <input
+                  type="email"
+                  placeholder="Enter your email address"
+                  class="flex-1 px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 bg-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-30 transition-all"
+                />
+                <button
+                  class="px-6 py-3 rounded-lg font-semibold bg-white text-primary hover:bg-primaryLight transform transition-all duration-200 shadow-md hover:shadow-lg"
+                >
+                  Subscribe
+                </button>
+              </div>
+            </div>
+            
+            <!-- Trust Indicators -->
+            <div class="flex items-center justify-center gap-6 mt-4">
+              <div class="flex items-center gap-1.5 text-white text-opacity-75">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span class="text-xs">No spam</span>
+              </div>
+              <div class="flex items-center gap-1.5 text-white text-opacity-75">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/>
+                </svg>
+                <span class="text-xs">Unsubscribe anytime</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -78,70 +113,70 @@
               <h3
                 class="text-gray-900 font-semibold text-base mb-4 flex items-center"
               >
-                <span class="w-6 h-0.5 bg-purple-600 mr-2"></span>
+                <span class="w-6 h-0.5 bg-primary mr-2"></span>
                 Product
               </h3>
               <ul class="space-y-2">
                 <li>
                   <NuxtLink
                     to="/hr-software"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >HR Software</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/product/payroll"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Payroll Software</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/product/leave-management"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Leave Management</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/product/attendance"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Attendance Management</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/product/performance"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Performance Management</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/product/self-service"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Employee Self Service</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/product/engagement"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Employee Engagement</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/marketplace"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Unite Marketplace</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/recruitment"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Recruitment Software</NuxtLink
                   >
                 </li>
@@ -149,7 +184,7 @@
                   <a
                     href="https://status.radixhr.com"
                     target="_blank"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >RadixHR Service Status</a
                   >
                 </li>
@@ -161,77 +196,77 @@
               <h3
                 class="text-gray-900 font-semibold text-base mb-4 flex items-center"
               >
-                <span class="w-6 h-0.5 bg-purple-600 mr-2"></span>
+                <span class="w-6 h-0.5 bg-primary mr-2"></span>
                 HR & Payroll
               </h3>
               <ul class="space-y-2">
                 <li>
                   <NuxtLink
                     to="/what-is-hrms"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >What is HRMS?</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/what-is-payroll"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >What is Payroll?</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/statutory-compliance"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >What is Statutory Compliance?</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/guide-leave-management"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Guide to Leave Management</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/guide-attendance-management"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Guide to Attendance Management</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/guide-performance-management"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Guide to Performance Management</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/holiday-lists-2023"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Holiday Lists 2023</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/holiday-lists-2024"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Holiday Lists 2024</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/holiday-lists-2025"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Holiday Lists 2025</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/gender-inclusivity-report-2024"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Gender Inclusivity Report 2024</NuxtLink
                   >
                 </li>
@@ -243,70 +278,70 @@
               <h3
                 class="text-gray-900 font-semibold text-base mb-4 flex items-center"
               >
-                <span class="w-6 h-0.5 bg-purple-600 mr-2"></span>
+                <span class="w-6 h-0.5 bg-primary mr-2"></span>
                 Resources
               </h3>
               <ul class="space-y-2">
                 <li>
                   <NuxtLink
                     to="/blogs"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Blogs</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/guides"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Guides</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/templates"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Templates</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/webinars"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Webinars</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/podcasts"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Podcasts</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/academy"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Academy</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/community-forums"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Community Forums</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/statutory-wiki"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Statutory Wiki</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/case-studies"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Case Studies</NuxtLink
                   >
                 </li>
@@ -318,7 +353,7 @@
               <h3
                 class="text-gray-900 font-semibold text-base mb-4 flex items-center"
               >
-                <span class="w-6 h-0.5 bg-purple-600 mr-2"></span>
+                <span class="w-6 h-0.5 bg-primary mr-2"></span>
                 RadixHR Customers
               </h3>
               <ul class="space-y-2">
@@ -326,7 +361,7 @@
                   <a
                     href="https://help.radixhr.com"
                     target="_blank"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >RadixHR Help</a
                   >
                 </li>
@@ -334,14 +369,14 @@
                   <a
                     href="https://app.radixhr.com/login"
                     target="_blank"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Login</a
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/videos"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Videos</NuxtLink
                   >
                 </li>
@@ -371,63 +406,63 @@
               <h3
                 class="text-gray-900 font-semibold text-base mb-4 flex items-center"
               >
-                <span class="w-6 h-0.5 bg-purple-600 mr-2"></span>
+                <span class="w-6 h-0.5 bg-primary mr-2"></span>
                 Company
               </h3>
               <ul class="space-y-2">
                 <li>
                   <NuxtLink
                     to="/about"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >About</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/customers"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Customers</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/payroll-service-providers"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Payroll Service Providers</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/partners"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Partners</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/pricing"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Plans & Pricing</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/newsroom"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Newsroom</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/careers"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Careers</NuxtLink
                   >
                 </li>
                 <li>
                   <NuxtLink
                     to="/contact"
-                    class="text-gray-600 hover:text-purple-600 text-sm transition-colors"
+                    class="text-gray-600 hover:text-primary text-sm transition-colors"
                     >Contact us</NuxtLink
                   >
                 </li>
@@ -454,11 +489,11 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
           <!-- Dubai Office Card -->
           <div
-            class="group bg-white border border-purple-100 rounded-xl p-8 hover:shadow-xl transition-all duration-300"
+            class="group bg-white border border-primaryLight rounded-xl p-8 hover:shadow-xl transition-all duration-300"
           >
             <div class="flex items-start gap-6">
               <div
-                class="bg-purple-600 text-white p-4 rounded-xl flex-shrink-0 group-hover:scale-110 transition-transform"
+                class="bg-primary text-white p-4 rounded-xl flex-shrink-0 group-hover:scale-110 transition-transform"
               >
                 <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
                   <path
@@ -470,7 +505,7 @@
                 <h4 class="font-bold text-gray-900 text-xl mb-2">
                   Dubai Headquarters
                 </h4>
-                <p class="text-purple-600 text-sm font-semibold mb-4">
+                <p class="text-primary text-sm font-semibold mb-4">
                   Main Operations Center
                 </p>
                 <address class="text-gray-700 not-italic leading-relaxed mb-6">
@@ -481,7 +516,7 @@
                 </address>
                 <a
                   href="tel:+971501234567"
-                  class="text-purple-600 hover:text-purple-700 flex items-center gap-2 font-medium transition-colors"
+                  class="text-primary hover:text-primaryDark flex items-center gap-2 font-medium transition-colors"
                 >
                   <svg
                     class="w-5 h-5"
@@ -504,11 +539,11 @@
 
           <!-- India Office Card -->
           <div
-            class="group bg-white border border-green-100 rounded-xl p-8 hover:shadow-xl transition-all duration-300"
+            class="group bg-white border border-primaryLight rounded-xl p-8 hover:shadow-xl transition-all duration-300"
           >
             <div class="flex items-start gap-6">
               <div
-                class="bg-green-600 text-white p-4 rounded-xl flex-shrink-0 group-hover:scale-110 transition-transform"
+                class="bg-primary text-white p-4 rounded-xl flex-shrink-0 group-hover:scale-110 transition-transform"
               >
                 <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
                   <path
@@ -520,7 +555,7 @@
                 <h4 class="font-bold text-gray-900 text-xl mb-2">
                   India Development Center
                 </h4>
-                <p class="text-green-600 text-sm font-semibold mb-4">
+                <p class="text-primary text-sm font-semibold mb-4">
                   Technology & Support Hub
                 </p>
                 <address class="text-gray-700 not-italic leading-relaxed mb-6">
@@ -531,7 +566,7 @@
                 </address>
                 <a
                   href="tel:+914841234567"
-                  class="text-green-600 hover:text-green-700 flex items-center gap-2 font-medium transition-colors"
+                  class="text-primary hover:text-primaryDark flex items-center gap-2 font-medium transition-colors"
                 >
                   <svg
                     class="w-5 h-5"
@@ -556,7 +591,7 @@
         <!-- Contact CTA -->
         <div
           class="rounded-2xl p-8 text-center relative overflow-hidden"
-          style="background: linear-gradient(90deg, #9333ea 0%, #7c3aed 100%) !important;"
+          style="background: linear-gradient(90deg, #703a95 0%, #9700ff 100%) !important;"
         >
           <div class="absolute inset-0 opacity-10">
             <svg class="w-full h-full" viewBox="0 0 100 100" fill="none">
@@ -583,7 +618,7 @@
             <h4 class="text-2xl font-bold text-white mb-3">
               Need Support in Your Region?
             </h4>
-            <p class="text-purple-100 mb-8 max-w-2xl mx-auto">
+            <p class="text-primaryLight mb-8 max-w-2xl mx-auto">
               Our dedicated teams are ready to help you succeed with
               personalized support and local expertise tailored to your business
               needs.
@@ -594,7 +629,7 @@
             >
               <NuxtLink
                 to="/contact"
-                class="group bg-white text-purple-700 px-8 py-4 rounded-xl hover:bg-purple-50 transition-all font-semibold inline-flex items-center gap-3 shadow-lg"
+                class="group bg-white text-primary px-8 py-4 rounded-xl hover:bg-primaryLight transition-all font-semibold inline-flex items-center gap-3 shadow-lg"
               >
                 <svg
                   class="w-6 h-6 group-hover:rotate-12 transition-transform"
@@ -615,7 +650,7 @@
               <a
                 href="https://wa.me/971501234567"
                 target="_blank"
-                class="group bg-green-500 text-white px-8 py-4 rounded-xl hover:bg-green-600 transition-all font-semibold inline-flex items-center gap-3 shadow-lg"
+                class="group bg-green-500 text-white px-8 py-4 rounded-xl hover:bg-green-600 transition-all font-semibold inline-flex items-center gap-3 shadow-lg border-2 border-green-500 hover:border-green-600"
               >
                 <svg
                   class="w-6 h-6 group-hover:scale-110 transition-transform"
@@ -623,7 +658,7 @@
                   viewBox="0 0 24 24"
                 >
                   <path
-                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"
+                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"
                   />
                 </svg>
                 WhatsApp Support
@@ -640,7 +675,7 @@
         <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           <div class="group">
             <p
-              class="text-4xl font-bold text-purple-600 mb-2 group-hover:scale-110 transition-transform"
+              class="text-4xl font-bold text-primary mb-2 group-hover:scale-110 transition-transform"
             >
               500+
             </p>
@@ -648,7 +683,7 @@
           </div>
           <div class="group">
             <p
-              class="text-4xl font-bold text-purple-600 mb-2 group-hover:scale-110 transition-transform"
+              class="text-4xl font-bold text-primary mb-2 group-hover:scale-110 transition-transform"
             >
               50K+
             </p>
@@ -656,7 +691,7 @@
           </div>
           <div class="group">
             <p
-              class="text-4xl font-bold text-purple-600 mb-2 group-hover:scale-110 transition-transform"
+              class="text-4xl font-bold text-primary mb-2 group-hover:scale-110 transition-transform"
             >
               99.9%
             </p>
@@ -664,7 +699,7 @@
           </div>
           <div class="group">
             <p
-              class="text-4xl font-bold text-purple-600 mb-2 group-hover:scale-110 transition-transform"
+              class="text-4xl font-bold text-primary mb-2 group-hover:scale-110 transition-transform"
             >
               24/7
             </p>
@@ -688,13 +723,13 @@
             <div class="flex items-center gap-4">
               <NuxtLink
                 to="/policy"
-                class="hover:text-purple-600 transition-colors"
+                class="hover:text-primary transition-colors"
                 >Privacy Policy</NuxtLink
               >
               <span class="text-gray-400">|</span>
               <NuxtLink
                 to="/terms"
-                class="hover:text-purple-600 transition-colors"
+                class="hover:text-primary transition-colors"
                 >Terms of Use</NuxtLink
               >
             </div>
@@ -779,6 +814,6 @@ export default Vue.extend({
 
 <style scoped>
 .nuxt-link-exact-active {
-  @apply text-purple-600;
+  @apply text-primary;
 }
 </style>

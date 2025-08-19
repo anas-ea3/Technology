@@ -1,6 +1,6 @@
 <template>
   <div
-    class="integrated-with bg-gradient-to-br from-purple-50 to-indigo-100 relative overflow-hidden"
+    class="integrated-with bg-gradient-to-br from-primaryLight via-white to-gray-50 relative overflow-hidden"
   >
     <!-- Background Pattern -->
     <div class="absolute inset-0 opacity-5">
@@ -14,7 +14,7 @@
           >
             <path
               d="m 20,0 0,20 -20,0"
-              stroke="#8B5CF6"
+              stroke="#703a95"
               stroke-width="0.5"
               fill="none"
             />
@@ -28,7 +28,7 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <div
-          class="inline-flex items-center gap-2 bg-purple-100 text-purple-700 px-4 py-2 rounded-full text-sm font-semibold mb-6"
+          class="inline-flex items-center gap-2 bg-primaryLight text-primary px-5 py-2.5 rounded-full text-sm font-semibold mb-6 shadow-md"
         >
           <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
             <path
@@ -39,18 +39,17 @@
         </div>
 
         <h2
-          class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight"
+          class="text-4xl lg:text-5xl font-bold mb-6 leading-tight"
         >
-          Connect with
+          <span class="text-gray-900">Connect with</span>
           <span
-            class="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-indigo-600"
-            >Every Tool</span
+            class="text-transparent bg-clip-text bg-gradient-to-r from-[#703a95] to-[#9700ff]"
+            >Every Tool You Love</span
           >
-          You Love
         </h2>
 
         <p
-          class="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-12"
+          class="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed mb-12"
         >
           RadixHR seamlessly integrates with 200+ popular business applications.
           From communication tools to productivity suites, connect your entire
@@ -59,23 +58,23 @@
 
         <!-- Integration Stats -->
         <div
-          class="grid grid-cols-2 lg:grid-cols-4 gap-6 max-w-4xl mx-auto mb-16"
+          class="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto mb-16"
         >
-          <div class="text-center">
-            <div class="text-3xl font-bold text-purple-600 mb-2">200+</div>
-            <div class="text-sm text-gray-600">App Integrations</div>
+          <div class="text-center bg-white rounded-xl p-4 shadow-sm hover:shadow-lg transition-all">
+            <div class="text-3xl font-bold bg-gradient-to-r from-primary to-[#9700ff] bg-clip-text text-transparent mb-2">200+</div>
+            <div class="text-sm text-gray-600 font-medium">App Integrations</div>
           </div>
-          <div class="text-center">
-            <div class="text-3xl font-bold text-purple-600 mb-2">99.9%</div>
-            <div class="text-sm text-gray-600">Uptime SLA</div>
+          <div class="text-center bg-white rounded-xl p-4 shadow-sm hover:shadow-lg transition-all">
+            <div class="text-3xl font-bold bg-gradient-to-r from-primary to-[#9700ff] bg-clip-text text-transparent mb-2">99.9%</div>
+            <div class="text-sm text-gray-600 font-medium">Uptime SLA</div>
           </div>
-          <div class="text-center">
-            <div class="text-3xl font-bold text-purple-600 mb-2">< 5min</div>
-            <div class="text-sm text-gray-600">Setup Time</div>
+          <div class="text-center bg-white rounded-xl p-4 shadow-sm hover:shadow-lg transition-all">
+            <div class="text-3xl font-bold bg-gradient-to-r from-primary to-[#9700ff] bg-clip-text text-transparent mb-2">< 5min</div>
+            <div class="text-sm text-gray-600 font-medium">Setup Time</div>
           </div>
-          <div class="text-center">
-            <div class="text-3xl font-bold text-purple-600 mb-2">24/7</div>
-            <div class="text-sm text-gray-600">API Support</div>
+          <div class="text-center bg-white rounded-xl p-4 shadow-sm hover:shadow-lg transition-all">
+            <div class="text-3xl font-bold bg-gradient-to-r from-primary to-[#9700ff] bg-clip-text text-transparent mb-2">24/7</div>
+            <div class="text-sm text-gray-600 font-medium">API Support</div>
           </div>
         </div>
       </div>
@@ -85,10 +84,10 @@
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
           <!-- Communication & Collaboration -->
           <div
-            class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-100"
+            class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-primaryLight hover:border-primary group"
           >
             <div class="flex items-center mb-6">
-              <div class="bg-blue-100 text-blue-600 p-3 rounded-xl mr-4">
+              <div class="bg-primaryLight text-primary p-3 rounded-xl mr-4 group-hover:bg-primary group-hover:text-white transition-all">
                 <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
                   <path
                     d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
@@ -133,10 +132,10 @@
 
           <!-- Productivity & Office -->
           <div
-            class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-green-100"
+            class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-primaryLight hover:border-primary group"
           >
             <div class="flex items-center mb-6">
-              <div class="bg-green-100 text-green-600 p-3 rounded-xl mr-4">
+              <div class="bg-primaryLight text-primary p-3 rounded-xl mr-4 group-hover:bg-primary group-hover:text-white transition-all">
                 <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
                   <path
                     d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"
@@ -181,10 +180,10 @@
 
           <!-- Development & APIs -->
           <div
-            class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-orange-100"
+            class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-primaryLight hover:border-primary group"
           >
             <div class="flex items-center mb-6">
-              <div class="bg-orange-100 text-orange-600 p-3 rounded-xl mr-4">
+              <div class="bg-primaryLight text-primary p-3 rounded-xl mr-4 group-hover:bg-primary group-hover:text-white transition-all">
                 <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
                   <path
                     d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0L19.2 12l-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"
@@ -343,7 +342,7 @@
 
       <!-- Call to Action -->
       <div
-        class="bg-gradient-to-r from-purple-600 to-indigo-600 rounded-2xl p-8 text-center relative overflow-hidden"
+        class="bg-gradient-to-br from-[#703a95] via-[#8a4ab0] to-[#9700ff] rounded-2xl p-10 text-center relative overflow-hidden shadow-2xl"
       >
         <div class="absolute inset-0 opacity-10">
           <svg class="w-full h-full" viewBox="0 0 100 100" fill="none">
@@ -363,9 +362,9 @@
 
         <div class="relative z-10">
           <h3 class="text-3xl font-bold text-white mb-4">
-            Don't See Your App?
+            Can't Find Your App?
           </h3>
-          <p class="text-purple-100 mb-8 max-w-2xl mx-auto">
+          <p class="text-white text-opacity-90 mb-8 max-w-2xl mx-auto text-lg">
             We're constantly adding new integrations. Can't find what you're
             looking for? Our flexible API and webhook system make it easy to
             connect any application.
@@ -376,7 +375,7 @@
           >
             <NuxtLink
               to="/integrations"
-              class="group bg-white text-purple-600 px-8 py-4 rounded-xl hover:bg-purple-50 transition-all font-semibold inline-flex items-center gap-3 shadow-lg"
+              class="group bg-white text-primary px-8 py-4 rounded-xl hover:bg-primaryLight hover:scale-105 transform transition-all font-semibold inline-flex items-center gap-3 shadow-lg"
             >
               <svg
                 class="w-5 h-5 group-hover:rotate-12 transition-transform"
@@ -396,7 +395,7 @@
 
             <NuxtLink
               to="/contact"
-              class="group bg-purple-700 text-white px-8 py-4 rounded-xl hover:bg-purple-800 transition-all font-semibold inline-flex items-center gap-3 shadow-lg"
+              class="group bg-primaryDark text-white px-8 py-4 rounded-xl hover:bg-primary hover:scale-105 transform transition-all font-semibold inline-flex items-center gap-3 shadow-lg border-2 border-white border-opacity-20"
             >
               <svg
                 class="w-5 h-5 group-hover:scale-110 transition-transform"
@@ -423,7 +422,7 @@
 <style lang="postcss">
 /* Integration Cards */
 .integration-card {
-  @apply bg-gray-50 hover:bg-white rounded-xl p-3 transition-all duration-300 cursor-pointer border border-gray-200 hover:border-purple-200 hover:shadow-lg relative;
+  @apply bg-gray-50 hover:bg-white rounded-xl p-3 transition-all duration-300 cursor-pointer border border-gray-200 hover:border-primary hover:shadow-lg relative;
 }
 
 .integration-icon {
@@ -436,7 +435,7 @@
 
 /* Popular Integration Cards */
 .popular-integration-card {
-  @apply bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer border border-gray-100 hover:border-purple-200 hover:scale-105 relative overflow-hidden;
+  @apply bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer border border-gray-100 hover:border-primary hover:scale-105 relative overflow-hidden;
 }
 
 .popular-integration-icon {
