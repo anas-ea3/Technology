@@ -69,11 +69,32 @@ npm run lintfix      # Auto-fix linting issues
 - Dynamic routes use underscore prefix (e.g., `_id.vue`)
 - Blog posts are in `pages/blogs/` as individual Vue files
 
+## Notes
+
+- No testing framework currently configured
+- Vuex store present but unused
+- Google Analytics ID: G-4XH1GEVBH0
+- Static generation ready for any hosting provider
+
+## Design Guidelines 
+
 ### Styling
 
 - **ALWAYS use Tailwind CSS utility classes for all frontend styling**
 - Primary: Tailwind utility classes (required for all new components)
-- Brand colors via CSS variables (--primary-color, --primary-dark, --primary-light)
+- **Brand colors - USE THESE BY DEFAULT** (unless user specifically requests different colors):
+  - Primary: `#703a95` (--primary-color)
+  - Primary Dark: `#532b6e` (--primary-dark) 
+  - Primary Light: `#f1ebf4` (--primary-light)
+  - Gray: `#f1f1f1` (--gary-color)
+  - Light Gray: `#f5f5f5` (--light-gray-color)
+- **Text Gradients for titles and highlights**: Use `#703a95` to `#9700ff` for important text elements
+- **Color Usage Rules**:
+  - ALWAYS use shades of primary colors or secondary colors when designing UI
+  - For backgrounds needing lighter primary tones, use variations of the primary color
+  - NEVER use colors unrelated to primary or secondary brand colors
+  - Stick to the primary color palette and its variations only
+- Access via Tailwind classes: `text-primary`, `bg-primary`, `border-primary` etc.
 - Fonts: 'Asap' (body), 'Rubik' (headers), 'JetBrains Mono' (code)
 - Avoid inline styles or custom CSS unless absolutely necessary
 
@@ -82,10 +103,3 @@ npm run lintfix      # Auto-fix linting issues
 - Store in appropriate `assets/` subdirectory
 - WebP format preferred for optimization
 - Import using `~/assets/` alias in components
-
-## Notes
-
-- No testing framework currently configured
-- Vuex store present but unused
-- Google Analytics ID: G-4XH1GEVBH0
-- Static generation ready for any hosting provider
