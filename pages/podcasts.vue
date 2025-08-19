@@ -24,8 +24,6 @@
     <!-- Subscription & Newsletter -->
     <PodcastsSubscription />
     
-    <!-- Footer -->
-    <Footer />
   </div>
 </template>
 
@@ -43,7 +41,7 @@ import PodcastsSubscription from '~/components/podcasts/PodcastsSubscription.vue
 
 export default Vue.extend({
   name: 'PodcastsPage',
-  layout: 'default',
+  layout: 'IndexLayout',
   components: {
     Footer,
     PodcastsBanner,

@@ -35,9 +35,6 @@
 
     <!-- Newsletter Signup -->
     <WebinarsNewsletter @subscribe="handleNewsletterSubscribe" />
-    
-    <!-- Footer -->
-    <Footer />
   </div>
 </template>
 
@@ -79,6 +76,7 @@ interface LearningPath {
 
 export default Vue.extend({
   name: 'WebinarsPage',
+  layout: 'IndexLayout',
   components: {
     Footer,
     WebinarsBanner,

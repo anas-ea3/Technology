@@ -21,7 +21,6 @@
     <!-- Call-to-Action Section -->
     <PayrollCallToAction />
 
-    <Footer />
   </div>
 </template>
 
@@ -38,6 +37,7 @@ import Footer from '~/components/Footer.vue'
 
 export default Vue.extend({
   name: 'WhatIsPayroll',
+  layout: 'IndexLayout',
   components: {
     PayrollHero,
     PayrollDefinition,

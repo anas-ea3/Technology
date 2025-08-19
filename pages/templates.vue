@@ -31,8 +31,6 @@
       @download="downloadTemplate"
     />
     
-    <!-- Footer -->
-    <Footer />
   </div>
 </template>
 
@@ -63,7 +61,7 @@ interface Template {
 
 export default Vue.extend({
   name: 'TemplatesPage',
-  layout: 'default',
+  layout: 'IndexLayout',
   components: {
     Footer,
     TemplatesBanner,

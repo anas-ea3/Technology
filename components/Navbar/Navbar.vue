@@ -189,7 +189,11 @@ export default Vue.extend({
         "/guide-leave-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/guide-performance-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "purple" },
         "/ai-employee": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
-        "/why-radixhr": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" }
+        "/why-radixhr": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
+        "/what-is-payroll": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
+        "/academy": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" }
+
+
       }
     }
   },

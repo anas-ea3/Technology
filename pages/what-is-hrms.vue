@@ -21,7 +21,7 @@
     <!-- Call-to-Action Section -->
     <HrmsCta />
 
-    <Footer />
+    <!-- <Footer /> -->
   </div>
 </template>
 
@@ -38,6 +38,7 @@ import Footer from '~/components/Footer.vue'
 
 export default Vue.extend({
   name: 'WhatIsHrms',
+  layout:'IndexLayout',
   components: {
     HrmsHero,
     HrmsDefinition,

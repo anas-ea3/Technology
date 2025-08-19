@@ -20,7 +20,6 @@
 
     <!-- Call to Action Section -->
     <GuidesCallToAction />
-    <Footer/>
   </div>
 </template>
 
@@ -30,6 +29,7 @@ import Footer from '~/components/Footer.vue';
 
 export default Vue.extend({
   name: 'GuidesPage',
+  layout: 'IndexLayout',
   head() {
     return {
       title: 'HR Guides & Resources | RadixHR - Expert HR Knowledge Hub',
