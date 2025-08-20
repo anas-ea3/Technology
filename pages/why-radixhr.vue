@@ -10,7 +10,7 @@
     <WhyRadixHrPerformance />
 
     <!-- Integration Section -->
-    <IntegrationHome />
+    <!-- <IntegrationHome /> -->
 
     <!-- Security Section -->
     <WhyRadixHrSecurity />
