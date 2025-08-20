@@ -794,10 +794,10 @@
               Learn More About AI Employee
               <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2" />
             </NuxtLink>
-            <button class="btn-secondary">
+            <NuxtLink to="/contact" class="btn-secondary">
               <font-awesome-icon :icon="['fas', 'calendar']" class="mr-2" />
               Schedule Demo
-            </button>
+            </NuxtLink>
           </div>
         </div>
       </div>

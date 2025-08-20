@@ -150,10 +150,10 @@
                 <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2" />
               </NuxtLink>
               
-              <button class="btn-secondary-enhanced">
+              <NuxtLink to="/contact" class="btn-secondary-enhanced">
                 <font-awesome-icon :icon="['fas', 'calendar-check']" class="mr-2" />
                 <span>Schedule Consultation</span>
-              </button>
+              </NuxtLink>
             </div>
             
             <div class="cta-trust">

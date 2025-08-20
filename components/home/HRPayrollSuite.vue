@@ -510,9 +510,21 @@
                   <div class="chart-glass-header">
                     <h5>Department Performance Overview</h5>
                     <div class="chart-period">
-                      <span class="period-btn active">Week</span>
-                      <span class="period-btn">Month</span>
-                      <span class="period-btn">Quarter</span>
+                      <span 
+                        class="period-btn" 
+                        :class="{ active: activePeriod === 'week' }"
+                        @click="setActivePeriod('week')"
+                      >Week</span>
+                      <span 
+                        class="period-btn" 
+                        :class="{ active: activePeriod === 'month' }"
+                        @click="setActivePeriod('month')"
+                      >Month</span>
+                      <span 
+                        class="period-btn" 
+                        :class="{ active: activePeriod === 'quarter' }"
+                        @click="setActivePeriod('quarter')"
+                      >Quarter</span>
                     </div>
                   </div>
                   <div class="performance-chart">
@@ -524,26 +536,42 @@
                     </div>
                     <div class="dept-bars">
                       <div class="dept-bar-group">
-                        <div class="dept-bar sales" style="height: 180px">
-                          <div class="bar-tooltip">Sales: 85%</div>
+                        <div 
+                          class="dept-bar sales" 
+                          :style="{ height: currentChartData.sales.height + 'px' }"
+                          :key="'sales-' + activePeriod"
+                        >
+                          <div class="bar-tooltip">{{ currentChartData.sales.tooltip }}</div>
                         </div>
                         <span class="bar-label">Sales</span>
                       </div>
                       <div class="dept-bar-group">
-                        <div class="dept-bar engineering" style="height: 220px">
-                          <div class="bar-tooltip">Engineering: 92%</div>
+                        <div 
+                          class="dept-bar engineering" 
+                          :style="{ height: currentChartData.engineering.height + 'px' }"
+                          :key="'engineering-' + activePeriod"
+                        >
+                          <div class="bar-tooltip">{{ currentChartData.engineering.tooltip }}</div>
                         </div>
                         <span class="bar-label">Engineering</span>
                       </div>
                       <div class="dept-bar-group">
-                        <div class="dept-bar marketing" style="height: 160px">
-                          <div class="bar-tooltip">Marketing: 78%</div>
+                        <div 
+                          class="dept-bar marketing" 
+                          :style="{ height: currentChartData.marketing.height + 'px' }"
+                          :key="'marketing-' + activePeriod"
+                        >
+                          <div class="bar-tooltip">{{ currentChartData.marketing.tooltip }}</div>
                         </div>
                         <span class="bar-label">Marketing</span>
                       </div>
                       <div class="dept-bar-group">
-                        <div class="dept-bar finance" style="height: 200px">
-                          <div class="bar-tooltip">Finance: 88%</div>
+                        <div 
+                          class="dept-bar finance" 
+                          :style="{ height: currentChartData.finance.height + 'px' }"
+                          :key="'finance-' + activePeriod"
+                        >
+                          <div class="bar-tooltip">{{ currentChartData.finance.tooltip }}</div>
                         </div>
                         <span class="bar-label">Finance</span>
                       </div>
@@ -626,6 +654,33 @@ export default Vue.extend({
     return {
       activeFeature: 'payroll',
       isAnimating: false,
+      activePeriod: 'week',
+      chartData: {
+        week: {
+          sales: { height: 180, percentage: 85, tooltip: 'Sales: 85%' },
+          engineering: { height: 220, percentage: 92, tooltip: 'Engineering: 92%' },
+          marketing: { height: 160, percentage: 78, tooltip: 'Marketing: 78%' },
+          finance: { height: 200, percentage: 88, tooltip: 'Finance: 88%' }
+        },
+        month: {
+          sales: { height: 200, percentage: 89, tooltip: 'Sales: 89%' },
+          engineering: { height: 240, percentage: 95, tooltip: 'Engineering: 95%' },
+          marketing: { height: 140, percentage: 72, tooltip: 'Marketing: 72%' },
+          finance: { height: 180, percentage: 84, tooltip: 'Finance: 84%' }
+        },
+        quarter: {
+          sales: { height: 160, percentage: 82, tooltip: 'Sales: 82%' },
+          engineering: { height: 200, percentage: 88, tooltip: 'Engineering: 88%' },
+          marketing: { height: 180, percentage: 86, tooltip: 'Marketing: 86%' },
+          finance: { height: 220, percentage: 91, tooltip: 'Finance: 91%' }
+        }
+      }
+    }
+  },
+  computed: {
+    currentChartData(): any {
+      const data = this.chartData as any
+      return data[this.activePeriod]
     }
   },
   mounted() {
@@ -653,6 +708,9 @@ export default Vue.extend({
   methods: {
     setActiveFeature(feature: string) {
       this.activeFeature = feature
+    },
+    setActivePeriod(period: string) {
+      this.activePeriod = period
     },
   },
 })
@@ -1093,9 +1151,15 @@ export default Vue.extend({
   color: #6b7280;
 }
 
+.period-btn:hover {
+  background: rgba(139, 92, 246, 0.1);
+  color: #703a95;
+}
+
 .period-btn.active {
   background: rgba(139, 92, 246, 0.2);
   color: #703a95;
+  font-weight: 600;
 }
 
 /* Performance Chart */
@@ -1121,9 +1185,10 @@ export default Vue.extend({
 }
 
 .dept-bar {
-  @apply w-12 rounded-t-lg relative cursor-pointer transition-all duration-300;
+  @apply w-12 rounded-t-lg relative cursor-pointer transition-all duration-500;
   min-height: 20px;
   animation: barSlideUp 1.5s ease-out;
+  transition: height 0.6s cubic-bezier(0.4, 0, 0.2, 1), transform 0.3s ease;
 }
 
 .dept-bar:hover {

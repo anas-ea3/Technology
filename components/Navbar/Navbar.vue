@@ -251,10 +251,10 @@ export default Vue.extend({
     ctaPhoneStyles(): any {
       const scheme = this.currentColorScheme
       const baseStyles = {
-        padding: '0.5rem 1rem',
+        padding: '0.4rem 0.8rem',
         borderRadius: '0.5rem 0 0 0.5rem',
         transition: 'all 0.3s ease',
-        fontSize: '0.875rem',
+        fontSize: '0.8rem',
         fontWeight: '500'
       }
 
@@ -274,27 +274,21 @@ export default Vue.extend({
             ...baseStyles,
             background: 'rgba(255, 255, 255, 0.1) !important',
             border: '1px solid rgba(255, 255, 255, 0.2) !important',
-            color: 'white !important',
-            padding: '0.4rem 0.8rem',
-            fontSize: '0.8rem'
+            color: 'white !important'
           }
         case 'blue-bg':
           return {
             ...baseStyles,
             background: 'rgba(59, 130, 246, 0.2) !important',
             border: '1px solid rgba(59, 130, 246, 0.3) !important',
-            color: 'white !important',
-            padding: '0.4rem 0.8rem',
-            fontSize: '0.8rem'
+            color: 'white !important'
           }
         case 'purple-bg':
           return {
             ...baseStyles,
             background: 'rgba(112, 58, 149, 0.1) !important',
             border: '1px solid rgba(112, 58, 149, 0.3) !important',
-            color: '#703a95 !important',
-            padding: '0.4rem 0.8rem',
-            fontSize: '0.8rem'
+            color: '#703a95 !important'
           }
         default:
           return {

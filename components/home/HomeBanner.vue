@@ -6,7 +6,8 @@
 
     <!-- Hero Section -->
     <div
-      class="hero-section relative min-h-screen flex items-center justify-center overflow-hidden"
+      class="hero-section relative flex items-center justify-center overflow-hidden"
+      style="min-height: 120vh;"
     >
       <!-- Background Overlay -->
       <div
@@ -79,7 +80,7 @@
                 </div>
               </div>
 
-              <div class="flex flex-col sm:flex-row gap-4">
+              <div class="flex flex-col sm:flex-row gap-4 mb-8 md:mb-0">
                 <NuxtLink to="/ai-employee">
                   <button class="btn btn-ai group">
                     <font-awesome-icon :icon="['fas', 'robot']" class="mr-2" />
@@ -153,7 +154,7 @@
                 </div>
               </div>
 
-              <div class="flex flex-col sm:flex-row gap-4">
+              <div class="flex flex-col sm:flex-row gap-4 mb-8 md:mb-0">
                 <NuxtLink to="/why-radixhr">
                   <button class="btn btn-primary group">
                     Learn More
@@ -635,8 +636,8 @@
       </div>
 
       <!-- Scroll Indicator -->
-      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20">
-        <div class="scroll-indicator">
+      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 hidden md:block">
+        <div class="scroll-indicator" @click="scrollToNextSection">
           <div class="mouse">
             <div class="wheel"></div>
           </div>
@@ -676,6 +677,14 @@ export default Vue.extend({
     handleScroll() {
       // Handle scroll events if needed
       // This method was referenced in mounted/beforeDestroy but was missing
+    },
+    scrollToNextSection() {
+      // Scroll to the next section (approximate height of the banner)
+      const scrollTarget = window.innerHeight * 1.2 // 120vh (banner height)
+      window.scrollTo({
+        top: scrollTarget,
+        behavior: 'smooth'
+      })
     },
     startCardRotation() {
       // Check current view and rotate cards accordingly
@@ -730,7 +739,7 @@ export default Vue.extend({
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  min-height: 100vh;
+  min-height: 120vh;
   transition: background-image 1s ease-in-out;
 }
 
@@ -844,6 +853,7 @@ export default Vue.extend({
   z-index: 1;
   width: 100%;
   max-width: 350px;
+  height: 350px;
 }
 
 .dashboard-preview.view-active .dashboard-card {
@@ -1034,7 +1044,7 @@ export default Vue.extend({
 
 .card-2 {
   top: 80px;
-  right: -80px;
+  right: -60px;
   transform-origin: center;
 }
 
@@ -1046,7 +1056,7 @@ export default Vue.extend({
 
 .card-4 {
   bottom: 80px;
-  right: -70px;
+  right: -50px;
   transform-origin: center;
 }
 
@@ -1071,7 +1081,7 @@ export default Vue.extend({
 
 .ai-card-2 {
   top: 120px;
-  right: -70px;
+  right: -50px;
   transform-origin: center;
 }
 
@@ -1637,7 +1647,7 @@ export default Vue.extend({
 /* AI Card Positioning Updates for 8 cards */
 .ai-card-4 {
   bottom: 60px;
-  right: -90px;
+  right: -50px;
   transform-origin: center;
 }
 
@@ -1655,7 +1665,7 @@ export default Vue.extend({
 
 .ai-card-7 {
   top: 250px;
-  right: -100px;
+  right: -60px;
   transform-origin: center;
 }
 
@@ -2030,6 +2040,12 @@ export default Vue.extend({
 .scroll-indicator {
   @apply flex flex-col items-center cursor-pointer;
   animation: bounce 2s infinite;
+  transition: all 0.3s ease;
+}
+
+.scroll-indicator:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
 }
 
 .mouse {

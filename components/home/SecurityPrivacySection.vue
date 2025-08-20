@@ -145,7 +145,7 @@
                   <span>Zero Data Sharing</span>
                 </div>
                 <div class="trust-item">
-                  <font-awesome-icon :icon="['fas', 'cloud-upload']" />
+                  <font-awesome-icon :icon="['fas', 'cloud']" />
                   <span>Automated Backups</span>
                 </div>
               </div>
@@ -168,11 +168,13 @@ export default Vue.extend({
 <style lang="postcss" scoped>
 /* Hero Section */
 .security-hero-section {
-  @apply relative min-h-screen;
+  @apply relative;
+  min-height: 140vh;
 }
 
 .security-hero-container {
-  @apply relative w-full h-full min-h-screen;
+  @apply relative w-full h-full;
+  min-height: 140vh;
 }
 
 /* Hero Background Image */

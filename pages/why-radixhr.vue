@@ -16,7 +16,7 @@
     <WhyRadixHrSecurity />
 
     <!-- Call to Action Sections -->
-    <WhyRadixHrCTA />
+    <!-- <WhyRadixHrCTA /> -->
   </div>
 </template>
 

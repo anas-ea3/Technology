@@ -7,7 +7,7 @@
     <IndustryUsageSection />
     <SecurityPrivacySection />
     <AIInsightsAnalytics />
-    <IntegrationHome />
+    <!-- <IntegrationHome /> -->
     <HomeBlogs />
   </div>
 </template>

@@ -198,7 +198,7 @@ export default Vue.extend({
 }
 
 .benefit-item {
-  @apply flex items-center space-x-3;
+  @apply flex items-center space-x-3 justify-center md:justify-center;
 }
 
 .benefit-icon {
@@ -217,7 +217,11 @@ export default Vue.extend({
   }
 
   .benefits-container {
-    @apply flex-col gap-4;
+    @apply flex-col gap-4 items-start;
+  }
+  
+  .benefit-item {
+    @apply w-full justify-start;
   }
 }
 
@@ -243,7 +247,11 @@ export default Vue.extend({
   }
 
   .benefits-container {
-    @apply p-6;
+    @apply p-6 items-start;
+  }
+  
+  .benefit-item {
+    @apply w-full justify-start;
   }
 }
 
