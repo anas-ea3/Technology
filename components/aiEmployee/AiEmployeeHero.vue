@@ -28,10 +28,10 @@
               <font-awesome-icon :icon="['fas', 'rocket']" class="mr-2" />
               Get Started with AI
             </NuxtLink>
-            <button class="ai-cta-secondary">
+            <NuxtLink to="/contact" class="ai-cta-secondary">
               <font-awesome-icon :icon="['fas', 'play']" class="mr-2" />
               Watch Demo
-            </button>
+            </NuxtLink>
           </div>
           
           <!-- Key Stats -->

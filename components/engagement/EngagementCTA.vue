@@ -236,7 +236,7 @@
                     <span>Premium analytics package (3 months free)</span>
                   </div>
                   <div class="benefit-item">
-                    <font-awesome-icon :icon="['fas', 'phone-alt']" class="benefit-icon" />
+                    <font-awesome-icon :icon="['fas', 'phone']" class="benefit-icon" />
                     <span>Dedicated success manager included</span>
                   </div>
                 </div>

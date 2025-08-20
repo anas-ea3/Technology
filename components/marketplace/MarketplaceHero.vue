@@ -118,24 +118,24 @@
 
             <!-- Interactive CTA Buttons -->
             <div class="flex flex-col sm:flex-row gap-4">
-              <button class="btn btn-primary group" @click="exploreMarketplace">
+              <NuxtLink class="btn btn-primary group" to="/marketplace">
                 <font-awesome-icon :icon="['fas', 'rocket']" class="mr-2" />
                 Explore Marketplace
                 <font-awesome-icon
                   :icon="['fas', 'arrow-right']"
                   class="ml-2 group-hover:translate-x-1 transition-transform"
                 />
-              </button>
-              <button class="btn btn-secondary" @click="watchDemo">
+              </NuxtLink>
+              <NuxtLink class="btn btn-secondary" to="/contact">
                 <font-awesome-icon
                   :icon="['fas', 'play']"
                   class="mr-2"
                 />
                 Watch Demo
-                <span class="ml-2 text-xs bg-white/20 px-2 py-1 rounded-full"
+                <!-- <span class="ml-2 text-xs bg-white/20 px-2 py-1 rounded-full"
                   >2 min</span
-                >
-              </button>
+                > -->
+              </NuxtLink>
             </div>
 
             <!-- Live Stats Counter -->

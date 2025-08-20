@@ -51,7 +51,7 @@
                   />
                 </button>
               </NuxtLink>
-              <NuxtLink to="#services">
+              <NuxtLink to="/about">
                 <button class="btn btn-secondary">
                   <font-awesome-icon :icon="['fas', 'users']" class="mr-2" />
                   Our Services

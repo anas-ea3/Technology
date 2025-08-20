@@ -25,82 +25,124 @@
         </h2>
 
         <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-          Implementing robust statutory compliance measures brings numerous 
-          advantages to your organization beyond just meeting legal requirements.
+          Implementing robust statutory compliance measures brings numerous
+          advantages to your organization beyond just meeting legal
+          requirements.
         </p>
       </div>
 
       <!-- Features Grid -->
-      <div class="features-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+      <div
+        class="features-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16"
+      >
         <!-- Risk Mitigation -->
-        <div class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
-          <div class="feature-icon w-16 h-16 bg-gradient-to-br from-red-500 to-pink-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl">
+        <div
+          class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100"
+        >
+          <div
+            class="feature-icon feature-icon-red w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl"
+          >
             <font-awesome-icon :icon="['fas', 'shield']" />
           </div>
-          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Risk Mitigation</h3>
+          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">
+            Risk Mitigation
+          </h3>
           <p class="text-gray-600 leading-relaxed text-center">
-            Proactively identify and address potential legal and regulatory risks 
-            before they impact your business operations or financial performance.
+            Proactively identify and address potential legal and regulatory
+            risks before they impact your business operations or financial
+            performance.
           </p>
         </div>
 
         <!-- Enhanced Reputation -->
-        <div class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
-          <div class="feature-icon w-16 h-16 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl">
+        <div
+          class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100"
+        >
+          <div
+            class="feature-icon feature-icon-blue w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl"
+          >
             <font-awesome-icon :icon="['fas', 'award']" />
           </div>
-          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Enhanced Reputation</h3>
+          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">
+            Enhanced Reputation
+          </h3>
           <p class="text-gray-600 leading-relaxed text-center">
-            Build trust with stakeholders, customers, and partners by demonstrating 
-            your commitment to ethical business practices and regulatory adherence.
+            Build trust with stakeholders, customers, and partners by
+            demonstrating your commitment to ethical business practices and
+            regulatory adherence.
           </p>
         </div>
 
         <!-- Operational Excellence -->
-        <div class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
-          <div class="feature-icon w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl">
+        <div
+          class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100"
+        >
+          <div
+            class="feature-icon feature-icon-green w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl"
+          >
             <font-awesome-icon :icon="['fas', 'plus']" />
           </div>
-          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Operational Excellence</h3>
+          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">
+            Operational Excellence
+          </h3>
           <p class="text-gray-600 leading-relaxed text-center">
-            Streamline business processes through standardized procedures that 
+            Streamline business processes through standardized procedures that
             improve efficiency while ensuring compliance with all regulations.
           </p>
         </div>
 
         <!-- Financial Benefits -->
-        <div class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
-          <div class="feature-icon w-16 h-16 bg-gradient-to-br from-yellow-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl">
+        <div
+          class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100"
+        >
+          <div
+            class="feature-icon feature-icon-orange w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl"
+          >
             <font-awesome-icon :icon="['fas', 'chart-line']" />
           </div>
-          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Financial Benefits</h3>
+          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">
+            Financial Benefits
+          </h3>
           <p class="text-gray-600 leading-relaxed text-center">
-            Avoid costly penalties and fines while potentially qualifying for 
-            tax incentives and regulatory benefits available to compliant businesses.
+            Avoid costly penalties and fines while potentially qualifying for
+            tax incentives and regulatory benefits available to compliant
+            businesses.
           </p>
         </div>
 
         <!-- Employee Protection -->
-        <div class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
-          <div class="feature-icon w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl">
+        <div
+          class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100"
+        >
+          <div
+            class="feature-icon feature-icon-purple w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl"
+          >
             <font-awesome-icon :icon="['fas', 'users']" />
           </div>
-          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Employee Protection</h3>
+          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">
+            Employee Protection
+          </h3>
           <p class="text-gray-600 leading-relaxed text-center">
-            Ensure fair treatment of employees through adherence to labor laws, 
+            Ensure fair treatment of employees through adherence to labor laws,
             creating a positive work environment and reducing turnover.
           </p>
         </div>
 
         <!-- Market Advantage -->
-        <div class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
-          <div class="feature-icon w-16 h-16 bg-gradient-to-br from-teal-500 to-cyan-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl">
+        <div
+          class="feature-card bg-white p-8 rounded-2xl shadow-lg border border-gray-100"
+        >
+          <div
+            class="feature-icon feature-icon-teal w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white text-2xl"
+          >
             <font-awesome-icon :icon="['fas', 'trophy']" />
           </div>
-          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">Market Advantage</h3>
+          <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">
+            Market Advantage
+          </h3>
           <p class="text-gray-600 leading-relaxed text-center">
-            Gain competitive advantage by positioning your business as trustworthy 
-            and reliable, attracting quality partners and customers.
+            Gain competitive advantage by positioning your business as
+            trustworthy and reliable, attracting quality partners and customers.
           </p>
         </div>
       </div>
@@ -112,53 +154,79 @@
             Compliance Best Practices
           </h2>
           <p class="text-lg text-gray-600">
-            Industry-proven strategies for maintaining effective statutory compliance
+            Industry-proven strategies for maintaining effective statutory
+            compliance
           </p>
         </div>
 
         <div class="practices-grid grid grid-cols-1 md:grid-cols-2 gap-8">
           <!-- Regular Updates -->
-          <div class="practice-item bg-white p-6 rounded-xl border border-gray-200">
+          <div
+            class="practice-item bg-white p-6 rounded-xl border border-gray-200"
+          >
             <div class="flex items-start gap-4">
-              <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-500 rounded-lg flex items-center justify-center">
-                <font-awesome-icon :icon="['fas', 'pen-to-square']" class="text-white" />
+              <div
+                class="flex-shrink-0 practice-icon-blue-purple w-12 h-12 rounded-lg flex items-center justify-center"
+              >
+                <font-awesome-icon
+                  :icon="['fas', 'pen-to-square']"
+                  class="text-white"
+                />
               </div>
               <div>
-                <h3 class="text-lg font-bold text-gray-800 mb-2">Stay Updated</h3>
+                <h3 class="text-lg font-bold text-gray-800 mb-2">
+                  Stay Updated
+                </h3>
                 <p class="text-gray-600 leading-relaxed">
-                  Regularly monitor regulatory changes and updates to ensure your 
-                  compliance framework remains current and effective.
+                  Regularly monitor regulatory changes and updates to ensure
+                  your compliance framework remains current and effective.
                 </p>
               </div>
             </div>
           </div>
 
           <!-- Documentation -->
-          <div class="practice-item bg-white p-6 rounded-xl border border-gray-200">
+          <div
+            class="practice-item bg-white p-6 rounded-xl border border-gray-200"
+          >
             <div class="flex items-start gap-4">
-              <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-green-500 to-teal-500 rounded-lg flex items-center justify-center">
+              <div
+                class="flex-shrink-0 practice-icon-green-teal w-12 h-12 rounded-lg flex items-center justify-center"
+              >
                 <font-awesome-icon :icon="['fas', 'file']" class="text-white" />
               </div>
               <div>
-                <h3 class="text-lg font-bold text-gray-800 mb-2">Maintain Documentation</h3>
+                <h3 class="text-lg font-bold text-gray-800 mb-2">
+                  Maintain Documentation
+                </h3>
                 <p class="text-gray-600 leading-relaxed">
-                  Keep comprehensive records of all compliance activities, 
-                  decisions, and evidence of adherence to regulatory requirements.
+                  Keep comprehensive records of all compliance activities,
+                  decisions, and evidence of adherence to regulatory
+                  requirements.
                 </p>
               </div>
             </div>
           </div>
 
           <!-- Training -->
-          <div class="practice-item bg-white p-6 rounded-xl border border-gray-200">
+          <div
+            class="practice-item bg-white p-6 rounded-xl border border-gray-200"
+          >
             <div class="flex items-start gap-4">
-              <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg flex items-center justify-center">
-                <font-awesome-icon :icon="['fas', 'graduation-cap']" class="text-white" />
+              <div
+                class="flex-shrink-0 practice-icon-purple-pink w-12 h-12 rounded-lg flex items-center justify-center"
+              >
+                <font-awesome-icon
+                  :icon="['fas', 'graduation-cap']"
+                  class="text-white"
+                />
               </div>
               <div>
-                <h3 class="text-lg font-bold text-gray-800 mb-2">Regular Training</h3>
+                <h3 class="text-lg font-bold text-gray-800 mb-2">
+                  Regular Training
+                </h3>
                 <p class="text-gray-600 leading-relaxed">
-                  Conduct ongoing training programs to ensure all employees 
+                  Conduct ongoing training programs to ensure all employees
                   understand their compliance responsibilities and requirements.
                 </p>
               </div>
@@ -166,15 +234,21 @@
           </div>
 
           <!-- Monitoring -->
-          <div class="practice-item bg-white p-6 rounded-xl border border-gray-200">
+          <div
+            class="practice-item bg-white p-6 rounded-xl border border-gray-200"
+          >
             <div class="flex items-start gap-4">
-              <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-orange-500 to-red-500 rounded-lg flex items-center justify-center">
+              <div
+                class="flex-shrink-0 practice-icon-orange-red w-12 h-12 rounded-lg flex items-center justify-center"
+              >
                 <font-awesome-icon :icon="['fas', 'eye']" class="text-white" />
               </div>
               <div>
-                <h3 class="text-lg font-bold text-gray-800 mb-2">Continuous Monitoring</h3>
+                <h3 class="text-lg font-bold text-gray-800 mb-2">
+                  Continuous Monitoring
+                </h3>
                 <p class="text-gray-600 leading-relaxed">
-                  Implement systems for ongoing monitoring and reporting to 
+                  Implement systems for ongoing monitoring and reporting to
                   identify compliance issues before they become problems.
                 </p>
               </div>
@@ -199,7 +273,7 @@ export default Vue.extend({
 .text-gradient-safe {
   /* Primary fallback color for all browsers */
   color: #8b5cf6 !important;
-  
+
   /* Gradient implementation with multiple fallbacks */
   background: linear-gradient(135deg, #8b5cf6, #ec4899) !important;
   background-clip: text !important;
@@ -224,6 +298,48 @@ export default Vue.extend({
   .text-gradient-safe {
     color: #8b5cf6 !important;
   }
+}
+
+/* Production-safe gradient icons for features grid */
+.feature-icon-red {
+  background: linear-gradient(135deg, #ef4444, #ec4899) !important;
+}
+
+.feature-icon-blue {
+  background: linear-gradient(135deg, #3b82f6, #4f46e5) !important;
+}
+
+.feature-icon-green {
+  background: linear-gradient(135deg, #10b981, #059669) !important;
+}
+
+.feature-icon-orange {
+  background: linear-gradient(135deg, #f59e0b, #ea580c) !important;
+}
+
+.feature-icon-purple {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;
+}
+
+.feature-icon-teal {
+  background: linear-gradient(135deg, #14b8a6, #0891b2) !important;
+}
+
+/* Production-safe gradient icons for practice items */
+.practice-icon-blue-purple {
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6) !important;
+}
+
+.practice-icon-green-teal {
+  background: linear-gradient(90deg, #10b981, #14b8a6) !important;
+}
+
+.practice-icon-purple-pink {
+  background: linear-gradient(90deg, #8b5cf6, #ec4899) !important;
+}
+
+.practice-icon-orange-red {
+  background: linear-gradient(90deg, #f97316, #ef4444) !important;
 }
 
 /* Feature Cards */
@@ -261,11 +377,18 @@ export default Vue.extend({
 }
 
 /* Typography consistency */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: 'Rubik', sans-serif;
 }
 
-p, span, div {
+p,
+span,
+div {
   font-family: 'Asap', sans-serif;
 }
 
@@ -275,17 +398,17 @@ p, span, div {
     grid-template-columns: 1fr;
     gap: 1.5rem;
   }
-  
+
   .practices-grid {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
-  
+
   .practice-item .flex {
     flex-direction: column;
     text-align: center;
   }
-  
+
   .practice-item .flex-shrink-0 {
     align-self: center;
     margin-bottom: 1rem;

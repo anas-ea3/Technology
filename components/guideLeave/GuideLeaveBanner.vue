@@ -3,7 +3,7 @@
 
     <!-- Hero Section -->
     <div
-      class="hero-section relative min-h-screen flex items-center justify-center overflow-hidden"
+      class="hero-section relative min-h-screen flex items-center justify-center overflow-hidden py-16"
     >
       <!-- Background Overlay -->
       <div
@@ -22,94 +22,92 @@
       </div>
 
       <!-- Hero Content - Centered -->
-      <div class="relative z-20 container mx-auto px-4 xl:px-6 pt-20">
-        <div class="flex items-center justify-center min-h-[70vh]">
+      <div class="relative z-20 w-full flex items-center justify-center px-4 xl:px-6 py-12">
+        <div class="w-full max-w-5xl mx-auto text-center">
           <!-- Centered Text Content -->
-          <div class="text-white hero-content text-center max-w-5xl mx-auto">
-            <div class="content-view guide-leave-content view-active">
-              <div
-                class="badge bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full inline-block mb-6 border border-white/20"
+          <div class="text-white w-full mx-auto">
+            <div
+              class="badge bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full inline-block mb-6 border border-white/20"
+            >
+              <h5
+                class="text-white text-sm font-medium flex items-center justify-center"
               >
-                <h5
-                  class="text-white text-sm font-medium flex items-center justify-center"
-                >
-                  <div
-                    class="w-2 h-2 bg-purple-400 rounded-full mr-2 pulse-animation"
-                  ></div>
-                  Comprehensive Leave Management Guide
-                </h5>
-              </div>
-
-              <h1
-                class="hero-title text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6"
-              >
-                Complete Guide to
-                <span
-                  class="text-gradient-safe bg-gradient-to-r from-purple-400 to-pink-400"
-                  >Leave Management</span
-                ><br />
-                for Modern HR Teams
-              </h1>
-
-              <!-- Centered Description -->
-              <div class="flex justify-center mb-8">
-                <p
-                  class="hero-description text-xl text-gray-200 max-w-3xl leading-relaxed text-center"
-                >
-                  Master the essentials of effective leave management with our
-                  comprehensive guide. Learn about leave policies, accrual
-                  systems, compliance requirements, workflow optimization, and
-                  best practices to streamline your HR operations and ensure
-                  employee satisfaction.
-                </p>
-              </div>
-
-              <!-- Centered Stats -->
-              <div class="flex justify-center mb-8">
                 <div
-                  class="hero-stats flex items-center justify-center space-x-8"
-                >
-                  <div class="stat-item">
-                    <div class="text-2xl font-bold text-white">8</div>
-                    <div class="text-sm text-gray-300">Key Sections</div>
-                  </div>
-                  <div class="stat-item">
-                    <div class="text-2xl font-bold text-white">UAE</div>
-                    <div class="text-sm text-gray-300">Compliant</div>
-                  </div>
-                  <div class="stat-item">
-                    <div class="text-2xl font-bold text-white">2024</div>
-                    <div class="text-sm text-gray-300">Updated</div>
-                  </div>
+                  class="w-2 h-2 bg-purple-400 rounded-full mr-2 pulse-animation"
+                ></div>
+                Comprehensive Leave Management Guide
+              </h5>
+            </div>
+
+            <h1
+              class="hero-title text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6"
+            >
+              Complete Guide to
+              <span
+                class="text-gradient-safe bg-gradient-to-r from-purple-400 to-pink-400"
+                >Leave Management</span
+              ><br />
+              for Modern HR Teams
+            </h1>
+
+            <!-- Centered Description -->
+            <div class="flex justify-center mb-8">
+              <p
+                class="hero-description text-xl text-gray-200 max-w-2xl leading-relaxed text-center"
+              >
+                Master the essentials of effective leave management with our
+                comprehensive guide. Learn about leave policies, accrual
+                systems, compliance requirements, workflow optimization, and
+                best practices to streamline your HR operations and ensure
+                employee satisfaction.
+              </p>
+            </div>
+
+            <!-- Centered Stats -->
+            <div class="flex justify-center mb-8">
+              <div
+                class="hero-stats flex items-center justify-center space-x-8"
+              >
+                <div class="stat-item">
+                  <div class="text-2xl font-bold text-white">8</div>
+                  <div class="text-sm text-gray-300">Key Sections</div>
+                </div>
+                <div class="stat-item">
+                  <div class="text-2xl font-bold text-white">UAE</div>
+                  <div class="text-sm text-gray-300">Compliant</div>
+                </div>
+                <div class="stat-item">
+                  <div class="text-2xl font-bold text-white">2024</div>
+                  <div class="text-sm text-gray-300">Updated</div>
                 </div>
               </div>
+            </div>
 
-              <!-- Centered Buttons -->
-              <div class="flex justify-center">
-                <div class="flex flex-col sm:flex-row gap-4">
-                  <a href="#guide-content" class="scroll-to-content">
-                    <button class="btn btn-primary group mb-5 mr-16">
-                      <font-awesome-icon
-                        :icon="['fas', 'book-open']"
-                        class="mr-2"
-                      />
-                      Start Reading Guide
-                      <font-awesome-icon
-                        :icon="['fas', 'arrow-down']"
-                        class="ml-2 group-hover:translate-y-1 transition-transform"
-                      />
-                    </button>
-                  </a>
-                  <NuxtLink to="/contact">
-                    <button class="btn btn-secondary mb-5 mr-10">
-                      <font-awesome-icon
-                        :icon="['fas', 'comments']"
-                        class="mr-2"
-                      />
-                      Get Expert Help
-                    </button>
-                  </NuxtLink>
-                </div>
+            <!-- Centered Buttons -->
+            <div class="flex justify-center mb-8 sm:mb-0">
+              <div class="flex flex-col sm:flex-row gap-4">
+                <a href="#guide-content" class="scroll-to-content">
+                  <button class="btn btn-primary group">
+                    <font-awesome-icon
+                      :icon="['fas', 'book-open']"
+                      class="mr-2"
+                    />
+                    Start Reading Guide
+                    <font-awesome-icon
+                      :icon="['fas', 'arrow-down']"
+                      class="ml-2 group-hover:translate-y-1 transition-transform"
+                    />
+                  </button>
+                </a>
+                <NuxtLink to="/contact">
+                  <button class="btn btn-secondary">
+                    <font-awesome-icon
+                      :icon="['fas', 'comments']"
+                      class="mr-2"
+                    />
+                    Get Expert Help
+                  </button>
+                </NuxtLink>
               </div>
             </div>
           </div>
@@ -516,27 +514,51 @@ export default Vue.extend({
   }
 
   .hero-section {
-    padding-top: 6rem;
+    padding: 4rem 0;
+    min-height: auto;
+  }
+
+  .hero-content {
+    text-align: center;
+    width: 100%;
+    padding: 0 1rem;
   }
 
   .hero-title {
-    font-size: 3rem;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin: 0 auto 1.5rem;
+    text-align: center;
+  }
+
+  .hero-description {
+    text-align: center;
+    font-size: 1.1rem;
+    margin: 0 auto 2rem;
   }
 
   .hero-stats {
-    flex-direction: column;
-    space-x: 0;
-    gap: 1rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0 auto 2rem;
   }
 }
 
 @media screen and (max-width: 768px) {
+  .hero-content {
+    text-align: center !important;
+  }
+
   .hero-title {
     font-size: 2.5rem;
+    text-align: center !important;
   }
 
   .hero-description {
     font-size: 1.1rem;
+    text-align: center !important;
   }
 
   .btn {
@@ -549,6 +571,7 @@ export default Vue.extend({
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
     margin-bottom: 2rem;
+    justify-items: center;
   }
 }
 </style>

@@ -115,7 +115,7 @@
         <div class="bg-white rounded-2xl p-8 shadow-lg max-w-2xl mx-auto">
           <div class="mb-6">
             <div class="w-16 h-16 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: linear-gradient(135deg, #9333ea, #ec4899) !important;">
-              <font-awesome-icon :icon="['fas', 'microphone-alt']" class="text-white text-xl" />
+              <font-awesome-icon :icon="['fas', 'microphone']" class="text-white text-xl" />
             </div>
             <h3 class="text-2xl font-bold text-gray-900 mb-3">Become a Guest Host</h3>
             <p class="text-gray-600 mb-6">

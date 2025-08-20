@@ -3,7 +3,7 @@
 
     <!-- Hero Section -->
     <div
-      class="hero-section relative min-h-screen flex items-center justify-center overflow-hidden"
+      class="hero-section relative min-h-screen flex items-center justify-center overflow-hidden py-16"
     >
       <!-- Background Overlay -->
       <div
@@ -22,10 +22,10 @@
       </div>
 
       <!-- Hero Content - Centered -->
-      <div class="relative z-20 container mx-auto px-4 xl:px-6 pt-20">
-        <div class="flex items-center justify-center min-h-[70vh]">
+      <div class="relative z-20 w-full flex items-center justify-center px-4 xl:px-6 py-12">
+        <div class="w-full max-w-5xl mx-auto text-center">
           <!-- Centered Text Content -->
-          <div class="text-white hero-content text-center max-w-5xl mx-auto">
+          <div class="text-white w-full mx-auto">
             <div class="content-view performance-guide-content view-active">
               <div
                 class="badge bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full inline-block mb-6 border border-white/20"
@@ -85,9 +85,9 @@
 
               <!-- Centered Buttons -->
               <div class="flex justify-center">
-                <div class="flex flex-col sm:flex-row gap-4">
+                <div class="flex flex-col sm:flex-row gap-4 justify-center w-full">
                   <a href="#guide-content" class="scroll-to-content">
-                    <button class="btn btn-primary group mb-5 mr-16">
+                    <button class="btn btn-primary group">
                       <font-awesome-icon
                         :icon="['fas', 'book-open']"
                         class="mr-2"
@@ -100,7 +100,7 @@
                     </button>
                   </a>
                   <NuxtLink to="/contact">
-                    <button class="btn btn-secondary mb-5 mr-10">
+                    <button class="btn btn-secondary">
                       <font-awesome-icon
                         :icon="['fas', 'comments']"
                         class="mr-2"
@@ -526,17 +526,35 @@ export default Vue.extend({
   }
 
   .hero-section {
-    padding-top: 6rem;
+    padding: 4rem 0;
+    min-height: auto;
+  }
+
+  .hero-content {
+    text-align: center;
+    width: 100%;
+    padding: 0 1rem;
   }
 
   .hero-title {
-    font-size: 3rem;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin: 0 auto 1.5rem;
+    text-align: center;
+  }
+
+  .hero-description {
+    text-align: center;
+    font-size: 1.1rem;
+    margin: 0 auto 2rem;
   }
 
   .hero-stats {
-    flex-direction: column;
-    space-x: 0;
-    gap: 1rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0 auto 2rem;
   }
 }
 
