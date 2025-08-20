@@ -249,13 +249,92 @@ export default Vue.extend({
 }
 
 @media screen and (max-width: 768px) {
+  .contact-form {
+    padding: 0.5rem;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+  
+  .contact-form h2 {
+    font-size: 1.75rem !important;
+    margin-bottom: 1rem !important;
+    word-wrap: break-word;
+  }
+  
+  .contact-form p {
+    font-size: 1rem !important;
+    margin-bottom: 1.5rem !important;
+    word-wrap: break-word;
+  }
+  
   .submit-btn {
     width: 100%;
     justify-content: center;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    box-sizing: border-box;
   }
   
   .grid.md\\:grid-cols-2 {
     grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  
+  .form-input,
+  .form-select,
+  .form-textarea {
+    padding: 0.875rem 1rem;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .form-group {
+    margin-bottom: 1.25rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .contact-form {
+    padding: 0.25rem;
+  }
+  
+  .contact-form h2 {
+    font-size: 1.5rem !important;
+  }
+  
+  .form-input,
+  .form-select,
+  .form-textarea {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+  
+  .submit-btn {
+    padding: 0.875rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .contact-form h2 {
+    font-size: 1.25rem !important;
+  }
+  
+  .form-label {
+    font-size: 0.875rem;
+  }
+  
+  .form-input,
+  .form-select,
+  .form-textarea {
+    padding: 0.625rem;
+    font-size: 0.875rem;
   }
 }
 </style>

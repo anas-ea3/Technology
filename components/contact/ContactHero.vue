@@ -15,10 +15,10 @@
 
     <!-- Hero Content -->
     <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
-      <div class="mb-6">
+      <div class="mb-6 flex justify-center">
         <div class="inline-block px-6 py-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm mb-6">
-          <h5 class="text-white text-sm font-medium flex items-center justify-center">
-            <div class="w-2 h-2 bg-white rounded-full mr-2 pulse-animation"></div>
+          <h5 class="text-white text-sm font-medium flex items-center justify-center badge-text">
+            <div class="w-2 h-2 bg-white rounded-full mr-2 pulse-animation pulse-dot"></div>
             Get in Touch with RadixHR
           </h5>
         </div>
@@ -33,18 +33,18 @@
         Ready to transform your HR processes? Our experts are here to help you discover how RadixHR can revolutionize your organization.
       </p>
       
-      <div class="flex justify-center items-center space-x-8">
+      <div class="flex justify-center items-center space-x-8 stat-container">
         <div class="stat-item text-center">
-          <div class="text-2xl font-bold text-white">24/7</div>
-          <div class="text-sm text-gray-200">Expert Support</div>
+          <div class="text-2xl font-bold text-white stat-number">24/7</div>
+          <div class="text-sm text-gray-200 stat-label">Expert Support</div>
         </div>
         <div class="stat-item text-center">
-          <div class="text-2xl font-bold text-white">500+</div>
-          <div class="text-sm text-gray-200">Happy Clients</div>
+          <div class="text-2xl font-bold text-white stat-number">500+</div>
+          <div class="text-sm text-gray-200 stat-label">Happy Clients</div>
         </div>
         <div class="stat-item text-center">
-          <div class="text-2xl font-bold text-white">UAE</div>
-          <div class="text-sm text-gray-200">Compliance Ready</div>
+          <div class="text-2xl font-bold text-white stat-number">UAE</div>
+          <div class="text-sm text-gray-200 stat-label">Compliance Ready</div>
         </div>
       </div>
     </div>
@@ -64,6 +64,9 @@ export default Vue.extend({
 .contact-hero {
   position: relative;
   background-attachment: fixed;
+  overflow-x: hidden;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 /* Floating Shapes Animation */
@@ -140,31 +143,218 @@ export default Vue.extend({
     background-attachment: scroll;
     min-height: 70vh;
     padding-top: 6rem;
+    padding-bottom: 4rem;
   }
 }
 
 @media screen and (max-width: 768px) {
   .contact-hero {
-    min-height: 60vh;
-    padding-top: 5rem;
-    padding-bottom: 3rem;
+    min-height: 65vh;
+    padding-top: 7rem;
+    padding-bottom: 4rem;
+  }
+  
+  .contact-hero .mb-6:first-child {
+    margin-top: 2rem;
+    margin-bottom: 2rem !important;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .pulse-dot {
+    display: inline-block !important;
+  }
+  
+  .badge-text {
+    justify-content: center !important;
+    align-items: center !important;
+    height: 100% !important;
+    min-height: 2rem !important;
+    width: 100% !important;
+    text-align: center !important;
   }
   
   .contact-hero h1 {
     font-size: 2.5rem !important;
+    line-height: 1.2 !important;
+    margin-bottom: 1.5rem !important;
   }
   
   .contact-hero p {
     font-size: 1.1rem !important;
+    margin-bottom: 2rem !important;
   }
   
-  .contact-hero .flex {
+  .stat-container {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+  }
+  
+  .stat-item {
+    width: 30%;
+    min-width: 120px;
+    display: flex;
     flex-direction: column;
-    gap: 1rem;
+    align-items: center;
+    text-align: center;
+    padding: 0.75rem;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 0.75rem;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+  
+  .stat-number {
+    margin-bottom: 0.25rem;
   }
   
   .floating-shapes {
     display: none;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .contact-hero {
+    min-height: 60vh;
+    padding-top: 6rem;
+    padding-bottom: 3rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+  
+  .contact-hero .mb-6:first-child {
+    margin-top: 2.5rem;
+    margin-bottom: 2rem !important;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .pulse-dot {
+    display: inline-block !important;
+  }
+  
+  .badge-text {
+    justify-content: center !important;
+    align-items: center !important;
+    height: 100% !important;
+    min-height: 2rem !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+  
+  .contact-hero .max-w-7xl {
+    max-width: calc(100vw - 1.5rem) !important;
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+  
+  .contact-hero h1 {
+    font-size: 2rem !important;
+    word-wrap: break-word;
+  }
+  
+  .contact-hero p {
+    font-size: 1rem !important;
+    word-wrap: break-word;
+  }
+  
+  .stat-container {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+  }
+  
+  .stat-item {
+    width: 100%;
+    max-width: 140px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0.875rem;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 0.875rem;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .contact-hero {
+    min-height: 55vh;
+    padding-top: 5rem;
+    padding-bottom: 2rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+  
+  .contact-hero .mb-6:first-child {
+    margin-top: 3rem;
+    margin-bottom: 1.5rem !important;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .pulse-dot {
+    display: inline-block !important;
+  }
+  
+  .badge-text {
+    justify-content: center !important;
+    align-items: center !important;
+    height: 100% !important;
+    min-height: 2rem !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+  
+  .contact-hero .max-w-7xl {
+    max-width: calc(100vw - 1rem) !important;
+    padding-left: 0.25rem !important;
+    padding-right: 0.25rem !important;
+  }
+  
+  .contact-hero h1 {
+    font-size: 1.75rem !important;
+  }
+  
+  .stat-container {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+  }
+  
+  .stat-item {
+    width: 100%;
+    max-width: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0.75rem;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 0.75rem;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    margin: 0 0.25rem;
   }
 }
 </style>

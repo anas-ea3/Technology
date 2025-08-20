@@ -174,17 +174,145 @@ export default Vue.extend({
   left: 100%;
 }
 
-@media screen and (max-width: 640px) {
+@media screen and (max-width: 768px) {
   .contact-details-section {
-    padding: 3rem 1rem;
+    padding: 4rem 0.5rem;
+    margin-top: 2rem;
+    overflow-x: hidden;
+    width: 100%;
+  }
+  
+  .contact-details-section .container {
+    max-width: calc(100vw - 1rem);
+    overflow-x: hidden;
+    box-sizing: border-box;
   }
   
   .contact-details-section h2 {
-    font-size: 2rem !important;
+    font-size: 2.25rem !important;
+    margin-bottom: 2rem !important;
+    word-wrap: break-word;
+  }
+  
+  .contact-details-section p {
+    font-size: 1rem !important;
+    word-wrap: break-word;
+  }
+  
+  .contact-details-grid {
+    gap: 2rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .office-card {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
   }
   
   .office-content {
     padding: 1.5rem !important;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .office-header {
+    padding: 1.5rem !important;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .office-header h3 {
+    font-size: 1.25rem !important;
+  }
+  
+  iframe {
+    height: 250px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .contact-details-section {
+    padding: 3rem 0.75rem;
+  }
+  
+  .contact-details-section h2 {
+    font-size: 1.75rem !important;
+  }
+  
+  .contact-details-section p {
+    font-size: 0.95rem !important;
+    padding: 0 0.5rem;
+  }
+  
+  .office-content {
+    padding: 1.25rem !important;
+  }
+  
+  .office-header {
+    padding: 1.25rem !important;
+  }
+  
+  .office-header h3 {
+    font-size: 1.125rem !important;
+  }
+  
+  .office-header p {
+    font-size: 0.8rem !important;
+  }
+  
+  iframe {
+    height: 200px !important;
+  }
+  
+  .space-y-4 > div {
+    padding: 0.75rem 0;
+  }
+  
+  .space-y-4 h4 {
+    font-size: 0.95rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+  
+  .space-y-4 p,
+  .space-y-4 a {
+    font-size: 0.875rem !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .contact-details-section {
+    padding: 2.5rem 0.5rem;
+  }
+  
+  .contact-details-section h2 {
+    font-size: 1.5rem !important;
+  }
+  
+  .office-card {
+    margin-bottom: 1.5rem;
+  }
+  
+  .office-content {
+    padding: 1rem !important;
+  }
+  
+  .office-header {
+    padding: 1rem !important;
+  }
+  
+  .office-header .flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.75rem;
+  }
+  
+  iframe {
+    height: 180px !important;
   }
 }
 </style>

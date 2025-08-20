@@ -70,4 +70,71 @@ export default Vue.extend({
 .contact-info-card {
   backdrop-filter: blur(10px);
 }
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .contact-info-card {
+    margin-top: 2rem;
+  }
+  
+  .contact-info-card h3 {
+    font-size: 1.5rem !important;
+    margin-bottom: 1.5rem !important;
+  }
+  
+  .contact-info-card .space-y-4 > div {
+    padding: 0.75rem 0;
+  }
+  
+  .contact-info-card h4 {
+    font-size: 1rem !important;
+  }
+  
+  .contact-info-card p {
+    font-size: 0.875rem !important;
+  }
+  
+  .contact-info-card img {
+    width: 6rem !important;
+    height: 6rem !important;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .contact-info-card {
+    padding: 1.25rem !important;
+    margin-top: 1.5rem;
+  }
+  
+  .contact-info-card h3 {
+    font-size: 1.25rem !important;
+    text-align: center;
+  }
+  
+  .contact-info-card .space-y-4 > div {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem 0;
+  }
+  
+  .contact-info-card .space-y-4 > div > div:first-child {
+    margin-bottom: 0.75rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .contact-info-card {
+    padding: 1rem !important;
+  }
+  
+  .contact-info-card h3 {
+    font-size: 1.125rem !important;
+  }
+  
+  .contact-info-card img {
+    width: 5rem !important;
+    height: 5rem !important;
+  }
+}
 </style>
