@@ -1,5 +1,5 @@
 <template>
-  <div class="relative py-16 md:py-20 bg-gradient-to-br from-primary via-purple-700 to-primary overflow-hidden">
+  <div class="relative py-16 md:py-20 overflow-hidden" style="background: linear-gradient(135deg, #703a95 0%, #8b5cf6 50%, #703a95 100%);">
     <!-- Background Pattern -->
     <div class="absolute inset-0 opacity-10">
       <div class="absolute inset-0" style="background-image: radial-gradient(circle at 25px 25px, white 2px, transparent 0), radial-gradient(circle at 75px 75px, white 2px, transparent 0); background-size: 100px 100px;"></div>

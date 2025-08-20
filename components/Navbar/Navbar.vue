@@ -185,7 +185,7 @@ export default Vue.extend({
         "/statutory-compliance": { navbar: "transparent", text: "dark", ctaPhone: "purple-bg", ctaDemo: "gradient" },
         "/contact": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
         "/blogs": { navbar: "white", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
-        "/case-studies": { navbar: "transparent", text: "white", ctaPhone: "purple-bg", ctaDemo: "purple" },
+        "/case-studies": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "purple" },
         "/guide-attendance-management": { navbar: "transparent", text: "dark", ctaPhone: "purple-bg", ctaDemo: "purple" },
         "/guide-leave-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "gradient" },
         "/guide-performance-management": { navbar: "transparent", text: "white", ctaPhone: "white-bg", ctaDemo: "purple" },

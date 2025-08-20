@@ -11,10 +11,10 @@
         </div>
         
         <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-          <span class="bg-gradient-to-r from-primary to-purple-600 bg-clip-text text-transparent">
+          <span class="bg-clip-text text-transparent" style="background: linear-gradient(135deg, #703a95 0%, #a855f7 100%) !important; -webkit-background-clip: text !important;">
             Latest
           </span>
-          <span class="text-gray-900"> Insights</span>
+          <span class="text-gray-900">Insights</span>
         </h2>
         
         <p class="text-xl text-gray-600 max-w-2xl mx-auto">
@@ -57,7 +57,8 @@
       <!-- Load More Button -->
       <div class="text-center mt-16">
         <button 
-          class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-primary to-purple-600 text-white font-semibold rounded-lg hover:shadow-xl hover:scale-105 transition-all duration-200"
+          class="inline-flex items-center justify-center px-8 py-4 text-white font-semibold rounded-lg hover:shadow-xl hover:scale-105 transition-all duration-200"
+          style="background: linear-gradient(135deg, #703a95 0%, #a855f7 100%) !important;"
         >
           <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
@@ -83,7 +84,7 @@
           
           <h3 class="text-3xl font-bold text-gray-900 mb-4">
             Stay Updated with 
-            <span class="bg-gradient-to-r from-primary to-purple-600 bg-clip-text text-transparent">
+            <span class="bg-clip-text text-transparent" style="background: linear-gradient(135deg, #703a95 0%, #a855f7 100%) !important; -webkit-background-clip: text !important;">
               HR Insights
             </span>
           </h3>

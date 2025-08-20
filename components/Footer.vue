@@ -22,7 +22,7 @@
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <div class="max-w-2xl mx-auto text-center">
           <h2 class="text-2xl md:text-3xl font-bold text-white mb-3">
-            Stay Updated with <span class="bg-gradient-to-r from-white to-primaryLight bg-clip-text text-transparent">RadixHR</span>
+            Stay Updated with <span class="bg-clip-text text-transparent" style="background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%) !important; -webkit-background-clip: text !important;">RadixHR</span>
           </h2>
           <p class="text-white text-opacity-90 mb-6 max-w-xl mx-auto">
             Get the latest HR insights and exclusive product updates
@@ -38,7 +38,8 @@
                   class="flex-1 px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 bg-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-30 transition-all"
                 />
                 <button
-                  class="px-6 py-3 rounded-lg font-semibold bg-white text-primary hover:bg-primaryLight transform transition-all duration-200 shadow-md hover:shadow-lg"
+                  class="px-6 py-3 rounded-lg font-semibold bg-white transform transition-all duration-200 shadow-md hover:shadow-lg"
+                  style="color: #703a95 !important;"
                 >
                   Subscribe
                 </button>

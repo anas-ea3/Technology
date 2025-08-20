@@ -18,7 +18,7 @@
           
           <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
             <span class="text-gray-900">Discover </span>
-            <span class="bg-gradient-to-r from-primary to-purple-600 bg-clip-text text-transparent">
+            <span class="bg-clip-text text-transparent" style="background: linear-gradient(135deg, #703a95 0%, #a855f7 100%) !important; -webkit-background-clip: text !important;">
               Expertise
             </span>
             <br class="hidden sm:block">
@@ -33,7 +33,8 @@
           <div class="flex flex-col sm:flex-row gap-4 pt-4">
             <NuxtLink 
               to="#latest-posts" 
-              class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-primary to-purple-600 text-white font-semibold rounded-lg hover:shadow-lg hover:scale-105 transition-all duration-200"
+              class="inline-flex items-center justify-center px-8 py-4 text-white font-semibold rounded-lg hover:shadow-lg hover:scale-105 transition-all duration-200"
+              style="background: linear-gradient(135deg, #703a95 0%, #a855f7 100%) !important;"
             >
               <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
                 <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM6.293 6.707a1 1 0 010-1.414l3-3a1 1 0 011.414 0l3 3a1 1 0 01-1.414 1.414L11 5.414V13a1 1 0 11-2 0V5.414L7.707 6.707a1 1 0 01-1.414 0z" clip-rule="evenodd"/>

@@ -68,7 +68,7 @@
                 </div>
               </div>
 
-              <div class="flex flex-col sm:flex-row gap-4 mb-8 sm:mb-0">
+              <!-- <div class="flex flex-col sm:flex-row gap-4 mb-8 sm:mb-0">
                 <NuxtLink to="/contact">
                   <button class="btn btn-primary group">
                     <font-awesome-icon :icon="['fas', 'download']" class="mr-2" />
@@ -88,7 +88,7 @@
                     Schedule a Call
                   </button>
                 </NuxtLink>
-              </div>
+              </div> -->
             </div>
           </div>
 

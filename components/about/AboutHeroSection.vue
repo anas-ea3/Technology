@@ -31,7 +31,7 @@
             <div class="text-content max-w-4xl mx-auto text-center">
               <h1 class="heading mb-4">
                 Empowering Businesses with <br />
-                <span class="text-primary">Innovative HR Solutions</span>
+                <span class="bg-clip-text text-transparent" style="background: linear-gradient(135deg, #703a95 0%, #a855f7 100%) !important; -webkit-background-clip: text !important;">Innovative HR Solutions</span>
               </h1>
               <!-- <p class="subheading mb-8">
                 Transforming HR management with cutting-edge technology and expert
@@ -136,7 +136,8 @@ export default Vue.extend({
 }
 
 .badge {
-  @apply inline-block rounded-full bg-gradient-to-r from-primary to-purple-600 px-4 py-2 text-sm font-medium text-white;
+  @apply inline-block rounded-full px-4 py-2 text-sm font-medium text-white;
+  background: linear-gradient(135deg, #703a95 0%, #a855f7 100%) !important;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
