@@ -340,35 +340,312 @@ export default Vue.extend({
 }
 
 /* Mobile Responsiveness */
+@media screen and (max-width: 1024px) {
+  .company-stats {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  
+  h2 {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+}
+
 @media screen and (max-width: 768px) {
-  .grid.grid-cols-1.md\:grid-cols-2.lg\:grid-cols-4 {
-    grid-template-columns: repeat(2, 1fr);
+  .company-stats {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
   }
   
-  .grid.grid-cols-1.md\:grid-cols-3.lg\:grid-cols-6 {
-    grid-template-columns: repeat(2, 1fr);
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
   
-  .stat-card .p-8 {
-    padding: 1.5rem;
+  .text-center {
+    margin-bottom: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .company-stats .text-center > p {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .company-stats .grid:first-of-type {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+  }
+  
+  .stat-card {
+    padding: 1rem;
+  }
+  
+  .stat-card > div:first-child {
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 1rem;
   }
   
   .stat-number {
-    font-size: 2.5rem;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .stat-card > div:nth-child(3) {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .stat-card > div:last-child {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+  
+  .company-stats .grid:nth-of-type(2) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 2.5rem;
+  }
+  
+  .secondary-stat {
+    padding: 1rem;
+  }
+  
+  .secondary-stat > div:first-child {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+  
+  .secondary-stat > div:last-child {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+  
+  .company-stats > .container > .max-w-6xl > .mb-16 {
+    margin-bottom: 2.5rem;
+  }
+  
+  .company-stats h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .company-stats .grid:nth-of-type(3) {
+    gap: 1rem;
+  }
+  
+  .milestone {
+    padding: 1rem;
+  }
+  
+  .milestone > div:first-child {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .milestone > div:nth-child(2) {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .milestone > div:last-child {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+  
+  .company-stats .bg-white.rounded-2xl.shadow-xl {
+    padding: 1.5rem;
+  }
+  
+  .company-stats .bg-white h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .company-stats .bg-white .text-center > p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+  
+  .company-stats .bg-white .grid {
+    gap: 1rem;
+  }
+  
+  .award > div:first-child {
+    width: 4rem;
+    height: 4rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .award h4 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .award p:last-child {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+  
+  .company-stats > .container > .max-w-6xl > .mt-16 {
+    margin-top: 2.5rem;
+  }
+  
+  .company-stats .bg-white.rounded-2xl.shadow-lg {
+    padding: 1.5rem;
+  }
+  
+  .company-stats .flex.items-end {
+    height: 8rem;
+    gap: 0.5rem;
+  }
+  
+  .company-stats .flex.items-end .w-8 {
+    width: 1.5rem;
   }
 }
 
 @media screen and (max-width: 480px) {
-  .grid.grid-cols-1.md\:grid-cols-2.lg\:grid-cols-4 {
-    grid-template-columns: 1fr;
+  .company-stats {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
   }
   
-  .grid.grid-cols-1.md\:grid-cols-3.lg\:grid-cols-6 {
-    grid-template-columns: repeat(3, 1fr);
+  .container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  
+  .text-center {
+    margin-bottom: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .company-stats .text-center > p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .company-stats .grid:first-of-type {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+  
+  .stat-card {
+    padding: 0.75rem;
+  }
+  
+  .stat-card > div:first-child {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: 0.75rem;
   }
   
   .stat-number {
-    font-size: 2rem;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .company-stats .grid:nth-of-type(2) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .secondary-stat {
+    padding: 0.75rem;
+  }
+  
+  .secondary-stat > div:first-child {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+  
+  .company-stats h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .company-stats .grid:nth-of-type(3) {
+    gap: 0.75rem;
+  }
+  
+  .milestone {
+    padding: 0.75rem;
+  }
+  
+  .milestone > div:first-child {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .company-stats .bg-white.rounded-2xl.shadow-xl {
+    padding: 1rem;
+  }
+  
+  .company-stats .bg-white h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .company-stats .bg-white .grid {
+    gap: 0.75rem;
+  }
+  
+  .award > div:first-child {
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .award h4 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .company-stats > .container > .max-w-6xl > .mt-16 {
+    margin-top: 2rem;
+  }
+  
+  .company-stats .bg-white.rounded-2xl.shadow-lg {
+    padding: 1rem;
+  }
+  
+  .company-stats .flex.items-end {
+    height: 6rem;
+    gap: 0.25rem;
+  }
+  
+  .company-stats .flex.items-end .w-8 {
+    width: 1rem;
   }
 }
 </style>

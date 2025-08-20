@@ -248,17 +248,121 @@ export default Vue.extend({
 }
 
 /* Mobile Responsiveness */
+@media screen and (max-width: 1024px) {
+  .company-story {
+    @apply py-12;
+  }
+  
+  .container {
+    @apply px-6;
+  }
+  
+  /* Header adjustments */
+  .text-center {
+    margin-bottom: 3rem;
+  }
+  
+  h2 {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+  
+  .text-center p {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+}
+
 @media screen and (max-width: 768px) {
-  .relative .w-1\/2 {
+  .company-story {
+    @apply py-8;
+  }
+  
+  .container {
+    @apply px-4;
+  }
+  
+  /* Header mobile adjustments */
+  .text-center {
+    margin-bottom: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .text-center p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* Timeline mobile layout */
+  .relative > .absolute {
+    @apply hidden;
+  }
+  
+  .space-y-16 {
+    @apply space-y-8;
+  }
+  
+  /* Timeline items - convert to single column */
+  .relative.flex.items-center {
+    display: block;
+  }
+  
+  .relative.flex.items-center > div {
     width: 100%;
-    padding: 0;
   }
   
-  .absolute.left-1\/2 {
-    left: 20px;
-    transform: translateX(0);
+  .relative.flex.items-center div[class*="pr-8"] {
+    padding-right: 0;
+    padding-left: 1.5rem;
+    position: relative;
   }
   
+  .relative.flex.items-center div[class*="pl-8"] {
+    padding-left: 1.5rem;
+    padding-right: 0;
+    position: relative;
+  }
+  
+  /* Add mobile timeline dots */
+  .relative.flex.items-center div[class*="pr-8"]::before,
+  .relative.flex.items-center div[class*="pl-8"]::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 12px;
+    height: 12px;
+    background: #703a95;
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 0 0 2px rgba(112, 58, 149, 0.2);
+  }
+  
+  /* Add mobile timeline line */
+  .relative.flex.items-center div[class*="pr-8"]::after,
+  .relative.flex.items-center div[class*="pl-8"]::after {
+    content: '';
+    position: absolute;
+    left: 5.5px;
+    top: 12px;
+    width: 1px;
+    height: calc(100% + 2rem);
+    background: linear-gradient(180deg, #703a95, rgba(112, 58, 149, 0.3));
+  }
+  
+  /* Hide line for last item */
+  .space-y-8 > div:last-child div[class*="pr-8"]::after,
+  .space-y-8 > div:last-child div[class*="pl-8"]::after {
+    display: none;
+  }
+  
+  /* Fix text alignment */
   .text-right {
     text-align: left;
   }
@@ -271,9 +375,153 @@ export default Vue.extend({
     justify-content: flex-start;
   }
   
-  .pr-8, .pl-8 {
-    padding-left: 2rem;
-    padding-right: 0;
+  /* Image responsiveness */
+  .relative.flex.items-center img {
+    width: 100%;
+    height: 12rem;
+    max-width: 24rem;
+  }
+  
+  /* Year badges */
+  .text-purple-600.font-semibold {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+  
+  /* Titles */
+  .relative.flex.items-center h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  /* Descriptions */
+  .relative.flex.items-center p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  /* Key Milestones section */
+  .company-story .mt-20 {
+    margin-top: 3rem;
+  }
+  
+  .company-story h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .company-story .grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  
+  .milestone-card {
+    padding: 1rem;
+  }
+  
+  .milestone-card div:first-child {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .milestone-card h4 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .milestone-card p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .company-story {
+    @apply py-6;
+  }
+  
+  .container {
+    @apply px-3;
+  }
+  
+  /* Even more compact header */
+  .text-center {
+    margin-bottom: 1.5rem;
+  }
+  
+  h2 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .text-center p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* Compact timeline */
+  .space-y-16 {
+    gap: 1.5rem;
+  }
+  
+  .relative.flex.items-center div[class*="pr-8"],
+  .relative.flex.items-center div[class*="pl-8"] {
+    padding-left: 1rem;
+  }
+  
+  .relative.flex.items-center img {
+    height: 8rem;
+  }
+  
+  .relative.flex.items-center h3 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .relative.flex.items-center p {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Compact milestones */
+  .company-story .mt-20 {
+    margin-top: 2rem;
+  }
+  
+  .company-story h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .milestone-card {
+    padding: 0.75rem;
+  }
+  
+  .milestone-card div:first-child {
+    width: 2rem;
+    height: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .milestone-card h4 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .milestone-card p {
+    font-size: 0.75rem;
+    line-height: 1rem;
   }
 }
 </style>

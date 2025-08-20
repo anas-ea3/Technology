@@ -1079,6 +1079,10 @@ export default Vue.extend({
 
 .solution-description {
   @apply text-gray-600 mb-4 leading-relaxed;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .solution-features {
@@ -1272,33 +1276,264 @@ export default Vue.extend({
 }
 
 /* Responsive Design */
-@media (max-width: 768px) {
-  .featured-title {
-    @apply text-3xl;
+@media (max-width: 1024px) {
+  .featured-container {
+    @apply px-6;
   }
-
-  .stats-preview {
-    @apply flex-col gap-4;
+  
+  .floating-elements {
+    @apply hidden;
   }
-
+  
   .carousel-controls {
     @apply flex-col gap-4;
   }
+  
+  .view-toggles {
+    @apply flex-wrap justify-center;
+  }
+  
+  .solution-card {
+    @apply w-full lg:w-1/2;
+  }
+}
+
+@media (max-width: 768px) {
+  .marketplace-featured {
+    @apply py-12;
+  }
+  
+  .featured-container {
+    @apply px-4;
+  }
+
+  .featured-header {
+    @apply mb-8;
+  }
+
+  .trending-badge {
+    @apply text-xs px-3 py-2 mb-4;
+  }
+
+  .featured-title {
+    @apply text-2xl mb-4 leading-tight;
+  }
+  
+  .featured-description {
+    @apply text-base mb-6;
+  }
+
+  .stats-preview {
+    @apply grid grid-cols-3 gap-3 mb-6;
+  }
+  
+  .stat-item {
+    @apply text-center;
+  }
+  
+  .stat-number {
+    @apply text-lg;
+  }
+  
+  .stat-label {
+    @apply text-xs;
+  }
+
+  .carousel-controls {
+    @apply flex-col gap-3;
+  }
+  
+  .view-toggles {
+    @apply hidden;
+  }
+  
+  .navigation-controls {
+    @apply justify-between w-full;
+  }
+  
+  .nav-btn {
+    @apply w-10 h-10;
+  }
+  
+  .nav-btn svg {
+    @apply w-5 h-5;
+  }
+  
+  .slide-indicators {
+    @apply text-base;
+  }
+  
+  .carousel-actions {
+    @apply hidden;
+  }
 
   .solution-card {
-    @apply w-full;
+    @apply w-full px-4 py-4;
+  }
+  
+  .card-header {
+    @apply flex-col items-start gap-2 mb-3;
+  }
+  
+  .solution-badge {
+    @apply self-start;
+  }
+  
+  .solution-rating {
+    @apply self-start;
+  }
+
+  .solution-preview {
+    height: 100px;
+    @apply p-4 mb-3;
+  }
+  
+  .solution-logo .logo-placeholder {
+    @apply w-8 h-8 text-sm;
+  }
+
+  .solution-metrics {
+    @apply gap-2;
+  }
+  
+  .metric {
+    @apply py-2;
+  }
+  
+  .metric-value {
+    @apply text-base;
+  }
+  
+  .metric-label {
+    @apply text-xs;
+  }
+
+  .solution-name {
+    @apply text-lg mb-2;
+  }
+  
+  .solution-description {
+    @apply text-sm mb-3 line-clamp-3;
+  }
+  
+  .feature-tags {
+    @apply gap-1;
+  }
+  
+  .feature-tag {
+    @apply text-xs px-2 py-1;
+  }
+  
+  .solution-pricing {
+    @apply flex-col items-start gap-2 mb-4;
+  }
+  
+  .price {
+    @apply text-xl;
+  }
+  
+  .integration-info {
+    @apply text-xs;
   }
 
   .card-actions {
-    @apply flex-col;
+    @apply flex-col gap-2;
+  }
+  
+  .primary-btn {
+    @apply py-3 text-sm;
+  }
+  
+  .secondary-btn {
+    @apply py-3 text-sm;
+  }
+  
+  .favorite-btn {
+    @apply w-10 h-10 self-center;
+  }
+
+  .carousel-progress {
+    @apply px-4 pb-4;
   }
 
   .quick-filters {
-    @apply flex-col gap-4;
+    @apply flex-col gap-3 pt-4;
   }
 
   .filter-group {
-    @apply flex-col items-start gap-2;
+    @apply flex-col items-start gap-2 w-full;
+  }
+  
+  .filter-select {
+    @apply w-full;
+  }
+}
+
+@media (max-width: 480px) {
+  .marketplace-featured {
+    @apply py-8;
+  }
+  
+  .featured-container {
+    @apply px-3;
+  }
+
+  .featured-title {
+    @apply text-xl mb-3;
+  }
+  
+  .stats-preview {
+    @apply grid-cols-1 gap-2 mb-4;
+  }
+
+  .navigation-controls {
+    @apply gap-2;
+  }
+  
+  .slide-indicators {
+    @apply text-sm;
+  }
+
+  .solution-card {
+    @apply px-3 py-3;
+  }
+  
+  .solution-preview {
+    height: 80px;
+    @apply p-3 mb-2;
+  }
+  
+  .solution-metrics {
+    @apply grid grid-cols-3 gap-1;
+  }
+  
+  .solution-name {
+    @apply text-base mb-1;
+  }
+  
+  .solution-description {
+    @apply text-xs mb-2;
+  }
+  
+  .solution-pricing {
+    @apply mb-3;
+  }
+  
+  .card-actions {
+    @apply gap-1;
+  }
+  
+  .primary-btn,
+  .secondary-btn {
+    @apply py-2 text-xs;
+  }
+  
+  .favorite-btn {
+    @apply w-8 h-8;
+  }
+  
+  .favorite-btn svg {
+    @apply w-4 h-4;
   }
 }
 

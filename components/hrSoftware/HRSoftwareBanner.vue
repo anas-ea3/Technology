@@ -76,10 +76,10 @@
               </div>
 
               <!-- Centered Buttons -->
-              <div class="flex justify-center">
+              <div class="flex justify-center mb-8 sm:mb-0">
                 <div class="flex flex-col sm:flex-row gap-4">
                   <NuxtLink to="/contact">
-                    <button class="btn btn-primary group mb-5 mr-16">
+                    <button class="btn btn-primary group">
                       <font-awesome-icon :icon="['fas', 'rocket']" class="mr-2" />
                       Start Free Trial
                       <font-awesome-icon
@@ -89,7 +89,7 @@
                     </button>
                   </NuxtLink>
                   <NuxtLink to="/why-radixhr">
-                    <button class="btn btn-secondary mb-5 mr-10">
+                    <button class="btn btn-secondary">
                       <font-awesome-icon
                         :icon="['fas', 'circle-play']"
                         class="mr-2"
@@ -109,7 +109,7 @@
                 <img
                   src="~/assets/images/Hr-Hero.png"
                   alt="HR Software Dashboard"
-                  class="hero-image-mobile"
+                  class="hero-image-mobile hidden lg:block"
                 />
               </div>
             </div>
@@ -118,8 +118,8 @@
       </div>
 
       <!-- Scroll Indicator -->
-      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20">
-        <div class="scroll-indicator">
+      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 hidden lg:block">
+        <div class="scroll-indicator" @click="scrollToNextSection">
           <div class="mouse">
             <div class="wheel"></div>
           </div>
@@ -178,6 +178,14 @@ export default Vue.extend({
               Math.floor(current) + (target === 500 ? '+' : '')
           }
         }, 16) // 60fps
+      })
+    },
+    scrollToNextSection() {
+      // Scroll to the next section (approximate height of the banner)
+      const scrollTarget = window.innerHeight * 1.2 // 120vh (banner height)
+      window.scrollTo({
+        top: scrollTarget,
+        behavior: 'smooth'
       })
     },
   },

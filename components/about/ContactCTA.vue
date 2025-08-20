@@ -100,7 +100,7 @@
 
         <!-- Contact Information -->
         <div class="bg-white rounded-2xl shadow-xl p-8 lg:p-12 border border-gray-100 mb-16">
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <!-- Contact Details -->
             <div>
               <h3 class="text-3xl font-bold text-gray-900 mb-6">Get in Touch</h3>
@@ -338,41 +338,324 @@ input:focus, textarea:focus {
   box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.1);
 }
 
-/* Mobile Responsiveness */
+/* Tablet and Mobile Responsiveness */
+@media screen and (max-width: 1023px) {
+  .contact-cta {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  
+  h2 {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+  
+  /* Force single column layout for contact section on all mobile/tablet devices */
+  .contact-cta .bg-white .grid {
+    grid-template-columns: 1fr !important;
+    gap: 2rem;
+  }
+}
+
 @media screen and (max-width: 768px) {
-  .flex.flex-col.sm\:flex-row {
+  .contact-cta {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+  
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .text-center {
+    margin-bottom: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .contact-cta .text-center > p {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .contact-cta .flex.justify-center {
     flex-direction: column;
-  }
-  
-  .grid.grid-cols-1.md\:grid-cols-3 {
-    grid-template-columns: 1fr;
-  }
-  
-  .grid.grid-cols-1.lg\:grid-cols-2 {
-    grid-template-columns: 1fr;
-  }
-  
-  .contact-option .p-8 {
-    padding: 1.5rem;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
   }
   
   .btn {
     width: 100%;
     justify-content: center;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+  
+  .contact-cta .grid:first-of-type {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  
+  .contact-option {
+    padding: 1.5rem;
+    max-width: 28rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .contact-option > div:first-child {
+    width: 3.5rem;
+    height: 3.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .contact-option h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .contact-option p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-bottom: 1rem;
+  }
+  
+  .btn-option {
+    width: 100%;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  .contact-cta .bg-white.rounded-2xl.shadow-xl {
+    padding: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  
+  .contact-cta .bg-white .grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+    gap: 2rem;
+  }
+  
+  .contact-cta .bg-white h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .contact-cta .bg-white > div:first-child > p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .contact-cta .space-y-6 {
+    gap: 1rem;
+  }
+  
+  .contact-cta .flex.items-center > div:first-child,
+  .contact-cta .flex.items-start > div:first-child {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-right: 0.75rem;
+  }
+  
+  .contact-cta .flex.items-center .font-semibold,
+  .contact-cta .flex.items-start .font-semibold {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  .contact-cta .bg-gray-50 {
+    padding: 1.5rem;
+  }
+  
+  .contact-cta .bg-gray-50 h4 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 1rem;
+  }
+  
+  .contact-cta .bg-gray-50 input,
+  .contact-cta .bg-gray-50 textarea {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  .contact-cta .bg-gray-50 button {
+    width: 100%;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  .contact-cta > .container > .max-w-6xl > .text-center:last-child h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .contact-cta .grid:last-of-type {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  
+  .trust-badge {
+    padding: 1rem;
+  }
+  
+  .trust-badge > div > div:first-child {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .trust-badge > div > div:last-child {
+    font-size: 0.75rem;
+    line-height: 1rem;
   }
 }
 
 @media screen and (max-width: 480px) {
-  .grid.grid-cols-2.md\:grid-cols-4 {
-    grid-template-columns: repeat(2, 1fr);
+  .contact-cta {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
   }
   
-  .text-4xl.lg\:text-5xl {
-    font-size: 2rem;
+  .container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
   }
   
-  .text-xl {
+  .text-center {
+    margin-bottom: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .contact-cta .text-center > p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .contact-cta .flex.justify-center {
+    margin-bottom: 1.5rem;
+  }
+  
+  .contact-cta .grid:first-of-type {
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .contact-option {
+    padding: 1rem;
+  }
+  
+  .contact-option > div:first-child {
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .contact-option h3 {
     font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .contact-option p {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .contact-cta .bg-white.rounded-2xl.shadow-xl {
+    padding: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .contact-cta .bg-white h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .contact-cta .bg-white > div:first-child > p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-bottom: 1rem;
+  }
+  
+  .contact-cta .space-y-6 {
+    gap: 0.75rem;
+  }
+  
+  .contact-cta .flex.items-center > div:first-child,
+  .contact-cta .flex.items-start > div:first-child {
+    width: 2rem;
+    height: 2rem;
+    margin-right: 0.5rem;
+  }
+  
+  .contact-cta .bg-gray-50 {
+    padding: 1rem;
+  }
+  
+  .contact-cta .bg-gray-50 h4 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .contact-cta > .container > .max-w-6xl > .text-center:last-child h3 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 1rem;
+  }
+  
+  .contact-cta .grid:last-of-type {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+  
+  .trust-badge {
+    padding: 0.75rem;
+  }
+  
+  .trust-badge > div > div:first-child {
+    width: 2rem;
+    height: 2rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .trust-badge > div > div:last-child {
+    font-size: 0.75rem;
+    line-height: 1rem;
   }
 }
 </style>

@@ -353,31 +353,274 @@ export default Vue.extend({
 }
 
 /* Mobile Responsiveness */
+@media screen and (max-width: 1024px) {
+  .values-section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  
+  h2 {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+}
+
 @media screen and (max-width: 768px) {
-  .grid.grid-cols-1.md\:grid-cols-2.lg\:grid-cols-3 {
-    grid-template-columns: 1fr;
+  .values-section {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
   }
   
-  .value-card .p-8 {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .text-center {
+    margin-bottom: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .values-section .text-center > p {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .values-section .grid:first-of-type {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  
+  .value-card {
     padding: 1.5rem;
+    max-width: 32rem;
+    margin-left: auto;
+    margin-right: auto;
   }
   
-  .action-item .p-6 {
+  .value-card > div:first-child {
+    width: 3.5rem;
+    height: 3.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .value-card h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .value-card > p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .value-card ul li {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  .values-section .bg-gray-50 {
+    padding: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  
+  .values-section .bg-gray-50 .text-center {
+    margin-bottom: 1.5rem;
+  }
+  
+  .values-section .bg-gray-50 h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .values-section .bg-gray-50 .text-center > p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+  
+  .values-section .bg-gray-50 .grid {
+    gap: 1rem;
+  }
+  
+  .action-item {
     padding: 1rem;
   }
   
-  .text-2xl {
-    font-size: 1.5rem;
+  .action-item > div:first-child {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .action-item h4 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .action-item p {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+  
+  .values-section > .container > .max-w-6xl > .text-center:last-child .inline-block {
+    padding: 1.5rem;
+  }
+  
+  .values-section > .container > .max-w-6xl > .text-center:last-child h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .values-section > .container > .max-w-6xl > .text-center:last-child p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .values-section > .container > .max-w-6xl > .text-center:last-child .flex {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .values-section > .container > .max-w-6xl > .text-center:last-child button {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
   }
 }
 
 @media screen and (max-width: 480px) {
-  .inline-block.p-8 {
-    padding: 1.5rem;
+  .values-section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
   }
   
-  .flex.flex-col.sm\:flex-row {
-    flex-direction: column;
+  .container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  
+  .text-center {
+    margin-bottom: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .values-section .text-center > p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .values-section .grid:first-of-type {
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .value-card {
+    padding: 1rem;
+  }
+  
+  .value-card > div:first-child {
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .value-card h3 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .value-card > p {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .value-card ul li {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+  
+  .values-section .bg-gray-50 {
+    padding: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .values-section .bg-gray-50 h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .values-section .bg-gray-50 .text-center > p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  .values-section .bg-gray-50 .grid {
+    gap: 0.75rem;
+  }
+  
+  .action-item {
+    padding: 0.75rem;
+  }
+  
+  .action-item > div:first-child {
+    width: 2rem;
+    height: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .action-item h4 {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .action-item p {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+  
+  .values-section > .container > .max-w-6xl > .text-center:last-child .inline-block {
+    padding: 1rem;
+  }
+  
+  .values-section > .container > .max-w-6xl > .text-center:last-child h3 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .values-section > .container > .max-w-6xl > .text-center:last-child p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-bottom: 0.75rem;
   }
 }
 </style>

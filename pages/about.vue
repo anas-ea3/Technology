@@ -38,5 +38,31 @@ export default Vue.extend({
 <style lang="postcss">
 .about {
   background: #f5f6fa;
+  overflow-x: hidden;
+}
+
+/* Mobile optimizations */
+@media screen and (max-width: 768px) {
+  .about {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  
+  /* Ensure smooth scrolling */
+  * {
+    scroll-behavior: smooth;
+  }
+  
+  /* Prevent horizontal scroll */
+  body, html {
+    overflow-x: hidden;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .about {
+    font-size: 13px;
+    line-height: 1.3;
+  }
 }
 </style>

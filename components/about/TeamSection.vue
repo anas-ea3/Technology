@@ -324,23 +324,236 @@ export default Vue.extend({
 }
 
 /* Mobile Responsiveness */
+@media screen and (max-width: 1024px) {
+  .team-section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  
+  h2 {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+}
+
 @media screen and (max-width: 768px) {
-  .grid.grid-cols-1.md\:grid-cols-2.lg\:grid-cols-3 {
-    grid-template-columns: 1fr;
+  .team-section {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
   }
   
-  .grid.grid-cols-1.md\:grid-cols-4 {
-    grid-template-columns: repeat(2, 1fr);
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
   
-  .team-card .p-6 {
+  .text-center {
+    margin-bottom: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .team-section .text-center p {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .team-section .mb-16 {
+    margin-bottom: 2.5rem;
+  }
+  
+  .team-section h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .team-section .grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .team-card {
+    max-width: 24rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .team-card > div:last-child {
     padding: 1rem;
+  }
+  
+  .team-card h4 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .team-card .text-purple-600 {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .team-card p {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .team-card a {
+    width: 1.75rem;
+    height: 1.75rem;
+  }
+  
+  .team-section .grid:nth-of-type(2) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  
+  .stat-card {
+    padding: 1rem;
+  }
+  
+  .stat-card > div:first-child {
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .stat-card > div:nth-child(2) {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .stat-card > div:last-child {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  .team-section > .container > .max-w-6xl > .text-center:last-child > .bg-gray-50 {
+    padding: 1.5rem;
+  }
+  
+  .team-section .bg-gray-50 > div:first-child {
+    width: 4rem;
+    height: 4rem;
+    margin-bottom: 1rem;
+  }
+  
+  .team-section .bg-gray-50 h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .team-section .bg-gray-50 p {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 1rem;
+  }
+  
+  .btn {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
   }
 }
 
 @media screen and (max-width: 480px) {
-  .grid.grid-cols-1.md\:grid-cols-4 {
-    grid-template-columns: 1fr;
+  .team-section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+  
+  .container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  
+  .text-center {
+    margin-bottom: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .team-section .text-center p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .team-section h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .team-section .grid {
+    gap: 1rem;
+  }
+  
+  .team-card img {
+    height: 12rem;
+  }
+  
+  .team-card h4 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .team-section .grid:nth-of-type(2) {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+  
+  .stat-card {
+    padding: 0.75rem;
+  }
+  
+  .stat-card > div:first-child {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .stat-card > div:nth-child(2) {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .team-section > .container > .max-w-6xl > .text-center:last-child > .bg-gray-50 {
+    padding: 1rem;
+  }
+  
+  .team-section .bg-gray-50 > div:first-child {
+    width: 3.5rem;
+    height: 3.5rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .team-section .bg-gray-50 h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .team-section .bg-gray-50 p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 0.75rem;
   }
 }
 </style>

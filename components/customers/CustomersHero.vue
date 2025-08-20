@@ -92,7 +92,7 @@
                 <img
                   src="~/assets/images/Hr-Hero.png"
                   alt="Happy Customers Dashboard"
-                  class="hero-image-mobile"
+                  class="hero-image-mobile hidden lg:block"
                 />
               </div>
             </div>
@@ -101,8 +101,8 @@
       </div>
 
       <!-- Scroll Indicator -->
-      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20">
-        <div class="scroll-indicator">
+      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 hidden lg:block">
+        <div class="scroll-indicator" @click="scrollToNextSection">
           <div class="mouse">
             <div class="wheel"></div>
           </div>
@@ -134,6 +134,14 @@ export default Vue.extend({
     this.stopCardRotation()
   },
   methods: {
+    scrollToNextSection() {
+      // Scroll to the next section (approximate height of the banner)
+      const scrollTarget = window.innerHeight * 1.2 // 120vh (banner height)
+      window.scrollTo({
+        top: scrollTarget,
+        behavior: 'smooth'
+      })
+    },
     startCardRotation() {
       this.cardRotationInterval = setInterval(() => {
         this.activeCard = (this.activeCard + 1) % 3

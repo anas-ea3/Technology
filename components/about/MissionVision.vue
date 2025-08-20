@@ -255,20 +255,237 @@ export default Vue.extend({
 }
 
 /* Mobile Responsiveness */
+@media screen and (max-width: 1024px) {
+  .mission-vision {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  
+  h2 {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+}
+
 @media screen and (max-width: 768px) {
+  .mission-vision {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+  
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .text-center {
+    margin-bottom: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .text-center p {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .mission-vision .grid {
+    gap: 2rem;
+    margin-bottom: 3rem;
+  }
+  
   .mission-card,
   .vision-card {
     padding: 1.5rem;
   }
   
-  .flex.items-center {
+  .mission-card .flex.items-center,
+  .vision-card .flex.items-center {
     flex-direction: column;
     text-align: center;
+    margin-bottom: 1rem;
   }
   
-  .flex.items-center .mr-4 {
+  .mission-card .flex.items-center .mr-4,
+  .vision-card .flex.items-center .mr-4 {
     margin-right: 0;
     margin-bottom: 1rem;
+  }
+  
+  .mission-card h3,
+  .vision-card h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+  
+  .mission-card > p,
+  .vision-card > p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .mission-card h4,
+  .vision-card h4 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .mission-card ul li,
+  .vision-card ul li {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  .core-purpose {
+    padding: 1.5rem;
+  }
+  
+  .core-purpose .text-center {
+    margin-bottom: 1.5rem;
+  }
+  
+  .core-purpose h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .core-purpose > .text-center > p {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+  
+  .core-purpose .grid {
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  
+  .purpose-pillar h4 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .purpose-pillar p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  .mission-vision > .container > .max-w-6xl > .text-center:last-child {
+    margin-top: 3rem;
+  }
+  
+  .mission-vision .inline-block {
+    padding: 1.5rem;
+  }
+  
+  .mission-vision .inline-block h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .mission-vision .inline-block p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .mission-vision {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+  
+  .container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  
+  .text-center {
+    margin-bottom: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .text-center p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .mission-vision .grid {
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .mission-card,
+  .vision-card {
+    padding: 1rem;
+  }
+  
+  .mission-card .w-16.h-16,
+  .vision-card .w-16.h-16 {
+    width: 3rem;
+    height: 3rem;
+  }
+  
+  .mission-card h3,
+  .vision-card h3 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .mission-card > p,
+  .vision-card > p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .core-purpose {
+    padding: 1rem;
+  }
+  
+  .core-purpose .w-20.h-20 {
+    width: 4rem;
+    height: 4rem;
+    margin-bottom: 1rem;
+  }
+  
+  .purpose-pillar .w-16.h-16 {
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .mission-vision .inline-block {
+    padding: 1rem;
+  }
+  
+  .mission-vision .inline-block h3 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .mission-vision .inline-block p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-bottom: 0.75rem;
   }
 }
 </style>

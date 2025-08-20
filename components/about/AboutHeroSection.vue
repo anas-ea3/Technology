@@ -22,93 +22,31 @@
       </div>
 
       <!-- Hero Content - Centered -->
-      <div class="relative z-20 container mx-auto px-4 xl:px-6 pt-20">
-        <div class="flex items-center justify-center min-h-[70vh]">
-          <!-- Centered Text Content -->
-          <div class="text-white hero-content text-center max-w-4xl mx-auto">
-            <!-- About View -->
-            <div class="content-view about-content view-active">
-              <div
-                class="badge bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full inline-block mb-6 border border-white/20"
-              >
-                <h5 class="text-white text-sm font-medium flex items-center justify-center">
-                  <div
-                    class="w-2 h-2 bg-blue-400 rounded-full mr-2 pulse-animation"
-                  ></div>
-                  About RadixHR
-                </h5>
-              </div>
-
-              <h1 class="hero-title text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6">
-                Transforming HR
-                <span class="text-gradient-safe" style="background: linear-gradient(135deg, #703a95, #703a95) !important; background-clip: text !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Through Technology</span><br />
-                The All-in-One HR Solution
-              </h1>
-
-              <!-- Centered Description -->
-              <div class="flex justify-center mb-8">
-                <p
-                  class="hero-description text-xl text-gray-200 max-w-2xl leading-relaxed text-center"
-                >
-                  We are revolutionizing workforce management with innovative HR software solutions. 
-                  From our founding vision to becoming a trusted partner for businesses across the UAE, 
-                  discover the story behind RadixHR and our commitment to excellence.
-                </p>
-              </div>
-
-              <!-- Centered Stats -->
-              <div class="flex justify-center mb-8">
-                <div class="hero-stats flex items-center justify-center space-x-8">
-                  <div class="stat-item">
-                    <div class="text-2xl font-bold text-white">10+</div>
-                    <div class="text-sm text-gray-300">Years Experience</div>
-                  </div>
-                  <div class="stat-item">
-                    <div class="text-2xl font-bold text-white">1000+</div>
-                    <div class="text-sm text-gray-300">Clients Served</div>
-                  </div>
-                  <div class="stat-item">
-                    <div class="text-2xl font-bold text-white">99.9%</div>
-                    <div class="text-sm text-gray-300">Uptime</div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Centered Buttons -->
-              <div class="flex justify-center">
-                <div class="flex flex-col sm:flex-row gap-4">
-                  <NuxtLink to="/contact">
-                    <button class="btn btn-primary group mb-5 mr-16">
-                      <font-awesome-icon :icon="['fas', 'handshake']" class="mr-2" />
-                      Get In Touch
-                      <font-awesome-icon
-                        :icon="['fas', 'arrow-right']"
-                        class="ml-2 group-hover:translate-x-1 transition-transform"
-                      />
-                    </button>
-                  </NuxtLink>
-                  <NuxtLink to="/why-radixhr">
-                    <button class="btn btn-secondary mb-5 mr-10">
-                      <font-awesome-icon
-                        :icon="['fas', 'play']"
-                        class="mr-2"
-                      />
-                      Our Story
-                    </button>
-                  </NuxtLink>
-                </div>
-              </div>
+      <div class="about-hero-section">
+        <div class="container mx-auto px-4 py-16 md:py-24 lg:py-32">
+          <div class="flex flex-col items-center justify-center">
+            <div class="badge-container mb-4 text-center">
+              <div class="badge">About RadixHR</div>
             </div>
-          </div>
-
-          <!-- Mobile Hero Visual -->
-          <div class="hero-visual-mobile block lg:hidden mt-12 w-full">
-            <div class="hero-image-container-mobile">
-              <div class="hero-image-wrapper-mobile">
-                <img
-                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
-                  alt="About RadixHR Team"
-                  class="hero-image-mobile"
+            <div class="text-content max-w-4xl mx-auto text-center">
+              <h1 class="heading mb-4">
+                Empowering Businesses with <br />
+                <span class="text-primary">Innovative HR Solutions</span>
+              </h1>
+              <!-- <p class="subheading mb-8">
+                Transforming HR management with cutting-edge technology and expert
+                guidance
+              </p> -->
+              <div class="button-container mb-12 flex flex-wrap justify-center gap-4">
+                <Button
+                  text="Book a Demo"
+                  type="primary"
+                  :icon="true"
+                />
+                <Button
+                  text="Learn More"
+                  type="secondary"
+                  :icon="true"
                 />
               </div>
             </div>
@@ -117,8 +55,8 @@
       </div>
 
       <!-- Scroll Indicator -->
-      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20">
-        <div class="scroll-indicator">
+      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 hidden lg:block">
+        <div class="scroll-indicator" @click="scrollToNextSection">
           <div class="mouse">
             <div class="wheel"></div>
           </div>
@@ -161,6 +99,14 @@ export default Vue.extend({
         }, 16)
       })
     },
+    scrollToNextSection() {
+      // Scroll to the next section (approximate height of the banner)
+      const scrollTarget = window.innerHeight * 1.2 // 120vh (banner height)
+      window.scrollTo({
+        top: scrollTarget,
+        behavior: 'smooth'
+      })
+    },
   },
 })
 </script>
@@ -185,66 +131,25 @@ export default Vue.extend({
   position: relative;
 }
 
-
-/* Content Views */
-.content-view {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: all 1s ease-in-out;
+.badge-container {
+  @apply flex justify-center;
 }
 
-.content-view.view-active {
-  opacity: 1;
-  transform: translateY(0);
+.badge {
+  @apply inline-block rounded-full bg-gradient-to-r from-primary to-purple-600 px-4 py-2 text-sm font-medium text-white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-/* Hero Content Animations for active view only */
-.content-view.view-active > * {
-  opacity: 0;
-  transform: translateY(30px);
-  animation: fadeInUp 0.8s ease-out forwards;
+.text-content {
+  @apply flex flex-col items-center;
 }
 
-.content-view.view-active .badge {
-  animation-delay: 0.2s;
+.heading {
+  @apply text-3xl font-bold leading-tight text-gray-900 md:text-4xl lg:text-5xl;
 }
 
-.content-view.view-active .hero-title {
-  animation-delay: 0.4s;
-}
-
-.content-view.view-active .hero-description {
-  animation-delay: 0.6s;
-}
-
-.content-view.view-active .hero-stats {
-  animation-delay: 0.8s;
-}
-
-.content-view.view-active .flex:last-child {
-  animation-delay: 1s;
-}
-
-@keyframes fadeInUp {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Pulse Animation */
-.pulse-animation {
-  animation: pulse 2s infinite;
-}
-
-@keyframes pulse {
-  0%,
-  100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.5;
-  }
+.subheading {
+  @apply text-base text-gray-600 md:text-lg lg:text-xl;
 }
 
 /* Floating Shapes */
@@ -314,32 +219,6 @@ export default Vue.extend({
   }
 }
 
-/* Buttons */
-.btn {
-  @apply px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 hover:-translate-y-1;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-}
-
-.btn-primary {
-  background: linear-gradient(90deg, #703a95 0%, #703a95 100%) !important;
-  color: white !important;
-  border: none !important;
-  box-shadow: 0 4px 15px rgba(147, 51, 234, 0.4);
-}
-
-.btn-primary:hover {
-  background: linear-gradient(90deg, #7c3aed 0%, #db2777 100%) !important;
-  box-shadow: 0 8px 25px rgba(147, 51, 234, 0.6);
-}
-
-.btn-secondary {
-  @apply bg-white/10 backdrop-blur-sm text-white border border-white/20;
-}
-
-.btn-secondary:hover {
-  @apply bg-white/20;
-}
-
 /* Scroll Indicator */
 .scroll-indicator {
   @apply flex flex-col items-center cursor-pointer;
@@ -390,46 +269,6 @@ export default Vue.extend({
   }
 }
 
-/* Hero Stats */
-.stat-item {
-  @apply text-center;
-}
-
-/* Text Gradient Safe */
-.text-gradient-safe {
-  background: linear-gradient(135deg, #703a95, #703a95) !important;
-  background-clip: text !important;
-  -webkit-background-clip: text !important;
-  -webkit-text-fill-color: transparent !important;
-  color: #703a95 !important; /* Fallback color for browsers that don't support gradient text */
-}
-
-/* Support check for gradient text */
-@supports not (background-clip: text) {
-  .text-gradient-safe {
-    color: #703a95 !important;
-    background: none !important;
-  }
-}
-
-/* Mobile Hero Image */
-.hero-visual-mobile {
-  @apply relative text-center;
-}
-
-.hero-image-container-mobile {
-  @apply relative inline-block;
-}
-
-.hero-image-wrapper-mobile {
-  @apply relative w-full max-w-md mx-auto rounded-2xl overflow-hidden;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
-}
-
-.hero-image-mobile {
-  @apply w-full h-auto object-cover;
-}
-
 /* Mobile Responsiveness */
 @media screen and (max-width: 1024px) {
   .hero-banner-wrapper {
@@ -440,36 +279,18 @@ export default Vue.extend({
     padding-top: 6rem;
   }
 
-  .hero-title {
-    font-size: 3rem;
-  }
-
-  .hero-stats {
-    flex-direction: column;
-    space-x: 0;
-    gap: 1rem;
+  .text-content {
+    @apply px-4;
   }
 }
 
 @media screen and (max-width: 768px) {
-  .hero-title {
-    font-size: 2.5rem;
+  .heading {
+    @apply text-2xl;
   }
 
-  .hero-description {
-    font-size: 1.1rem;
-  }
-
-  .btn {
-    width: 100%;
-    justify-content: center;
-  }
-
-  .hero-stats {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1rem;
-    margin-bottom: 2rem;
+  .subheading {
+    @apply text-sm;
   }
 }
 </style>

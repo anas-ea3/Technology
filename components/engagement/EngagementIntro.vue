@@ -399,27 +399,131 @@ h2 {
 /* Mobile Responsiveness */
 @media screen and (max-width: 768px) {
   .engagement-visual {
-    width: 300px;
-    height: 300px;
+    width: 280px;
+    height: 280px;
+    margin: 0 auto;
   }
 
   .central-circle {
-    width: 100px;
-    height: 100px;
+    width: 80px;
+    height: 80px;
   }
 
   .inner-circle .text-4xl {
-    font-size: 2rem;
+    font-size: 1.5rem;
+  }
+
+  .inner-circle p {
+    font-size: 10px;
+    line-height: 1.2;
   }
 
   .factor-icon {
-    width: 50px;
-    height: 50px;
-    font-size: 16px;
+    width: 40px;
+    height: 40px;
+    font-size: 14px;
   }
 
   .factor-label {
-    font-size: 11px;
+    font-size: 10px;
+    font-weight: 600;
+  }
+
+  /* Adjust factor positions for smaller screen */
+  .factor-1 {
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .factor-2 {
+    top: 60px;
+    right: 15px;
+  }
+
+  .factor-3 {
+    bottom: 60px;
+    right: 15px;
+  }
+
+  .factor-4 {
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .factor-5 {
+    bottom: 60px;
+    left: 15px;
+  }
+
+  .factor-6 {
+    top: 60px;
+    left: 15px;
+  }
+
+  /* Adjust connection lines for mobile */
+  .connection-lines {
+    opacity: 0.5;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .engagement-visual {
+    width: 250px;
+    height: 250px;
+  }
+
+  .central-circle {
+    width: 70px;
+    height: 70px;
+  }
+
+  .inner-circle .text-4xl {
+    font-size: 1.25rem;
+  }
+
+  .inner-circle p {
+    font-size: 9px;
+  }
+
+  .factor-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 12px;
+  }
+
+  .factor-label {
+    font-size: 9px;
+  }
+
+  /* Tighter positioning for very small screens */
+  .factor-1 {
+    top: 8px;
+  }
+
+  .factor-2 {
+    top: 50px;
+    right: 12px;
+  }
+
+  .factor-3 {
+    bottom: 50px;
+    right: 12px;
+  }
+
+  .factor-4 {
+    bottom: 8px;
+  }
+
+  .factor-5 {
+    bottom: 50px;
+    left: 12px;
+  }
+
+  .factor-6 {
+    top: 50px;
+    left: 12px;
   }
 }
 </style>
