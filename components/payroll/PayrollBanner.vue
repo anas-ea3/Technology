@@ -82,7 +82,7 @@
             </div>
 
             <!-- Centered Buttons -->
-            <div class="flex justify-center">
+            <div class="flex justify-center mb-8 sm:mb-0">
               <div class="flex flex-col sm:flex-row gap-4">
                 <NuxtLink to="/contact">
                   <button class="btn btn-primary group">

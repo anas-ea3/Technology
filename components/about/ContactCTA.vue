@@ -36,7 +36,7 @@
             </a>
             <NuxtLink to="/why-radixhr">
               <button class="btn btn-outline">
-                <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-2" />
+                <font-awesome-icon :icon="['fas', 'play']" class="mr-2" />
                 Watch Demo
               </button>
             </NuxtLink>

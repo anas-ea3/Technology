@@ -199,6 +199,13 @@ export default Vue.extend({
   },
   mounted() {
     this.observeVisibility()
+    // Fallback for mobile - ensure animation triggers after mount
+    setTimeout(() => {
+      if (!this.isVisible) {
+        this.isVisible = true
+        this.animateCounters()
+      }
+    }, 1000)
   },
   methods: {
     observeVisibility() {
@@ -504,6 +511,15 @@ export default Vue.extend({
 @media screen and (max-width: 768px) {
   .stat-card {
     @apply p-6;
+    /* Ensure visibility on mobile */
+    opacity: 1 !important;
+    transform: translateY(0) scale(1) !important;
+  }
+  
+  .metric-item {
+    /* Ensure visibility on mobile */
+    opacity: 1 !important;
+    transform: translateY(0) !important;
   }
   
   .stat-icon {

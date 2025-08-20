@@ -126,7 +126,7 @@
           <p class="text-gray-200 text-sm mb-4">
             Trusted by companies across UAE
           </p>
-          <div class="flex justify-center items-center space-x-6 text-white/60">
+          <div class="trust-items-container flex justify-center items-center space-x-6 text-white/60">
             <div class="trust-item">
               <font-awesome-icon
                 :icon="['fas', 'award']"
@@ -331,14 +331,18 @@ export default Vue.extend({
     @apply grid-cols-1 gap-8;
   }
 
-  .trust-indicators .flex {
-    @apply grid grid-cols-2 gap-4;
+  .trust-items-container {
+    @apply grid grid-cols-2 gap-4 space-x-0;
+  }
+  
+  .trust-item {
+    @apply justify-self-center;
   }
 }
 
 @media (max-width: 640px) {
-  .trust-indicators .flex {
-    @apply grid-cols-1;
+  .trust-items-container {
+    @apply grid-cols-1 gap-6;
   }
 }
 </style>

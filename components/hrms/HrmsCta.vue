@@ -12,7 +12,7 @@
         <!-- Demo Request -->
         <div class="cta-card">
           <div class="cta-icon demo-icon">
-            <font-awesome-icon :icon="['fas', 'play-circle']" />
+            <font-awesome-icon :icon="['fas', 'play']" />
           </div>
           <h3 class="cta-title">Book a Live Demo</h3>
           <p class="cta-description">

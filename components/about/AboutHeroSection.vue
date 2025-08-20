@@ -90,7 +90,7 @@
                   <NuxtLink to="/why-radixhr">
                     <button class="btn btn-secondary mb-5 mr-10">
                       <font-awesome-icon
-                        :icon="['fas', 'play-circle']"
+                        :icon="['fas', 'play']"
                         class="mr-2"
                       />
                       Our Story

@@ -98,7 +98,7 @@
                 <span>Jan 15, 2024</span>
                 <div class="flex items-center space-x-4">
                   <span class="flex items-center">
-                    <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-1" />
+                    <font-awesome-icon :icon="['fas', 'play']" class="mr-1" />
                     2,847
                   </span>
                   <button class="text-gray-400 hover:text-red-500 transition-colors">
@@ -157,7 +157,7 @@
                   <span class="text-xs text-gray-500">Jan 15, 2024</span>
                   <div class="flex items-center space-x-3">
                     <span class="flex items-center text-xs text-gray-500">
-                      <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-1" />
+                      <font-awesome-icon :icon="['fas', 'play']" class="mr-1" />
                       2,847
                     </span>
                     <button class="text-gray-400 hover:text-red-500 transition-colors">
@@ -229,7 +229,7 @@
                 <span>Jan 12, 2024</span>
                 <div class="flex items-center space-x-4">
                   <span class="flex items-center">
-                    <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-1" />
+                    <font-awesome-icon :icon="['fas', 'play']" class="mr-1" />
                     1,923
                   </span>
                   <button class="text-red-500 hover:text-red-600 transition-colors">
@@ -288,7 +288,7 @@
                   <span class="text-xs text-gray-500">Jan 12, 2024</span>
                   <div class="flex items-center space-x-3">
                     <span class="flex items-center text-xs text-gray-500">
-                      <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-1" />
+                      <font-awesome-icon :icon="['fas', 'play']" class="mr-1" />
                       1,923
                     </span>
                     <button class="text-red-500 hover:text-red-600 transition-colors">
@@ -356,7 +356,7 @@
                 <span>Jan 10, 2024</span>
                 <div class="flex items-center space-x-4">
                   <span class="flex items-center">
-                    <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-1" />
+                    <font-awesome-icon :icon="['fas', 'play']" class="mr-1" />
                     3,156
                   </span>
                   <button class="text-gray-400 hover:text-red-500 transition-colors">
@@ -415,7 +415,7 @@
                   <span class="text-xs text-gray-500">Jan 10, 2024</span>
                   <div class="flex items-center space-x-3">
                     <span class="flex items-center text-xs text-gray-500">
-                      <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-1" />
+                      <font-awesome-icon :icon="['fas', 'play']" class="mr-1" />
                       3,156
                     </span>
                     <button class="text-gray-400 hover:text-red-500 transition-colors">

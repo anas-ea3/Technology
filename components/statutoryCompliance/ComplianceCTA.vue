@@ -55,7 +55,7 @@
             <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-3" />
           </NuxtLink>
           <NuxtLink to="/why-radixhr" class="cta-button secondary">
-            <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-3" />
+            <font-awesome-icon :icon="['fas', 'play']" class="mr-3" />
             Watch Demo
           </NuxtLink>
         </div>

@@ -56,7 +56,7 @@
 
           <div class="category-webinars">
             <div class="webinar-list-item" v-for="webinar in categories.fundamentals.webinars" :key="webinar">
-              <font-awesome-icon :icon="['fas', 'play-circle']" class="list-play-icon" />
+              <font-awesome-icon :icon="['fas', 'play']" class="list-play-icon" />
               <span>{{ webinar }}</span>
             </div>
           </div>
@@ -90,7 +90,7 @@
 
           <div class="category-webinars">
             <div class="webinar-list-item" v-for="webinar in categories.compliance.webinars" :key="webinar">
-              <font-awesome-icon :icon="['fas', 'play-circle']" class="list-play-icon" />
+              <font-awesome-icon :icon="['fas', 'play']" class="list-play-icon" />
               <span>{{ webinar }}</span>
             </div>
           </div>
@@ -124,7 +124,7 @@
 
           <div class="category-webinars">
             <div class="webinar-list-item" v-for="webinar in categories.leadership.webinars" :key="webinar">
-              <font-awesome-icon :icon="['fas', 'play-circle']" class="list-play-icon" />
+              <font-awesome-icon :icon="['fas', 'play']" class="list-play-icon" />
               <span>{{ webinar }}</span>
             </div>
           </div>
@@ -158,7 +158,7 @@
 
           <div class="category-webinars">
             <div class="webinar-list-item" v-for="webinar in categories.technology.webinars" :key="webinar">
-              <font-awesome-icon :icon="['fas', 'play-circle']" class="list-play-icon" />
+              <font-awesome-icon :icon="['fas', 'play']" class="list-play-icon" />
               <span>{{ webinar }}</span>
             </div>
           </div>

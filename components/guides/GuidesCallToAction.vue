@@ -60,7 +60,7 @@
 
           <div class="cta-buttons flex flex-col sm:flex-row gap-4 justify-center items-center">
             <NuxtLink to="/contact" class="cta-primary-btn group">
-              <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-2" />
+              <font-awesome-icon :icon="['fas', 'play']" class="mr-2" />
               Start Free Trial
               <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2 group-hover:translate-x-1 transition-transform" />
             </NuxtLink>

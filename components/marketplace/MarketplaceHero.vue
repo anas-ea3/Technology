@@ -128,7 +128,7 @@
               </button>
               <button class="btn btn-secondary" @click="watchDemo">
                 <font-awesome-icon
-                  :icon="['fas', 'play-circle']"
+                  :icon="['fas', 'play']"
                   class="mr-2"
                 />
                 Watch Demo

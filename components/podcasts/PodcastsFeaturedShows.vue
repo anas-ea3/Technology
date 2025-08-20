@@ -77,7 +77,7 @@
                 <!-- Action Buttons -->
                 <div class="flex items-center space-x-4">
                   <button class="px-4 py-2 bg-purple-100 text-purple-600 rounded-lg hover:bg-purple-200 transition-colors font-medium">
-                    <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-2" />
+                    <font-awesome-icon :icon="['fas', 'play']" class="mr-2" />
                     Play Latest
                   </button>
                   <button class="px-4 py-2 bg-gray-100 text-gray-600 rounded-lg hover:bg-gray-200 transition-colors font-medium">
@@ -151,7 +151,7 @@
                 <!-- Action Buttons -->
                 <div class="flex items-center space-x-4">
                   <button class="px-4 py-2 bg-purple-100 text-purple-600 rounded-lg hover:bg-purple-200 transition-colors font-medium">
-                    <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-2" />
+                    <font-awesome-icon :icon="['fas', 'play']" class="mr-2" />
                     Play Latest
                   </button>
                   <button class="px-4 py-2 bg-gray-100 text-gray-600 rounded-lg hover:bg-gray-200 transition-colors font-medium">
@@ -225,7 +225,7 @@
                 <!-- Action Buttons -->
                 <div class="flex items-center space-x-4">
                   <button class="px-4 py-2 bg-purple-100 text-purple-600 rounded-lg hover:bg-purple-200 transition-colors font-medium">
-                    <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-2" />
+                    <font-awesome-icon :icon="['fas', 'play']" class="mr-2" />
                     Play Latest
                   </button>
                   <button class="px-4 py-2 bg-gray-100 text-gray-600 rounded-lg hover:bg-gray-200 transition-colors font-medium">
@@ -299,7 +299,7 @@
                 <!-- Action Buttons -->
                 <div class="flex items-center space-x-4">
                   <button class="px-4 py-2 bg-purple-100 text-purple-600 rounded-lg hover:bg-purple-200 transition-colors font-medium">
-                    <font-awesome-icon :icon="['fas', 'play-circle']" class="mr-2" />
+                    <font-awesome-icon :icon="['fas', 'play']" class="mr-2" />
                     Play Latest
                   </button>
                   <button class="px-4 py-2 bg-gray-100 text-gray-600 rounded-lg hover:bg-gray-200 transition-colors font-medium">

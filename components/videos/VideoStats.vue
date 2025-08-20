@@ -36,7 +36,7 @@
         <!-- Stat 1 -->
         <div class="stat-card group text-center p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2" style="background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%) !important;">
           <div class="mb-6">
-            <font-awesome-icon :icon="['fas', 'play-circle']" class="text-white text-5xl mb-4 group-hover:scale-110 transition-transform duration-300" />
+            <font-awesome-icon :icon="['fas', 'play']" class="text-white text-5xl mb-4 group-hover:scale-110 transition-transform duration-300" />
             <div class="text-4xl lg:text-5xl font-bold text-white mb-2 counter" data-target="100">100+</div>
             <div class="text-white/90 text-lg font-medium">Training Videos</div>
           </div>

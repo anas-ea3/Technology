@@ -98,7 +98,7 @@ export default Vue.extend({
         {
           id: 1,
           name: 'All Videos',
-          icon: ['fas', 'play-circle'],
+          icon: ['fas', 'play'],
           count: 120,
           active: true,
         },
