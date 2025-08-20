@@ -11,7 +11,7 @@
         </div>
         <h2 class="text-4xl lg:text-6xl font-bold mb-6 text-gray-900">
           See the 
-          <span class="bg-gradient-to-r from-primary to-primary-dark bg-clip-text text-transparent">Difference</span>
+          <span class="bg-clip-text text-transparent" style="background: linear-gradient(135deg, #703a95 0%, #532b6e 100%) !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Difference</span>
         </h2>
         <p class="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
           Compare traditional HR processes with AI-powered automation and see why thousands of organizations are making the switch

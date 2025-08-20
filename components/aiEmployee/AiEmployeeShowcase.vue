@@ -11,7 +11,7 @@
         </div>
         <h2 class="text-4xl lg:text-6xl font-bold mb-6 text-gray-900">
           Advanced AI 
-          <span class="bg-gradient-to-r from-primary to-primary-dark bg-clip-text text-transparent">Capabilities</span>
+          <span class="bg-clip-text text-transparent" style="background: linear-gradient(135deg, #703a95 0%, #532b6e 100%) !important; -webkit-background-clip: text !important; -webkit-text-fill-color: transparent !important;">Capabilities</span>
         </h2>
         <p class="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
           Discover how our AI Employee transforms everyday HR tasks into intelligent, automated workflows that save time and eliminate errors.
@@ -298,7 +298,7 @@ export default Vue.extend({
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, var(--primary-color), var(--primary-dark));
+  background: linear-gradient(90deg, #703a95, #532b6e) !important;
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -326,7 +326,7 @@ export default Vue.extend({
 }
 
 .analytics-gradient {
-  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  background: linear-gradient(135deg, #703a95, #532b6e) !important;
 }
 
 .demo-title {
@@ -500,7 +500,7 @@ export default Vue.extend({
 
 .blue-gradient { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
 .green-gradient { background: linear-gradient(135deg, #10b981, #059669); }
-.purple-gradient { background: linear-gradient(135deg, var(--primary-color), var(--primary-dark)); }
+.purple-gradient { background: linear-gradient(135deg, #703a95, #532b6e) !important; }
 .orange-gradient { background: linear-gradient(135deg, #f59e0b, #d97706); }
 .red-gradient { background: linear-gradient(135deg, #ef4444, #dc2626); }
 .teal-gradient { background: linear-gradient(135deg, #14b8a6, #0d9488); }

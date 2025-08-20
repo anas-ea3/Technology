@@ -132,7 +132,7 @@
 
         <div class="space-y-8">
           <div class="importance-item flex items-start gap-6">
-            <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center" style="background: linear-gradient(135deg, #3b82f6 0%, #a855f7 100%) !important;">
               <font-awesome-icon :icon="['fas', 'gavel']" class="text-white" />
             </div>
             <div>
@@ -146,7 +146,7 @@
           </div>
 
           <div class="importance-item flex items-start gap-6">
-            <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-green-500 to-teal-500 rounded-full flex items-center justify-center">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center" style="background: linear-gradient(135deg, #10b981 0%, #14b8a6 100%) !important;">
               <font-awesome-icon :icon="['fas', 'handshake']" class="text-white" />
             </div>
             <div>
@@ -160,7 +160,7 @@
           </div>
 
           <div class="importance-item flex items-start gap-6">
-            <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center" style="background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%) !important;">
               <font-awesome-icon :icon="['fas', 'chart-line']" class="text-white" />
             </div>
             <div>
@@ -174,7 +174,7 @@
           </div>
 
           <div class="importance-item flex items-start gap-6">
-            <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-orange-500 to-red-500 rounded-full flex items-center justify-center">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center" style="background: linear-gradient(135deg, #f97316 0%, #ef4444 100%) !important;">
               <font-awesome-icon :icon="['fas', 'dollar-sign']" class="text-white" />
             </div>
             <div>
