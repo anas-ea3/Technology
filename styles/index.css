@@ -1,0 +1,94 @@
+:root {
+  --primary-color: #703a95;
+  --primary-dark: #532b6e;
+  --primary-light: #f1ebf4;
+  --gary-color: #f1f1f1;
+  --light-gray-color: #f5f5f5;
+}
+
+*,
+html {
+  font-family: 'Asap', sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.page-section {
+  margin-top: 4rem !important;
+  margin-bottom: 4rem !important;
+  padding: 60px 0px;
+}
+
+.page-section-container {
+  max-width: 1200px;
+}
+
+/* Layout */
+.container {
+  max-width: 1300px !important;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid #d1d5db;
+  padding-left: 0.75rem;
+  padding-right: 1.75rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  border-radius: 4px;
+  width: 100%;
+  outline: none;
+}
+
+/* Button */
+.btn {
+  @apply inline-block px-4 py-3 rounded-md text-sm shadow-xl;
+}
+
+.btn-primary {
+  @apply bg-primary text-white;
+}
+
+.btn-outline {
+  @apply border border-primary text-primary;
+}
+
+.btn-primary:hover {
+  @apply bg-primaryDark;
+}
+
+.section-header h1 {
+  @apply text-4xl mb-3 font-semibold;
+}
+
+.section-header h2 {
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+.section-header p {
+  @apply text-base text-gray-600 leading-7;
+}
+
+@media screen and (max-width: 600px) {
+  .section-header p {
+    @apply px-2;
+  }
+}
+
+.demo-container {
+  @apply bg-primary p-10 flex flex-col justify-center;
+}
+
+.demo-container h1 {
+  @apply text-white text-center font-semibold text-2xl;
+}
+
+.demo-container p {
+  @apply text-gray-100 text-center text-base mt-2;
+}
