@@ -13,6 +13,15 @@ interface GratuityResult {
     days: number;
     totalDays: number;
   };
+  eligible: boolean;
+  capped: boolean;
+  warning: string | null;
+  serviceYears: number;
+  dailyWage: number;
+  remainingToEligibility?: {
+    months: number;
+    days: number;
+  };
 }
 
 interface FormErrors {
@@ -27,34 +36,44 @@ interface FormErrors {
  * Calculates end-of-service benefits according to UAE Labour Law
  * Federal Decree-Law No. 33 of 2021.
  *
+ * Includes pro-rata calculation for partial years after completing 1 full year.
+ *
  * @param salary - Monthly basic salary in AED
- * @param completedYears - COMPLETED full years of service only
- * @returns Calculated gratuity amount with cap applied
+ * @param serviceInYears - Total years of service including partial years
+ * @returns Object with gratuity amount, capped status, and other details
  */
-function calculateGratuity(salary: number, completedYears: number): number {
-  // UAE Labour Law: Minimum 1 completed year required for gratuity eligibility
-  if (completedYears < 1) {
-    return 0;
-  }
+function calculateGratuity(
+  salary: number,
+  serviceInYears: number
+): { amount: number; capped: boolean; dailyWage: number } {
+  // Calculate daily wage: Basic Salary ÷ 30
+  const dailyWage = salary / 30;
+
+  // Note: Eligibility check (minimum 365 days) is done in handleCalculate
+  // This function assumes the employee is eligible and calculates the gratuity
 
   let gratuity = 0;
 
-  // First 5 completed years: 21 days per year
-  const yearsInFirstSlab = Math.min(completedYears, 5);
-  gratuity = yearsInFirstSlab * salary * 21;
-
-  // Additional completed years beyond 5: 30 days per year
-  if (completedYears > 5) {
-    const yearsInSecondSlab = completedYears - 5;
-    gratuity += yearsInSecondSlab * salary * 30;
+  if (serviceInYears <= 5) {
+    // First 5 years: 21 days of basic salary per year
+    gratuity = serviceInYears * 21 * dailyWage;
+  } else {
+    // First 5 years: 21 days per year
+    const first5Years = 5 * 21 * dailyWage;
+    // Beyond 5 years: 30 days per year
+    const beyondYears = (serviceInYears - 5) * 30 * dailyWage;
+    gratuity = first5Years + beyondYears;
   }
-
-  // Convert day-units to AED (divide by 30 days)
-  gratuity = gratuity / 30;
 
   // Apply statutory cap: maximum 2 years of basic salary (24 × monthly salary)
   const maxGratuity = salary * 24;
-  return Math.min(gratuity, maxGratuity);
+  const capped = gratuity > maxGratuity;
+
+  return {
+    amount: Math.min(gratuity, maxGratuity),
+    capped,
+    dailyWage,
+  };
 }
 
 /**
@@ -77,17 +96,22 @@ function formatCurrency(amount: number): string {
  *
  * @param firstDay - First working day
  * @param lastDay - Last working day
- * @returns Tenure object with years, months, days, and total days
+ * @returns Tenure object with years, months, days, total days, and totalYears (decimal)
  */
 function calculateTenure(firstDay: Date, lastDay: Date): {
   years: number;
   months: number;
   days: number;
   totalDays: number;
+  totalYears: number;
 } {
   // Calculate total days
   const timeDiff = lastDay.getTime() - firstDay.getTime();
   const totalDays = Math.ceil(timeDiff / (1000 * 60 * 60 * 24));
+
+  // Calculate total years as decimal (for pro-rata calculation)
+  // Using 365.25 to account for leap years
+  const totalYears = totalDays / 365.25;
 
   // Calculate years, months, days
   let years = lastDay.getFullYear() - firstDay.getFullYear();
@@ -109,10 +133,10 @@ function calculateTenure(firstDay: Date, lastDay: Date): {
 
   // Ensure no negative values
   if (totalDays < 0) {
-    return { years: 0, months: 0, days: 0, totalDays: 0 };
+    return { years: 0, months: 0, days: 0, totalDays: 0, totalYears: 0 };
   }
 
-  return { years, months, days, totalDays };
+  return { years, months, days, totalDays, totalYears };
 }
 
 /**
@@ -211,13 +235,50 @@ export default function GratuityCalculatorPage() {
     const salary = Number(basicSalary);
     const tenure = calculateTenure(firstWorkingDay, lastWorkingDay);
 
-    // Use COMPLETED years only (not fractional) - UAE Labour Law requirement
-    const completedYears = tenure.years;
-    const gratuityAmount = calculateGratuity(salary, completedYears);
+    // Use total years including partial years for pro-rata calculation
+    const serviceInYears = tenure.totalYears;
+
+    // Check if eligible (minimum 365 days / 1 year of service)
+    // Using 365 days for eligibility check (not 365.25) to handle exact year boundaries
+    if (tenure.totalDays < 365) {
+      // Calculate remaining time to eligibility
+      const remainingDays = 365 - tenure.totalDays;
+      const remainingMonths = Math.floor(remainingDays / 30);
+      const remainingDaysAfterMonths = remainingDays % 30;
+
+      setGratuityResult({
+        amount: 0,
+        tenure,
+        eligible: false,
+        capped: false,
+        warning: null,
+        serviceYears: serviceInYears,
+        dailyWage: salary / 30,
+        remainingToEligibility: {
+          months: remainingMonths,
+          days: remainingDaysAfterMonths,
+        },
+      });
+      return;
+    }
+
+    const { amount, capped, dailyWage } = calculateGratuity(salary, serviceInYears);
+
+    // Check for Article 44 warning
+    let warning: string | null = null;
+    if (reasonForExit === "article44") {
+      warning =
+        "Termination under Article 44 (gross misconduct) may affect your gratuity entitlement. The employer must prove misconduct, and final determination may require a court ruling.";
+    }
 
     setGratuityResult({
-      amount: gratuityAmount,
+      amount,
       tenure,
+      eligible: true,
+      capped,
+      warning,
+      serviceYears: serviceInYears,
+      dailyWage,
     });
   };
 
@@ -352,10 +413,12 @@ export default function GratuityCalculatorPage() {
                       className="h-10 w-full rounded-lg border-2 border-input bg-muted px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
                       aria-label="Reason for exit"
                     >
+                      <option value="">Select reason</option>
                       <option value="resignation">Resignation</option>
-                     
-                      <option value="end-of-contract">End of Contract</option>
-                      <option value="termination">Termination</option>
+                      <option value="termination">Termination by Employer</option>
+                      <option value="end-of-contract">Contract Completion / End of Contract</option>
+                      <option value="mutual-agreement">Mutual Agreement</option>
+                      <option value="article44">Termination for Gross Misconduct (Article 44)</option>
                     </select>
                     {errors.reasonForExit && (
                       <p className="mt-1 text-xs text-red-500">{errors.reasonForExit}</p>
@@ -372,28 +435,112 @@ export default function GratuityCalculatorPage() {
                 </button>
 
                 {/* Result Section */}
-                <div className="rounded-xl border-2 border-dashed border-border bg-gradient-to-br from-muted to-card p-5 text-center sm:rounded-2xl sm:p-6 md:p-8">
-                  <p className="mb-1.5 text-xs font-medium text-muted-foreground sm:mb-2 sm:text-sm">
-                    Total Gratuity Payable
-                  </p>
-                  <p className="mb-1.5 text-2xl font-bold text-primary break-words sm:mb-2 sm:text-3xl md:text-4xl lg:text-5xl">
-                    {formatCurrency(gratuityResult?.amount ?? 0)}
-                  </p>
-                  {gratuityResult && (
-                    <p className="text-xs text-muted-foreground sm:text-sm">
-                      Based on {formatTenure(gratuityResult.tenure)} of service
-                    </p>
+                <div
+                  className={`rounded-xl border-2 border-dashed p-5 text-center sm:rounded-2xl sm:p-6 md:p-8 ${
+                    gratuityResult && !gratuityResult.eligible
+                      ? "border-muted-foreground/30 bg-muted/50"
+                      : gratuityResult?.warning
+                        ? "border-amber-500/50 bg-amber-50"
+                        : "border-border bg-gradient-to-br from-muted to-card"
+                  }`}
+                >
+                  {/* State 1 & 2: Eligible - Show Amount (with optional cap notice) */}
+                  {(!gratuityResult || (gratuityResult.eligible && !gratuityResult.warning)) && (
+                    <>
+                      <p className="mb-1.5 text-xs font-medium text-muted-foreground sm:mb-2 sm:text-sm">
+                        Total Gratuity Payable
+                      </p>
+                      <p className="mb-1.5 text-2xl font-bold text-primary break-words sm:mb-2 sm:text-3xl md:text-4xl lg:text-5xl">
+                        {formatCurrency(gratuityResult?.amount ?? 0)}
+                      </p>
+                      {gratuityResult && (
+                        <>
+                          <p className="text-xs text-muted-foreground sm:text-sm">
+                            Based on {formatTenure(gratuityResult.tenure)} of service
+                          </p>
+                          {gratuityResult.capped && (
+                            <p className="mt-2 text-xs text-amber-600 font-medium">
+                              Maximum cap of 2 years&apos; salary applied
+                            </p>
+                          )}
+                        </>
+                      )}
+                    </>
+                  )}
+
+                  {/* State 3: Article 44 - Show Amount with Warning */}
+                  {gratuityResult?.eligible && gratuityResult.warning && (
+                    <>
+                      <p className="mb-1.5 text-xs font-medium text-amber-700 sm:mb-2 sm:text-sm">
+                        Estimated Gratuity
+                      </p>
+                      <p className="mb-1.5 text-2xl font-bold text-amber-600 break-words sm:mb-2 sm:text-3xl md:text-4xl lg:text-5xl">
+                        {formatCurrency(gratuityResult.amount)}
+                      </p>
+                      <p className="text-xs text-muted-foreground sm:text-sm">
+                        Based on {formatTenure(gratuityResult.tenure)} of service
+                      </p>
+                      {gratuityResult.capped && (
+                        <p className="mt-2 text-xs text-amber-600 font-medium">
+                          Maximum cap of 2 years&apos; salary applied
+                        </p>
+                      )}
+                      <div className="mt-4 rounded-lg bg-amber-100 p-3 text-left">
+                        <p className="text-xs text-amber-800 leading-relaxed">
+                          <span className="font-bold">⚠️ Warning:</span> {gratuityResult.warning}
+                        </p>
+                      </div>
+                    </>
+                  )}
+
+                  {/* State 4: Not Eligible - Less Than 1 Year */}
+                  {gratuityResult && !gratuityResult.eligible && (
+                    <>
+                      <p className="mb-1.5 text-xs font-semibold text-muted-foreground sm:mb-2 sm:text-sm">
+                        Not Eligible for Gratuity
+                      </p>
+                      <p className="mb-3 text-lg font-bold text-muted-foreground/70 sm:text-xl md:text-2xl">
+                        —
+                      </p>
+                      <p className="text-xs text-muted-foreground sm:text-sm leading-relaxed">
+                        You must complete at least 1 year of continuous service to be entitled to
+                        end-of-service gratuity.
+                      </p>
+                      <div className="mt-4 rounded-lg bg-muted p-3">
+                        <p className="text-xs text-muted-foreground">
+                          <span className="font-semibold">Your service period:</span>{" "}
+                          {formatTenure(gratuityResult.tenure)}
+                        </p>
+                        {gratuityResult.remainingToEligibility && (
+                          <p className="mt-1 text-xs text-muted-foreground">
+                            <span className="font-semibold">Remaining:</span>{" "}
+                            {gratuityResult.remainingToEligibility.months > 0 &&
+                              `${gratuityResult.remainingToEligibility.months} month${gratuityResult.remainingToEligibility.months !== 1 ? "s" : ""}`}
+                            {gratuityResult.remainingToEligibility.months > 0 &&
+                              gratuityResult.remainingToEligibility.days > 0 &&
+                              ", "}
+                            {gratuityResult.remainingToEligibility.days > 0 &&
+                              `${gratuityResult.remainingToEligibility.days} day${gratuityResult.remainingToEligibility.days !== 1 ? "s" : ""}`}{" "}
+                            to eligibility
+                          </p>
+                        )}
+                      </div>
+                    </>
                   )}
                 </div>
 
                 {/* Disclaimer */}
-                <div className="mt-4 rounded-lg border border-border bg-muted/50 px-3 py-2 text-center">
-                  <p className="mb-1 text-[10px] font-semibold text-foreground">
+                <div className="mt-4 rounded-lg border border-border bg-muted/50 px-3 py-3 text-center">
+                  <p className="mb-1.5 text-[10px] font-semibold text-foreground">
                     Disclaimer
                   </p>
                   <p className="text-[10px] text-muted-foreground leading-snug">
-                    Estimates based on UAE Labour Law No. 33 of 2021. For guidance only —
-                    actual amounts may vary based on your employment contract.
+                    Estimates based on UAE Labour Law (Federal Decree-Law No. 33 of 2021, Article
+                    51). Calculated on basic salary only — excludes allowances, housing, transport,
+                    and bonuses. Unpaid leave is excluded from service calculations. Applies to UAE
+                    private sector only (excludes DIFC &amp; ADGM). Actual amounts may vary based on
+                    your employment contract. For official matters, consult MOHRE or a legal
+                    professional.
                   </p>
                 </div>
               </div>
