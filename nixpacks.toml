@@ -1,0 +1,24 @@
+# Nixpacks configuration for RadixHR Website
+# Use Bun instead of npm - completely override default behavior
+
+providers = []
+
+[phases.setup]
+nixPkgs = ["nodejs", "bun", "openssl"]
+
+[phases.install]
+dependsOn = ["setup"]
+cmds = ["bun install"]
+
+[phases.build]
+dependsOn = ["install"]
+cmds = ["bun run build"]
+
+[start]
+cmd = "bun run start"
+
+[variables]
+NODE_ENV = "production"
+NEXT_TELEMETRY_DISABLED = "1"
+PORT = "3000"
+HOSTNAME = "0.0.0.0"

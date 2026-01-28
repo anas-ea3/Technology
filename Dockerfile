@@ -1,30 +1,60 @@
-# Build stage
-FROM node:18-alpine AS builder
+# syntax=docker/dockerfile:1
 
+# Base image with Node.js for building
+FROM node:22-alpine AS base
+
+# Install dependencies only when needed
+FROM base AS deps
 WORKDIR /app
 
 # Copy package files
-COPY package*.json ./
-RUN npm ci && npm cache clean --force
+COPY package.json ./
 
-# Copy source code
+# Install dependencies
+RUN npm install
+
+# Rebuild the source code only when needed
+FROM base AS builder
+WORKDIR /app
+
+# Copy dependencies from deps stage
+COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 
-# Generate static site
-RUN npm run generate
+# Set environment variables for build
+ENV NEXT_TELEMETRY_DISABLED=1
+ENV NODE_ENV=production
 
-# Production stage
-FROM nginx:alpine
+# Build the application
+RUN npm run build
 
-# Copy built files from dist directory to nginx html directory
-COPY --from=builder /app/dist /usr/share/nginx/html
+# Production image - use lightweight node alpine
+FROM node:22-alpine AS runner
+WORKDIR /app
 
-# Create index.html from 200.html for proper routing
-RUN ln -sf /usr/share/nginx/html/200.html /usr/share/nginx/html/index.html
+ENV NODE_ENV=production
+ENV NEXT_TELEMETRY_DISABLED=1
 
-# Copy nginx config if you have custom config (optional)
-# COPY nginx.conf /etc/nginx/nginx.conf
+# Create a non-root user
+RUN addgroup --system --gid 1001 nodejs
+RUN adduser --system --uid 1001 nextjs
 
-EXPOSE 80
+# Copy necessary files from builder
+COPY --from=builder /app/public ./public
 
-CMD ["nginx", "-g", "daemon off;"]
+# Set the correct permission for prerender cache
+RUN mkdir .next
+RUN chown nextjs:nodejs .next
+
+# Automatically leverage output traces to reduce image size
+COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
+COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+
+USER nextjs
+
+EXPOSE 3000
+
+ENV PORT=3000
+ENV HOSTNAME="0.0.0.0"
+
+CMD ["node", "server.js"]

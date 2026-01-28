@@ -1,0 +1,12 @@
+export { AutomationSection } from "./AutomationSection";
+export { CTASection } from "./CTASection";
+export { DemoForm } from "./DemoForm";
+export { FAQ } from "./FAQ";
+export { FeaturesBento } from "./FeaturesBento";
+export { Hero } from "./Hero";
+export { HeroBanner } from "./HeroBanner";
+export { Industries } from "./Industries";
+export { LogoCloud } from "./LogoCloud";
+export { ResultsSection } from "./ResultsSection";
+export { Testimonials } from "./Testimonials";
+export { AIShowcase } from "./AIShowcase";

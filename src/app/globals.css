@@ -1,0 +1,128 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Primary Colors - Purple based (#703a95) */
+  --primary: #703a95;
+  --primary-foreground: #ffffff;
+
+  /* Secondary Colors */
+  --secondary: oklch(0.95 0.01 70);
+  --secondary-foreground: oklch(0.15 0.01 50);
+
+  /* Accent - Darker Purple (#532b6e) */
+  --accent: #532b6e;
+  --accent-foreground: #ffffff;
+
+  /* Background & Foreground */
+  --background: oklch(0.98 0.005 70);
+  --foreground: oklch(0.15 0.01 50);
+
+  /* Card & Popover */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.15 0.01 50);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.15 0.01 50);
+
+  /* Muted */
+  --muted: oklch(0.93 0.008 70);
+  --muted-foreground: oklch(0.45 0.01 50);
+
+  /* Border & Input */
+  --border: oklch(0.9 0.008 70);
+  --input: oklch(0.9 0.008 70);
+  --ring: #703a95;
+
+  /* Destructive */
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(1 0 0);
+
+  /* Radius */
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+.dark {
+  --primary: #703a95;
+  --primary-foreground: #ffffff;
+  --secondary: oklch(0.22 0.01 50);
+  --secondary-foreground: oklch(0.95 0.01 70);
+  --accent: #532b6e;
+  --accent-foreground: #ffffff;
+  --background: oklch(0.14 0.01 50);
+  --foreground: oklch(0.95 0.01 70);
+  --card: oklch(0.17 0.01 50);
+  --card-foreground: oklch(0.95 0.01 70);
+  --popover: oklch(0.17 0.01 50);
+  --popover-foreground: oklch(0.95 0.01 70);
+  --muted: oklch(0.24 0.01 50);
+  --muted-foreground: oklch(0.6 0.01 50);
+  --border: oklch(0.24 0.01 50);
+  --input: oklch(0.24 0.01 50);
+  --ring: #703a95;
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(1 0 0);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Marquee animations for automation section */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+.animate-marquee-slow {
+  animation: marquee 45s linear infinite;
+}
+
+.animate-marquee-fast {
+  animation: marquee 20s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-reverse 30s linear infinite;
+}
+
