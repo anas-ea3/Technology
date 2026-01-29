@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Footer, Navbar } from "@/components/layout";
 import { FAQSchema, BreadcrumbSchema } from "@/components/seo";
 import { GratuityFAQ, gratuityFaqItems } from "@/components/tools/GratuityFAQ";
+import { Calculator } from "lucide-react";
 
 interface GratuityResult {
   amount: number;
@@ -283,7 +284,7 @@ export default function GratuityCalculatorPage() {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-white">
       {/* SEO Schema */}
       <BreadcrumbSchema
         items={[
@@ -297,14 +298,40 @@ export default function GratuityCalculatorPage() {
 
       <main>
         {/* Hero Section - Calculator */}
-        <section className="relative bg-gradient-to-br from-muted via-white to-muted pt-20 pb-6 sm:pt-24 sm:pb-8 md:pt-28 md:pb-10 lg:pt-32 lg:pb-12">
-          <div className="mx-auto max-w-5xl px-4 sm:px-6">
+        <section className="relative overflow-hidden bg-gradient-to-b from-white via-[#fdf4ff] to-white pt-24 pb-8 sm:pt-28 sm:pb-10 md:pt-32 md:pb-12 lg:pt-36 lg:pb-14">
+          {/* Background decorations */}
+          <div className="pointer-events-none absolute inset-0">
+            {/* Gradient blob */}
+            <div className="absolute left-1/2 top-20 h-96 w-[800px] -translate-x-1/2 rounded-full bg-gradient-to-r from-[#703a95]/20 via-[#ec4899]/15 to-[#8b5cf6]/20 blur-3xl" />
+            {/* Grid pattern */}
+            <div
+              className="absolute inset-0 opacity-[0.03]"
+              style={{
+                backgroundImage: `
+                  linear-gradient(#703a95 1px, transparent 1px),
+                  linear-gradient(90deg, #703a95 1px, transparent 1px)
+                `,
+                backgroundSize: "60px 60px",
+              }}
+            />
+          </div>
+
+          <div className="relative mx-auto max-w-5xl px-4 sm:px-6">
             {/* Page Title */}
-            <div className="mb-4 px-2 text-center sm:mb-6 sm:px-0 md:mb-10 lg:mb-12">
-              <h1 className="mb-2 break-words text-xl font-bold leading-tight tracking-tight text-foreground sm:mb-3 sm:text-2xl sm:leading-snug md:text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl">
-                Gratuity Calculator UAE
+            <div className="mb-6 px-2 text-center sm:mb-8 sm:px-0 md:mb-10 lg:mb-12">
+              {/* Badge */}
+              <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#703a95]/20 bg-[#703a95]/5 px-4 py-1.5 text-sm font-medium text-[#703a95]">
+                <Calculator className="h-4 w-4" />
+                Free Calculator
+              </span>
+
+              <h1 className="mb-3 text-3xl font-bold tracking-tight text-zinc-900 sm:text-4xl md:text-5xl lg:text-6xl">
+                Gratuity Calculator{" "}
+                <span className="bg-gradient-to-r from-[#703a95] to-[#ec4899] bg-clip-text text-transparent">
+                  UAE
+                </span>
               </h1>
-              <p className="mx-auto max-w-full px-1 text-sm text-muted-foreground sm:max-w-2xl sm:px-0 sm:text-base md:text-lg">
+              <p className="mx-auto max-w-2xl text-base text-zinc-600 sm:text-lg">
                 Calculate your end-of-service benefits as per UAE Labour Law
                 instantly. Enter your salary, employment dates, and reason for exit below.
               </p>
@@ -312,15 +339,15 @@ export default function GratuityCalculatorPage() {
 
             {/* Calculator Card */}
             <div className="mx-auto max-w-3xl">
-              <div className="rounded-2xl border border-border bg-card p-5 shadow-xl sm:rounded-3xl sm:p-8 md:p-12">
+              <div className="rounded-2xl border border-zinc-200/60 bg-white p-5 shadow-xl sm:rounded-3xl sm:p-8 md:p-12">
                 {/* Form Grid */}
                 <div className="grid grid-cols-1 gap-x-6 gap-y-6 sm:grid-cols-2 sm:gap-y-8">
                   {/* Last drawn basic salary */}
                   <div>
-                    <label className="mb-2 block text-sm font-semibold text-foreground">
+                    <label className="mb-2 block text-sm font-semibold text-zinc-900">
                       Last drawn basic salary
                     </label>
-                    <div className="flex h-10 w-full items-center rounded-lg border-2 border-input bg-muted px-3 py-2 focus-within:border-primary focus-within:ring-2 focus-within:ring-ring">
+                    <div className="flex h-11 w-full items-center rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-2 focus-within:border-[#703a95] focus-within:ring-2 focus-within:ring-[#703a95]/20">
                       <input
                         type="number"
                         min="0"
@@ -332,11 +359,11 @@ export default function GratuityCalculatorPage() {
                             setErrors({ ...errors, basicSalary: undefined });
                           }
                         }}
-                        className="w-full bg-transparent text-right text-sm font-bold text-foreground focus:outline-none"
+                        className="w-full bg-transparent text-right text-sm font-bold text-zinc-900 focus:outline-none"
                         placeholder="0"
                         aria-label="Last drawn basic salary in AED"
                       />
-                      <span className="ml-2 text-sm font-medium text-muted-foreground">AED</span>
+                      <span className="ml-2 text-sm font-medium text-zinc-500">AED</span>
                     </div>
                     {errors.basicSalary && (
                       <p className="mt-1 text-xs text-red-500">{errors.basicSalary}</p>
@@ -345,7 +372,7 @@ export default function GratuityCalculatorPage() {
 
                   {/* First working day */}
                   <div>
-                    <label className="mb-2 block text-sm font-semibold text-foreground">
+                    <label className="mb-2 block text-sm font-semibold text-zinc-900">
                       First working day
                     </label>
                     <input
@@ -362,7 +389,7 @@ export default function GratuityCalculatorPage() {
                           setErrors({ ...errors, firstWorkingDay: undefined });
                         }
                       }}
-                      className="h-10 w-full rounded-lg border-2 border-input bg-muted px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
+                      className="h-11 w-full rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-2 text-sm text-zinc-900 focus:border-[#703a95] focus:outline-none focus:ring-2 focus:ring-[#703a95]/20"
                       aria-label="First working day"
                     />
                     {errors.firstWorkingDay && (
@@ -372,7 +399,7 @@ export default function GratuityCalculatorPage() {
 
                   {/* Last working day */}
                   <div>
-                    <label className="mb-2 block text-sm font-semibold text-foreground">
+                    <label className="mb-2 block text-sm font-semibold text-zinc-900">
                       Last working day
                     </label>
                     <input
@@ -389,7 +416,7 @@ export default function GratuityCalculatorPage() {
                           setErrors({ ...errors, lastWorkingDay: undefined });
                         }
                       }}
-                      className="h-10 w-full rounded-lg border-2 border-input bg-muted px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
+                      className="h-11 w-full rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-2 text-sm text-zinc-900 focus:border-[#703a95] focus:outline-none focus:ring-2 focus:ring-[#703a95]/20"
                       aria-label="Last working day"
                     />
                     {errors.lastWorkingDay && (
@@ -399,7 +426,7 @@ export default function GratuityCalculatorPage() {
 
                   {/* Reason for exit */}
                   <div>
-                    <label className="mb-2 block text-sm font-semibold text-foreground">
+                    <label className="mb-2 block text-sm font-semibold text-zinc-900">
                       Reason for exit
                     </label>
                     <select
@@ -410,7 +437,7 @@ export default function GratuityCalculatorPage() {
                           setErrors({ ...errors, reasonForExit: undefined });
                         }
                       }}
-                      className="h-10 w-full rounded-lg border-2 border-input bg-muted px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
+                      className="h-11 w-full rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-2 text-sm text-zinc-900 focus:border-[#703a95] focus:outline-none focus:ring-2 focus:ring-[#703a95]/20"
                       aria-label="Reason for exit"
                     >
                       <option value="">Select reason</option>
@@ -429,37 +456,37 @@ export default function GratuityCalculatorPage() {
                 {/* Calculate Button */}
                 <button
                   onClick={handleCalculate}
-                  className="w-full h-11 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-colors mt-6 mb-6"
+                  className="mt-6 mb-6 h-12 w-full rounded-xl bg-gradient-to-r from-[#703a95] to-[#532b6e] font-semibold text-white shadow-sm transition-all hover:shadow-md hover:shadow-[#703a95]/20"
                 >
                   Calculate gratuity
                 </button>
 
                 {/* Result Section */}
                 <div
-                  className={`rounded-xl border-2 border-dashed p-5 text-center sm:rounded-2xl sm:p-6 md:p-8 ${
+                  className={`rounded-2xl border-2 border-dashed p-5 text-center sm:p-6 md:p-8 ${
                     gratuityResult && !gratuityResult.eligible
-                      ? "border-muted-foreground/30 bg-muted/50"
+                      ? "border-zinc-300 bg-zinc-50"
                       : gratuityResult?.warning
-                        ? "border-amber-500/50 bg-amber-50"
-                        : "border-border bg-gradient-to-br from-muted to-card"
+                        ? "border-amber-400 bg-amber-50"
+                        : "border-[#703a95]/30 bg-gradient-to-br from-[#fdf4ff] to-white"
                   }`}
                 >
                   {/* State 1 & 2: Eligible - Show Amount (with optional cap notice) */}
                   {(!gratuityResult || (gratuityResult.eligible && !gratuityResult.warning)) && (
                     <>
-                      <p className="mb-1.5 text-xs font-medium text-muted-foreground sm:mb-2 sm:text-sm">
+                      <p className="mb-1.5 text-xs font-medium text-zinc-500 sm:mb-2 sm:text-sm">
                         Total Gratuity Payable
                       </p>
-                      <p className="mb-1.5 text-2xl font-bold text-primary break-words sm:mb-2 sm:text-3xl md:text-4xl lg:text-5xl">
+                      <p className="mb-1.5 break-words text-2xl font-bold text-[#703a95] sm:mb-2 sm:text-3xl md:text-4xl lg:text-5xl">
                         {formatCurrency(gratuityResult?.amount ?? 0)}
                       </p>
                       {gratuityResult && (
                         <>
-                          <p className="text-xs text-muted-foreground sm:text-sm">
+                          <p className="text-xs text-zinc-500 sm:text-sm">
                             Based on {formatTenure(gratuityResult.tenure)} of service
                           </p>
                           {gratuityResult.capped && (
-                            <p className="mt-2 text-xs text-amber-600 font-medium">
+                            <p className="mt-2 text-xs font-medium text-amber-600">
                               Maximum cap of 2 years&apos; salary applied
                             </p>
                           )}
@@ -474,20 +501,20 @@ export default function GratuityCalculatorPage() {
                       <p className="mb-1.5 text-xs font-medium text-amber-700 sm:mb-2 sm:text-sm">
                         Estimated Gratuity
                       </p>
-                      <p className="mb-1.5 text-2xl font-bold text-amber-600 break-words sm:mb-2 sm:text-3xl md:text-4xl lg:text-5xl">
+                      <p className="mb-1.5 break-words text-2xl font-bold text-amber-600 sm:mb-2 sm:text-3xl md:text-4xl lg:text-5xl">
                         {formatCurrency(gratuityResult.amount)}
                       </p>
-                      <p className="text-xs text-muted-foreground sm:text-sm">
+                      <p className="text-xs text-zinc-500 sm:text-sm">
                         Based on {formatTenure(gratuityResult.tenure)} of service
                       </p>
                       {gratuityResult.capped && (
-                        <p className="mt-2 text-xs text-amber-600 font-medium">
+                        <p className="mt-2 text-xs font-medium text-amber-600">
                           Maximum cap of 2 years&apos; salary applied
                         </p>
                       )}
-                      <div className="mt-4 rounded-lg bg-amber-100 p-3 text-left">
-                        <p className="text-xs text-amber-800 leading-relaxed">
-                          <span className="font-bold">⚠️ Warning:</span> {gratuityResult.warning}
+                      <div className="mt-4 rounded-xl bg-amber-100 p-3 text-left">
+                        <p className="text-xs leading-relaxed text-amber-800">
+                          <span className="font-bold">Warning:</span> {gratuityResult.warning}
                         </p>
                       </div>
                     </>
@@ -496,23 +523,23 @@ export default function GratuityCalculatorPage() {
                   {/* State 4: Not Eligible - Less Than 1 Year */}
                   {gratuityResult && !gratuityResult.eligible && (
                     <>
-                      <p className="mb-1.5 text-xs font-semibold text-muted-foreground sm:mb-2 sm:text-sm">
+                      <p className="mb-1.5 text-xs font-semibold text-zinc-500 sm:mb-2 sm:text-sm">
                         Not Eligible for Gratuity
                       </p>
-                      <p className="mb-3 text-lg font-bold text-muted-foreground/70 sm:text-xl md:text-2xl">
+                      <p className="mb-3 text-lg font-bold text-zinc-400 sm:text-xl md:text-2xl">
                         —
                       </p>
-                      <p className="text-xs text-muted-foreground sm:text-sm leading-relaxed">
+                      <p className="text-xs leading-relaxed text-zinc-500 sm:text-sm">
                         You must complete at least 1 year of continuous service to be entitled to
                         end-of-service gratuity.
                       </p>
-                      <div className="mt-4 rounded-lg bg-muted p-3">
-                        <p className="text-xs text-muted-foreground">
+                      <div className="mt-4 rounded-xl bg-zinc-100 p-3">
+                        <p className="text-xs text-zinc-600">
                           <span className="font-semibold">Your service period:</span>{" "}
                           {formatTenure(gratuityResult.tenure)}
                         </p>
                         {gratuityResult.remainingToEligibility && (
-                          <p className="mt-1 text-xs text-muted-foreground">
+                          <p className="mt-1 text-xs text-zinc-600">
                             <span className="font-semibold">Remaining:</span>{" "}
                             {gratuityResult.remainingToEligibility.months > 0 &&
                               `${gratuityResult.remainingToEligibility.months} month${gratuityResult.remainingToEligibility.months !== 1 ? "s" : ""}`}
@@ -530,11 +557,11 @@ export default function GratuityCalculatorPage() {
                 </div>
 
                 {/* Disclaimer */}
-                <div className="mt-4 rounded-lg border border-border bg-muted/50 px-3 py-3 text-center">
-                  <p className="mb-1.5 text-[10px] font-semibold text-foreground">
+                <div className="mt-4 rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-3 text-center">
+                  <p className="mb-1.5 text-[10px] font-semibold text-zinc-700">
                     Disclaimer
                   </p>
-                  <p className="text-[10px] text-muted-foreground leading-snug">
+                  <p className="text-[10px] leading-snug text-zinc-500">
                     Estimates based on UAE Labour Law (Federal Decree-Law No. 33 of 2021, Article
                     51). Calculated on basic salary only — excludes allowances, housing, transport,
                     and bonuses. Unpaid leave is excluded from service calculations. Applies to UAE
@@ -549,51 +576,56 @@ export default function GratuityCalculatorPage() {
         </section>
 
         {/* Quick Facts Section - Featured Snippet Optimized */}
-        <section className="bg-background py-6 sm:py-8">
+        <section className="bg-white py-12 sm:py-16">
           <div className="mx-auto max-w-5xl px-4 sm:px-6">
-            <h2 className="mb-6 text-center text-xl font-bold text-foreground sm:mb-8 sm:text-2xl">
-              UAE Gratuity Quick Facts
-            </h2>
+            <div className="mb-8 text-center sm:mb-10">
+              <span className="text-xs font-semibold uppercase tracking-wider text-[#703a95]">
+                Quick Reference
+              </span>
+              <h2 className="mt-2 text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl">
+                UAE Gratuity Quick Facts
+              </h2>
+            </div>
             <div className="grid gap-4 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
-              <div className="rounded-xl border border-border bg-muted p-4 sm:p-5">
-                <div className="mb-2 text-2xl font-bold text-primary sm:text-3xl">
+              <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md sm:p-6">
+                <div className="mb-2 text-2xl font-bold text-[#703a95] sm:text-3xl">
                   1 Year
                 </div>
-                <p className="text-xs text-muted-foreground sm:text-sm">
+                <p className="text-sm text-zinc-600">
                   Minimum service required for gratuity eligibility
                 </p>
               </div>
-              <div className="rounded-xl border border-border bg-muted p-4 sm:p-5">
-                <div className="mb-2 text-2xl font-bold text-primary sm:text-3xl">14 Days</div>
-                <p className="text-xs text-muted-foreground sm:text-sm">
+              <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md sm:p-6">
+                <div className="mb-2 text-2xl font-bold text-[#703a95] sm:text-3xl">14 Days</div>
+                <p className="text-sm text-zinc-600">
                   Employer must pay gratuity within this timeline
                 </p>
               </div>
-              <div className="rounded-xl border border-border bg-muted p-4 sm:p-5">
-                <div className="mb-2 text-2xl font-bold text-primary sm:text-3xl">21 Days</div>
-                <p className="text-xs text-muted-foreground sm:text-sm">
+              <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md sm:p-6">
+                <div className="mb-2 text-2xl font-bold text-[#703a95] sm:text-3xl">21 Days</div>
+                <p className="text-sm text-zinc-600">
                   Gratuity rate per year (for first 5 years)
                 </p>
               </div>
-              <div className="rounded-xl border border-border bg-muted p-4 sm:p-5">
-                <div className="mb-2 text-2xl font-bold text-primary sm:text-3xl">30 Days</div>
-                <p className="text-xs text-muted-foreground sm:text-sm">
+              <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md sm:p-6">
+                <div className="mb-2 text-2xl font-bold text-[#703a95] sm:text-3xl">30 Days</div>
+                <p className="text-sm text-zinc-600">
                   Gratuity rate per year (after 5 years)
                 </p>
               </div>
-              <div className="rounded-xl border border-border bg-muted p-4 sm:p-5">
-                <div className="mb-2 text-2xl font-bold text-primary sm:text-3xl">
+              <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md sm:p-6">
+                <div className="mb-2 text-2xl font-bold text-[#703a95] sm:text-3xl">
                   0% Tax
                 </div>
-                <p className="text-xs text-muted-foreground sm:text-sm">
+                <p className="text-sm text-zinc-600">
                   Gratuity is 100% tax-free in UAE
                 </p>
               </div>
-              <div className="rounded-xl border border-border bg-muted p-4 sm:p-5">
-                <div className="mb-2 text-2xl font-bold text-primary sm:text-3xl">
+              <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md sm:p-6">
+                <div className="mb-2 text-2xl font-bold text-[#703a95] sm:text-3xl">
                   2 Years
                 </div>
-                <p className="text-xs text-muted-foreground sm:text-sm">
+                <p className="text-sm text-zinc-600">
                   Maximum gratuity cap (of basic salary)
                 </p>
               </div>
@@ -602,9 +634,9 @@ export default function GratuityCalculatorPage() {
         </section>
 
         {/* Jump Links / Table of Contents */}
-        <section className="bg-gradient-to-br from-muted to-background py-6 sm:py-8">
+        <section className="bg-gradient-to-b from-[#fdf4ff] to-white py-10 sm:py-12">
           <div className="mx-auto max-w-5xl px-4 sm:px-6">
-            <h2 className="mb-4 text-center text-lg font-semibold text-foreground sm:mb-6 sm:text-xl">
+            <h2 className="mb-4 text-center text-lg font-semibold text-zinc-900 sm:mb-6 sm:text-xl">
               Jump to Section
             </h2>
             <nav
@@ -613,37 +645,37 @@ export default function GratuityCalculatorPage() {
             >
               <a
                 href="#what-is-gratuity"
-                className="rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium text-primary transition-colors hover:bg-muted sm:px-4 sm:py-2 sm:text-sm"
+                className="rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-[#703a95] transition-colors hover:bg-zinc-50 sm:px-4 sm:py-2 sm:text-sm"
               >
                 What is Gratuity
               </a>
               <a
                 href="#gratuity-formula"
-                className="rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium text-primary transition-colors hover:bg-muted sm:px-4 sm:py-2 sm:text-sm"
+                className="rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-[#703a95] transition-colors hover:bg-zinc-50 sm:px-4 sm:py-2 sm:text-sm"
               >
                 Calculation Formula
               </a>
               <a
                 href="#gratuity-conditions"
-                className="rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium text-primary transition-colors hover:bg-muted sm:px-4 sm:py-2 sm:text-sm"
+                className="rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-[#703a95] transition-colors hover:bg-zinc-50 sm:px-4 sm:py-2 sm:text-sm"
               >
                 Conditions & Rules
               </a>
               <a
                 href="#payment-rules"
-                className="rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium text-primary transition-colors hover:bg-muted sm:px-4 sm:py-2 sm:text-sm"
+                className="rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-[#703a95] transition-colors hover:bg-zinc-50 sm:px-4 sm:py-2 sm:text-sm"
               >
                 Payment Rules
               </a>
               <a
                 href="#taxation"
-                className="rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium text-primary transition-colors hover:bg-muted sm:px-4 sm:py-2 sm:text-sm"
+                className="rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-[#703a95] transition-colors hover:bg-zinc-50 sm:px-4 sm:py-2 sm:text-sm"
               >
                 Taxation Rules
               </a>
               <a
                 href="#faq"
-                className="rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium text-primary transition-colors hover:bg-muted sm:px-4 sm:py-2 sm:text-sm"
+                className="rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-[#703a95] transition-colors hover:bg-zinc-50 sm:px-4 sm:py-2 sm:text-sm"
               >
                 FAQs
               </a>
@@ -652,16 +684,16 @@ export default function GratuityCalculatorPage() {
         </section>
 
         {/* What is Gratuity Section */}
-        <section id="what-is-gratuity" className="bg-background py-10 lg:py-14">
+        <section id="what-is-gratuity" className="bg-white py-12 lg:py-16">
           <div className="mx-auto max-w-5xl px-6">
             <div className="prose prose-lg prose-zinc max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-a:text-[#703a95] prose-a:no-underline hover:prose-a:underline prose-img:rounded-xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:mt-8 prose-h3:mb-3 prose-p:mb-4 prose-ul:mb-4 prose-li:mb-1">
-              <h2 className="mb-6 text-3xl font-bold text-foreground">
+              <h2 className="mb-6 text-3xl font-bold text-zinc-900">
                 What is Gratuity in UAE?
               </h2>
 
               {/* Featured Snippet Optimized Definition */}
-              <div className="mb-6 rounded-xl border-l-4 border-primary bg-muted p-6">
-                <p className="mb-0 text-lg font-medium text-foreground">
+              <div className="mb-6 rounded-2xl border-l-4 border-[#703a95] bg-[#fdf4ff] p-6">
+                <p className="mb-0 text-lg font-medium text-zinc-900">
                   <strong>Gratuity</strong> is a mandatory end-of-service
                   benefit payment that UAE employers must provide to employees
                   who complete at least one year of continuous service. The
@@ -671,10 +703,10 @@ export default function GratuityCalculatorPage() {
                 </p>
               </div>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 Key Gratuity Facts:
               </h3>
-              <ul className="mb-4 ml-6 list-disc text-muted-foreground">
+              <ul className="mb-4 ml-6 list-disc text-zinc-600">
                 <li>
                   <strong>Eligibility:</strong> Minimum 1 year of continuous
                   service
@@ -695,19 +727,19 @@ export default function GratuityCalculatorPage() {
                 </li>
               </ul>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 Who is Eligible for Gratuity?
               </h3>
-              <p className="mb-4 text-muted-foreground leading-relaxed">
+              <p className="mb-4 leading-relaxed text-zinc-600">
                 Employees who complete at least one year of continuous service
                 with an employer are eligible for gratuity. Employees who resign
                 before completing one year are not entitled to gratuity pay.
               </p>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 When is Gratuity Paid?
               </h3>
-              <p className="text-muted-foreground leading-relaxed">
+              <p className="leading-relaxed text-zinc-600">
                 UAE employers are required by law to pay gratuity within 14 days
                 from the date of contract termination. Failure to comply with
                 this timeline can result in legal penalties and additional
@@ -718,43 +750,43 @@ export default function GratuityCalculatorPage() {
         </section>
 
         {/* Gratuity Calculation Formula Section */}
-        <section id="gratuity-formula" className="bg-muted py-10 lg:py-14">
+        <section id="gratuity-formula" className="bg-zinc-50 py-12 lg:py-16">
           <div className="mx-auto max-w-5xl px-6">
             <div className="prose prose-lg prose-zinc max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-a:text-[#703a95] prose-a:no-underline hover:prose-a:underline prose-img:rounded-xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:mt-8 prose-h3:mb-3 prose-p:mb-4 prose-ul:mb-4 prose-li:mb-1">
-              <h2 className="mb-6 text-3xl font-bold text-foreground">
+              <h2 className="mb-6 text-3xl font-bold text-zinc-900">
                 UAE Gratuity Calculation Formula
               </h2>
 
               {/* Quick Reference Table - Featured Snippet Optimized */}
-              <div className="mb-8 overflow-x-auto rounded-xl border border-border bg-background">
+              <div className="mb-8 overflow-x-auto rounded-2xl border border-zinc-200 bg-white">
                 <table className="w-full">
-                  <thead className="bg-muted">
+                  <thead className="bg-zinc-50">
                     <tr>
-                      <th className="border-b-2 border-border px-6 py-4 text-left text-sm font-semibold text-foreground">
+                      <th className="border-b border-zinc-200 px-6 py-4 text-left text-sm font-semibold text-zinc-900">
                         Years of Service
                       </th>
-                      <th className="border-b-2 border-border px-6 py-4 text-left text-sm font-semibold text-foreground">
+                      <th className="border-b border-zinc-200 px-6 py-4 text-left text-sm font-semibold text-zinc-900">
                         Gratuity Rate
                       </th>
-                      <th className="border-b-2 border-border px-6 py-4 text-left text-sm font-semibold text-foreground">
+                      <th className="border-b border-zinc-200 px-6 py-4 text-left text-sm font-semibold text-zinc-900">
                         Calculation
                       </th>
                     </tr>
                   </thead>
                   <tbody>
-                    <tr className="border-b border-border">
-                      <td className="px-6 py-4 text-foreground">1-5 years</td>
-                      <td className="px-6 py-4 text-foreground">21 days/year</td>
-                      <td className="px-6 py-4 text-foreground">
+                    <tr className="border-b border-zinc-100">
+                      <td className="px-6 py-4 text-zinc-700">1-5 years</td>
+                      <td className="px-6 py-4 text-zinc-700">21 days/year</td>
+                      <td className="px-6 py-4 text-zinc-700">
                         Years × Salary × (21/30)
                       </td>
                     </tr>
                     <tr>
-                      <td className="px-6 py-4 text-foreground">5+ years</td>
-                      <td className="px-6 py-4 text-foreground">
+                      <td className="px-6 py-4 text-zinc-700">5+ years</td>
+                      <td className="px-6 py-4 text-zinc-700">
                         21 days (first 5 years) + 30 days (additional years)
                       </td>
-                      <td className="px-6 py-4 text-foreground">
+                      <td className="px-6 py-4 text-zinc-700">
                         (5 × Salary × 21/30) + ((Years-5) × Salary)
                       </td>
                     </tr>
@@ -762,23 +794,23 @@ export default function GratuityCalculatorPage() {
                 </table>
               </div>
 
-              <div className="mb-8 overflow-x-auto rounded-xl border border-border bg-background p-6">
-                <p className="mb-4 text-sm font-semibold text-foreground">
+              <div className="mb-8 overflow-x-auto rounded-2xl border border-zinc-200 bg-white p-6">
+                <p className="mb-4 text-sm font-semibold text-zinc-900">
                   For 1-5 years of service:
                 </p>
-                <code className="mb-6 block bg-muted p-4 text-lg font-mono text-foreground">
+                <code className="mb-6 block rounded-xl bg-zinc-100 p-4 font-mono text-lg text-zinc-900">
                   Gratuity = n × b × (21/30)
                 </code>
 
-                <p className="mb-4 text-sm font-semibold text-foreground">
+                <p className="mb-4 text-sm font-semibold text-zinc-900">
                   For more than 5 years of service:
                 </p>
-                <code className="mb-4 block bg-muted p-4 text-lg font-mono text-foreground">
+                <code className="mb-4 block rounded-xl bg-zinc-100 p-4 font-mono text-lg text-zinc-900">
                   Gratuity = (5 × b × (21/30)) + ((n - 5) × b × (30/30))
                 </code>
 
-                <p className="text-sm text-muted-foreground">Where:</p>
-                <ul className="ml-6 list-disc text-muted-foreground">
+                <p className="text-sm text-zinc-600">Where:</p>
+                <ul className="ml-6 list-disc text-zinc-600">
                   <li>
                     <strong>G</strong> = Total gratuity amount in AED
                   </li>
@@ -797,15 +829,15 @@ export default function GratuityCalculatorPage() {
                 </ul>
               </div>
 
-              <div className="mb-6 rounded-xl border-2 border-border bg-background p-6 shadow-sm">
-                <h3 className="mb-4 text-2xl font-semibold text-foreground">
+              <div className="mb-6 rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+                <h3 className="mb-4 text-2xl font-semibold text-zinc-900">
                   Gratuity Calculation Example
                 </h3>
-                <p className="mb-4 text-muted-foreground leading-relaxed">
+                <p className="mb-4 leading-relaxed text-zinc-600">
                   Let's say you earn AED 10,000 per month and have worked for 4
                   years:
                 </p>
-                <code className="block font-mono text-foreground mb-4 bg-muted p-4 rounded-lg">
+                <code className="mb-4 block rounded-xl bg-zinc-100 p-4 font-mono text-zinc-900">
                   Daily Salary = AED 10,000 ÷ 30 = AED 333.33
                   <br />
                   Gratuity per Year = 21 days × AED 333.33 = AED 7,000
@@ -813,11 +845,11 @@ export default function GratuityCalculatorPage() {
                   Total Gratuity = 4 years × AED 7,000 = AED 28,000
                   <br />
                   <br />
-                  <strong className="text-primary">
+                  <strong className="text-[#703a95]">
                     Final Gratuity = AED 28,000.00
                   </strong>
                 </code>
-                <p className="text-muted-foreground leading-relaxed">
+                <p className="leading-relaxed text-zinc-600">
                   The calculation is based on 21 days' basic salary for each of
                   the 4 years of service (since service is 5 years or less). Each
                   year of service earns you 21/30 (70%) of your monthly basic
@@ -829,17 +861,17 @@ export default function GratuityCalculatorPage() {
         </section>
 
         {/* Gratuity Conditions & Rules Section */}
-        <section id="gratuity-conditions" className="bg-background py-10 lg:py-14">
+        <section id="gratuity-conditions" className="bg-white py-12 lg:py-16">
           <div className="mx-auto max-w-5xl px-6">
             <div className="prose prose-lg prose-zinc max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-a:text-[#703a95] prose-a:no-underline hover:prose-a:underline prose-img:rounded-xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:mt-8 prose-h3:mb-3 prose-p:mb-4 prose-ul:mb-4 prose-li:mb-1">
-              <h2 className="mb-6 text-3xl font-bold text-foreground">
+              <h2 className="mb-6 text-3xl font-bold text-zinc-900">
                 UAE Gratuity Conditions & Eligibility Rules
               </h2>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 Resignation vs Termination
               </h3>
-              <p className="mb-6 text-muted-foreground leading-relaxed">
+              <p className="mb-6 leading-relaxed text-zinc-600">
                 Understanding the difference between resignation and termination
                 is crucial for your gratuity entitlement. When you resign after
                 completing your contract term or after completing at least one
@@ -851,10 +883,10 @@ export default function GratuityCalculatorPage() {
                 be unjustified for this rule to apply.
               </p>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 Limited vs Unlimited Contracts
               </h3>
-              <p className="mb-6 text-muted-foreground leading-relaxed">
+              <p className="mb-6 leading-relaxed text-zinc-600">
                 Under the new UAE Labour Law (Federal Decree-Law No. 33 of 2021),
                 there is no significant difference in gratuity calculation
                 between limited (fixed-term) and unlimited contracts. Both
@@ -866,10 +898,10 @@ export default function GratuityCalculatorPage() {
                 contract distinctions.
               </p>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 What's Included in Basic Salary
               </h3>
-              <p className="mb-6 text-muted-foreground leading-relaxed">
+              <p className="mb-6 leading-relaxed text-zinc-600">
                 Gratuity is calculated only on your basic salary as stated in
                 your employment contract. This is an important distinction that
                 affects your final gratuity amount significantly. Allowances such
@@ -882,10 +914,10 @@ export default function GratuityCalculatorPage() {
                 higher allowances, which can result in lower gratuity payouts.
               </p>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 Part-Year Gratuity Calculation
               </h3>
-              <p className="mb-6 text-muted-foreground leading-relaxed">
+              <p className="mb-6 leading-relaxed text-zinc-600">
                 UAE Labour Law calculates gratuity based on complete years of
                 service. Service periods of less than one year typically do not
                 qualify for gratuity if you resign. However, if you have worked
@@ -897,10 +929,10 @@ export default function GratuityCalculatorPage() {
                 resignation can impact your gratuity amount.
               </p>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 Notice Period Requirements
               </h3>
-              <p className="mb-6 text-muted-foreground leading-relaxed">
+              <p className="mb-6 leading-relaxed text-zinc-600">
                 The notice period affects your gratuity in specific ways. Under
                 UAE Labour Law, the standard notice period is 30 days for
                 unlimited contracts. While the notice period itself does not
@@ -913,10 +945,10 @@ export default function GratuityCalculatorPage() {
                 not served.
               </p>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 Gratuity for Multiple Employers
               </h3>
-              <p className="text-muted-foreground leading-relaxed">
+              <p className="leading-relaxed text-zinc-600">
                 Gratuity is employer-specific and each employment contract is
                 treated independently. Gratuity does not transfer between
                 employers or accumulate across different companies. If you work
@@ -933,17 +965,17 @@ export default function GratuityCalculatorPage() {
         </section>
 
         {/* Payment Rules Section */}
-        <section id="payment-rules" className="bg-gradient-to-br from-muted to-white py-10 lg:py-14">
+        <section id="payment-rules" className="bg-gradient-to-b from-[#fdf4ff] to-white py-12 lg:py-16">
           <div className="mx-auto max-w-5xl px-6">
             <div className="prose prose-lg prose-zinc max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-a:text-[#703a95] prose-a:no-underline hover:prose-a:underline prose-img:rounded-xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:mt-8 prose-h3:mb-3 prose-p:mb-4 prose-ul:mb-4 prose-li:mb-1">
-              <h2 className="mb-6 text-3xl font-bold text-foreground">
+              <h2 className="mb-6 text-3xl font-bold text-zinc-900">
                 Gratuity Payment Rules & Employer Deductions
               </h2>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 Payment Timeline
               </h3>
-              <p className="mb-6 text-muted-foreground leading-relaxed">
+              <p className="mb-6 leading-relaxed text-zinc-600">
                 UAE employers are required by law to pay gratuity within 14 days
                 from the date of termination of the employment contract. This
                 timeline is strictly enforced, and failure to comply can result
@@ -955,10 +987,10 @@ export default function GratuityCalculatorPage() {
                 their end-of-service benefits promptly.
               </p>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 When Can Employers Deduct from Gratuity
               </h3>
-              <p className="mb-6 text-muted-foreground leading-relaxed">
+              <p className="mb-6 leading-relaxed text-zinc-600">
                 UAE Labour Law specifies circumstances under which employers can
                 legally make deductions from gratuity payments. Employers can
                 deduct from gratuity to recover any advance payments or loans
@@ -971,10 +1003,10 @@ export default function GratuityCalculatorPage() {
                 unjustified deductions are not permitted under the law.
               </p>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 Gratuity Denial Circumstances
               </h3>
-              <p className="mb-6 text-muted-foreground leading-relaxed">
+              <p className="mb-6 leading-relaxed text-zinc-600">
                 An employer cannot deny gratuity to eligible employees who have
                 completed at least one year of service without valid cause.
                 Gratuity denial is only permitted in specific situations: if the
@@ -987,10 +1019,10 @@ export default function GratuityCalculatorPage() {
                 pursue legal action to recover their entitlement.
               </p>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 Documentation and Proof
               </h3>
-              <p className="mb-6 text-muted-foreground leading-relaxed">
+              <p className="mb-6 leading-relaxed text-zinc-600">
                 When leaving employment, it's important to maintain proper
                 documentation for your gratuity claim. Request a formal
                 calculation of your gratuity from your employer's HR or finance
@@ -1003,10 +1035,10 @@ export default function GratuityCalculatorPage() {
                 accurate gratuity calculation and protects your rights.
               </p>
 
-              <h3 className="mb-3 text-xl font-semibold text-foreground">
+              <h3 className="mb-3 text-xl font-semibold text-zinc-900">
                 Dispute Resolution
               </h3>
-              <p className="text-muted-foreground leading-relaxed">
+              <p className="leading-relaxed text-zinc-600">
                 If you have a disagreement with your employer regarding gratuity
                 calculation or payment, UAE provides several avenues for dispute
                 resolution. The first step is typically filing a complaint with
@@ -1023,34 +1055,34 @@ export default function GratuityCalculatorPage() {
         </section>
 
         {/* Taxation Rules Section */}
-        <section id="taxation" className="bg-background py-10 lg:py-14">
+        <section id="taxation" className="bg-white py-12 lg:py-16">
           <div className="mx-auto max-w-5xl px-6">
             <div className="prose prose-lg prose-zinc max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-a:text-[#703a95] prose-a:no-underline hover:prose-a:underline prose-img:rounded-xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:mt-8 prose-h3:mb-3 prose-p:mb-4 prose-ul:mb-4 prose-li:mb-1">
-              <h2 className="mb-6 text-3xl font-bold text-foreground">
+              <h2 className="mb-6 text-3xl font-bold text-zinc-900">
                 Taxation Rules for Gratuity in UAE
               </h2>
-              <p className="mb-4 text-muted-foreground leading-relaxed">
+              <p className="mb-4 leading-relaxed text-zinc-600">
                 One of the most attractive aspects of working in the UAE is the
                 tax-free environment. The UAE does not impose personal income
                 tax on residents, which includes all employment-related income.
               </p>
-              <p className="mb-4 text-muted-foreground leading-relaxed">
+              <p className="mb-4 leading-relaxed text-zinc-600">
                 <strong>Gratuity is 100% tax-free</strong> in the UAE. Whether
                 you work in the private sector or government sector, your entire
                 gratuity amount is paid to you without any tax deductions. This
                 makes the UAE one of the most favorable countries for
                 end-of-service benefits.
               </p>
-              <p className="mb-4 text-muted-foreground leading-relaxed">
+              <p className="mb-4 leading-relaxed text-zinc-600">
                 The tax-free nature applies to:
               </p>
-              <ul className="mb-4 ml-6 list-disc text-muted-foreground">
+              <ul className="mb-4 ml-6 list-disc text-zinc-600">
                 <li>Private sector employees</li>
                 <li>Government sector employees</li>
                 <li>Free zone employees</li>
                 <li>All nationalities (UAE nationals and expatriates)</li>
               </ul>
-              <p className="text-muted-foreground leading-relaxed">
+              <p className="leading-relaxed text-zinc-600">
                 However, if you plan to transfer your gratuity to your home
                 country, you may be subject to local tax laws depending on your
                 country of residence's tax treaties with the UAE.
