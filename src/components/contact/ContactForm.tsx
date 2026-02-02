@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Loader2, CheckCircle, Send } from "lucide-react";
+import { Loader2, CheckCircle, Send, AlertCircle } from "lucide-react";
+import { submitDemoForm } from "@/lib/hubspot";
 
 /**
  * Employee count options for the contact form.
@@ -47,6 +48,7 @@ interface ContactFormData {
 export function ContactForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [formData, setFormData] = useState<ContactFormData>({
     name: "",
     company: "",
@@ -60,13 +62,33 @@ export function ContactForm() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setError(null);
 
-    // TODO: Integrate with HubSpot contact form
-    await new Promise((resolve) => setTimeout(resolve, 1500));
-    console.log("Contact form submitted:", formData);
+    // Split full name into first and last name for HubSpot
+    const nameParts = formData.name.trim().split(/\s+/);
+    const firstName = nameParts[0] || "";
+    const lastName = nameParts.slice(1).join(" ") || firstName;
+
+    const result = await submitDemoForm(
+      {
+        firstName,
+        lastName,
+        email: formData.email,
+        phone: formData.phone,
+        country: formData.country,
+        employees: formData.employees,
+        message: formData.message,
+      },
+      typeof window !== "undefined" ? window.location.href : ""
+    );
 
     setIsSubmitting(false);
-    setIsSubmitted(true);
+
+    if (result.success) {
+      setIsSubmitted(true);
+    } else {
+      setError(result.error || "Failed to submit form. Please try again.");
+    }
   };
 
   const handleChange = (
@@ -247,6 +269,18 @@ export function ContactForm() {
           className={`${inputClass} resize-none`}
         />
       </div>
+
+      {/* Error Message */}
+      {error && (
+        <motion.div
+          initial={{ opacity: 0, y: -10 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="flex items-center gap-2 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700"
+        >
+          <AlertCircle className="h-5 w-5 flex-shrink-0" />
+          <span>{error}</span>
+        </motion.div>
+      )}
 
       {/* Submit Button */}
       <motion.button
