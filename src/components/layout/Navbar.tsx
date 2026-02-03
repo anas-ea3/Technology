@@ -65,7 +65,7 @@ export function Navbar({ variant = "light" }: NavbarProps) {
                 alt={siteConfig.name}
                 width={162}
                 height={44}
-                className="h-10 w-auto"
+                className="h-8 w-auto"
                 priority
               />
             </motion.div>
