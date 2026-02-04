@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { OrganizationSchema } from "@/components/seo";
-import { GoogleAnalytics, MicrosoftClarity } from "@/components/analytics";
+import { GoogleAnalytics, MicrosoftClarity, Apollo } from "@/components/analytics";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -94,6 +94,7 @@ export default function RootLayout({
       >
         <GoogleAnalytics />
         <MicrosoftClarity />
+        <Apollo />
         {children}
       </body>
     </html>
