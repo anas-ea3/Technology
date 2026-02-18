@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { navigation, siteConfig } from "@/config/navigation";
 import { MobileNav } from "./MobileNav";
 import { FeaturesDropdown } from "./FeaturesDropdown";
+import { IndustriesDropdown } from "./IndustryDropdown";
 
 /**
  * Props for the Navbar component.
@@ -47,21 +48,26 @@ export function Navbar({ variant = "light" }: NavbarProps) {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
-          ? isDark
-            ? "bg-[#0a0a0f]/90 backdrop-blur-xl shadow-[0_2px_20px_rgba(0,0,0,0.3)]"
-            : "bg-white/70 backdrop-blur-xl shadow-[0_2px_20px_rgba(0,0,0,0.08)]"
-          : isDark
-            ? "bg-transparent"
-            : "bg-white/50 backdrop-blur-md"
-          }`}
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+          isScrolled
+            ? isDark
+              ? "bg-[#0a0a0f]/90 backdrop-blur-xl shadow-[0_2px_20px_rgba(0,0,0,0.3)]"
+              : "bg-white/70 backdrop-blur-xl shadow-[0_2px_20px_rgba(0,0,0,0.08)]"
+            : isDark
+              ? "bg-transparent"
+              : "bg-white/50 backdrop-blur-md"
+        }`}
       >
         <nav className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <motion.div whileHover={{ scale: 1.02 }}>
               <Image
-                src={isDark ? "/images/radix-logo-white.svg" : "/images/radix-logo.svg"}
+                src={
+                  isDark
+                    ? "/images/radix-logo-white.svg"
+                    : "/images/radix-logo.svg"
+                }
                 alt={siteConfig.name}
                 width={162}
                 height={44}
@@ -74,18 +80,26 @@ export function Navbar({ variant = "light" }: NavbarProps) {
           {/* Desktop Navigation */}
           <div className="hidden items-center gap-6 md:flex">
             <FeaturesDropdown variant={variant} />
+            <IndustriesDropdown variant={variant} />
+
             {navigation.main
               .filter((item) => item.label !== "Features")
-              .map((item) => (
+              .map((item) =>
                 item.description === "Coming soon" ? (
                   <span
                     key={item.href}
-                    className={`flex items-center gap-1.5 text-sm font-medium cursor-not-allowed ${isDark ? "text-white/40" : "text-zinc-400"
-                      }`}
+                    className={`flex items-center gap-1.5 text-sm font-medium cursor-not-allowed ${
+                      isDark ? "text-white/40" : "text-zinc-400"
+                    }`}
                   >
                     {item.label}
-                    <span className={`rounded px-1.5 py-0.5 text-[10px] font-medium ${isDark ? "bg-white/10 text-white/50" : "bg-zinc-100 text-zinc-500"
-                      }`}>
+                    <span
+                      className={`rounded px-1.5 py-0.5 text-[10px] font-medium ${
+                        isDark
+                          ? "bg-white/10 text-white/50"
+                          : "bg-zinc-100 text-zinc-500"
+                      }`}
+                    >
                       Soon
                     </span>
                   </span>
@@ -93,15 +107,16 @@ export function Navbar({ variant = "light" }: NavbarProps) {
                   <Link
                     key={item.href}
                     href={item.href}
-                    className={`text-sm font-medium transition-colors ${isDark
-                      ? "text-white/70 hover:text-white"
-                      : "text-zinc-600 hover:text-zinc-900"
-                      }`}
+                    className={`text-sm font-medium transition-colors ${
+                      isDark
+                        ? "text-white/70 hover:text-white"
+                        : "text-zinc-600 hover:text-zinc-900"
+                    }`}
                   >
                     {item.label}
                   </Link>
-                )
-              ))}
+                ),
+              )}
           </div>
 
           {/* CTAs */}
@@ -109,17 +124,22 @@ export function Navbar({ variant = "light" }: NavbarProps) {
             {/* Phone Number - Hidden on mobile */}
             <a
               href="tel:+971528621714"
-              className={`hidden items-center gap-1.5 text-sm font-medium transition-colors md:flex ${isDark
-                ? "text-white/70 hover:text-white"
-                : "text-zinc-600 hover:text-zinc-900"
-                }`}
+              className={`hidden items-center gap-1.5 text-sm font-medium transition-colors md:flex ${
+                isDark
+                  ? "text-white/70 hover:text-white"
+                  : "text-zinc-600 hover:text-zinc-900"
+              }`}
             >
               <PhoneIcon className="h-4 w-4" />
               <span>+971 52 86 21714</span>
             </a>
 
             {/* Book Demo - Primary CTA (hidden on mobile, hero has CTA) */}
-            <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }} className="hidden md:block">
+            <motion.div
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+              className="hidden md:block"
+            >
               <Link
                 href={navigation.primaryCta.href}
                 className="rounded-full bg-gradient-to-r from-[#703a95] to-[#532b6e] px-4 py-2 text-sm font-medium text-white shadow-sm transition-all hover:shadow-md hover:shadow-[#703a95]/20"
@@ -131,10 +151,11 @@ export function Navbar({ variant = "light" }: NavbarProps) {
             {/* Mobile Menu Button */}
             <button
               onClick={() => setIsMobileMenuOpen(true)}
-              className={`flex h-10 w-10 items-center justify-center rounded-lg transition-colors md:hidden ${isDark
-                ? "text-white/70 hover:bg-white/10"
-                : "text-zinc-600 hover:bg-zinc-100"
-                }`}
+              className={`flex h-10 w-10 items-center justify-center rounded-lg transition-colors md:hidden ${
+                isDark
+                  ? "text-white/70 hover:bg-white/10"
+                  : "text-zinc-600 hover:bg-zinc-100"
+              }`}
               aria-label="Open menu"
             >
               <MenuIcon />

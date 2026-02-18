@@ -69,14 +69,12 @@ export const navigation: NavigationConfig = {
       label: "Features",
       href: "/features",
     },
+    
     {
       label: "Blog",
       href: "/blog",
     },
-    {
-      label: "About Us",
-      href: "/about",
-    },
+
     {
       label: "Contact Us",
       href: "/contact",
@@ -193,3 +191,36 @@ export const featureDropdown: FeatureDropdownConfig = {
     href: "/features",
   },
 };
+
+export const IndustryDropdown: FeatureDropdownConfig = {
+  sections: [
+    {
+      title: "Industries",
+      items: [
+        {
+          label: "Technology",
+          href: "/industry/technology",
+          description: "Core HR, payroll, and employee data",
+          icon: "BarChart3",
+        },
+        {
+          label: "AI & Automation",
+          href: "/industry/ai-automation",
+          description: "Smart workflows and AI insights",
+          icon: "Sparkles",
+        },
+        {
+            label: "Security",
+          href: "/industry/security",
+          description: "Enterprise-grade data protection",
+          icon: "CheckCircle",
+        },
+      ],
+    },
+  ],
+  footerLink: {
+    label: "Explore all industries",
+    href: "/industries",
+  },
+};
+
