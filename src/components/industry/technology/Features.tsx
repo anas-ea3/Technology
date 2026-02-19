@@ -126,7 +126,7 @@ export default function TechnologyFeatures() {
             mockup={
               <div className="relative h-[400px] w-full overflow-hidden rounded-xl shadow-lg">
                 <Image
-                  src="/images/stock/onboarding.jpg"
+                  src="/images/stock/onboarding-new.jpg"
                   alt="Onboarding Illustration"
                   fill
                   className="object-cover"
@@ -236,7 +236,7 @@ export default function TechnologyFeatures() {
             mockup={
               <div className="relative h-[400px] w-full overflow-hidden rounded-xl shadow-lg">
                 <Image
-                  src="/images/stock/collaboration.jpg"
+                  src="/images/stock/team-engagement-new.jpg"
                   alt="Team Collaboration"
                   fill
                   className="object-cover"
